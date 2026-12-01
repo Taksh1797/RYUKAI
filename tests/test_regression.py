@@ -953,6 +953,33 @@ def test_empty_validation_loader_zero_tokens():
     print("  PASS: Empty validation loader iterates cleanly (zero batches)")
 
 
+def test_nonempty_dataset_zero_batches_drop_last():
+    """Trainer should reject non-empty dataset that yields zero batches (drop_last=True)."""
+    print("Test: non-empty dataset with zero batches rejected")
+
+    from src import create_model, create_dataloader, create_trainer
+
+    vocab_size = 256
+    model = create_model(vocab_size=vocab_size, n_layer=1, n_head=1, n_embd=32, block_size=256)
+
+    # Dataset has exactly 1 sample (257 tokens, context_length=256, stride=1)
+    # With batch_size=4 and drop_last=True, it yields zero batches
+    tokens = list(range(257))
+    loader = create_dataloader(tokens, context_length=256, batch_size=4, stride=1, shuffle=False, drop_last=True)
+
+    # Verify the dataset is non-empty but loader has zero batches
+    assert len(loader.dataset) == 1, f"Expected 1 sample, got {len(loader.dataset)}"
+    assert len(loader) == 0, f"Expected 0 batches, got {len(loader)}"
+
+    # Trainer should reject this at init
+    try:
+        trainer = create_trainer(model, loader)
+        assert False, "Should have raised ValueError"
+    except ValueError as e:
+        assert "zero batches" in str(e)
+        print("  PASS: Trainer rejects non-empty dataset with zero batches (drop_last)")
+
+
 def run_all_tests():
     """Run all regression tests."""
     print("=" * 60)
@@ -987,6 +1014,7 @@ def run_all_tests():
         test_benchmark_results_json_structure,
         test_decode_invalid_utf8_safe,
         test_empty_validation_loader_zero_tokens,
+        test_nonempty_dataset_zero_batches_drop_last,
     ]
 
     passed = 0

@@ -28,13 +28,16 @@ class Trainer:
         save_interval: int = 500,
         output_dir: str = "checkpoints",
     ):
-        # Validate training dataset is not empty
-        train_dataset_len = len(train_loader.dataset)
-        if train_dataset_len == 0:
+        # Validate training DataLoader produces at least one batch
+        # Checking dataset length alone is insufficient when drop_last=True
+        num_batches = len(train_loader)
+        if num_batches == 0:
             raise ValueError(
-                "Training dataset is empty. "
-                f"Dataset length: {train_dataset_len}. "
-                "Ensure your data has at least (context_length + 1) tokens after splitting."
+                "Training DataLoader produces zero batches. "
+                f"Dataset length: {len(train_loader.dataset)}, "
+                f"batch_size: {train_loader.batch_size}, "
+                f"drop_last: {getattr(train_loader, 'drop_last', False)}. "
+                "Ensure your data has enough tokens for at least one batch."
             )
 
         self.model = model

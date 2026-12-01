@@ -52,6 +52,7 @@ def create_dataloader(
     shuffle: bool = True,
     num_workers: int = 0,
     allow_empty: bool = False,
+    drop_last: bool = False,
 ) -> DataLoader:
     """Create a DataLoader for training."""
     dataset = TextDataset(tokens, context_length, stride)
@@ -74,6 +75,7 @@ def create_dataloader(
                 num_workers=num_workers,
                 pin_memory=False,
                 sampler=SequentialSampler(dataset),
+                drop_last=drop_last,
             )
         else:
             raise ValueError(
@@ -88,6 +90,7 @@ def create_dataloader(
         shuffle=shuffle,
         num_workers=num_workers,
         pin_memory=False,
+        drop_last=drop_last,
     )
 
 
