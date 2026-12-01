@@ -64,6 +64,17 @@ def create_dataloader(
                 f"for context_length={context_length} and stride={stride}. "
                 f"Got 0 samples. Validation will return inf."
             )
+            # Return a DataLoader that won't crash on empty dataset
+            # Use SequentialSampler to avoid RandomSampler requirement for num_samples > 0
+            from torch.utils.data import SequentialSampler
+            return DataLoader(
+                dataset,
+                batch_size=batch_size,
+                shuffle=False,
+                num_workers=num_workers,
+                pin_memory=False,
+                sampler=SequentialSampler(dataset),
+            )
         else:
             raise ValueError(
                 f"Dataset too short: {len(tokens)} tokens, "

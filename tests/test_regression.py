@@ -919,6 +919,40 @@ def test_benchmark_summary_table_format():
     print("  PASS: Summary table has Total Samples column and all thread configs")
 
 
+def test_decode_invalid_utf8_safe():
+    """decode() should handle invalid UTF-8 sequences without crashing."""
+    print("Test: decode handles invalid UTF-8 bytes safely")
+
+    from src import create_tokenizer
+
+    tokenizer = create_tokenizer([], vocab_size=256)
+
+    # These are invalid UTF-8 continuation bytes
+    invalid_ids = [0x80, 0x81, 0xC0, 0xC1]
+
+    # Should not raise UnicodeDecodeError - uses errors='replace'
+    result = tokenizer.decode(invalid_ids)
+    assert isinstance(result, str)
+    # REPLACEMENT CHARACTER (U+FFFD) should be present
+    assert '�' in result
+    print(f"  PASS: Invalid UTF-8 decoded safely with replacement chars")
+
+
+def test_empty_validation_loader_zero_tokens():
+    """Empty validation loader with zero tokens should iterate without error."""
+    print("Test: empty validation loader with zero tokens")
+
+    from src import create_dataloader
+
+    # Empty token list with allow_empty=True
+    loader = create_dataloader([], context_length=256, batch_size=4, allow_empty=True)
+
+    # Should not crash when iterating
+    batches = list(loader)
+    assert len(batches) == 0
+    print("  PASS: Empty validation loader iterates cleanly (zero batches)")
+
+
 def run_all_tests():
     """Run all regression tests."""
     print("=" * 60)
@@ -951,6 +985,8 @@ def run_all_tests():
         test_generation_token_id_validation,
         test_throughput_formulas,
         test_benchmark_results_json_structure,
+        test_decode_invalid_utf8_safe,
+        test_empty_validation_loader_zero_tokens,
     ]
 
     passed = 0

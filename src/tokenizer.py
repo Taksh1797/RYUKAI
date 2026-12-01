@@ -45,7 +45,7 @@ class BPETokenizer:
             if idx < 0 or idx >= 256:
                 raise ValueError(f"token ID {idx} out of valid range [0, 255]")
             parts.append(self.vocab[idx])
-        return b''.join(parts).decode('utf-8')
+        return b''.join(parts).decode('utf-8', errors='replace')
 
     def save(self, path: str) -> None:
         """Save tokenizer to file."""

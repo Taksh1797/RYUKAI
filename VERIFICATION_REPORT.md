@@ -1,7 +1,7 @@
 # RYUKAI — Final Mark 1 Corrective Pass
 
 ## Summary
-All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microbenchmarks (20 steps each) completed deterministically with identical final loss across thread counts. Benchmark results in `benchmark_results.json` are verified against this report.
+All 42 tests pass (11 pipeline + 31 regression). Three CPU thread-count microbenchmarks (20 steps each) completed deterministically with identical final loss across thread counts. Benchmark results in `benchmark_results.json` are verified against this report.
 
 ---
 
@@ -23,7 +23,7 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 | test_overfit_tiny_dataset | ✅ PASSED |
 | test_memory_tracking | ✅ PASSED |
 
-### Regression Tests (29/29 passed)
+### Regression Tests (31/31 passed)
 
 | Test | Status |
 |------|--------|
@@ -56,6 +56,8 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 | test_short_training_split_rejected_at_cli | ✅ PASSED |
 | test_empty_validation_loader_handled | ✅ PASSED |
 | test_benchmark_summary_table_format | ✅ PASSED |
+| test_decode_invalid_utf8_safe | ✅ PASSED |
+| test_empty_validation_loader_zero_tokens | ✅ PASSED |
 
 ---
 
@@ -68,8 +70,10 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 | CLI training split validation | `train.py:80-88` | CLI checks `len(train_tokens) >= context_length + 1`, raises `ValueError` if too short |
 | Empty validation loader | `src/dataset.py:59-66` | `create_dataloader(allow_empty=True)` returns warning + `inf` loss instead of crashing |
 | Benchmark summary table | `benchmarks/run_benchmarks.py:206` | Added "Total Samples" column to summary output |
-| VERIFICATION_REPORT.md test count | `VERIFICATION_REPORT.md` | Corrected regression test count from 23 to 25 (now 29) |
-| New regression tests | `tests/test_regression.py` | Added `test_throughput_formulas`, `test_benchmark_results_json_structure`, `test_empty_dataset_rejected`, `test_short_training_split_rejected_at_cli`, `test_empty_validation_loader_handled`, `test_benchmark_summary_table_format` |
+| VERIFICATION_REPORT.md test count | `VERIFICATION_REPORT.md` | Corrected regression test count from 23 to 25 (now 31) |
+| New regression tests | `tests/test_regression.py` | Added `test_throughput_formulas`, `test_benchmark_results_json_structure`, `test_empty_dataset_rejected`, `test_short_training_split_rejected_at_cli`, `test_empty_validation_loader_handled`, `test_benchmark_summary_table_format`, `test_decode_invalid_utf8_safe`, `test_empty_validation_loader_zero_tokens` |
+| Invalid UTF-8 decode | `src/tokenizer.py:48` | Added `errors='replace'` to `decode()` for safe handling of invalid byte sequences |
+| Empty DataLoader iteration | `src/dataset.py:69-76` | `SequentialSampler` used for empty datasets when `allow_empty=True` (avoids RandomSampler num_samples > 0 requirement) |
 
 ---
 
@@ -89,9 +93,9 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 
 | Threads | Total Time | Tok/s | Samples/s | Total Samples | Final Loss |
 |---------|-----------|-------|-----------|---------------|------------|
-| **4** | 1.54s | 13,262 | 51.81 | 80 | 5.4520 |
-| **6** | 2.33s | 8,772 | 34.27 | 80 | 5.4520 |
-| **8** | 2.14s | 9,549 | 37.30 | 80 | 5.4520 |
+| **4** | 1.55s | 13,203 | 51.58 | 80 | 5.4520 |
+| **6** | 2.33s | 8,806 | 34.40 | 80 | 5.4520 |
+| **8** | 2.02s | 10,132 | 39.58 | 80 | 5.4520 |
 
 **Key Finding**: All three thread counts produce **identical final loss (5.452033996582031)**, confirming deterministic training with fixed seed. Note: 4 threads shows best throughput on this hardware — thread contention overhead at 6-8 threads exceeds parallelism gains for this small model. Total samples across all configurations: 80 (batch_size=4 × max_steps=20).
 
@@ -114,7 +118,7 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 - Gradient clipping (1.0) and AdamW working correctly
 
 ### Throughput Scaling (CPU)
-- **4 threads optimal** for this model size on this hardware
+- **4 threads optimal** for this model size on this hardware (13,203 tok/s vs 8,806/10,132 at 6/8 threads)
 - Higher thread counts add contention overhead without benefit
 - Results are reproducible with fixed seed
 
@@ -193,6 +197,9 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 | generate(temperature=True) | ✅ TypeError | "not bool" |
 | generate(input token ID >= vocab_size) | ✅ ValueError | "in range [0, vocab_size-1]" |
 | generate(input token ID < 0) | ✅ ValueError | "in range [0, vocab_size-1]" |
+| decode([0x80, 0x81]) | ✅ Returns str with U+FFFD | Invalid UTF-8 continuation bytes replaced |
+| decode([0xC0, 0xC1]) | ✅ Returns str with U+FFFD | Invalid UTF-8 start bytes replaced |
+| list(create_dataloader([], allow_empty=True)) | ✅ Returns [] | Zero batches, no crash |
 
 ### Checkpoint Compatibility (vocab_size=1000 legacy)
 - Existing checkpoints have `tokenizer.json` with vocab_size=1000
@@ -206,7 +213,7 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 
 | Requirement | Status |
 |-------------|--------|
-| All 40 tests pass (11 pipeline + 29 regression) | ✅ Verified |
+| All 42 tests pass (11 pipeline + 31 regression) | ✅ Verified |
 | Training smoke test (10 steps, loss decreases) | ✅ Verified |
 | Generation smoke test (valid output, correct shape) | ✅ Verified |
 | Checkpoint save/load with config | ✅ Verified |
@@ -225,21 +232,24 @@ All 40 tests pass (11 pipeline + 29 regression). Three CPU thread-count microben
 | Empty training split rejected at CLI | ✅ Verified |
 | Empty validation loader returns inf loss | ✅ Verified |
 | Benchmark summary table includes Total Samples | ✅ Verified |
-| Regression test count matches actual (29 regression) | ✅ Verified |
+| Regression test count matches actual (31 regression) | ✅ Verified |
+| tokenizer.decode() handles invalid UTF-8 safely (errors='replace') | ✅ Verified |
+| Empty validation DataLoader iterates cleanly with SequentialSampler | ✅ Verified |
 
 ---
 
 ## Conclusion
 **Final Mark 1 Corrective Pass complete.** The minimal GPT pipeline is:
-- Functionally correct (40/40 tests pass: 11 pipeline + 29 regression)
+- Functionally correct (42/42 tests pass: 11 pipeline + 31 regression)
 - Deterministic (identical loss across thread counts with fixed seed)
 - Memory-stable (no leaks)
 - Well-validated (generation, dataset, tokenizer, checkpoints)
 - Benchmark methodology fixed (portable imports, proper iteration, vocab_size=256)
 - Throughput metrics: samples/sec and tokens/sec correctly calculated
 - Legacy checkpoint handling explicit with migration guidance
-- Tokenizer `decode()` now fails fast on invalid input
+- Tokenizer `decode()` handles invalid UTF-8 safely with `errors='replace'`
 - Generation validates all inputs (types, values, ranges, finiteness)
+- Empty validation DataLoader iterates cleanly with SequentialSampler
 - Ready for next phase
 
 ---
