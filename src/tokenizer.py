@@ -1,36 +1,27 @@
 """Minimal byte-level tokenizer for RYUKAI."""
 
 import json
+import os
 from typing import List, Dict, Optional
 
 
 class BPETokenizer:
-    """Deterministic byte-level tokenizer (simplified BPE)."""
+    """Deterministic byte-level tokenizer (exactly 256 tokens, no BPE merges)."""
 
     def __init__(self, vocab_size: int = 256):
-        # vocab_size must be at least 256 for full byte coverage
-        assert vocab_size >= 256, f"vocab_size must be >= 256, got {vocab_size}"
-        self.vocab_size = vocab_size  # effective vocabulary size
-        self.merges: Dict[tuple, int] = {}  # kept for API compat
-        # No actual special tokens - bytes encode everything deterministically
-        self._reserved_ids = []  # reserved but unused ids
-        # Build vocabulary: direct byte-to-id mapping
+        if vocab_size != 256:
+            raise ValueError(f"vocab_size must be exactly 256, got {vocab_size}")
+        self.vocab_size = 256
+        # Build vocabulary: direct byte-to-id mapping (0-255)
         self.vocab: Dict[int, bytes] = {}
         self.inv_vocab: Dict[bytes, int] = {}
         self._build_vocab()
 
     def _build_vocab(self) -> None:
-        """Build deterministic vocabulary with exactly vocab_size entries."""
-        # Map each byte value to its natural id (0-255)
+        """Build deterministic vocabulary with exactly 256 entries (bytes 0-255)."""
         for i in range(256):
             self.vocab[i] = bytes([i])
             self.inv_vocab[bytes([i])] = i
-        # Fill remaining slots with placeholder sequences
-        # This ensures len(vocab) == vocab_size
-        for i in range(256, self.vocab_size):
-            placeholder = f"<placeholder_{i}>".encode('utf-8')
-            self.vocab[i] = placeholder
-            self.inv_vocab[placeholder] = i
 
     def train(self, texts: List[str]) -> None:
         """No training needed for deterministic byte tokenizer."""
@@ -44,15 +35,17 @@ class BPETokenizer:
         return [self.inv_vocab[bytes([b])] for b in text.encode('utf-8')]
 
     def decode(self, ids: List[int]) -> str:
-        """Decode token IDs to text."""
+        """Decode token IDs to text. Raises ValueError for invalid token IDs."""
         if not ids:
             return ""
-        # Only decode bytes 0-255 (not placeholders)
         parts = []
         for idx in ids:
-            if idx < 256 and idx in self.vocab:
-                parts.append(self.vocab[idx])
-        return b''.join(parts).decode('utf-8', errors='ignore')
+            if not isinstance(idx, int):
+                raise ValueError(f"token ID must be int, got {type(idx).__name__}")
+            if idx < 0 or idx >= 256:
+                raise ValueError(f"token ID {idx} out of valid range [0, 255]")
+            parts.append(self.vocab[idx])
+        return b''.join(parts).decode('utf-8')
 
     def save(self, path: str) -> None:
         """Save tokenizer to file."""
@@ -64,10 +57,17 @@ class BPETokenizer:
 
     @classmethod
     def load(cls, path: str) -> 'BPETokenizer':
-        """Load tokenizer from file."""
+        """Load tokenizer from file. Raises ValueError for legacy vocab_size != 256."""
         with open(path, 'r') as f:
             data = json.load(f)
-        tokenizer = cls(data["vocab_size"])
+        vocab_size = data.get("vocab_size", 256)
+        if vocab_size != 256:
+            raise ValueError(
+                f"Legacy checkpoint has vocab_size={vocab_size}. "
+                f"RYUKAI now requires exactly 256. "
+                f"Regenerate checkpoint with current tokenizer."
+            )
+        tokenizer = cls(vocab_size)
         # Rebuild vocabulary (deterministic, same every time)
         tokenizer._build_vocab()
         return tokenizer

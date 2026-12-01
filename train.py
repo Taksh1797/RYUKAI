@@ -22,7 +22,7 @@ from src import (
 def main():
     parser = argparse.ArgumentParser(description="RYUKAI GPT Training")
     parser.add_argument("--data_dir", type=str, default="data", help="Data directory")
-    parser.add_argument("--vocab_size", type=int, default=256, help="Vocabulary size (>=256 for byte-level)")
+    parser.add_argument("--vocab_size", type=int, default=256, help="Vocabulary size (exactly 256 for byte-level)")
     parser.add_argument("--context_length", type=int, default=256, help="Context length")
     parser.add_argument("--batch_size", type=int, default=4, help="Batch size")
     parser.add_argument("--n_layer", type=int, default=4, help="Number of layers")
@@ -77,6 +77,16 @@ def main():
     train_tokens = tokens[:split_idx]
     val_tokens = tokens[split_idx:]
 
+    # Validate training split has enough tokens for at least one sample
+    # Need at least (context_length + 1) tokens for sliding window with stride=1
+    min_train_tokens = args.context_length + 1
+    if len(train_tokens) < min_train_tokens:
+        raise ValueError(
+            f"Training split too short: {len(train_tokens)} tokens, "
+            f"need at least {min_train_tokens} (context_length + 1). "
+            f"Use --create_sample or provide more data."
+        )
+
     # Create dataloaders
     train_loader = create_dataloader(
         train_tokens,
@@ -92,6 +102,7 @@ def main():
         batch_size=args.batch_size,
         shuffle=False,
         num_workers=args.num_workers,
+        allow_empty=True,
     )
 
     # Create model

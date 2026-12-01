@@ -28,6 +28,15 @@ class Trainer:
         save_interval: int = 500,
         output_dir: str = "checkpoints",
     ):
+        # Validate training dataset is not empty
+        train_dataset_len = len(train_loader.dataset)
+        if train_dataset_len == 0:
+            raise ValueError(
+                "Training dataset is empty. "
+                f"Dataset length: {train_dataset_len}. "
+                "Ensure your data has at least (context_length + 1) tokens after splitting."
+            )
+
         self.model = model
         self.train_loader = train_loader
         self.val_loader = val_loader
@@ -127,6 +136,11 @@ class Trainer:
     def evaluate(self) -> float:
         """Evaluate on validation set."""
         if self.val_loader is None:
+            return float('inf')
+
+        # Check if validation dataset is empty
+        val_dataset_len = len(self.val_loader.dataset)
+        if val_dataset_len == 0:
             return float('inf')
 
         self.model.eval()

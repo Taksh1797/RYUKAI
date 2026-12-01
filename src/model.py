@@ -216,14 +216,39 @@ class GPT(nn.Module):
         top_k: Optional[int] = None,
     ) -> torch.Tensor:
         """Generate tokens autoregressively."""
+        # Type validation
+        if not isinstance(idx, torch.Tensor):
+            raise TypeError(f"idx must be a torch.Tensor, got {type(idx).__name__}")
+        if idx.dtype != torch.long:
+            raise TypeError(f"idx must be torch.long, got {idx.dtype}")
+        if not isinstance(max_new_tokens, int):
+            raise TypeError(f"max_new_tokens must be int, got {type(max_new_tokens).__name__}")
+        if isinstance(max_new_tokens, bool):
+            raise TypeError("max_new_tokens must be int, not bool")
+        if not isinstance(temperature, (int, float)):
+            raise TypeError(f"temperature must be int or float, got {type(temperature).__name__}")
+        if isinstance(temperature, bool):
+            raise TypeError("temperature must be int or float, not bool")
+        if top_k is not None:
+            if not isinstance(top_k, int):
+                raise TypeError(f"top_k must be int or None, got {type(top_k).__name__}")
+            if isinstance(top_k, bool):
+                raise TypeError("top_k must be int or None, not bool")
+
+        # Value validation
         if idx.numel() == 0:
             raise ValueError("input prompt must contain at least one token")
         if max_new_tokens < 1:
             raise ValueError("max_new_tokens must be >= 1")
+        if not math.isfinite(temperature):
+            raise ValueError("temperature must be finite")
         if temperature <= 0:
             raise ValueError("temperature must be positive")
         if top_k is not None and (top_k < 1 or top_k > self.vocab_size):
             raise ValueError(f"top_k must be between 1 and {self.vocab_size}")
+        # Validate input token IDs are in valid range [0, vocab_size-1]
+        if idx.min() < 0 or idx.max() >= self.vocab_size:
+            raise ValueError(f"input token IDs must be in range [0, {self.vocab_size - 1}]")
 
         for _ in range(max_new_tokens):
             # Crop to block size
@@ -233,6 +258,10 @@ class GPT(nn.Module):
             logits, _ = self(idx_cond)
             logits = logits[:, -1, :] / temperature
 
+            # Check for NaN/Inf in logits
+            if torch.isnan(logits).any() or torch.isinf(logits).any():
+                raise RuntimeError("NaN or Inf detected in generation logits")
+
             # Top-k sampling
             if top_k is not None:
                 v, _ = torch.topk(logits, min(top_k, logits.size(-1)))
@@ -240,6 +269,9 @@ class GPT(nn.Module):
 
             # Sample
             probs = F.softmax(logits, dim=-1)
+            # Check for NaN/Inf in probs
+            if torch.isnan(probs).any() or torch.isinf(probs).any():
+                raise RuntimeError("NaN or Inf detected in generation probs")
             idx_next = torch.multinomial(probs, num_samples=1)
             idx = torch.cat((idx, idx_next), dim=1)
 

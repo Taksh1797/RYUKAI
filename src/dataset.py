@@ -51,9 +51,26 @@ def create_dataloader(
     stride: int = 128,
     shuffle: bool = True,
     num_workers: int = 0,
+    allow_empty: bool = False,
 ) -> DataLoader:
     """Create a DataLoader for training."""
     dataset = TextDataset(tokens, context_length, stride)
+    if len(dataset) == 0:
+        if allow_empty:
+            import warnings
+            warnings.warn(
+                f"Validation dataset is empty: {len(tokens)} tokens, "
+                f"need at least {context_length + 1} tokens "
+                f"for context_length={context_length} and stride={stride}. "
+                f"Got 0 samples. Validation will return inf."
+            )
+        else:
+            raise ValueError(
+                f"Dataset too short: {len(tokens)} tokens, "
+                f"need at least {context_length + 1} tokens "
+                f"for context_length={context_length} and stride={stride}. "
+                f"Got {len(dataset)} samples."
+            )
     return DataLoader(
         dataset,
         batch_size=batch_size,

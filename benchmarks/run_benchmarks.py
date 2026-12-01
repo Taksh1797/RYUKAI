@@ -6,10 +6,10 @@ import sys
 import json
 import time
 import torch
-import torch.nn as nn
 
 # Add project root to path
-sys.path.insert(0, r'D:\RYUKAI')
+project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, project_root)
 
 from src import (
     create_model,
@@ -32,7 +32,7 @@ def set_seed(seed=42):
 
 def benchmark_config(
     threads: int,
-    vocab_size: int = 500,
+    vocab_size: int = 256,
     context_length: int = 256,
     batch_size: int = 4,
     n_layer: int = 4,
@@ -87,28 +87,51 @@ def benchmark_config(
     print(f"Model params: {model.get_num_params():,}")
 
     # Warmup step
-    batch = next(iter(loader))
+    warmup_loader = create_dataloader(
+        tokens,
+        context_length=context_length,
+        batch_size=batch_size,
+        stride=128,
+        shuffle=False,
+        num_workers=0,
+    )
+    batch = next(iter(warmup_loader))
     _ = trainer.train_step(batch)
 
-    # Benchmark
+    # Benchmark with fresh loader to ensure full dataset iteration
+    bench_loader = create_dataloader(
+        tokens,
+        context_length=context_length,
+        batch_size=batch_size,
+        stride=128,
+        shuffle=False,
+        num_workers=0,
+    )
+    loader_iter = iter(bench_loader)
+
     start_time = time.perf_counter()
     losses = []
 
     for step in range(max_steps):
-        batch = next(iter(loader))
+        try:
+            batch = next(loader_iter)
+        except StopIteration:
+            # Restart iterator if we've exhausted the dataset
+            loader_iter = iter(bench_loader)
+            batch = next(loader_iter)
         loss = trainer.train_step(batch)
         losses.append(loss)
 
     total_time = time.perf_counter() - start_time
 
     # Calculate throughput: tokens processed per second
-    # tokens per step = batch_size * context_length
     tokens_per_step = batch_size * context_length
     total_tokens = tokens_per_step * max_steps
     tokens_per_sec = total_tokens / total_time
 
     # Also calculate: samples per second
-    samples_per_sec = max_steps / total_time
+    total_samples = batch_size * max_steps
+    samples_per_sec = total_samples / total_time
 
     results = {
         "threads": threads,
@@ -123,6 +146,7 @@ def benchmark_config(
         "model_params": model.get_num_params(),
         "total_time_sec": total_time,
         "total_tokens": total_tokens,
+        "total_samples": total_samples,
         "tokens_per_sec": tokens_per_sec,
         "samples_per_sec": samples_per_sec,
         "final_loss": losses[-1],
@@ -134,6 +158,7 @@ def benchmark_config(
     print(f"  Tokens processed: {total_tokens:,}")
     print(f"  Throughput: {tokens_per_sec:.0f} tokens/sec")
     print(f"  Samples/sec: {samples_per_sec:.2f}")
+    print(f"  Total samples: {total_samples}")
     print(f"  Final loss: {losses[-1]:.4f}")
 
     return results
@@ -167,18 +192,18 @@ def main():
             traceback.print_exc()
 
     # Save results
-    output_path = "benchmark_results.json"
+    output_path = os.path.join(project_root, "benchmark_results.json")
     with open(output_path, 'w') as f:
         json.dump(all_results, f, indent=2)
 
     print(f"\n{'='*60}")
     print("SUMMARY")
     print(f"{'='*60}")
-    print(f"{'Threads':<10} {'Time(s)':<10} {'Tokens/s':<12} {'Samples/s':<12} {'Final Loss':<12}")
+    print(f"{'Threads':<10} {'Time(s)':<10} {'Tokens/s':<12} {'Samples/s':<12} {'Total Samples':<15} {'Final Loss':<12}")
     print("-" * 60)
 
     for r in all_results:
-        print(f"{r['threads']:<10} {r['total_time_sec']:<10.2f} {r['tokens_per_sec']:<12.0f} {r['samples_per_sec']:<12.2f} {r['final_loss']:<12.4f}")
+        print(f"{r['threads']:<10} {r['total_time_sec']:<10.2f} {r['tokens_per_sec']:<12.0f} {r['samples_per_sec']:<12.2f} {r['total_samples']:<15} {r['final_loss']:<12.4f}")
 
     print(f"\nResults saved to {output_path}")
 
