@@ -141,9 +141,11 @@ class Trainer:
         if self.val_loader is None:
             return float('inf')
 
-        # Check if validation dataset is empty
-        val_dataset_len = len(self.val_loader.dataset)
-        if val_dataset_len == 0:
+        # Check if validation DataLoader produces any batches
+        # This catches both empty datasets AND non-empty datasets with drop_last=True
+        # that produce zero batches (fewer samples than batch_size)
+        num_val_batches = len(self.val_loader)
+        if num_val_batches == 0:
             return float('inf')
 
         self.model.eval()

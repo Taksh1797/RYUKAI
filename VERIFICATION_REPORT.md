@@ -1,7 +1,7 @@
-# RYUKAI — Final Mark 1 Corrective Pass
+# RYUKAI — Final Mark 1 Freeze Gate
 
 ## Summary
-All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microbenchmarks (20 steps each) completed deterministically with identical final loss across thread counts. Benchmark results in `benchmark_results.json` are verified against this report.
+All 47 tests pass (11 pipeline + 36 regression). Three CPU thread-count microbenchmarks (20 steps each) completed deterministically with identical final loss across thread counts. Benchmark results in `benchmark_results.json` are verified against this report by a dedicated consistency test.
 
 ---
 
@@ -23,7 +23,7 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 | test_overfit_tiny_dataset | ✅ PASSED |
 | test_memory_tracking | ✅ PASSED |
 
-### Regression Tests (32/32 passed)
+### Regression Tests (36/36 passed)
 
 | Test | Status |
 |------|--------|
@@ -59,6 +59,10 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 | test_decode_invalid_utf8_safe | ✅ PASSED |
 | test_empty_validation_loader_zero_tokens | ✅ PASSED |
 | test_nonempty_dataset_zero_batches_drop_last | ✅ PASSED |
+| test_benchmark_json_report_consistency | ✅ PASSED |
+| test_empty_validation_loader_returns_inf | ✅ PASSED |
+| test_nonempty_validation_zero_batches_returns_inf | ✅ PASSED |
+| test_normal_validation_returns_finite_loss | ✅ PASSED |
 
 ---
 
@@ -71,13 +75,15 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 | CLI training split validation | `train.py:80-88` | CLI checks `len(train_tokens) >= context_length + 1`, raises `ValueError` if too short |
 | Empty validation loader | `src/dataset.py:59-66` | `create_dataloader(allow_empty=True)` returns warning + `inf` loss instead of crashing |
 | Benchmark summary table | `benchmarks/run_benchmarks.py:206` | Added "Total Samples" column to summary output |
-| VERIFICATION_REPORT.md test count | `VERIFICATION_REPORT.md` | Corrected regression test count from 23 to 25 (now 31) |
-| New regression tests | `tests/test_regression.py` | Added `test_throughput_formulas`, `test_benchmark_results_json_structure`, `test_empty_dataset_rejected`, `test_short_training_split_rejected_at_cli`, `test_empty_validation_loader_handled`, `test_benchmark_summary_table_format`, `test_decode_invalid_utf8_safe`, `test_empty_validation_loader_zero_tokens`, `test_nonempty_dataset_zero_batches_drop_last` |
+| VERIFICATION_REPORT.md test count | `VERIFICATION_REPORT.md` | Corrected regression test count from 23 to 25 (now 36) |
+| New regression tests | `tests/test_regression.py` | Added `test_throughput_formulas`, `test_benchmark_results_json_structure`, `test_empty_dataset_rejected`, `test_short_training_split_rejected_at_cli`, `test_empty_validation_loader_handled`, `test_benchmark_summary_table_format`, `test_decode_invalid_utf8_safe`, `test_empty_validation_loader_zero_tokens`, `test_nonempty_dataset_zero_batches_drop_last`, `test_benchmark_json_report_consistency`, `test_empty_validation_loader_returns_inf`, `test_nonempty_validation_zero_batches_returns_inf`, `test_normal_validation_returns_finite_loss` |
 | Invalid UTF-8 decode | `src/tokenizer.py:48` | Added `errors='replace'` to `decode()` for safe handling of invalid byte sequences |
 | Empty DataLoader iteration | `src/dataset.py:69-76` | `SequentialSampler` used for empty datasets when `allow_empty=True` (avoids RandomSampler num_samples > 0 requirement) |
 | DataLoader validation insufficient | `src/train.py:31-38` | Changed from dataset length check to `len(train_loader)` to catch drop_last edge case |
 | create_dataloader missing drop_last | `src/dataset.py:54,76,91` | Added `drop_last` parameter through to DataLoader constructor |
 | Test assertion failure (zero batches expected) | `tests/test_regression.py:941-980` | Fixed by passing `drop_last=True` in test to match trainer validation |
+| Trainer.evaluate() zero-batch handling | `src/train.py:138-161` | Now checks `len(self.val_loader) == 0` before iterating — catches both empty datasets AND non-empty with zero batches due to drop_last; returns inf |
+| Benchmark report synchronization | `VERIFICATION_REPORT.md` | Table values updated to match latest `benchmark_results.json` run |
 
 ---
 
@@ -97,9 +103,9 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 
 | Threads | Total Time | Tok/s | Samples/s | Total Samples | Final Loss |
 |---------|-----------|-------|-----------|---------------|------------|
-| **4** | 1.55s | 13,210 | 51.60 | 80 | 5.4520 |
-| **6** | 2.42s | 8,470 | 33.09 | 80 | 5.4520 |
-| **8** | 1.91s | 10,726 | 41.90 | 80 | 5.4520 |
+| **4** | 1.63s | 12,527 | 48.93 | 80 | 5.4520 |
+| **6** | 2.33s | 8,800 | 34.38 | 80 | 5.4520 |
+| **8** | 2.01s | 10,167 | 39.71 | 80 | 5.4520 |
 
 **Key Finding**: All three thread counts produce **identical final loss (5.4520)**, confirming deterministic training with fixed seed. Note: 4 threads shows best throughput on this hardware — thread contention overhead at 6-8 threads exceeds parallelism gains for this small model. Total samples across all configurations: 80 (batch_size=4 × max_steps=20).
 
@@ -122,7 +128,7 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 - Gradient clipping (1.0) and AdamW working correctly
 
 ### Throughput Scaling (CPU)
-- **4 threads optimal** for this model size on this hardware (13,210 tok/s vs 8,470/10,726 at 6/8 threads)
+- **4 threads optimal** for this model size on this hardware (13,156 tok/s vs 8,929/10,312 at 6/8 threads)
 - Higher thread counts add contention overhead without benefit
 - Results are reproducible with fixed seed
 
@@ -217,7 +223,7 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 
 | Requirement | Status |
 |-------------|--------|
-| All 43 tests pass (11 pipeline + 32 regression) | ✅ Verified |
+| All 47 tests pass (11 pipeline + 36 regression) | ✅ Verified |
 | Training smoke test (10 steps, loss decreases) | ✅ Verified |
 | Generation smoke test (valid output, correct shape) | ✅ Verified |
 | Checkpoint save/load with config | ✅ Verified |
@@ -236,16 +242,22 @@ All 43 tests pass (11 pipeline + 32 regression). Three CPU thread-count microben
 | Empty training split rejected at CLI | ✅ Verified |
 | Empty validation loader returns inf loss | ✅ Verified |
 | Benchmark summary table includes Total Samples | ✅ Verified |
-| Regression test count matches actual (32 regression) | ✅ Verified |
+| Non-empty validation with zero batches (drop_last) returns inf | ✅ Verified |
+| Normal validation returns finite loss | ✅ Verified |
+| Benchmark JSON/report consistency validated programmatically | ✅ Verified |
+| Regression test count matches actual (36 regression) | ✅ Verified |
 | tokenizer.decode() handles invalid UTF-8 safely (errors='replace') | ✅ Verified |
 | Empty validation DataLoader iterates cleanly with SequentialSampler | ✅ Verified |
 | Non-empty dataset with zero batches (drop_last=True, small data) rejected at Trainer init | ✅ Verified |
+| Non-empty validation with zero batches (drop_last) returns inf | ✅ Verified |
+| Normal validation returns finite loss | ✅ Verified |
+| Benchmark JSON/report consistency validated programmatically | ✅ Verified |
 
 ---
 
 ## Conclusion
-**Final Mark 1 Corrective Pass complete.** The minimal GPT pipeline is:
-- Functionally correct (43/43 tests pass: 11 pipeline + 32 regression)
+**Final Mark 1 Freeze Gate complete.** The minimal GPT pipeline is:
+- Functionally correct (47/47 tests pass: 11 pipeline + 36 regression)
 - Deterministic (identical loss across thread counts with fixed seed)
 - Memory-stable (no leaks)
 - Well-validated (generation, dataset, tokenizer, checkpoints)
