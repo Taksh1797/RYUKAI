@@ -279,13 +279,53 @@ def test_compute_differences_missing_values():
     print("PASS: compute_differences_missing_values")
 
 
-def test_compare_runs_winner():
+def test_compare_runs_throughput_wins_comparison():
+    """Higher tokens/sec must count as a win for the comparison run."""
+    import math
     with tempfile.TemporaryDirectory() as tmpdir:
         base = _make_run_dir(tmpdir, name="base")
         other = _make_run_dir(tmpdir, name="other", steps=20)
-        # tweak other to have better val loss
+        # Make other strictly better on ALL metrics to avoid tie-break noise
+        s = json.loads((other / "summary.json").read_text())
+        s["final_val_loss"] = 0.4  # better than base's 0.6
+        s["perplexity"] = math.exp(0.4)  # consistent with val_loss
+        s["tokens_per_sec"] = 5000.0  # much higher than default (1000)
+        _write_json(other / "summary.json", s)
+        r = comparator_compare_runs(base, other)
+        assert r.winner == "comparison", (
+            f"Expected comparison winner on throughput+loss improvement, got {r.winner}. "
+            f"Differences: {r.differences.get('tokens_per_sec')}"
+        )
+    print("PASS: compare_runs_throughput_wins_comparison")
+
+
+def test_compare_runs_throughput_loss_gives_baseline():
+    """Lower tokens/sec must count as a win for the baseline."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        base = _make_run_dir(tmpdir, name="base")
+        other = _make_run_dir(tmpdir, name="other", steps=20)
+        # Make other strictly worse on all metrics
+        s = json.loads((other / "summary.json").read_text())
+        s["final_val_loss"] = 0.7  # worse than base's 0.6
+        s["perplexity"] = math.exp(0.7)
+        s["tokens_per_sec"] = 100.0  # much lower than default
+        _write_json(other / "summary.json", s)
+        r = comparator_compare_runs(base, other)
+        assert r.winner == "baseline", (
+            f"Expected baseline winner on throughput regression, got {r.winner}"
+        )
+    print("PASS: compare_runs_throughput_loss_gives_baseline")
+
+
+def test_compare_runs_winner():
+    import math
+    with tempfile.TemporaryDirectory() as tmpdir:
+        base = _make_run_dir(tmpdir, name="base")
+        other = _make_run_dir(tmpdir, name="other", steps=20)
+        # tweak other to have better val loss AND consistent perplexity
         s = json.loads((other / "summary.json").read_text())
         s["final_val_loss"] = 0.3
+        s["perplexity"] = math.exp(0.3)
         _write_json(other / "summary.json", s)
         r = comparator_compare_runs(base, other)
         assert r.winner == "comparison"
@@ -565,6 +605,8 @@ def run_all_tests():
         test_compute_differences_loss_improved,
         test_compute_differences_throughput_improved,
         test_compute_differences_missing_values,
+        test_compare_runs_throughput_wins_comparison,
+        test_compare_runs_throughput_loss_gives_baseline,
         test_compare_runs_winner,
         test_compare_runs_tie,
         test_format_comparison_table,

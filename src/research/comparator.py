@@ -129,12 +129,12 @@ def compare_runs(
             if metric in ["final_val_loss", "perplexity"]:
                 comparison_wins += 1  # Lower is better
             else:
-                baseline_wins += 1  # Higher is better
+                comparison_wins += 1  # Higher is better (throughput)
         elif diff.get("improved") is False:
             if metric in ["final_val_loss", "perplexity"]:
                 baseline_wins += 1
             else:
-                comparison_wins += 1
+                baseline_wins += 1  # Higher is better (throughput)
 
     if comparison_wins > baseline_wins:
         winner = "comparison"
