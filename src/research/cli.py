@@ -74,9 +74,12 @@ def cmd_run(args: argparse.Namespace) -> int:
         if summary_path.exists():
             with open(summary_path, 'r') as f:
                 summary = json.load(f)
-            print(f"Final val loss: {summary.get('final_val_loss', 'N/A'):.4f}")
-            print(f"Tokens/sec: {summary.get('tokens_per_sec', 'N/A'):.0f}")
-            print(f"Total time: {summary.get('total_time_sec', 'N/A'):.1f}s")
+            val_loss = summary.get('final_val_loss')
+            print(f"Final val loss: {val_loss:.4f}" if val_loss else "Final val loss: N/A")
+            tok_s = summary.get('tokens_per_sec')
+            print(f"Tokens/sec: {tok_s:.0f}" if tok_s else "Tokens/sec: N/A")
+            total_time = summary.get('total_time_sec')
+            print(f"Total time: {total_time:.1f}s" if total_time else "Total time: N/A")
 
     return 0 if result['status'] == "COMPLETED" else 1
 
