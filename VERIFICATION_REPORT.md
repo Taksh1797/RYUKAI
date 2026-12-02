@@ -205,9 +205,9 @@ All 88 tests pass (11 pipeline + 36 regression + 41 research). The Mark 2 resear
 
 | Threads | Total Time | Tok/s | Samples/s | Total Samples | Final Loss |
 |---------|-----------|-------|-----------|---------------|------------|
-| **4** | 1.6003s | 12,797.48 | 49.9902 | 80 | 5.4520 |
-| **6** | 2.3451s | 8,732.99 | 34.1132 | 80 | 5.4520 |
-| **8** | 2.1151s | 9,682.85 | 37.8236 | 80 | 5.4520 |
+| **4** | 1.5492s | 13,219.74 | 51.6396 | 80 | 5.4520 |
+| **6** | 2.1841s | 9,376.71 | 36.6278 | 80 | 5.4520 |
+| **8** | 1.9829s | 10,328.49 | 40.3457 | 80 | 5.4520 |
 
 **Key Finding**: All three thread counts produce **identical final loss (5.4520)**, confirming deterministic training with fixed seed. Note: 4 threads shows best throughput on this hardware — thread contention overhead at 6–8 threads exceeds parallelism gains for this small model. Total samples across all configurations: 80 (batch_size=4 × max_steps=20).
 
