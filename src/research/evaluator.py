@@ -109,13 +109,13 @@ def evaluate_experiment(run_dir: Path) -> EvaluationMetrics:
         with open(summary_path, 'r') as f:
             summary = json.load(f)
 
-    # Extract basic metrics
-    final_train_loss = metadata.get("final_train_loss") or summary.get("final_train_loss")
-    final_val_loss = metadata.get("final_val_loss") or summary.get("final_val_loss")
-    total_steps = metadata.get("total_steps") or summary.get("total_steps", 0)
-    total_samples = metadata.get("total_samples") or summary.get("total_samples", 0)
-    total_tokens = metadata.get("total_tokens") or summary.get("total_tokens", 0)
-    total_time_sec = metadata.get("total_time_sec") or summary.get("total_time_sec", 0.0)
+    # Extract basic metrics — use explicit None checks to preserve valid 0.0 values
+    final_train_loss = metadata.get("final_train_loss") if metadata.get("final_train_loss") is not None else summary.get("final_train_loss")
+    final_val_loss = metadata.get("final_val_loss") if metadata.get("final_val_loss") is not None else summary.get("final_val_loss")
+    total_steps = metadata.get("total_steps") if metadata.get("total_steps") is not None else summary.get("total_steps", 0)
+    total_samples = metadata.get("total_samples") if metadata.get("total_samples") is not None else summary.get("total_samples", 0)
+    total_tokens = metadata.get("total_tokens") if metadata.get("total_tokens") is not None else summary.get("total_tokens", 0)
+    total_time_sec = metadata.get("total_time_sec") if metadata.get("total_time_sec") is not None else summary.get("total_time_sec", 0.0)
 
     # Compute derived metrics
     samples_per_sec = total_samples / total_time_sec if total_time_sec > 0 else 0.0

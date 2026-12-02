@@ -301,13 +301,13 @@ class ExperimentRunner:
 
                     # Evaluation
                     if val_loader and step % self.config.training.eval_interval == 0:
-                        val_loss = trainer.evaluate()
+                        val_loss = trainer.evaluate(max_batches=self.config.evaluation.eval_batches)
                         log(f"  Validation loss: {val_loss:.4f}")
 
             # Final evaluation
             final_val_loss = float('inf')
             if val_loader:
-                final_val_loss = trainer.evaluate()
+                final_val_loss = trainer.evaluate(max_batches=self.config.evaluation.eval_batches)
                 log(f"Final validation loss: {final_val_loss:.4f}")
 
             # Save final checkpoint

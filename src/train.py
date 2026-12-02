@@ -136,14 +136,16 @@ class Trainer:
         return loss.item()
 
     @torch.no_grad()
-    def evaluate(self) -> float:
-        """Evaluate on validation set."""
+    def evaluate(self, max_batches: Optional[int] = None) -> float:
+        """Evaluate on validation set.
+
+        Args:
+            max_batches: If given, evaluate at most this many batches (used by
+                EvaluationConfig.eval_batches). Pass None for unlimited.
+        """
         if self.val_loader is None:
             return float('inf')
 
-        # Check if validation DataLoader produces any batches
-        # This catches both empty datasets AND non-empty datasets with drop_last=True
-        # that produce zero batches (fewer samples than batch_size)
         num_val_batches = len(self.val_loader)
         if num_val_batches == 0:
             return float('inf')
@@ -159,6 +161,8 @@ class Trainer:
             _, loss = self.model(input_ids, labels)
             total_loss += loss.item()
             num_batches += 1
+            if max_batches is not None and num_batches >= max_batches:
+                break
 
         return total_loss / max(1, num_batches)
 

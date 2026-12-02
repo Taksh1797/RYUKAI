@@ -32,6 +32,7 @@ class RunRecord:
     run_dir: str
     tags: List[str] = None
     notes: str = ""
+    promoted_version: Optional[str] = None
 
     def __post_init__(self):
         if self.tags is None:
@@ -108,9 +109,9 @@ class ExperimentRegistry:
             completed_at=metadata.get("end_time"),
             total_time_sec=metadata.get("total_time_sec"),
             total_steps=metadata.get("total_steps"),
-            final_val_loss=metadata.get("final_val_loss") or summary.get("final_val_loss"),
-            final_train_loss=metadata.get("final_train_loss") or summary.get("final_train_loss"),
-            perplexity=metadata.get("perplexity") or summary.get("perplexity"),
+            final_val_loss=metadata.get("final_val_loss") if metadata.get("final_val_loss") is not None else summary.get("final_val_loss"),
+            final_train_loss=metadata.get("final_train_loss") if metadata.get("final_train_loss") is not None else summary.get("final_train_loss"),
+            perplexity=metadata.get("perplexity") if metadata.get("perplexity") is not None else summary.get("perplexity"),
             tokens_per_sec=summary.get("tokens_per_sec"),
             samples_per_sec=summary.get("samples_per_sec"),
             total_samples=summary.get("total_samples"),

@@ -89,6 +89,13 @@ def _make_token_file(tmpdir: str) -> str:
     return str(p)
 
 
+def _write_metrics(path: Path, losses: list) -> None:
+    """Append step records to metrics.jsonl."""
+    with open(path, 'w') as f:
+        for i, loss in enumerate(losses, 1):
+            f.write(json.dumps({"step": i, "loss": loss}) + "\n")
+
+
 # ===========================================================================
 # Config tests
 # ===========================================================================
@@ -1166,6 +1173,199 @@ def test_promote_preserves_existing_versions_and_aliases():
         versions = vm.list_versions()
         assert len(versions) == 2
     print("PASS: promote_preserves_existing_versions_and_aliases")
+
+
+# ---------------------------------------------------------------------------
+# Mark 2.1 Corrective Fix Regression Tests
+# ---------------------------------------------------------------------------
+
+
+class _CountingLoader:
+    """Thin wrapper around a DataLoader that counts how many batches are consumed."""
+    def __init__(self, loader):
+        self._loader = loader
+        self.count = 0
+    def __iter__(self):
+        for batch in self._loader:
+            self.count += 1
+            yield batch
+    def __len__(self):
+        return len(self._loader)
+
+
+def test_eval_batches_capped_max_batches():
+    """Trainer.evaluate(max_batches=N) must process EXACTLY N batches when more exist."""
+    import torch
+    from src import create_model, create_trainer
+    from src.dataset import TextDataset
+    from torch.utils.data import DataLoader
+    with tempfile.TemporaryDirectory() as tmpdir:
+        model = create_model(vocab_size=256)
+        # 512 tokens (mod 256 to keep values < 256) / stride=64 → 7 samples → 4 batches at bs=2; cap=2 must cut off at 2.
+        val_tokens = [i % 256 for i in range(512)]
+        val_ds = TextDataset(val_tokens, context_length=64, stride=64)
+        assert len(val_ds) == 7, f"Expected 7 val samples, got {len(val_ds)}"
+        val_loader = _CountingLoader(DataLoader(val_ds, batch_size=2, shuffle=False))
+        train_tokens = list(range(128))
+        train_ds = TextDataset(train_tokens, context_length=64, stride=1)
+        train_loader = DataLoader(train_ds, batch_size=2, shuffle=False)
+        trainer = create_trainer(model, train_loader=train_loader, val_loader=val_loader, device='cpu')
+        # Unlimited evaluation should consume all 4 batches.
+        all_loss = trainer.evaluate()
+        assert isinstance(all_loss, float) and math.isfinite(all_loss)
+        assert val_loader.count == 4, f"Unlimited eval should visit all 4 batches, visited {val_loader.count}"
+
+        # Re-wrap to reset counter; cap at 2 batches.
+        val_loader.count = 0
+        capped_loss = trainer.evaluate(max_batches=2)
+        assert isinstance(capped_loss, float) and math.isfinite(capped_loss)
+        assert val_loader.count == 2, \
+            f"Capped eval max_batches=2 should visit exactly 2 batches, visited {val_loader.count}"
+
+        # Cap larger than total (no-op).
+        val_loader.count = 0
+        loose_loss = trainer.evaluate(max_batches=10)
+        assert isinstance(loose_loss, float) and math.isfinite(loose_loss)
+        assert val_loader.count == 4, \
+            f"max_batches=10 with only 4 batches should visit all 4, visited {val_loader.count}"
+    print("PASS: eval_batches_capped_max_batches")
+
+
+def test_falsy_zero_evaluator():
+    """evaluate_experiment must preserve 0.0 val_loss from metadata instead of falling through to summary."""
+    import torch
+    from src.research.evaluator import evaluate_experiment
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "run_zl"
+        run_dir.mkdir()
+        # metadata says final_val_loss=0.0 (pathological but valid)
+        _write_json(run_dir / "metadata.json", {
+            "experiment_name": "zero-loss", "config_hash": "h",
+            "status": "COMPLETED",
+            "start_time": time.time(), "total_steps": 10,
+            "final_train_loss": 0.1,
+            "final_val_loss": 0.0,   # ← exactly zero — truthiness-based or would drop this
+            "perplexity": 1.0,
+        })
+        _write_json(run_dir / "summary.json", {
+            "tokens_per_sec": 100.0, "samples_per_sec": 50.0,
+            "total_time_sec": 1.0, "final_val_loss": None,
+        })
+        metrics_path = run_dir / "metrics.jsonl"
+        _write_metrics(metrics_path, [0.5, 0.3, 0.1])
+        result = evaluate_experiment(run_dir)
+        # Should be 0.0, NOT None (which would happen with `x or y`)
+        assert result.final_val_loss == 0.0, f"Expected 0.0, got {result.final_val_loss}"
+    print("PASS: falsy_zero_evaluator")
+
+
+def test_falsy_zero_registry():
+    """registry.register_run must preserve 0.0 final_val_loss in RunRecord."""
+    import torch
+    from src.research.registry import create_registry
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "run_zero"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "experiment_name": "zr", "config_hash": "h",
+            "status": "COMPLETED",
+            "start_time": time.time(), "total_steps": 5,
+            "final_val_loss": 0.0,
+            "final_train_loss": 0.0,
+            "perplexity": 1.0,
+        })
+        _write_json(run_dir / "summary.json", {
+            "tokens_per_sec": 50.0, "samples_per_sec": 25.0,
+            "total_time_sec": 1.0, "final_val_loss": None,
+            "total_samples": 20, "total_tokens": 5120,
+        })
+        _write_ckpt(run_dir)
+        reg = create_registry(tmpdir)
+        record = reg.register_run(run_dir)
+        assert record.final_val_loss == 0.0, f"Expected 0.0, got {record.final_val_loss}"
+        assert record.final_train_loss == 0.0, f"Expected 0.0, got {record.final_train_loss}"
+    print("PASS: falsy_zero_registry")
+
+
+def test_promoted_version_persists_in_registry():
+    """promote() must store promoted_version on the registry RunRecord."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = _make_run_dir(tmpdir)
+        reg = create_registry(tmpdir)
+        reg.register_run(run_dir)
+        vm = create_version_manager(Path(tmpdir) / "versions", reg)
+        v = vm.promote(run_dir, version_name="v1")
+        assert v is not None
+        # Record must carry the promoted_version id after promotion
+        record = reg.get_run(run_dir.name)
+        assert record is not None, "Run record missing from registry"
+        assert hasattr(record, 'promoted_version'), \
+            "RunRecord must have promoted_version attribute"
+        assert record.promoted_version is not None, \
+            f"promoted_version should be set, got {record.promoted_version}"
+        assert record.promoted_version == v.version_id
+    print("PASS: promoted_version_persists_in_registry")
+
+
+def test_promoted_version_unchanged_on_failed_promote():
+    """If promote() raises, the previously-stored promoted_version must survive intact."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        # First promote a valid completed run.
+        run_a = _make_run_dir(tmpdir)
+        reg = create_registry(tmpdir)
+        reg.register_run(run_a)
+        vm = create_version_manager(Path(tmpdir) / "versions", reg)
+        v1 = vm.promote(run_a, version_name="v1")
+        assert v1 is not None
+        record = reg.get_run(run_a.name)
+        assert record.promoted_version == v1.version_id
+
+        # Create an invalid second run (status FAILED — cannot promote).
+        run_b = Path(tmpdir) / "run_bad"
+        run_b.mkdir()
+        _write_json(run_b / "metadata.json", {
+            "run_id": "run_bad", "experiment_name": "exp",
+            "status": "FAILED", "start_time": time.time(),
+            "end_time": time.time(),
+            "final_val_loss": None, "total_steps": 0,
+        })
+        _write_json(run_b / "summary.json", {"tokens_per_sec": 0})
+        reg.register_run(run_b)
+
+        # Attempt to promote the bad run — should raise ValueError.
+        promoted_ok = False
+        try:
+            vm.promote(run_b, version_name="v2")
+            promoted_ok = True
+        except ValueError as e:
+            assert "Cannot promote run with status" in str(e), f"Unexpected error: {e}"
+        assert not promoted_ok, "promote() should have raised ValueError for FAILED run"
+
+        # The original run must still carry its v1 promoted_version.
+        record_after = reg.get_run(run_a.name)
+        assert record_after is not None
+        assert record_after.promoted_version == v1.version_id, \
+            f"promoted_version changed after failed promote: expected {v1.version_id}, got {record_after.promoted_version}"
+    print("PASS: promoted_version_unchanged_on_failed_promote")
+
+
+def test_zero_value_fallback_metadata_none_summary_zero():
+    """When metadata has no key but summary has final_val_loss=0.0, evaluator must return 0.0 (not None)."""
+    from src.research.evaluator import evaluate_experiment
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "run_zl"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {"status": "COMPLETED", "total_steps": 10})
+        # Note: final_val_loss is deliberately absent from metadata, present in summary as 0.0.
+        _write_json(run_dir / "summary.json", {"final_val_loss": 0.0, "tokens_per_sec": 1.0,
+                                                "samples_per_sec": 1.0, "total_samples": 100,
+                                                "total_tokens": 6400, "total_time_sec": 100.0})
+        result = evaluate_experiment(run_dir)
+        assert result.final_val_loss == 0.0, \
+            f"Expected fallback to summary zero-valued metric; got {result.final_val_loss!r}"
+    print("PASS: zero_value_fallback_metadata_none_summary_zero")
 
 
 if __name__ == "__main__":
