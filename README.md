@@ -47,9 +47,10 @@ D:\RYUKAI
 ├── benchmarks/
 │   └── run_benchmarks.py  # Multi-thread microbenchmarks
 ├── tests/
-│   ├── test_pipeline.py   # 36 unit tests (tokenizer→trainer)
+│   ├── test_pipeline.py   # 11 unit tests (tokenizer→trainer)
 │   ├── test_regression.py # 36 boundary-condition tests
-│   └── test_research.py   # 30 research-module tests
+│   ├── test_research.py   # 55 research-module tests
+│   └── test_cli_regression.py  # 3 CLI regression tests
 ├── data/                  # train.txt / val.txt (provided)
 ├── configs/               # Generated experiment JSON configs
 ├── experiments/
@@ -65,14 +66,14 @@ D:\RYUKAI
 ## Running Tests
 
 ```bash
-# Full suite (102 tests)
+# Full suite (105 tests)
 python -m pytest tests/ -v
 
 # Quick check
 python -m pytest tests/ --tb=no -q
 ```
 
-Test breakdown: 11 pipeline + 36 regression + 41 research.
+Test breakdown: 11 pipeline + 36 regression + 55 research + 3 CLI = **105 tests**.
 
 ---
 
@@ -154,4 +155,4 @@ Global flags: `--runs-dir` (default `experiments/runs`), `--versions-dir` (defau
 
 ---
 
-*RYUKAI Mark 2 — 102 tests passing. See VERIFICATION_REPORT.md for full correctness details.*
+*RYUKAI Mark 2 — 105 tests passing. See VERIFICATION_REPORT.md for full correctness details.*
