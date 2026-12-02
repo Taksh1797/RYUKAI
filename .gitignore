@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data - large generated files
+data/sample.txt
+data/*.parquet
+data/*.hdf5
+
+# Experiment outputs (large, generated)
+experiments/runs/
+experiments/versions/
+experiments/runs/*/checkpoint.pt
+experiments/versions/*/checkpoint.pt
+
+# Checkpoints - binary model weights
+checkpoints/*.pt
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Benchmark results (optional - uncomment if you want to track them)
+# benchmark_results.json

@@ -1,0 +1,21 @@
+Validation data for evaluating model performance.
+This text is separate from training data.
+It helps measure generalization ability.
+The model should perform well on unseen text.
+Different sentences test different capabilities.
+Short sentences and long sentences both matter.
+Punctuation and special characters appear here.
+Numbers like 123 and 456 are included.
+Mixed CASE and lowercase text.
+Unicode: café, naïve, résumé.
+Emoji: 😀 🎉 🚀 🤖
+Multiple lines of text for validation.
+The quick brown fox jumps over the lazy dog.
+This sentence appears in both train and val.
+But most sentences are unique to validation.
+Checking perplexity on this held-out set.
+Lower perplexity means better prediction.
+Higher perplexity means more surprise.
+This validates the model learned patterns.
+Not just memorized training sequences.
+End of validation data.
