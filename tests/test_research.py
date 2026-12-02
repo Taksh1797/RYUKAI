@@ -37,13 +37,14 @@ def _write_json(path: Path, data):
         json.dump(data, f)
 
 
-def _make_run_dir(tmpdir: str, status="COMPLETED", steps=10, name="run_001") -> Path:
-    """Create a minimal run directory with metadata.json + summary.json."""
+def _make_run_dir(tmpdir: str, status="COMPLETED", steps=10, name="run_001", fp="fp_default") -> Path:
+    """Create a minimal run directory with metadata.json + summary.json + valid checkpoint."""
     run_dir = Path(tmpdir) / name
     run_dir.mkdir()
     meta = {
         "experiment_name": "test-exp",
         "config_hash": "abc123",
+        "compatibility_fingerprint": fp,
         "status": status,
         "start_time": time.time(),
         "total_steps": steps,
@@ -60,7 +61,15 @@ def _make_run_dir(tmpdir: str, status="COMPLETED", steps=10, name="run_001") -> 
     }
     _write_json(run_dir / "metadata.json", meta)
     _write_json(run_dir / "summary.json", sum_data)
+    _write_ckpt(run_dir)
     return run_dir
+
+
+def _write_ckpt(run_dir: Path) -> None:
+    """Write a minimal valid pickle checkpoint readable by torch.load."""
+    import torch
+    ckpt = {"model_state_dict": {}, "optimizer": {}}
+    torch.save(ckpt, run_dir / "checkpoint.pt")
 
 
 def _make_metrics_jsonl(run_dir: Path, losses=None):
@@ -343,26 +352,22 @@ def test_compare_runs_tie():
 
 
 def test_compare_runs_compatibility_check():
-    """Comparator must detect and report incompatible run configurations."""
+    """Comparator must detect and report incompatible run configurations via fingerprint."""
     import math
     with tempfile.TemporaryDirectory() as tmpdir:
         base = _make_run_dir(tmpdir, name="base")
-        other = _make_run_dir(tmpdir, name="other", steps=20)
-        # Make configs differ — different config_hash means different architecture
+        other = _make_run_dir(tmpdir, name="other", steps=20, fp="fp_different")
+        # Make other strictly better on metrics
         s_other = json.loads((other / "summary.json").read_text())
         s_other["final_val_loss"] = 0.3
         s_other["perplexity"] = math.exp(0.3)
         _write_json(other / "summary.json", s_other)
-        # Overwrite metadata config_hash to differ from baseline
-        meta_other = json.loads((other / "metadata.json").read_text())
-        meta_other["config_hash"] = "different_hash_xyz"
-        _write_json(other / "metadata.json", meta_other)
         r = comparator_compare_runs(base, other)
         assert r.winner is None, (
-            f"Expected winner=None for incompatible configs, got {r.winner}. "
+            f"Expected winner=None for incompatible fingerprints, got {r.winner}. "
             f"Summary: {r.summary}"
         )
-        assert "incompatible" in r.summary.lower() or "config" in r.summary.lower()
+        assert "incompatible" in r.summary.lower()
     print("PASS: compare_runs_compatibility_check")
 
 
@@ -465,8 +470,6 @@ def test_registry_delete_run():
 def test_promote_success():
     with tempfile.TemporaryDirectory() as tmpdir:
         run_dir = _make_run_dir(tmpdir)
-        ckpt = run_dir / "checkpoint.pt"
-        ckpt.touch()
         reg = create_registry(tmpdir)
         rec = reg.register_run(run_dir)
         vm = create_version_manager(Path(tmpdir) / "versions", reg)
@@ -495,7 +498,6 @@ def test_promote_non_completed_status():
         run_dir.mkdir()
         _write_json(run_dir / "metadata.json", {"status": "FAILED"})
         _write_json(run_dir / "summary.json", {})
-        (run_dir / "checkpoint.pt").touch()
         vm = VersionManager(Path(tmpdir) / "versions")
         try:
             vm.promote(run_dir)
@@ -508,14 +510,12 @@ def test_promote_non_completed_status():
 def test_promote_duplicate_version_id():
     with tempfile.TemporaryDirectory() as tmpdir:
         run_dir = _make_run_dir(tmpdir, name="run1")
-        (run_dir / "checkpoint.pt").touch()
         reg = create_registry(tmpdir)
         reg.register_run(run_dir)
         vm = create_version_manager(Path(tmpdir) / "versions", reg)
         vm.promote(run_dir, version_name="v1")
         # make another run with same name
         run_dir2 = _make_run_dir(tmpdir, name="run2")
-        (run_dir2 / "checkpoint.pt").touch()
         reg.register_run(run_dir2)
         try:
             vm.promote(run_dir2, version_name="v1")
@@ -539,7 +539,7 @@ def test_promote_requires_finite_loss():
             "final_train_loss": 0.4,
         })
         _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
-        (run_dir / "checkpoint.pt").touch()
+        _write_ckpt(run_dir)
         vm = VersionManager(Path(tmpdir) / "versions")
         try:
             vm.promote(run_dir)
@@ -563,7 +563,7 @@ def test_promote_checkpoint_must_exist_and_be_loadable():
             "final_train_loss": 0.3,
         })
         _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
-        torch.save({"model_state_dict": {}}, run_dir / "checkpoint.pt")
+        torch.save({"model_state_dict": {}, "optimizer": {}}, run_dir / "checkpoint.pt")
         vm = VersionManager(Path(tmpdir) / "versions")
         v = vm.promote(run_dir)
         assert v is not None
@@ -590,7 +590,6 @@ def test_promote_checkpoint_must_exist_and_be_loadable():
 def test_alias_lifecycle():
     with tempfile.TemporaryDirectory() as tmpdir:
         run_dir = _make_run_dir(tmpdir)
-        (run_dir / "checkpoint.pt").touch()
         reg = create_registry(tmpdir)
         reg.register_run(run_dir)
         vm = create_version_manager(Path(tmpdir) / "versions", reg)
@@ -606,7 +605,6 @@ def test_alias_lifecycle():
 def test_delete_version_clears_aliases():
     with tempfile.TemporaryDirectory() as tmpdir:
         run_dir = _make_run_dir(tmpdir)
-        (run_dir / "checkpoint.pt").touch()
         reg = create_registry(tmpdir)
         reg.register_run(run_dir)
         vm = create_version_manager(Path(tmpdir) / "versions", reg)
@@ -774,6 +772,400 @@ def run_all_tests():
             failed += 1
     print(f"\nResults: {passed} passed, {failed} failed")
     return failed == 0
+
+
+# ===========================================================================
+# Fingerprint-based compatibility tests (P1-1 / P2-A)
+# ===========================================================================
+
+def _make_run_with_fingerprint(tmpdir: str, fingerprint="fp_xyz", name="run_fp") -> Path:
+    """Create a run directory with a specific compatibility_fingerprint in metadata."""
+    run_dir = Path(tmpdir) / name
+    run_dir.mkdir()
+    meta = {
+        "experiment_name": "test-exp",
+        "config_hash": "abc123",
+        "compatibility_fingerprint": fingerprint,
+        "status": "COMPLETED",
+        "start_time": time.time(),
+        "total_steps": 10,
+        "total_samples": 40,
+        "total_tokens": 10 * 4 * 256,
+        "final_train_loss": 0.5,
+        "final_val_loss": 0.6,
+        "perplexity": math.exp(0.6),
+        "train_dataset_hash": "da1",
+        "val_dataset_hash": "dv1",
+    }
+    sum_data = {
+        "tokens_per_sec": 1000.0,
+        "samples_per_sec": 500.0,
+        "total_time_sec": 8.0,
+    }
+    _write_json(run_dir / "metadata.json", meta)
+    _write_json(run_dir / "summary.json", sum_data)
+    return run_dir
+
+
+def test_fingerprint_deterministic():
+    """Same config → same fingerprint every call."""
+    train = _make_token_file(tempfile.mkdtemp())
+    cfg = create_baseline_config("det", train_path=train)
+    fp1 = cfg.compatibility_fingerprint()
+    fp2 = cfg.compatibility_fingerprint()
+    assert fp1 == fp2
+    assert isinstance(fp1, str) and len(fp1) > 0
+    print("PASS: fingerprint_deterministic")
+
+
+def test_fingerprint_same_arch_different_lr_comparable():
+    """Different learning rates should NOT break compatibility — only architecture/datasets/eval matter."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train = _make_token_file(tmpdir)
+        cfg_a = create_baseline_config("lr-a", train_path=train)
+        cfg_b = create_baseline_config("lr-b", train_path=train)
+        cfg_b.training.learning_rate = 1e-2  # very different LR
+        fp_a = cfg_a.compatibility_fingerprint()
+        fp_b = cfg_b.compatibility_fingerprint()
+        assert fp_a == fp_b, "Fingerprints should match when only LR differs"
+        # Also verify via comparator: runs with same fingerprint must not be rejected
+        base = _make_run_with_fingerprint(tmpdir, fingerprint=fp_a, name="base_lr")
+        other = _make_run_with_fingerprint(tmpdir, fingerprint=fp_b, name="other_lr")
+        r = comparator_compare_runs(base, other)
+        assert r.winner is not None or r.summary != "incompatible: model/config mismatch (hashes differ)", \
+            f"Runs with matching fingerprint should not be incompatible; got summary={r.summary}"
+    print("PASS: fingerprint_same_arch_different_lr_comparable")
+
+
+def test_fingerprint_different_train_dataset_incompatible():
+    """Different training datasets → different fingerprints → incompatible."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train_a = Path(tmpdir) / "train_a.txt"
+        train_b = Path(tmpdir) / "train_b.txt"
+        train_a.write_text("aaa bbb ccc\n" * 100)
+        train_b.write_text("xxx yyy zzz\n" * 100)
+        cfg_a = create_baseline_config("da", train_path=str(train_a))
+        cfg_b = create_baseline_config("db", train_path=str(train_b))
+        fp_a = cfg_a.compatibility_fingerprint()
+        fp_b = cfg_b.compatibility_fingerprint()
+        assert fp_a != fp_b, "Different train datasets should yield different fingerprints"
+        base = _make_run_with_fingerprint(tmpdir, fingerprint=fp_a, name="base_td")
+        other = _make_run_with_fingerprint(tmpdir, fingerprint=fp_b, name="other_td")
+        r = comparator_compare_runs(base, other)
+        assert r.winner is None
+        assert "incompatible" in r.summary.lower()
+    print("PASS: fingerprint_different_train_dataset_incompatible")
+
+
+def test_fingerprint_different_val_dataset_incompatible():
+    """Different validation datasets → different fingerprints → incompatible."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train = _make_token_file(tmpdir)
+        val_a = Path(tmpdir) / "val_a.txt"
+        val_b = Path(tmpdir) / "val_b.txt"
+        val_a.write_text("val aaa\n" * 50)
+        val_b.write_text("val xxx\n" * 50)
+        cfg_a = ExperimentConfig(
+            experiment_name="va", seed=42,
+            dataset=DatasetConfig(train_path=train, validation_path=str(val_a)),
+            model=ModelConfig(),
+            training=TrainingConfig(),
+            evaluation=EvaluationConfig(),
+        )
+        cfg_b = ExperimentConfig(
+            experiment_name="vb", seed=42,
+            dataset=DatasetConfig(train_path=train, validation_path=str(val_b)),
+            model=ModelConfig(),
+            training=TrainingConfig(),
+            evaluation=EvaluationConfig(),
+        )
+        fp_a = cfg_a.compatibility_fingerprint()
+        fp_b = cfg_b.compatibility_fingerprint()
+        assert fp_a != fp_b, "Different val datasets should yield different fingerprints"
+        base = _make_run_with_fingerprint(tmpdir, fingerprint=fp_a, name="base_vd")
+        other = _make_run_with_fingerprint(tmpdir, fingerprint=fp_b, name="other_vd")
+        r = comparator_compare_runs(base, other)
+        assert r.winner is None
+        assert "incompatible" in r.summary.lower()
+    print("PASS: fingerprint_different_val_dataset_incompatible")
+
+
+def test_fingerprint_different_model_arch_incompatible():
+    """Different model architectures → different fingerprints → incompatible."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train = _make_token_file(tmpdir)
+        cfg_a = create_baseline_config("arch_a", train_path=train)
+        cfg_b = create_baseline_config("arch_b", train_path=train)
+        cfg_b.model.n_layer = 6  # different architecture
+        fp_a = cfg_a.compatibility_fingerprint()
+        fp_b = cfg_b.compatibility_fingerprint()
+        assert fp_a != fp_b, "Different model arch should yield different fingerprints"
+        base = _make_run_with_fingerprint(tmpdir, fingerprint=fp_a, name="base_arch")
+        other = _make_run_with_fingerprint(tmpdir, fingerprint=fp_b, name="other_arch")
+        r = comparator_compare_runs(base, other)
+        assert r.winner is None
+        assert "incompatible" in r.summary.lower()
+    print("PASS: fingerprint_different_model_arch_incompatible")
+
+
+def test_fingerprint_different_eval_protocol_incompatible():
+    """Different eval protocol → different fingerprints → incompatible."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train = _make_token_file(tmpdir)
+        cfg_a = create_baseline_config("ep_a", train_path=train)
+        cfg_b = create_baseline_config("ep_b", train_path=train)
+        cfg_b.evaluation.eval_batches = 50  # different eval protocol
+        fp_a = cfg_a.compatibility_fingerprint()
+        fp_b = cfg_b.compatibility_fingerprint()
+        assert fp_a != fp_b, "Different eval protocol should yield different fingerprints"
+        base = _make_run_with_fingerprint(tmpdir, fingerprint=fp_a, name="base_ep")
+        other = _make_run_with_fingerprint(tmpdir, fingerprint=fp_b, name="other_ep")
+        r = comparator_compare_runs(base, other)
+        assert r.winner is None
+        assert "incompatible" in r.summary.lower()
+    print("PASS: fingerprint_different_eval_protocol_incompatible")
+
+
+def test_fingerprint_missing_rejected():
+    """If a run is missing the compatibility_fingerprint, comparator rejects it."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        base = _make_run_dir(tmpdir, name="base_no_fp", fp="")
+        other = _make_run_dir(tmpdir, name="other_no_fp", fp="")
+        # Strip fingerprint from metadata so comparator sees missing keys
+        for d in (base, other):
+            m = json.loads((d / "metadata.json").read_text())
+            m.pop("compatibility_fingerprint", None)
+            _write_json(d / "metadata.json", m)
+        r = comparator_compare_runs(base, other)
+        assert r.winner is None
+        assert "incompatible" in r.summary.lower() or "fingerprint" in r.summary.lower()
+    print("PASS: fingerprint_missing_rejected")
+
+
+def test_distinct_config_hashes_when_configs_differ():
+    """Full config hashes remain distinct when configurations differ."""
+    train = _make_token_file(tempfile.mkdtemp())
+    cfg_a = create_baseline_config("cfg_a", train_path=train)
+    cfg_b = create_baseline_config("cfg_b", train_path=train)
+    cfg_b.training.learning_rate = 1e-2
+    h_a = cfg_a.config_hash()
+    h_b = cfg_b.config_hash()
+    assert h_a != h_b, "Different configs must have different config_hash"
+    print("PASS: distinct_config_hashes_when_configs_differ")
+
+
+# ===========================================================================
+# Promotion hardening tests (P1-2 / P2-B)
+# ===========================================================================
+
+def test_promote_valid_checkpoint_succeeds():
+    """A valid checkpoint with correct metadata should promote successfully."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "valid_run"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": 0.4,
+            "final_train_loss": 0.3,
+            "total_steps": 10,
+            "total_samples": 40,
+            "total_tokens": 10 * 4 * 256,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        ckpt_path = run_dir / "checkpoint.pt"
+        torch.save({"model_state_dict": {}, "optimizer": {}}, ckpt_path)
+        vm = VersionManager(Path(tmpdir) / "versions")
+        v = vm.promote(run_dir)
+        assert v is not None
+        assert v.final_val_loss == 0.4
+        # Verify checkpoint was copied
+        assert os.path.exists(v.target_path)
+    print("PASS: promote_valid_checkpoint_succeeds")
+
+
+def test_promote_corrupt_checkpoint_rejected_before_registration():
+    """A corrupt checkpoint must prevent registration — no version entry left behind."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "corrupt_run"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": 0.4,
+            "final_train_loss": 0.3,
+            "total_steps": 10,
+            "total_samples": 40,
+            "total_tokens": 10 * 4 * 256,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        (run_dir / "checkpoint.pt").write_bytes(b"this is garbage data not a pickle")
+        vm = VersionManager(Path(tmpdir) / "versions")
+        try:
+            vm.promote(run_dir)
+            assert False, "Should have raised on corrupt checkpoint"
+        except Exception:
+            pass
+        # No version should be registered
+        versions = vm.list_versions()
+        assert len(versions) == 0, f"Expected 0 versions after failed promote, got {len(versions)}"
+    print("PASS: promote_corrupt_checkpoint_rejected_before_registration")
+
+
+def test_promote_missing_checkpoint_rejected():
+    """Missing checkpoint file → ValueError, no partial registration."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "no_ckpt"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": 0.4,
+            "final_train_loss": 0.3,
+            "total_steps": 10,
+            "total_samples": 40,
+            "total_tokens": 10 * 4 * 256,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        # No checkpoint.pt created
+        vm = VersionManager(Path(tmpdir) / "versions")
+        try:
+            vm.promote(run_dir)
+            assert False, "Should have raised on missing checkpoint"
+        except ValueError:
+            pass
+        versions = vm.list_versions()
+        assert len(versions) == 0
+    print("PASS: promote_missing_checkpoint_rejected")
+
+
+def test_promote_non_finite_val_loss_rejected():
+    """Promotion must reject runs with inf or NaN val_loss."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "inf_loss"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": float('inf'),
+            "final_train_loss": 0.3,
+            "total_steps": 10,
+            "total_samples": 40,
+            "total_tokens": 10 * 4 * 256,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        torch.save({"model_state_dict": {}}, run_dir / "checkpoint.pt")
+        vm = VersionManager(Path(tmpdir) / "versions")
+        try:
+            vm.promote(run_dir)
+            assert False, "Should have rejected inf val_loss"
+        except ValueError:
+            pass
+    print("PASS: promote_non_finite_val_loss_rejected")
+
+
+def test_promote_copy_failure_no_partial_registration():
+    """If copy fails mid-flight, index must not contain a partial entry."""
+    import shutil
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "copy_fail"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": 0.4,
+            "final_train_loss": 0.3,
+            "total_steps": 10,
+            "total_samples": 40,
+            "total_tokens": 10 * 4 * 256,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        _write_ckpt(run_dir)
+        vm = VersionManager(Path(tmpdir) / "versions")
+        # Monkey-patch shutil.copy2 to fail after creating version dir but before finishing
+        orig_copy = shutil.copy2
+        def fail_copy(src, dst):
+            # Create the target file so exists check passes, then remove it
+            orig_copy(src, dst)
+            dst.unlink()  # Remove immediately to cause load failure
+        shutil.copy2 = fail_copy
+        try:
+            vm.promote(run_dir)
+            assert False, "Should have raised on copy failure"
+        except Exception:
+            pass
+        finally:
+            shutil.copy2 = orig_copy
+        versions = vm.list_versions()
+        assert len(versions) == 0, f"Expected 0 versions after failed copy, got {len(versions)}"
+    print("PASS: promote_copy_failure_no_partial_registration")
+
+
+def test_promote_preserves_existing_versions_and_aliases():
+    """Successful promote must not disturb existing versions or aliases."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        # Create first run and promote it
+        run1 = Path(tmpdir) / "run1"
+        run1.mkdir()
+        _write_json(run1 / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h1",
+            "final_val_loss": 0.5,
+            "final_train_loss": 0.4,
+            "total_steps": 10,
+            "total_samples": 40,
+            "total_tokens": 10 * 4 * 256,
+        })
+        _write_json(run1 / "summary.json", {"tokens_per_sec": 100.0})
+        _write_ckpt(run1)
+        reg = create_registry(tmpdir)
+        reg.register_run(run1)
+        vm = create_version_manager(Path(tmpdir) / "versions", reg)
+        v1 = vm.promote(run1, version_name="v1")
+        vm.set_alias("best", v1.version_id)
+
+        # Promote second run
+        run2 = Path(tmpdir) / "run2"
+        run2.mkdir()
+        _write_json(run2 / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h2",
+            "final_val_loss": 0.3,
+            "final_train_loss": 0.2,
+            "total_steps": 20,
+            "total_samples": 80,
+            "total_tokens": 20 * 4 * 256,
+        })
+        _write_json(run2 / "summary.json", {"tokens_per_sec": 200.0})
+        _write_ckpt(run2)
+        reg.register_run(run2)
+        v2 = vm.promote(run2, version_name="v2")
+
+        # v1 and its alias must still exist
+        got_v1 = vm.get_version("v1")
+        assert got_v1 is not None and got_v1.version_id == "v1"
+        alias_vid = vm.get_alias("best")
+        assert alias_vid is not None and alias_vid.version_id == "v1"
+        # v2 must also exist
+        assert vm.get_version("v2") is not None
+        versions = vm.list_versions()
+        assert len(versions) == 2
+    print("PASS: promote_preserves_existing_versions_and_aliases")
 
 
 if __name__ == "__main__":

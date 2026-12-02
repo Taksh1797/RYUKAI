@@ -115,12 +115,25 @@ def compare_runs(
     baseline_metrics = {**baseline_meta, **baseline_summary}
     comparison_metrics = {**comparison_meta, **comparison_summary}
 
-    # Compatibility check: config_hash must match
+    # Compatibility check: use compatibility_fingerprint (not config_hash)
+    # Fingerprint covers arch/datasets/eval; config_hash distinguishes full configs
     incompatibility_reasons = []
-    b_hash = baseline_metrics.get("config_hash")
-    c_hash = comparison_metrics.get("config_hash")
-    if b_hash and c_hash and b_hash != c_hash:
-        incompatibility_reasons.append(f"model/config mismatch (hashes differ)")
+    b_fp = baseline_metrics.get("compatibility_fingerprint")
+    c_fp = comparison_metrics.get("compatibility_fingerprint")
+    if not b_fp or not c_fp:
+        incompatibility_reasons.append("missing compatibility_fingerprint")
+    elif b_fp != c_fp:
+        # Enumerate exactly which fields differ by re-computing from stored hashes
+        diff_parts = []
+        for key in ["train_dataset", "val_dataset", "model"]:
+            b_v = baseline_metrics.get(key)
+            c_v = comparison_metrics.get(key)
+            if b_v != c_v:
+                diff_parts.append(f"{key} mismatch")
+        if diff_parts:
+            incompatibility_reasons.append("; ".join(diff_parts))
+        else:
+            incompatibility_reasons.append("fingerprint mismatch")
 
     if incompatibility_reasons:
         reason = "; ".join(incompatibility_reasons)

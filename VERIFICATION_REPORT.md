@@ -205,9 +205,9 @@ All 88 tests pass (11 pipeline + 36 regression + 41 research). The Mark 2 resear
 
 | Threads | Total Time | Tok/s | Samples/s | Total Samples | Final Loss |
 |---------|-----------|-------|-----------|---------------|------------|
-| **4** | 1.59s | 12,915 | 50.45 | 80 | 5.4520 |
-| **6** | 2.25s | 9,114 | 35.60 | 80 | 5.4520 |
-| **8** | 2.00s | 10,237 | 39.99 | 80 | 5.4520 |
+| **4** | 1.6003s | 12,797.48 | 49.9902 | 80 | 5.4520 |
+| **6** | 2.3451s | 8,732.99 | 34.1132 | 80 | 5.4520 |
+| **8** | 2.1151s | 9,682.85 | 37.8236 | 80 | 5.4520 |
 
 **Key Finding**: All three thread counts produce **identical final loss (5.4520)**, confirming deterministic training with fixed seed. Note: 4 threads shows best throughput on this hardware — thread contention overhead at 6–8 threads exceeds parallelism gains for this small model. Total samples across all configurations: 80 (batch_size=4 × max_steps=20).
 
@@ -231,7 +231,7 @@ All 88 tests pass (11 pipeline + 36 regression + 41 research). The Mark 2 resear
 - Betas tuple round-trips through JSON without corruption
 
 ### Throughput Scaling (CPU)
-- **4 threads optimal** for this model size on this hardware (12,411 tok/s vs 8,896/10,701 at 6/8 threads)
+- **4 threads optimal** for this model size on this hardware (12,797.48 tok/s vs 8,732.99/9,682.85 at 6/8 threads)
 - Higher thread counts add contention overhead without benefit
 - Results are reproducible with fixed seed
 

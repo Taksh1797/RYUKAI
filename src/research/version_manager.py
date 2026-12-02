@@ -7,8 +7,22 @@ import uuid
 import time
 from pathlib import Path
 from typing import Dict, Any, List, Optional, Union
+
+try:
+    import torch
+except ImportError:
+    torch = None  # type: ignore
 from dataclasses import dataclass, asdict
 from datetime import datetime
+
+
+def _safe_remove(path: Path) -> None:
+    """Recursively remove a directory if it exists; swallow errors."""
+    try:
+        if path.exists():
+            shutil.rmtree(path)
+    except Exception:
+        pass
 
 
 @dataclass
@@ -117,10 +131,23 @@ class VersionManager:
         if val_loss is None or not (isinstance(val_loss, (int, float)) and val_loss == val_loss and abs(val_loss) < float('inf')):
             raise ValueError(f"Run has no valid final_val_loss (got {val_loss!r}); cannot promote")
 
-        # Get checkpoint
+        # Get checkpoint — pre-validate before any filesystem mutations
         source_checkpoint = run_path / "checkpoint.pt"
         if not source_checkpoint.exists():
             raise ValueError(f"Checkpoint not found: {source_checkpoint}")
+        required_keys = {"model_state_dict"}  # optimizer/optimizer_state_dict both accepted
+        if torch is not None:
+            try:
+                pre_load = torch.load(source_checkpoint, map_location="cpu", weights_only=False)
+            except Exception as exc:
+                raise ValueError(f"Corrupt checkpoint at {source_checkpoint}: {exc}") from exc
+            state = pre_load if isinstance(pre_load, dict) else getattr(pre_load, "__dict__", {})
+            # Require model_state_dict plus at least one optimizer variant
+            has_optimizer = bool(set(state.keys()) & {"optimizer", "optimizer_state_dict"})
+            if "model_state_dict" not in state or not has_optimizer:
+                raise ValueError(
+                    f"Checkpoint missing required keys; has {list(state.keys())}"
+                )
 
         # Create version ID
         if version_name:
@@ -132,13 +159,27 @@ class VersionManager:
         if version_id in self._index["versions"]:
             raise ValueError(f"Version already exists: {version_id}")
 
-        # Create version directory
+        # Create version directory and perform the copy + write dance
         version_dir = self.versions_dir / version_id
         version_dir.mkdir(parents=True, exist_ok=True)
 
-        # Copy checkpoint
         target_checkpoint = version_dir / "checkpoint.pt"
-        shutil.copy2(source_checkpoint, target_checkpoint)
+        try:
+            shutil.copy2(source_checkpoint, target_checkpoint)
+            # Post-verify copy integrity
+            if torch is not None:
+                post_load = torch.load(target_checkpoint, map_location="cpu", weights_only=False)
+                ps = post_load if isinstance(post_load, dict) else getattr(post_load, "__dict__", {})
+                missing_post = required_keys - set(ps.keys())
+                if missing_post:
+                    raise RuntimeError(
+                        f"Verified checkpoint after copy missing keys {missing_post}"
+                    )
+        except Exception:
+            # Rollback: remove the version dir on any copy/write failure
+            # so no partial registration remains in the index
+            _safe_remove(version_dir)
+            raise
 
         # Copy metadata as version metadata
         version_metadata = {
@@ -157,9 +198,13 @@ class VersionManager:
             "notes": notes,
         }
 
-        # Save version metadata
-        with open(version_dir / "version.json", 'w') as f:
-            json.dump(version_metadata, f, indent=2)
+        # Save version metadata (inside try so it also rolls back on failure)
+        try:
+            with open(version_dir / "version.json", 'w') as f:
+                json.dump(version_metadata, f, indent=2)
+        except Exception:
+            _safe_remove(version_dir)
+            raise
 
         # Copy config if exists
         if (run_path / "config.json").exists():
@@ -184,9 +229,13 @@ class VersionManager:
             notes=notes,
         )
 
-        # Update index
-        self._index["versions"][version_id] = asdict(record)
-        self._save_index()
+        # Update index atomically inside a rollback guard
+        try:
+            self._index["versions"][version_id] = asdict(record)
+            self._save_index()
+        except Exception:
+            _safe_remove(version_dir)
+            raise
 
         # Update registry if available
         if self.registry:

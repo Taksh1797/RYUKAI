@@ -368,6 +368,7 @@ class ExperimentRunner:
                 "experiment_name": self.config.experiment_name,
                 "status": status,
                 "config_hash": self.config.config_hash(),
+                "compatibility_fingerprint": self.config.compatibility_fingerprint(),
                 "total_time_sec": total_time,
                 "total_steps": step,
                 "total_samples": total_samples,

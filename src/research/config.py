@@ -173,6 +173,39 @@ class ExperimentConfig:
                     sha256.update(chunk)
         return sha256.hexdigest()
 
+    def compatibility_fingerprint(self) -> str:
+        """Deterministic fingerprint for comparison compatibility.
+
+        Covers schema_version, seed, model architecture fields, train/val dataset
+        hashes, and evaluation protocol (eval_interval, eval_batches).
+        Explicitly excludes learning_rate, weight_decay, batch_size,
+        gradient_accumulation, max_steps, num_threads, grad_clip, log_interval,
+        save_interval, betas.
+        """
+        h = hashlib.sha256()
+        payload = {
+            "schema_version": self.schema_version,
+            "seed": self.seed,
+            "model": {
+                "n_layer": self.model.n_layer,
+                "n_head": self.model.n_head,
+                "n_embd": self.model.n_embd,
+                "vocab_size": self.model.vocab_size,
+                "block_size": self.model.block_size,
+                "dropout": self.model.dropout,
+                "bias": self.model.bias,
+            },
+            "train_dataset": self.dataset_hash(self.dataset.train_path),
+            "val_dataset": self.dataset_hash(self.dataset.validation_path) if self.dataset.validation_path else None,
+            "eval_protocol": {
+                "eval_interval": self.evaluation.eval_interval,
+                "eval_batches": self.evaluation.eval_batches,
+            },
+        }
+        json_str = json.dumps(payload, sort_keys=True, separators=(',', ':'))
+        h.update(json_str.encode())
+        return h.hexdigest()
+
 
 def create_baseline_config(experiment_name: str = "baseline", train_path: str = "data/train.txt") -> ExperimentConfig:
     """Create a baseline experiment configuration."""
