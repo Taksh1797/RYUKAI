@@ -275,28 +275,6 @@ def cmd_versions(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_auto_promote(args: argparse.Namespace) -> int:
-    """Auto-promote best run for an experiment."""
-    registry = create_registry(args.runs_dir)
-    version_manager = create_version_manager(args.versions_dir, registry)
-
-    version = version_manager.auto_promote_best(
-        args.experiment,
-        metric=args.metric,
-        minimize=not args.maximize,
-        tags=["auto", "best"],
-    )
-
-    if version:
-        print(f"Auto-promoted best run to version: {version.version_id}")
-        print(f"Metric ({args.metric}): {getattr(version, args.metric):.4f}")
-    else:
-        print(f"No completed runs found for experiment: {args.experiment}")
-        return 1
-
-    return 0
-
-
 def cmd_config_hash(args: argparse.Namespace) -> int:
     """Compute config hash for a configuration file."""
     config = ExperimentConfig.from_file(args.config)
@@ -383,13 +361,6 @@ def main():
     p_versions.add_argument("--experiment", help="Filter by experiment name")
     p_versions.add_argument("--limit", type=int, default=20, help="Max results")
     p_versions.set_defaults(func=cmd_versions)
-
-    # auto-promote
-    p_auto = subparsers.add_parser("auto-promote", help="Auto-promote best run")
-    p_auto.add_argument("experiment", help="Experiment name")
-    p_auto.add_argument("--metric", default="final_val_loss", help="Metric to optimize")
-    p_auto.add_argument("--maximize", action="store_true", help="Maximize metric (default: minimize)")
-    p_auto.set_defaults(func=cmd_auto_promote)
 
     # config-hash
     p_hash = subparsers.add_parser("config-hash", help="Compute config hash")

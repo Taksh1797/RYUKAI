@@ -285,6 +285,7 @@ def create_model(
     n_embd: int = 128,
     block_size: int = 256,
     dropout: float = 0.1,
+    bias: bool = True,
 ) -> GPT:
     """Create a GPT model with ~0.8M parameters."""
     # Calculate parameters for config
@@ -297,5 +298,6 @@ def create_model(
         n_embd=n_embd,
         block_size=block_size,
         dropout=dropout,
+        bias=bias,
     )
     return model

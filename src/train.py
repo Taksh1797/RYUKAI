@@ -302,6 +302,12 @@ def create_trainer(
     learning_rate: float = 3e-4,
     device: str = "cpu",
     output_dir: str = "checkpoints",
+    weight_decay: float = 0.1,
+    betas: tuple = (0.9, 0.95),
+    grad_clip: float = 1.0,
+    log_interval: int = 10,
+    eval_interval: int = 25,
+    save_interval: int = 500,
 ) -> Trainer:
     """Create a trainer with default settings."""
     return Trainer(
@@ -311,4 +317,10 @@ def create_trainer(
         learning_rate=learning_rate,
         device=device,
         output_dir=output_dir,
+        weight_decay=weight_decay,
+        betas=betas,
+        grad_clip=grad_clip,
+        log_interval=log_interval,
+        eval_interval=eval_interval,
+        save_interval=save_interval,
     )

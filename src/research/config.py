@@ -60,6 +60,7 @@ class TrainingConfig:
     log_interval: int = 10
     eval_interval: int = 25
     save_interval: int = 500
+    betas: tuple = (0.9, 0.95)
 
     def __post_init__(self):
         if self.max_steps < 1:

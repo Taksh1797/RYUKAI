@@ -112,6 +112,11 @@ class VersionManager:
         if status != "COMPLETED":
             raise ValueError(f"Cannot promote run with status: {status}")
 
+        # Safety guard: val_loss must be finite
+        val_loss = metadata.get("final_val_loss")
+        if val_loss is None or not (isinstance(val_loss, (int, float)) and val_loss == val_loss and abs(val_loss) < float('inf')):
+            raise ValueError(f"Run has no valid final_val_loss (got {val_loss!r}); cannot promote")
+
         # Get checkpoint
         source_checkpoint = run_path / "checkpoint.pt"
         if not source_checkpoint.exists():
@@ -189,28 +194,6 @@ class VersionManager:
             self.registry.update_run(run_id, promoted_version=version_id)
 
         return record
-
-    def auto_promote_best(
-        self,
-        experiment_name: str,
-        metric: str = "final_val_loss",
-        minimize: bool = True,
-        tags: Optional[List[str]] = None,
-    ) -> Optional[VersionRecord]:
-        """Automatically promote the best run for an experiment."""
-        if not self.registry:
-            raise ValueError("Registry required for auto-promotion")
-
-        best_run = self.registry.get_best_run(experiment_name, metric, minimize)
-        if not best_run:
-            return None
-
-        return self.promote(
-            best_run.run_dir,
-            tags=(tags or []) + ["auto", "best"],
-            notes=f"Auto-promoted as best {metric}",
-            promoted_by="auto",
-        )
 
     def get_version(self, version_id: str) -> Optional[VersionRecord]:
         """Get version record by ID."""

@@ -115,6 +115,26 @@ def compare_runs(
     baseline_metrics = {**baseline_meta, **baseline_summary}
     comparison_metrics = {**comparison_meta, **comparison_summary}
 
+    # Compatibility check: config_hash must match
+    incompatibility_reasons = []
+    b_hash = baseline_metrics.get("config_hash")
+    c_hash = comparison_metrics.get("config_hash")
+    if b_hash and c_hash and b_hash != c_hash:
+        incompatibility_reasons.append(f"model/config mismatch (hashes differ)")
+
+    if incompatibility_reasons:
+        reason = "; ".join(incompatibility_reasons)
+        differences = compute_differences(baseline_metrics, comparison_metrics)
+        return ComparisonResult(
+            baseline_run_id=baseline_path.name,
+            comparison_run_id=comparison_path.name,
+            baseline_metrics=baseline_metrics,
+            comparison_metrics=comparison_metrics,
+            differences=differences,
+            winner=None,
+            summary=f"incompatible: {reason}",
+        )
+
     # Compute differences
     differences = compute_differences(baseline_metrics, comparison_metrics)
 

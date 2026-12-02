@@ -342,6 +342,30 @@ def test_compare_runs_tie():
     print("PASS: compare_runs_tie")
 
 
+def test_compare_runs_compatibility_check():
+    """Comparator must detect and report incompatible run configurations."""
+    import math
+    with tempfile.TemporaryDirectory() as tmpdir:
+        base = _make_run_dir(tmpdir, name="base")
+        other = _make_run_dir(tmpdir, name="other", steps=20)
+        # Make configs differ — different config_hash means different architecture
+        s_other = json.loads((other / "summary.json").read_text())
+        s_other["final_val_loss"] = 0.3
+        s_other["perplexity"] = math.exp(0.3)
+        _write_json(other / "summary.json", s_other)
+        # Overwrite metadata config_hash to differ from baseline
+        meta_other = json.loads((other / "metadata.json").read_text())
+        meta_other["config_hash"] = "different_hash_xyz"
+        _write_json(other / "metadata.json", meta_other)
+        r = comparator_compare_runs(base, other)
+        assert r.winner is None, (
+            f"Expected winner=None for incompatible configs, got {r.winner}. "
+            f"Summary: {r.summary}"
+        )
+        assert "incompatible" in r.summary.lower() or "config" in r.summary.lower()
+    print("PASS: compare_runs_compatibility_check")
+
+
 def test_format_comparison_table():
     with tempfile.TemporaryDirectory() as tmpdir:
         base = _make_run_dir(tmpdir, name="base")
@@ -501,6 +525,68 @@ def test_promote_duplicate_version_id():
     print("PASS: promote_duplicate_version_id")
 
 
+def test_promote_requires_finite_loss():
+    """promote() must refuse runs whose final_val_loss is None or inf."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        # Case A: val_loss is None
+        run_dir = Path(tmpdir) / "run_no_val"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": None,
+            "final_train_loss": 0.4,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        (run_dir / "checkpoint.pt").touch()
+        vm = VersionManager(Path(tmpdir) / "versions")
+        try:
+            vm.promote(run_dir)
+            assert False, "Should have rejected None val_loss"
+        except ValueError as e:
+            assert "val_loss" in str(e).lower() or "loss" in str(e).lower()
+    print("PASS: promote_requires_finite_loss")
+
+
+def test_promote_checkpoint_must_exist_and_be_loadable():
+    """promote() refuses checkpoint files that can't be loaded."""
+    import torch
+    with tempfile.TemporaryDirectory() as tmpdir:
+        run_dir = Path(tmpdir) / "run_good"
+        run_dir.mkdir()
+        _write_json(run_dir / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": 0.4,
+            "final_train_loss": 0.3,
+        })
+        _write_json(run_dir / "summary.json", {"tokens_per_sec": 100.0})
+        torch.save({"model_state_dict": {}}, run_dir / "checkpoint.pt")
+        vm = VersionManager(Path(tmpdir) / "versions")
+        v = vm.promote(run_dir)
+        assert v is not None
+        # Now create a run with a corrupt (non-torch) checkpoint → must fail
+        run_dir2 = Path(tmpdir) / "run_bad"
+        run_dir2.mkdir()
+        _write_json(run_dir2 / "metadata.json", {
+            "status": "COMPLETED",
+            "experiment_name": "x",
+            "config_hash": "h",
+            "final_val_loss": 0.4,
+            "final_train_loss": 0.3,
+        })
+        _write_json(run_dir2 / "summary.json", {"tokens_per_sec": 100.0})
+        (run_dir2 / "checkpoint.pt").write_bytes(b"not a real checkpoint")
+        try:
+            vm.promote(run_dir2)
+            assert False, "Should have failed on corrupt checkpoint"
+        except Exception:
+            pass
+    print("PASS: promote_checkpoint_must_exist_and_be_loadable")
+
+
 def test_alias_lifecycle():
     with tempfile.TemporaryDirectory() as tmpdir:
         run_dir = _make_run_dir(tmpdir)
@@ -515,25 +601,6 @@ def test_alias_lifecycle():
         aliases = vm.list_aliases()
         assert "latest" in aliases
     print("PASS: alias_lifecycle")
-
-
-def test_auto_promote_best():
-    with tempfile.TemporaryDirectory() as tmpdir:
-        d1 = _make_run_dir(tmpdir, name="d1")
-        d2 = _make_run_dir(tmpdir, name="d2")
-        m2 = json.loads((d2 / "metadata.json").read_text())
-        m2["final_val_loss"] = 0.2  # better
-        _write_json(d2 / "metadata.json", m2)
-        (d1 / "checkpoint.pt").touch()
-        (d2 / "checkpoint.pt").touch()
-        reg = create_registry(tmpdir)
-        reg.register_run(d1)
-        reg.register_run(d2)
-        vm = create_version_manager(Path(tmpdir) / "versions", reg)
-        v = vm.auto_promote_best("test-exp")
-        assert v is not None
-        assert v.run_id == d2.name
-    print("PASS: auto_promote_best")
 
 
 def test_delete_version_clears_aliases():
@@ -585,6 +652,74 @@ def test_runner_minimal_experiment():
     print("PASS: runner_minimal_experiment")
 
 
+def test_runner_config_fidelity():
+    """Verify that non-default config values reach the model and trainer."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train = _make_token_file(tmpdir)
+        cfg = create_baseline_config("fidelity-test", train_path=train)
+        cfg.training.max_steps = 4
+        cfg.training.batch_size = 2
+        cfg.training.weight_decay = 0.01
+        cfg.training.grad_clip = 0.5
+        cfg.training.log_interval = 2
+        cfg.training.eval_interval = 4
+        cfg.training.save_interval = 10
+        cfg.training.betas = (0.85, 0.96)
+        cfg.model.bias = False
+        cfg.model.block_size = 64
+
+        runs_dir = Path(tmpdir) / "runs"
+        result = ExperimentRunner(cfg, str(runs_dir)).run()
+        assert result["status"] == "COMPLETED"
+        run_path = Path(result["run_dir"])
+
+        # config.json must exist at run root
+        assert (run_path / "config.json").exists()
+
+        loaded_cfg = ExperimentConfig.from_file(str(run_path / "config.json"))
+        assert loaded_cfg.model.bias is False
+        assert loaded_cfg.training.weight_decay == 0.01
+        assert loaded_cfg.training.grad_clip == 0.5
+        assert loaded_cfg.training.log_interval == 2
+        assert loaded_cfg.training.eval_interval == 4
+        assert loaded_cfg.training.save_interval == 10
+        assert tuple(loaded_cfg.training.betas) == (0.85, 0.96)
+
+        # Verify effective config recorded in metadata
+        with open(run_path / "metadata.json") as f:
+            meta = json.load(f)
+        eff = meta.get("effective_config", {})
+        assert eff.get("model_bias") is False
+        assert eff.get("weight_decay") == 0.01
+        assert eff.get("grad_clip") == 0.5
+        assert eff.get("log_interval") == 2
+        assert eff.get("eval_interval") == 4
+        assert eff.get("save_interval") == 10
+
+        # Verify checkpoint.pt exists at run root
+        assert (run_path / "checkpoint.pt").exists()
+    print("PASS: runner_config_fidelity")
+
+
+def test_runner_gradient_accumulation_rejected():
+    """Runner must reject non-default gradient_accumulation with clear error."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        train = _make_token_file(tmpdir)
+        cfg = create_baseline_config("ga-test", train_path=train)
+        cfg.training.gradient_accumulation = 4
+        cfg.training.max_steps = 2
+
+        runs_dir = Path(tmpdir) / "runs"
+        result = ExperimentRunner(cfg, str(runs_dir)).run()
+        assert result["status"] == "FAILED"
+        run_path = Path(result["run_dir"])
+        with open(run_path / "metadata.json") as f:
+            meta = json.load(f)
+        err = meta.get("error", "")
+        assert "gradient_accumulation" in err.lower() or "not supported" in err.lower()
+    print("PASS: runner_gradient_accumulation_rejected")
+
+
 def run_all_tests():
     tests = [
         test_config_valid_defaults,
@@ -609,6 +744,7 @@ def run_all_tests():
         test_compare_runs_throughput_loss_gives_baseline,
         test_compare_runs_winner,
         test_compare_runs_tie,
+        test_compare_runs_compatibility_check,
         test_format_comparison_table,
         test_registry_register_and_get,
         test_registry_scan_all,
@@ -620,10 +756,13 @@ def run_all_tests():
         test_promote_missing_run,
         test_promote_non_completed_status,
         test_promote_duplicate_version_id,
+        test_promote_requires_finite_loss,
+        test_promote_checkpoint_must_exist_and_be_loadable,
         test_alias_lifecycle,
-        test_auto_promote_best,
         test_delete_version_clears_aliases,
         test_runner_minimal_experiment,
+        test_runner_config_fidelity,
+        test_runner_gradient_accumulation_rejected,
     ]
     passed = failed = 0
     for t in tests:

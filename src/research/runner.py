@@ -202,6 +202,13 @@ class ExperimentRunner:
                     f"need at least {min_train} (context_length + 1)"
                 )
 
+            # Validate training config
+            if self.config.training.gradient_accumulation != 1:
+                raise ValueError(
+                    "gradient_accumulation is not supported. "
+                    f"Got {self.config.training.gradient_accumulation}, expected 1."
+                )
+
             # Create dataloaders
             log("Creating dataloaders...")
             train_loader = create_dataloader(
@@ -234,6 +241,7 @@ class ExperimentRunner:
                 n_embd=self.config.model.n_embd,
                 block_size=self.config.model.block_size,
                 dropout=self.config.model.dropout,
+                bias=self.config.model.bias,
             )
             log(f"Model parameters: {model.get_num_params():,}")
 
@@ -243,6 +251,12 @@ class ExperimentRunner:
                 train_loader=train_loader,
                 val_loader=val_loader,
                 learning_rate=self.config.training.learning_rate,
+                weight_decay=self.config.training.weight_decay,
+                betas=self.config.training.betas,
+                grad_clip=self.config.training.grad_clip,
+                log_interval=self.config.training.log_interval,
+                eval_interval=self.config.training.eval_interval,
+                save_interval=self.config.training.save_interval,
                 device="cpu",
                 output_dir=str(self.run_dir / "checkpoints"),
             )
@@ -334,8 +348,19 @@ class ExperimentRunner:
                 "final_val_loss": final_val_loss if val_loader else None,
                 "perplexity": perplexity,
                 "error": error,
+                "effective_config": {
+                    "model_bias": self.config.model.bias,
+                    "weight_decay": self.config.training.weight_decay,
+                    "grad_clip": self.config.training.grad_clip,
+                    "log_interval": self.config.training.log_interval,
+                    "eval_interval": self.config.training.eval_interval,
+                    "save_interval": self.config.training.save_interval,
+                },
             })
             self._write_json_atomic(self.run_dir / "metadata.json", metadata)
+
+            # Write config snapshot
+            self._write_json_atomic(self.run_dir / "config.json", self.config.to_dict())
 
             # Write summary
             summary = {
