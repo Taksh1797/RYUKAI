@@ -36,6 +36,9 @@ from src.research.ablation import (
     create_ablation_study, ablation_defs_from_spec,
 )
 
+from src.research.selection import recommend_best_candidate
+from src.research.reports import generate_report
+
 
 def _resolve_study(args) -> Path:
     """Find the study manifest by ID or manifest filename under runs_dir/studies."""
@@ -414,6 +417,49 @@ def cmd_study_cancel(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_study_recommend(args: argparse.Namespace) -> int:
+    """Rank eligible candidates of a study and recommend one (analysis only)."""
+    manifest_path = _resolve_study(args)
+    if manifest_path is None:
+        return 1
+    try:
+        r = recommend_best_candidate(str(manifest_path), args.metric,
+                                     args.tiebreaker)
+    except json.JSONDecodeError as e:
+        print(f"Study manifest is corrupt: {manifest_path} ({e})")
+        return 1
+    except ValueError as e:
+        print(str(e))
+        return 1
+    print(f"Study {Path(manifest_path).stem}: {r['evidence_status']}")
+    if r["recommended_candidate_id"] is not None:
+        print(f"Recommended: {r['recommended_candidate_id']} "
+              f"(run {r['recommended_run_id']}), "
+              f"{r['metric']} = {r['recommended_metric_value']}")
+    else:
+        print(r["selection_explanation"])
+    return 0
+
+
+def cmd_study_report(args: argparse.Namespace) -> int:
+    """Generate the JSON + Markdown research report for a study."""
+    manifest_path = _resolve_study(args)
+    if manifest_path is None:
+        return 1
+    try:
+        out = generate_report(str(manifest_path), args.metric,
+                              args.tiebreaker)
+    except json.JSONDecodeError as e:
+        print(f"Study manifest is corrupt: {manifest_path} ({e})")
+        return 1
+    except ValueError as e:
+        print(str(e))
+        return 1
+    print(f"Report written: {out['json_path']}")
+    print(f"Report written: {out['md_path']}")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="ryukai",
@@ -514,6 +560,20 @@ def main():
     p_sx = study_sub.add_parser("cancel", help="Cancel a study")
     p_sx.add_argument("study", help="Study ID or manifest filename")
     p_sx.set_defaults(func=cmd_study_cancel)
+
+    p_srec = study_sub.add_parser("recommend",
+                                  help="Rank eligible candidates and recommend one (analysis only)")
+    p_srec.add_argument("study", help="Study ID or manifest filename")
+    p_srec.add_argument("--metric", required=True, help="Supported metric to rank by")
+    p_srec.add_argument("--tiebreaker", default=None, help="Optional supported tiebreaker metric")
+    p_srec.set_defaults(func=cmd_study_recommend)
+
+    p_srp = study_sub.add_parser("report",
+                                 help="Generate the JSON + Markdown research report")
+    p_srp.add_argument("study", help="Study ID or manifest filename")
+    p_srp.add_argument("--metric", required=True, help="Supported metric to rank by")
+    p_srp.add_argument("--tiebreaker", default=None, help="Optional supported tiebreaker metric")
+    p_srp.set_defaults(func=cmd_study_report)
 
     args = parser.parse_args()
 
