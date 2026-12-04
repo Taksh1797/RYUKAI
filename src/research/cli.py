@@ -27,6 +27,22 @@ from src.research import (
     create_version_manager,
 )
 
+from src.research.sweep import (
+    SweepParam, SweepDefinition,
+    create_study, load_study, run_study, cancel_study,
+)
+
+
+def _resolve_study(args) -> Path:
+    """Find the study manifest by ID or manifest filename under runs_dir/studies."""
+    base = Path(args.runs_dir) / "studies"
+    name = args.study if not args.study.endswith(".json") else args.study
+    for cand in (name, name + ".json"):
+        if (base / cand).exists():
+            return base / cand
+    print(f"Study not found: {args.study}")
+    return None
+
 
 def cmd_init(args: argparse.Namespace) -> int:
     """Initialize a new experiment configuration."""
@@ -301,6 +317,82 @@ def cmd_validate_config(args: argparse.Namespace) -> int:
         return 1
 
 
+def cmd_study_create(args: argparse.Namespace) -> int:
+    """Create a study from a baseline config + sweep definition JSON."""
+    baseline = ExperimentConfig.from_file(args.baseline)
+    with open(args.sweep) as f:
+        spec = json.load(f)
+    defn = SweepDefinition(
+        name=spec.get("name", "study"),
+        baseline=baseline,
+        params=[SweepParam(**p) for p in spec.get("params", [])],
+        seed=spec.get("seed"),
+        selection_strategy=spec.get("selection_strategy", "best_by_val_loss"),
+        max_candidates=spec.get("max_candidates"),
+        max_runs=spec.get("max_runs"),
+        max_total_time_sec=spec.get("max_total_time_sec"),
+        max_retries=spec.get("max_retries", 0),
+    )
+    manifest = create_study(defn, runs_dir=args.runs_dir)
+    print(f"Created study: {manifest['study_id']}")
+    print(f"Candidates: {len(manifest['candidates'])}")
+    print(f"Fingerprint: {manifest['study_fingerprint'][:16]}")
+    return 0
+
+
+def cmd_study_run(args: argparse.Namespace) -> int:
+    """Run (or resume/retry) a study sequentially."""
+    manifest_path = _resolve_study(args)
+    if manifest_path is None:
+        return 1
+    try:
+        m = run_study(str(manifest_path))
+    except json.JSONDecodeError as e:
+        print(f"Study manifest is corrupt: {manifest_path} ({e})")
+        return 1
+    print(f"Study {m['study_id']}: {m['status']}")
+    for c in m["candidates"]:
+        print(f"  {c['candidate_id']}: {c['status']} (run_id={c.get('run_id')})")
+    return 0
+
+
+def cmd_study_inspect(args: argparse.Namespace) -> int:
+    """Show study manifest status and candidates."""
+    manifest_path = _resolve_study(args)
+    if manifest_path is None:
+        return 1
+    try:
+        m = load_study(str(manifest_path))
+    except json.JSONDecodeError as e:
+        print(f"Study manifest is corrupt: {manifest_path} ({e})")
+        return 1
+    print(f"Study: {m['study_id']}")
+    print(f"Name: {m.get('name')}")
+    print(f"Status: {m['status']}")
+    print(f"Selection strategy: {m.get('selection_strategy')}")
+    for c in m["candidates"]:
+        print(f"  {c['candidate_id']}: {c['status']} (run_id={c.get('run_id')})")
+    s = m.get("summary")
+    if s:
+        print(f"Best candidate: {s.get('best_candidate_id')}")
+        print(f"Counts: {s.get('counts')}")
+    return 0
+
+
+def cmd_study_cancel(args: argparse.Namespace) -> int:
+    """Cancel a study (artifacts preserved; execution blocked)."""
+    manifest_path = _resolve_study(args)
+    if manifest_path is None:
+        return 1
+    try:
+        m = cancel_study(str(manifest_path))
+    except json.JSONDecodeError as e:
+        print(f"Study manifest is corrupt: {manifest_path} ({e})")
+        return 1
+    print(f"Study {m['study_id']} cancelled")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="ryukai",
@@ -375,10 +467,35 @@ def main():
     p_validate.add_argument("config", help="Config file")
     p_validate.set_defaults(func=cmd_validate_config)
 
+    # study (Mark 3.1: manifest + deterministic sweep executor)
+    p_study = subparsers.add_parser("study", help="Create/run/inspect/cancel a study")
+    study_sub = p_study.add_subparsers(dest="study_command", help="Study operations")
+
+    p_sc = study_sub.add_parser("create", help="Create a study manifest")
+    p_sc.add_argument("--baseline", required=True, help="Baseline config JSON")
+    p_sc.add_argument("--sweep", required=True, help="Sweep definition JSON")
+    p_sc.set_defaults(func=cmd_study_create)
+
+    p_sr = study_sub.add_parser("run", help="Run/resume/retry a study")
+    p_sr.add_argument("study", help="Study ID or manifest filename")
+    p_sr.set_defaults(func=cmd_study_run)
+
+    p_si = study_sub.add_parser("inspect", help="Show study status")
+    p_si.add_argument("study", help="Study ID or manifest filename")
+    p_si.set_defaults(func=cmd_study_inspect)
+
+    p_sx = study_sub.add_parser("cancel", help="Cancel a study")
+    p_sx.add_argument("study", help="Study ID or manifest filename")
+    p_sx.set_defaults(func=cmd_study_cancel)
+
     args = parser.parse_args()
 
     if not args.command:
         parser.print_help()
+        return 1
+
+    if args.command == "study" and not getattr(args, "study_command", None):
+        p_study.print_help()
         return 1
 
     return args.func(args)
