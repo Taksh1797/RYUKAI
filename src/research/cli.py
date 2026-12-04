@@ -38,6 +38,9 @@ from src.research.ablation import (
 
 from src.research.selection import recommend_best_candidate
 from src.research.reports import generate_report
+from src.research.promotion import (
+    prepare_promotion, inspect_promotion, approve_promotion,
+)
 
 
 def _resolve_study(args) -> Path:
@@ -460,6 +463,69 @@ def cmd_study_report(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_study_promotion_propose(args: argparse.Namespace) -> int:
+    """Create a PENDING_APPROVAL promotion proposal for the current
+    recommendation of a completed study (analysis + proposal only)."""
+    manifest_path = _resolve_study(args)
+    if manifest_path is None:
+        return 1
+    study_id = Path(manifest_path).stem
+    try:
+        req = prepare_promotion(
+            args.runs_dir, study_id, args.candidate, args.metric,
+            args.version, versions_dir=args.versions_dir,
+            tags=args.tags, notes=args.notes)
+    except ValueError as e:
+        print(str(e))
+        return 1
+    print(f"Promotion proposal: {req['approval_id']}")
+    print(f"  study {req['study_id']}, candidate {req['candidate_id']} "
+          f"(run {req['run_id']})")
+    print(f"  {req['metric']} = {req['recommended_metric_value']} "
+          f"({req['metric_direction']}), evidence {req['evidence_status']}")
+    print(f"  version {req['version_name']!r} -> {args.versions_dir}")
+    print(f"Approve with: study promotion-approve {req['approval_id']} "
+          f"--confirm-run-id {req['run_id']}")
+    return 0
+
+
+def cmd_study_promotion_inspect(args: argparse.Namespace) -> int:
+    """Read-only inspection of a promotion proposal and its issues."""
+    try:
+        info = inspect_promotion(args.runs_dir, args.approval_id)
+    except ValueError as e:
+        print(str(e))
+        return 1
+    req = info["request"]
+    print(f"Promotion proposal: {req['approval_id']} "
+          f"state={info['state']}")
+    print(f"  study {req['study_id']}, candidate {req['candidate_id']} "
+          f"(run {req['run_id']}), version {req['version_name']!r}")
+    print(f"  {req['metric']} = {req['recommended_metric_value']}")
+    if info["issues"]:
+        for code in info["issues"]:
+            extra = info["issues_detail"].get(code)
+            print(f"  issue: {code}" + (f" ({extra})" if extra else ""))
+    else:
+        print("  no issues")
+    return 0
+
+
+def cmd_study_promotion_approve(args: argparse.Namespace) -> int:
+    """Explicitly approve a promotion proposal; promotes after revalidation."""
+    try:
+        res = approve_promotion(args.runs_dir, args.approval_id,
+                                args.confirm_run_id,
+                                versions_dir=args.versions_dir)
+    except ValueError as e:
+        print(str(e))
+        return 1
+    print(f"Promoted: {res['version_id']} "
+          f"({res['promotion_result']['target_path']})")
+    print(f"Approval: {args.approval_id}, approved_at {res['approved_at']}")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="ryukai",
@@ -574,6 +640,28 @@ def main():
     p_srp.add_argument("--metric", required=True, help="Supported metric to rank by")
     p_srp.add_argument("--tiebreaker", default=None, help="Optional supported tiebreaker metric")
     p_srp.set_defaults(func=cmd_study_report)
+
+    p_spp = study_sub.add_parser("promotion-propose",
+                                 help="Create a PENDING_APPROVAL promotion proposal")
+    p_spp.add_argument("study", help="Study ID or manifest filename")
+    p_spp.add_argument("candidate", help="Candidate ID to propose (must be the current recommendation)")
+    p_spp.add_argument("metric", help="Supported metric used for the recommendation")
+    p_spp.add_argument("version", help="New version name to register on approval")
+    p_spp.add_argument("--tags", nargs="+", default=None, help="Optional version tags")
+    p_spp.add_argument("--notes", default="", help="Optional version notes")
+    p_spp.set_defaults(func=cmd_study_promotion_propose)
+
+    p_spi = study_sub.add_parser("promotion-inspect",
+                                 help="Inspect a promotion proposal and its issues (read-only)")
+    p_spi.add_argument("approval_id", help="Approval ID of the proposal")
+    p_spi.set_defaults(func=cmd_study_promotion_inspect)
+
+    p_sap = study_sub.add_parser("promotion-approve",
+                                 help="Explicitly approve a promotion proposal and promote after revalidation")
+    p_sap.add_argument("approval_id", help="Approval ID of the proposal")
+    p_sap.add_argument("--confirm-run-id", required=True,
+                       help="Run ID that must match the proposal's run")
+    p_sap.set_defaults(func=cmd_study_promotion_approve)
 
     args = parser.parse_args()
 

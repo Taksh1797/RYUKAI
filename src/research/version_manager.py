@@ -1,7 +1,9 @@
 """Version manager for RYUKAI Mark 2 - checkpoint promotion and versioning."""
 
+import hashlib
 import os
 import json
+import re
 import shutil
 import uuid
 import time
@@ -25,6 +27,31 @@ def _safe_remove(path: Path) -> None:
         pass
 
 
+def _sha256_file(path: Path) -> str:
+    """Chunked SHA-256 of a file."""
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+# A version ID must stay a single path component inside versions_dir.
+_UNSAFE_VERSION_NAME = re.compile(r"[\\/:*?<>|]")
+
+
+def _validate_version_name(version_id: str) -> None:
+    """Reject empty, traversal or separator-bearing version names."""
+    if not isinstance(version_id, str) or not version_id.strip():
+        raise ValueError(f"Unsafe version name {version_id!r}: must be non-empty")
+    if version_id in (".", ".."):
+        raise ValueError(f"Unsafe version name {version_id!r}: path component")
+    if _UNSAFE_VERSION_NAME.search(version_id):
+        raise ValueError(
+            f"Unsafe version name {version_id!r}: must be a single path-safe "
+            "component (no \\/:*?<>| or drive specifiers)")
+
+
 @dataclass
 class VersionRecord:
     """A promoted model version."""
@@ -43,6 +70,14 @@ class VersionRecord:
     target_path: str
     tags: List[str] = None
     notes: str = ""
+    # Mark 3.4 optional provenance; legacy index entries load with None
+    approval_id: Optional[str] = None
+    study_id: Optional[str] = None
+    candidate_id: Optional[str] = None
+    metric: Optional[str] = None
+    metric_value: Optional[float] = None
+    checkpoint_sha256: Optional[str] = None
+    registry_sync_error: Optional[str] = None
 
     def __post_init__(self):
         if self.tags is None:
@@ -60,13 +95,24 @@ class VersionManager:
         self._index = self._load_index()
 
     def _load_index(self) -> Dict[str, Any]:
-        """Load versions index from disk."""
+        """Load the versions index from disk, failing closed on a corrupt
+        or invalid file: the file is preserved for manual inspection and
+        never silently replaced with an empty index."""
         if self.index_path.exists():
             try:
                 with open(self.index_path, 'r') as f:
-                    return json.load(f)
-            except Exception:
-                pass
+                    data = json.load(f)
+            except Exception as e:
+                raise ValueError(
+                    f"Corrupt versions index {self.index_path}: {e}; the "
+                    "file was preserved for manual inspection")
+            if not isinstance(data, dict) or \
+                    "versions" not in data or "aliases" not in data:
+                raise ValueError(
+                    f"Invalid versions index {self.index_path}: missing "
+                    "'versions'/'aliases' keys; preserved for manual "
+                    "inspection")
+            return data
         return {"versions": {}, "aliases": {}}
 
     def _save_index(self) -> None:
@@ -86,6 +132,12 @@ class VersionManager:
         tags: Optional[List[str]] = None,
         notes: str = "",
         promoted_by: str = "manual",
+        approval_id: Optional[str] = None,
+        study_id: Optional[str] = None,
+        candidate_id: Optional[str] = None,
+        metric: Optional[str] = None,
+        metric_value: Optional[float] = None,
+        checkpoint_sha256: Optional[str] = None,
     ) -> VersionRecord:
         """
         Promote a run's checkpoint to a version.
@@ -95,11 +147,22 @@ class VersionManager:
             version_name: Optional custom version name (defaults to UUID)
             tags: Optional tags
             notes: Optional notes
-            promoted_by: "auto" or "manual"
+            promoted_by: "auto" or "manual"; only exactly "manual" is
+                accepted for new writes (legacy "auto" records remain
+                readable)
+            approval_id/study_id/candidate_id/metric/metric_value/
+                checkpoint_sha256: optional provenance, recorded in the
+                version when supplied
 
         Returns:
             VersionRecord of the promoted version
         """
+        if promoted_by != "manual":
+            raise ValueError(
+                f"promoted_by must be exactly 'manual' for new writes "
+                f"(got {promoted_by!r}); automatic promotion is rejected "
+                "for new writes (legacy 'auto' records remain readable); "
+                "use the approval-gated manual workflow")
         run_path = Path(run_dir)
         if not run_path.exists():
             raise ValueError(f"Run directory not found: {run_dir}")
@@ -149,8 +212,9 @@ class VersionManager:
                     f"Checkpoint missing required keys; has {list(state.keys())}"
                 )
 
-        # Create version ID
-        if version_name:
+        # Create version ID (empty string is an invalid name, not "no name")
+        if version_name is not None:
+            _validate_version_name(version_name)
             version_id = version_name
         else:
             version_id = f"v-{run_id}-{str(uuid.uuid4())[:8]}"
@@ -161,11 +225,30 @@ class VersionManager:
 
         # Create version directory and perform the copy + write dance
         version_dir = self.versions_dir / version_id
+        # Digest the source BEFORE any filesystem mutation; a supplied
+        # expected digest must match it (race protection).
+        source_sha = _sha256_file(source_checkpoint)
+        if checkpoint_sha256 is not None and checkpoint_sha256 != source_sha:
+            raise ValueError(
+                "Expected checkpoint SHA-256 mismatch; the source "
+                "checkpoint changed since the proposal was validated. "
+                "Create a new proposal.")
+        # A directory with no index entry is a crash leftover; never
+        # overwrite it, report it for safe recovery.
+        if version_dir.exists():
+            raise ValueError(
+                f"Orphaned or partial version directory {version_id!r} "
+                "exists without an index entry; not overwriting it. "
+                "Inspect it for safe recovery before retrying.")
         version_dir.mkdir(parents=True, exist_ok=True)
 
         target_checkpoint = version_dir / "checkpoint.pt"
         try:
             shutil.copy2(source_checkpoint, target_checkpoint)
+            if _sha256_file(target_checkpoint) != source_sha:
+                raise RuntimeError(
+                    "Checkpoint integrity check failed: SHA-256 mismatch "
+                    "after copy")
             # Post-verify copy integrity
             if torch is not None:
                 post_load = torch.load(target_checkpoint, map_location="cpu", weights_only=False)
@@ -196,6 +279,12 @@ class VersionManager:
             "total_steps": metadata.get("total_steps"),
             "tags": tags or [],
             "notes": notes,
+            "approval_id": approval_id,
+            "study_id": study_id,
+            "candidate_id": candidate_id,
+            "metric": metric,
+            "metric_value": metric_value,
+            "checkpoint_sha256": source_sha,
         }
 
         # Save version metadata (inside try so it also rolls back on failure)
@@ -206,9 +295,14 @@ class VersionManager:
             _safe_remove(version_dir)
             raise
 
-        # Copy config if exists
+        # Copy config if exists (guarded: a failure must not leave a
+        # partially written version directory behind)
         if (run_path / "config.json").exists():
-            shutil.copy2(run_path / "config.json", version_dir / "config.json")
+            try:
+                shutil.copy2(run_path / "config.json", version_dir / "config.json")
+            except Exception:
+                _safe_remove(version_dir)
+                raise
 
         # Create record
         record = VersionRecord(
@@ -227,6 +321,12 @@ class VersionManager:
             target_path=str(target_checkpoint),
             tags=tags or [],
             notes=notes,
+            approval_id=approval_id,
+            study_id=study_id,
+            candidate_id=candidate_id,
+            metric=metric,
+            metric_value=metric_value,
+            checkpoint_sha256=source_sha,
         )
 
         # Update index atomically inside a rollback guard
@@ -234,13 +334,36 @@ class VersionManager:
             self._index["versions"][version_id] = asdict(record)
             self._save_index()
         except Exception:
+            # in-memory rollback so a save failure does not leave a
+            # falsely registered version behind
+            self._index["versions"].pop(version_id, None)
             _safe_remove(version_dir)
             raise
 
-        # Update registry if available
+        # Update registry if available. This runs after the version index
+        # is committed: an ancillary registry failure is recorded on the
+        # record, not treated as a total promotion failure.
         if self.registry:
-            self.registry.add_tags(run_id, ["promoted"])
-            self.registry.update_run(run_id, promoted_version=version_id)
+            try:
+                self.registry.add_tags(run_id, ["promoted"])
+                self.registry.update_run(run_id, promoted_version=version_id)
+            except Exception as e:
+                record.registry_sync_error = \
+                    f"registry sync failed after version commit: {e}"
+                # Persist the ancillary failure so it survives a fresh load;
+                # a persistence failure must not turn the already committed
+                # version into a total failure.
+                try:
+                    entry = self._index["versions"][version_id]
+                    entry["registry_sync_error"] = record.registry_sync_error
+                    self._save_index()
+                    vmeta_path = version_dir / "version.json"
+                    vmeta = json.loads(vmeta_path.read_text())
+                    vmeta["registry_sync_error"] = record.registry_sync_error
+                    with open(vmeta_path, "w") as f:
+                        json.dump(vmeta, f, indent=2)
+                except Exception:
+                    pass
 
         return record
 

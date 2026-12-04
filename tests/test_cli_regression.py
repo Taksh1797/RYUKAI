@@ -5,6 +5,7 @@ import sys
 import json
 import tempfile
 import argparse
+from pathlib import Path
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
 
@@ -118,3 +119,153 @@ def test_cmd_run_failed_run_returns_nonzero():
         # A fresh run succeeds; verify exit code matches status
         assert exit_code == (0 if result['status'] == "COMPLETED" else 1)
     print("  PASS: cmd_run exit code matches run status")
+
+
+# ===========================================================================
+# Mark 3.4: promotion propose / inspect / approve CLI subcommands
+# ===========================================================================
+
+def test_cli_promotion_propose_success():
+    """promotion-propose creates a PENDING_APPROVAL request, no version state."""
+    from test_promotion_approval import _std_study
+    from src.research.cli import cmd_study_promotion_propose
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        args = argparse.Namespace(
+            study="study1", runs_dir=rd, versions_dir=vd,
+            candidate="cand_002", metric="final_val_loss",
+            version="cli-vert", tags=None, notes="",
+        )
+        code = cmd_study_promotion_propose(args)
+        assert code == 0, f"Expected exit 0, got {code}"
+        req_dir = Path(rd) / "promotion_requests"
+        files = list(req_dir.glob("*.json"))
+        assert len(files) == 1, f"Expected exactly one request file, found {files}"
+        req = json.loads(files[0].read_text())
+        assert req["state"] == "PENDING_APPROVAL"
+        assert req["candidate_id"] == "cand_002"
+        assert req["run_id"] == "runB"
+        assert req["version_name"] == "cli-vert"
+        assert req["metric"] == "final_val_loss"
+        # propose must never create version state
+        assert not (Path(vd) / "cli-vert").exists()
+
+
+def test_cli_promotion_propose_rejects_non_recommendation():
+    """Proposing the non-recommended candidate must fail cleanly."""
+    from test_promotion_approval import _std_study
+    from src.research.cli import cmd_study_promotion_propose
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        args = argparse.Namespace(
+            study="study1", runs_dir=rd, versions_dir=vd,
+            candidate="cand_001", metric="final_val_loss",
+            version="cli-vert", tags=None, notes="",
+        )
+        code = cmd_study_promotion_propose(args)
+        assert code == 1, f"Expected exit 1 for non-recommended candidate, got {code}"
+        assert not list((Path(rd) / "promotion_requests").glob("*.json"))
+
+
+def test_cli_promotion_inspect_pending():
+    """Inspecting a PENDING_APPROVAL request must exit 0."""
+    from test_promotion_approval import _std_study
+    from src.research.cli import cmd_study_promotion_inspect
+    from src.research.promotion import prepare_promotion
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        req = prepare_promotion(rd, "study1", "cand_002", "final_val_loss",
+                                "cli-vert", versions_dir=vd)
+        args = argparse.Namespace(approval_id=req["approval_id"],
+                                  runs_dir=rd, versions_dir=vd)
+        code = cmd_study_promotion_inspect(args)
+        assert code == 0, f"Expected exit 0, got {code}"
+
+
+def test_cli_promotion_inspect_missing_request():
+    """Inspecting a nonexistent approval ID must exit 1 with no traceback."""
+    from test_promotion_approval import _std_study
+    from src.research.cli import cmd_study_promotion_inspect
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        args = argparse.Namespace(approval_id="appr_missing",
+                                  runs_dir=rd, versions_dir=vd)
+        code = cmd_study_promotion_inspect(args)
+        assert code == 1, f"Expected exit 1 for missing request, got {code}"
+
+
+def test_cli_promotion_approve_success_and_idempotent():
+    """Approving creates exactly one version; a second approve is idempotent."""
+    from test_promotion_approval import _std_study
+    from src.research.cli import cmd_study_promotion_approve
+    from src.research.promotion import prepare_promotion
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        req = prepare_promotion(rd, "study1", "cand_002", "final_val_loss",
+                                "cli-vert", versions_dir=vd)
+        args = argparse.Namespace(approval_id=req["approval_id"],
+                                  confirm_run_id="runB",
+                                  runs_dir=rd, versions_dir=vd)
+        code = cmd_study_promotion_approve(args)
+        assert code == 0, f"First approve should exit 0, got {code}"
+        idx_path = Path(vd) / "versions_index.json"
+        assert idx_path.exists(), "Version index not created after first approve"
+        idx = json.loads(idx_path.read_text())
+        assert "cli-vert" in idx.get("versions", {}), \
+            f"cli-vert not in index: {list(idx.get('versions', {}))}"
+        assert idx["versions"]["cli-vert"]["approval_id"] == req["approval_id"]
+        # idempotent second approve: same exit 0, no duplicate
+        code2 = cmd_study_promotion_approve(args)
+        assert code2 == 0, f"Second approve should be idempotent (exit 0), got {code2}"
+        idx = json.loads(idx_path.read_text())
+        assert len(idx["versions"]) == 1, \
+            f"Expected 1 version after idempotent re-approve, got {len(idx['versions'])}"
+
+
+def test_cli_promotion_approve_wrong_confirm_run():
+    """A confirm-run that doesn't match the proposal must fail; no version state."""
+    from test_promotion_approval import _std_study
+    from src.research.cli import cmd_study_promotion_approve
+    from src.research.promotion import prepare_promotion
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        req = prepare_promotion(rd, "study1", "cand_002", "final_val_loss",
+                                "cli-vert", versions_dir=vd)
+        args = argparse.Namespace(approval_id=req["approval_id"],
+                                  confirm_run_id="runA",
+                                  runs_dir=rd, versions_dir=vd)
+        code = cmd_study_promotion_approve(args)
+        assert code == 1, f"Wrong confirm-run should exit 1, got {code}"
+        assert not (Path(vd) / "versions_index.json").exists(), \
+            "Version index must not be created on a failed approve"
+
+
+def test_cli_promotion_subcommand_parsing():
+    """The promotion subcommands are wired into the study parser."""
+    import sys
+    from test_promotion_approval import _std_study
+    from src.research.cli import main
+    from src.research.promotion import prepare_promotion
+
+    with tempfile.TemporaryDirectory() as tmp:
+        rd, vd = _std_study(Path(tmp))
+        req = prepare_promotion(rd, "study1", "cand_002", "final_val_loss",
+                                "cli-vert", versions_dir=vd)
+
+        # Happy path through the real parser (global options precede subcommand)
+        sys.argv = ["ryukai", "--runs-dir", rd, "--versions-dir", vd,
+                    "study", "promotion-approve",
+                    req["approval_id"], "--confirm-run-id", "runB"]
+        assert main() == 0, "promotion-approve via main() should exit 0"
+        assert (Path(vd) / "cli-vert").exists()
+
+        # Missing request -> non-zero exit
+        sys.argv = ["ryukai", "--runs-dir", rd, "--versions-dir", vd,
+                    "study", "promotion-inspect", "appr_missing"]
+        assert main() == 1, "promotion-inspect for missing request should exit 1"
