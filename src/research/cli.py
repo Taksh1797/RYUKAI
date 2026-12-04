@@ -32,6 +32,10 @@ from src.research.sweep import (
     create_study, load_study, run_study, cancel_study,
 )
 
+from src.research.ablation import (
+    create_ablation_study, ablation_defs_from_spec,
+)
+
 
 def _resolve_study(args) -> Path:
     """Find the study manifest by ID or manifest filename under runs_dir/studies."""
@@ -340,6 +344,23 @@ def cmd_study_create(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_ablation_create(args: argparse.Namespace) -> int:
+    """Create an ablation study from a baseline config + ablations JSON list."""
+    try:
+        baseline = ExperimentConfig.from_file(args.baseline)
+        with open(args.ablations) as f:
+            spec = json.load(f)
+        defs = ablation_defs_from_spec(spec)
+        manifest = create_ablation_study(baseline, defs, runs_dir=args.runs_dir)
+    except (ValueError, json.JSONDecodeError, OSError) as e:
+        print(f"Cannot create ablation study: {e}")
+        return 1
+    print(f"Created ablation study: {manifest['study_id']}")
+    print(f"Candidates: {len(manifest['candidates'])}")
+    print(f"Fingerprint: {manifest['study_fingerprint'][:16]}")
+    return 0
+
+
 def cmd_study_run(args: argparse.Namespace) -> int:
     """Run (or resume/retry) a study sequentially."""
     manifest_path = _resolve_study(args)
@@ -475,6 +496,12 @@ def main():
     p_sc.add_argument("--baseline", required=True, help="Baseline config JSON")
     p_sc.add_argument("--sweep", required=True, help="Sweep definition JSON")
     p_sc.set_defaults(func=cmd_study_create)
+
+    p_sac = study_sub.add_parser("ablation-create",
+                                 help="Create an ablation study (baseline + explicit ablations)")
+    p_sac.add_argument("--baseline", required=True, help="Baseline config JSON")
+    p_sac.add_argument("--ablations", required=True, help="Ablation definitions JSON (list)")
+    p_sac.set_defaults(func=cmd_ablation_create)
 
     p_sr = study_sub.add_parser("run", help="Run/resume/retry a study")
     p_sr.add_argument("study", help="Study ID or manifest filename")
