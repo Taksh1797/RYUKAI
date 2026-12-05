@@ -596,6 +596,7 @@ def cmd_rsi_create(args: argparse.Namespace) -> int:
             max_total_time_sec=spec.get("max_total_time_sec"),
             tiebreaker=spec.get("tiebreaker"),
             seed=spec.get("seed"),
+            baseline_checkpoint=spec.get("baseline_checkpoint"),
         )
         session = create_session(spec_obj, runs_dir=args.runs_dir)
     except (ValueError, json.JSONDecodeError, OSError) as e:

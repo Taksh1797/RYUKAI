@@ -23,6 +23,20 @@ from src import (
     load_text_files,
 )
 from src.research.config import ExperimentConfig, ModelConfig, TrainingConfig, EvaluationConfig
+from src.research.checkpoint import load_checkpoint_state
+
+
+def state_sha256(state_dict: Dict[str, torch.Tensor]) -> str:
+    """Deterministic hash of a model state dict: for each key in sorted
+    order, the key name, a '|' separator and the raw tensor bytes.
+    Used to record weight-level provenance (initialized_from)."""
+    import hashlib
+    h = hashlib.sha256()
+    for k in sorted(state_dict):
+        h.update(k.encode())
+        h.update(b"|")
+        h.update(state_dict[k].detach().cpu().numpy().tobytes())
+    return h.hexdigest()
 
 
 def set_seed(seed: int) -> None:
@@ -91,12 +105,17 @@ def get_system_info() -> Dict[str, Any]:
 class ExperimentRunner:
     """Executes a single training experiment."""
 
-    def __init__(self, config: ExperimentConfig, runs_dir: str = "experiments/runs"):
+    def __init__(self, config: ExperimentConfig, runs_dir: str = "experiments/runs",
+                 parent_checkpoint: Optional[str] = None):
         self.config = config
         self.runs_dir = Path(runs_dir)
         self.run_id = str(uuid.uuid4())[:8]
         self.run_dir = self.runs_dir / self.run_id
         self.run_dir.mkdir(parents=True, exist_ok=True)
+        # Mark 4.1: optional parent checkpoint whose validated model
+        # weights this run initializes from (optimizer state is NOT
+        # resumed; the run keeps its own step counter and optimizer).
+        self.parent_checkpoint = parent_checkpoint
 
         # Set CPU threads
         torch.set_num_threads(config.training.num_threads)
@@ -143,6 +162,7 @@ class ExperimentRunner:
         accumulated_loss = 0.0
         val_loader = None
         trainer = None
+        initial_model_state_sha256 = None
 
         # Write initial metadata
         metadata = {
@@ -244,6 +264,20 @@ class ExperimentRunner:
                 bias=self.config.model.bias,
             )
             log(f"Model parameters: {model.get_num_params():,}")
+
+            # Mark 4.1: weight carry-forward. Load the parent checkpoint's
+            # weights (validated against this run's model architecture)
+            # BEFORE any training step. A missing/corrupt/incompatible
+            # parent hard-fails this run — never a silent random-init
+            # fallback. The optimizer is deliberately NOT resumed: the run
+            # trains fresh from the parent's weights under its own config.
+            if self.parent_checkpoint:
+                log(f"Loading parent checkpoint weights: {self.parent_checkpoint}")
+                ckpt_state = load_checkpoint_state(
+                    self.parent_checkpoint,
+                    expected_model_config=self.config.model)
+                model.load_state_dict(ckpt_state["model_state_dict"])
+                initial_model_state_sha256 = state_sha256(model.state_dict())
 
             # Create trainer
             trainer = create_trainer(
@@ -368,6 +402,11 @@ class ExperimentRunner:
                     "save_interval": self.config.training.save_interval,
                 },
             })
+            if self.parent_checkpoint:
+                metadata["initialized_from"] = {
+                    "checkpoint": str(self.parent_checkpoint),
+                    "initial_model_state_sha256": initial_model_state_sha256,
+                }
             self._write_json_atomic(self.run_dir / "metadata.json", metadata)
 
             # Write config snapshot

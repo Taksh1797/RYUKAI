@@ -50,6 +50,7 @@ class SweepDefinition:
     max_runs: Optional[int] = None
     max_total_time_sec: Optional[float] = None
     max_retries: int = 0
+    parent_checkpoint: Optional[str] = None
 
 
 # ---------------------------------------------------------------------------
@@ -167,6 +168,7 @@ def create_study(defn: SweepDefinition, runs_dir: str) -> Dict[str, Any]:
         "max_retries": defn.max_retries,
         "max_runs": defn.max_runs,
         "max_total_time_sec": defn.max_total_time_sec,
+        "parent_checkpoint": defn.parent_checkpoint,
         "candidates": [
             {
                 "candidate_id": f"cand_{i + 1:03d}",
@@ -294,7 +296,9 @@ def run_study(manifest_path: str) -> Dict[str, Any]:
 
         try:
             cfg = ExperimentConfig.from_dict(cand["config"])
-            result = ExperimentRunner(cfg, str(runs_dir)).run()
+            result = ExperimentRunner(
+                cfg, str(runs_dir),
+                parent_checkpoint=m.get("parent_checkpoint")).run()
             cand["run_id"] = result["run_id"]
             cand["status"] = "completed" if result["status"] == "COMPLETED" else "failed"
         except Exception:

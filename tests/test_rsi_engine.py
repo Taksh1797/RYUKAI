@@ -1,15 +1,21 @@
-"""Tests for Mark 4.0: bounded RSI engine.
+"""Tests for Mark 4.1: bounded RSI engine with weight-level carry-forward.
 
 The RSI loop reuses Mark 3.1 sweep execution and Mark 3.3 selection;
 real run execution is replaced by a fake ExperimentRunner that writes
-minimal metadata/summary files, so no training ever runs.
+minimal metadata/summary files, so no training ever runs. One real
+tiny-CPU integration test uses the unfaked runner to prove a later
+iteration starts from the previous winner's actual weights.
 """
 
 import json
 import os
 import sys
 import uuid
+import hashlib
+import traceback
 from pathlib import Path
+
+import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
 
@@ -17,6 +23,7 @@ from src.research.config import (
     ExperimentConfig, DatasetConfig, ModelConfig, TrainingConfig, EvaluationConfig,
 )
 from src.research.sweep import SweepParam, create_study, load_study
+from src.research.checkpoint import load_checkpoint_state, CheckpointError
 from src.research.rsi import RSISpec, create_session, run_rsi_session
 import src.research.rsi as rsi_mod
 import src.research.sweep as sweep_mod
@@ -61,12 +68,13 @@ def _params(tmpdir) -> list:
     return [{"name": "model.n_layer", "type": "categorical", "values": [1, 2]}]
 
 
-def _install_fake(monkeypatch, loss_fn, fail=None):
+def _install_fake(monkeypatch, loss_fn, fail=None, save_ckpt=True):
     """Replace sweep's ExperimentRunner with a fake that writes minimal
     run artifacts and scripted loss values. `fail`: set of config_hashes
-    that raise (simulated candidate failure)."""
+    that raise (simulated candidate failure); `save_ckpt`: when False the
+    fake writes no checkpoint.pt (simulating a runner that produced none)."""
     class FakeRunner:
-        def __init__(self, cfg, runs_dir):
+        def __init__(self, cfg, runs_dir, parent_checkpoint=None):
             self.cfg, self.runs_dir = cfg, Path(runs_dir)
             self.run_id = "fk" + uuid.uuid4().hex[:6]
 
@@ -94,6 +102,8 @@ def _install_fake(monkeypatch, loss_fn, fail=None):
                 "status": "COMPLETED",
                 "final_val_loss": loss_fn(cfg),
             })
+            if save_ckpt:
+                torch.save(_ckpt_payload(cfg, 7.0), rd / "checkpoint.pt")
             return {"run_id": self.run_id, "status": "COMPLETED",
                     "run_dir": str(rd)}
 
@@ -137,6 +147,7 @@ def test_rsi_single_iteration_records_winner_and_best(tmp_path, monkeypatch):
     it = result["iterations"][0]
     assert it["winner"]["candidate_id"] == "cand_002"      # lower loss wins
     assert it["winner"]["metric_value"] == 2.0
+    assert it["winner"]["is_bootstrap"] is True
     assert result["best"]["metric_value"] == 2.0
     assert result["best"]["iteration"] == 1
 
@@ -404,7 +415,7 @@ def test_rsi_stops_when_no_candidate_recommended(tmp_path, monkeypatch):
         # mark every candidate of the first study failed via runner raise
         def fake_factory():
             class F:
-                def __init__(self, cfg, runs_dir):
+                def __init__(self, cfg, runs_dir, parent_checkpoint=None):
                     self.cfg, self.runs_dir = cfg, Path(runs_dir)
                     self.run_id = "fx" + uuid.uuid4().hex[:6]
                 def run(self):
@@ -509,7 +520,7 @@ def test_rsi_metric_direction_maximize(tmp_path, monkeypatch):
                   (lambda cfg: None))  # placeholder, overridden below
 
     class MaxFake:
-        def __init__(self, cfg, runs_dir):
+        def __init__(self, cfg, runs_dir, parent_checkpoint=None):
             self.cfg, self.runs_dir = cfg, Path(runs_dir)
             self.run_id = "mx" + uuid.uuid4().hex[:6]
         def run(self):
@@ -533,6 +544,7 @@ def test_rsi_metric_direction_maximize(tmp_path, monkeypatch):
                 "run_id": self.run_id, "status": "COMPLETED",
                 "final_val_loss": 2.0, "tokens_per_sec": tps,
             })
+            torch.save(_ckpt_payload(cfg, 7.0), rd / "checkpoint.pt")
             return {"run_id": self.run_id, "status": "COMPLETED"}
 
     monkeypatch.setattr(sweep_mod, "ExperimentRunner", MaxFake)
@@ -546,6 +558,359 @@ def test_rsi_metric_direction_maximize(tmp_path, monkeypatch):
 # ===========================================================================
 # CLI
 # ===========================================================================
+
+# ===========================================================================
+# Mark 4.1: weight-level carry-forward
+# ===========================================================================
+
+def _state_sha256(state_dict) -> str:
+    """Hash a state dict exactly as runners record it:
+    sorted key + b'|' + raw tensor bytes."""
+    h = hashlib.sha256()
+    for k in sorted(state_dict):
+        h.update(k.encode())
+        h.update(b"|")
+        h.update(state_dict[k].detach().cpu().numpy().tobytes())
+    return h.hexdigest()
+
+
+def _lr_params() -> list:
+    """Arch-neutral sweep axis: learning rate is excluded from the
+    compatibility fingerprint, so candidates stay comparable and the
+    parent checkpoint's architecture remains valid across iterations."""
+    return [{"name": "training.learning_rate", "type": "categorical",
+             "values": [3e-4, 1e-3]}]
+
+
+def _lr_sched(worse, better):
+    """Config-keyed loss schedule: lr < 5e-4 -> `worse`, else `better`."""
+    return (lambda cfg: worse if cfg.training.learning_rate < 5e-4 else better)
+
+
+def _crash_after_iter1(monkeypatch, spath):
+    """Interrupt the session while iteration 2's study is executing:
+    iteration 1 holds its persisted winner record, iteration 2 is unwon
+    and resumable."""
+    real_run_study = rsi_mod.run_study
+    flaky = {"n": 0}
+
+    def flaky_run_study(path):
+        flaky["n"] += 1
+        if flaky["n"] == 2:
+            raise RuntimeError("crash while iteration 2 starts")
+        return real_run_study(path)
+
+    monkeypatch.setattr(rsi_mod, "run_study", flaky_run_study)
+    r1 = run_rsi_session(spath)
+    assert r1["status"] == "interrupted"
+    assert len(r1["iterations"]) == 1
+    monkeypatch.setattr(rsi_mod, "run_study", real_run_study)
+    return r1
+
+
+def _ckpt_payload(cfg, w):
+    """A checkpoint payload that passes the REAL load_checkpoint_state.
+    w may be a scalar (fresh start) or the parent's tensor (+1.0 drift)."""
+    return {
+        "model_state_dict": {"w": (w if torch.is_tensor(w)
+                                   else torch.full((2, 2), w))},
+        "optimizer_state_dict": {"state": {}, "param_groups": [{}]},
+        "step": 1,
+        "epoch": 1,
+        "best_val_loss": 1.0,
+        "model_config": {k: getattr(cfg.model, k) for k in
+                         ("vocab_size", "n_layer", "n_head", "n_embd",
+                          "block_size")},
+    }
+
+
+def _install_fake_ckpt(monkeypatch, loss_fn, fail=None):
+    """Fake runner with weight-level carry-forward: a parent checkpoint is
+    validated by the REAL load_checkpoint_state in __init__ (missing,
+    corrupt or arch-incompatible parents hard-fail the candidate -- never
+    a silent random-init fallback), provenance is recorded in the run
+    metadata, and a child checkpoint is saved for later iterations. Child
+    weights derive from the parent's weights (+1.0 on tensor 'w')."""
+    class CkptRunner:
+        def __init__(self, cfg, runs_dir, parent_checkpoint=None):
+            self.cfg, self.runs_dir = cfg, Path(runs_dir)
+            self.run_id = "ck" + uuid.uuid4().hex[:6]
+            self.parent = parent_checkpoint
+            self.parent_state = None
+            if parent_checkpoint:
+                state = load_checkpoint_state(
+                    parent_checkpoint, expected_model_config=cfg.model)
+                self.parent_state = state["model_state_dict"]
+
+        def run(self):
+            h = self.cfg.config_hash()
+            if fail and h in fail:
+                raise RuntimeError("simulated candidate failure")
+            rd = self.runs_dir / self.run_id
+            rd.mkdir(parents=True)
+            cfg = self.cfg
+            val = cfg.dataset.validation_path
+            meta = {
+                "run_id": self.run_id,
+                "experiment_name": cfg.experiment_name,
+                "status": "COMPLETED",
+                "seed": cfg.seed,
+                "config_hash": h,
+                "config": cfg.to_dict(),
+                "train_dataset_hash": cfg.dataset_hash(cfg.dataset.train_path),
+                "val_dataset_hash": cfg.dataset_hash(val) if val else None,
+                "torch_threads": 1,
+            }
+            if self.parent:
+                meta["initialized_from"] = {
+                    "checkpoint": str(self.parent),
+                    "initial_model_state_sha256":
+                        _state_sha256(self.parent_state),
+                }
+            _write_json(rd / "metadata.json", meta)
+            _write_json(rd / "summary.json", {
+                "run_id": self.run_id,
+                "status": "COMPLETED",
+                "final_val_loss": loss_fn(cfg),
+            })
+            w = (self.parent_state["w"] + 1.0) if self.parent_state else 7.0
+            torch.save(_ckpt_payload(cfg, w), rd / "checkpoint.pt")
+            return {"run_id": self.run_id, "status": "COMPLETED",
+                    "run_dir": str(rd)}
+
+    monkeypatch.setattr(sweep_mod, "ExperimentRunner", CkptRunner)
+
+
+def test_rsi_weight_lineage_and_provenance(tmp_path, monkeypatch):
+    _install_fake_ckpt(monkeypatch, _lr_sched(2.5, 2.0))
+    s = create_session(_spec(tmp_path, _lr_params(), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+    r1 = _crash_after_iter1(monkeypatch, spath)
+    it1 = r1["iterations"][0]
+    runs = tmp_path / "runs"
+    parent = runs / it1["winner"]["run_id"] / "checkpoint.pt"
+    assert parent.exists()
+    before = hashlib.sha256(parent.read_bytes()).hexdigest()
+
+    result = run_rsi_session(spath)
+    it2 = result["iterations"][1]
+    expected_hash = _state_sha256(
+        load_checkpoint_state(str(parent))["model_state_dict"])
+
+    m1 = json.loads((runs / "studies" / f'{it1["study_id"]}.json').read_text())
+    assert m1["parent_checkpoint"] is None
+    m2 = json.loads((runs / "studies" / f'{it2["study_id"]}.json').read_text())
+    assert m2["parent_checkpoint"] == str(parent)
+    # every executed iteration-2 candidate records provenance matching
+    # the parent's actual tensors
+    for cand in m2["candidates"]:
+        if cand["run_id"] is None:
+            continue
+        meta = json.loads(
+            (runs / cand["run_id"] / "metadata.json").read_text())
+        assert meta["initialized_from"]["checkpoint"] == str(parent)
+        assert (meta["initialized_from"]["initial_model_state_sha256"]
+                == expected_hash)
+    # parent checkpoint bytes are untouched by child runs
+    assert hashlib.sha256(parent.read_bytes()).hexdigest() == before
+    # winner record carries full lineage, and it survives persistence
+    assert it2["winner"]["parent_run_id"] == it1["winner"]["run_id"]
+    assert it2["winner"]["parent_checkpoint"] == str(parent)
+    assert it2["winner"]["parent_checkpoint_sha256"] == before
+    assert it2["winner"]["checkpoint_sha256"] is not None
+    on_disk = json.loads(Path(spath).read_text())
+    assert on_disk["iterations"][1]["winner"]["parent_run_id"] == \
+        it1["winner"]["run_id"]
+    assert on_disk["best"]["checkpoint_sha256"] is not None
+    assert not (runs / "promotion_requests").exists()
+
+
+def test_rsi_invalid_parent_checkpoint_fails_safely(tmp_path, monkeypatch):
+    """A missing, corrupt or arch-incompatible previous winner checkpoint
+    is caught by the integrity gate BEFORE the next study is created: the
+    session stops unverified, no candidate ever trains from it (no
+    silent random-init fallback), and the iteration-1 winner and session
+    best are retained."""
+    def mutate_missing(p):
+        p.unlink()
+
+    def mutate_corrupt(p):
+        p.write_bytes(b"not a checkpoint")
+
+    def mutate_arch(p):
+        data = torch.load(str(p), map_location="cpu", weights_only=False)
+        data["model_config"]["n_layer"] = 99
+        torch.save(data, str(p))
+
+    for name, mutate in [("missing", mutate_missing),
+                         ("corrupt", mutate_corrupt),
+                         ("arch_mismatch", mutate_arch)]:
+        runs = tmp_path / f"runs_{name}"
+        s = create_session(
+            _spec(tmp_path, _lr_params(), max_iterations=2, name=f"rsi-{name}"),
+            runs_dir=str(runs))
+        spath = _session_path(runs, s)
+        _install_fake_ckpt(monkeypatch, _lr_sched(2.5, 2.0))
+        r1 = _crash_after_iter1(monkeypatch, spath)
+        parent = runs / r1["iterations"][0]["winner"]["run_id"] / "checkpoint.pt"
+        assert parent.exists()
+        mutate(parent)
+        result = run_rsi_session(spath)
+        assert result["status"] == "stopped_unverified_checkpoint", name
+        # the unverified parent stops the session BEFORE a new study is
+        # created: the crash left 2 manifests (executed iter-1 study +
+        # interrupted iter-2 study); the gate adds no third
+        assert len(result["iterations"]) == 1, name
+        assert len(list((runs / "studies").glob("*.json"))) == 2, name
+        # iteration 1's winner and the session best survive the stop
+        assert result["best"]["iteration"] == 1, name
+        assert result["best"]["candidate_id"] == r1["best"]["candidate_id"], name
+        assert result["iterations"][0]["winner"]["run_id"] == \
+            r1["iterations"][0]["winner"]["run_id"], name
+
+
+def test_rsi_winner_missing_checkpoint_not_recorded(tmp_path, monkeypatch):
+    """A recommended winner whose run produced no checkpoint is never
+    recorded as winner (nor advanced as parent); the session stops as
+    unverified instead of advancing."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}),
+                  save_ckpt=False)
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert result["status"] == "stopped_unverified_checkpoint"
+    assert result["iterations"][0]["winner"] is None
+    assert result["iterations"][0]["study_id"] is not None
+    assert result["best"] is None
+    # nothing was carried forward: only the iteration-1 study exists
+    assert len(list((tmp_path / "runs" / "studies").glob("*.json"))) == 1
+
+
+def test_rsi_tampered_winner_checkpoint_not_carried_forward(tmp_path,
+                                                            monkeypatch):
+    """A winner whose checkpoint bytes no longer match its recorded
+    SHA-256 digest (replaced by a still-valid but different checkpoint
+    between invocations) is not used as the next iteration's parent."""
+    _install_fake_ckpt(monkeypatch, _lr_sched(2.5, 2.0))
+    s = create_session(_spec(tmp_path, _lr_params(), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+    r1 = _crash_after_iter1(monkeypatch, spath)
+    parent = tmp_path / "runs" / r1["iterations"][0]["winner"]["run_id"] \
+        / "checkpoint.pt"
+    recorded = r1["iterations"][0]["winner"]["checkpoint_sha256"]
+    assert recorded is not None
+    assert hashlib.sha256(parent.read_bytes()).hexdigest() == recorded
+    cfg = _tiny_config(tmp_path)
+    torch.save(_ckpt_payload(cfg, 9.0), parent)  # valid bytes, new digest
+    result = run_rsi_session(spath)
+    assert result["status"] == "stopped_unverified_checkpoint"
+    assert len(result["iterations"]) == 1
+    # crash left 2 manifests (executed iter-1 + interrupted iter-2);
+    # the gate added no third
+    assert len(list((tmp_path / "runs" / "studies").glob("*.json"))) == 2
+    assert result["best"]["iteration"] == 1
+    assert result["best"]["candidate_id"] == r1["best"]["candidate_id"]
+    assert result["best"]["checkpoint_sha256"] == recorded
+
+
+def test_rsi_first_winner_flagged_bootstrap(tmp_path, monkeypatch):
+    """Without a prior session best, the first winner's beats_previous is a
+    bootstrap artifact: it is flagged is_bootstrap=True, while a later
+    winner (compared against the running best) is a proven improvement
+    and is_bootstrap=False."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    it1, it2 = result["iterations"]
+    assert it1["winner"]["is_bootstrap"] is True
+    assert it2["winner"]["is_bootstrap"] is False
+    # iteration 2 ties the running best (2.0) -> no improvement, honest stop
+    assert result["status"] == "stopped_no_improvement"
+    assert result["best"]["iteration"] == 1
+
+
+def test_rsi_weight_runs_keep_cumulative_budgets(tmp_path, monkeypatch):
+    s = create_session(_spec(tmp_path, _lr_params(), max_iterations=3,
+                             max_candidates=4),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+    _install_fake_ckpt(monkeypatch, _lr_sched(2.5, 2.0))
+    r1 = _crash_after_iter1(monkeypatch, spath)
+    # iteration 2 improves (fresh schedule), so iteration 3 is reached
+    # and sees the exhausted session-wide candidate budget
+    _install_fake_ckpt(monkeypatch, _lr_sched(1.5, 1.8))
+    result = run_rsi_session(spath)
+    assert result["status"] == "stopped_budget_exhausted"
+    started, _ = _session_usage(tmp_path / "runs")
+    assert started == 4
+    assert len(result["iterations"]) == 2
+    # 3 study manifests: iter-1 executed + interrupted iter-2 study
+    # (all pending) + resumed iter-2 study
+    assert len(list((tmp_path / "runs" / "studies").glob("*.json"))) == 3
+
+
+def test_rsi_baseline_checkpoint_seeds_iteration_1(tmp_path, monkeypatch):
+    cfg = _tiny_config(tmp_path)
+    ext = tmp_path / "external.pt"
+    torch.save(_ckpt_payload(cfg, 5.0), ext)
+    s = create_session(
+        _spec(tmp_path, _lr_params(), max_iterations=1,
+              baseline_checkpoint=str(ext)),
+        runs_dir=str(tmp_path / "runs"))
+    on_disk = json.loads(Path(_session_path(tmp_path / "runs", s)).read_text())
+    assert on_disk["baseline_checkpoint"] == str(ext)
+    _install_fake_ckpt(monkeypatch, _lr_sched(2.5, 2.0))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert result["status"] == "completed"
+    m = json.loads((tmp_path / "runs" / "studies"
+                    / f'{result["iterations"][0]["study_id"]}.json').read_text())
+    assert m["parent_checkpoint"] == str(ext)
+    expected = _state_sha256(load_checkpoint_state(str(ext))["model_state_dict"])
+    for cand in m["candidates"]:
+        meta = json.loads(
+            (tmp_path / "runs" / cand["run_id"] / "metadata.json").read_text())
+        assert meta["initialized_from"]["checkpoint"] == str(ext)
+        assert meta["initialized_from"]["initial_model_state_sha256"] == expected
+    assert result["iterations"][0]["winner"]["parent_checkpoint"] == str(ext)
+
+
+def test_rsi_real_runner_later_iteration_starts_from_winner_weights(tmp_path):
+    """Required real integration test: the UNFAKED runner. A two-iteration
+    session proves iteration 2's runs recorded exactly the tensors of
+    iteration 1's winner checkpoint as their initial weights.
+    Provenance, not improvement: 5-step deterministic training does not
+    guarantee a strict improvement on iteration 2."""
+    s = create_session(_spec(tmp_path, _lr_params(), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert len(result["iterations"]) == 2
+    it1 = result["iterations"][0]
+    assert it1["winner"] is not None
+    runs = tmp_path / "runs"
+    parent = runs / it1["winner"]["run_id"] / "checkpoint.pt"
+    assert parent.exists()
+    expected = _state_sha256(
+        load_checkpoint_state(str(parent))["model_state_dict"])
+
+    m2 = json.loads((runs / "studies"
+                     / f'{result["iterations"][1]["study_id"]}.json').read_text())
+    assert m2["parent_checkpoint"] == str(parent)
+    seen = 0
+    for cand in m2["candidates"]:
+        if cand["status"] != "completed":
+            continue
+        meta = json.loads((runs / cand["run_id"] / "metadata.json").read_text())
+        assert meta["initialized_from"]["checkpoint"] == str(parent)
+        assert (meta["initialized_from"]["initial_model_state_sha256"]
+                == expected)
+        seen += 1
+    assert seen >= 1
+    assert result["iterations"][1]["winner"]["parent_run_id"] == \
+        it1["winner"]["run_id"]
+
 
 def _rsi_cli_fixture(tmp_path, **kw):
     base = _tiny_config(tmp_path)
