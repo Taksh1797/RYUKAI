@@ -1,0 +1,592 @@
+"""Tests for Mark 4.0: bounded RSI engine.
+
+The RSI loop reuses Mark 3.1 sweep execution and Mark 3.3 selection;
+real run execution is replaced by a fake ExperimentRunner that writes
+minimal metadata/summary files, so no training ever runs.
+"""
+
+import json
+import os
+import sys
+import uuid
+from pathlib import Path
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
+
+from src.research.config import (
+    ExperimentConfig, DatasetConfig, ModelConfig, TrainingConfig, EvaluationConfig,
+)
+from src.research.sweep import SweepParam, create_study, load_study
+from src.research.rsi import RSISpec, create_session, run_rsi_session
+import src.research.rsi as rsi_mod
+import src.research.sweep as sweep_mod
+
+
+# ---------------------------------------------------------------------------
+# Helpers
+# ---------------------------------------------------------------------------
+
+def _write_json(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, 'w') as f:
+        json.dump(data, f)
+
+
+GOOD_TEXT = "hello world this is a test of the gpt model hello world again\n" * 100
+
+
+def _tiny_config(tmpdir: Path) -> ExperimentConfig:
+    train = tmpdir / "train.txt"
+    train.write_text(GOOD_TEXT, encoding="utf-8")
+    val = tmpdir / "val.txt"
+    val.write_text(GOOD_TEXT[:400], encoding="utf-8")
+    return ExperimentConfig(
+        experiment_name="rsi-test",
+        seed=7,
+        dataset=DatasetConfig(train_path=str(train), validation_path=str(val)),
+        model=ModelConfig(n_layer=1, n_head=2, n_embd=64, block_size=64, dropout=0.0),
+        training=TrainingConfig(max_steps=5, batch_size=2, num_threads=1, eval_interval=5),
+        evaluation=EvaluationConfig(eval_interval=5, eval_batches=2),
+    )
+
+
+def _spec(tmpdir, params, **kw) -> RSISpec:
+    base = {"name": "rsi-test", "baseline": _tiny_config(tmpdir),
+            "params": [SweepParam(**p) for p in params]}
+    base.update(kw)
+    return RSISpec(**base)
+
+
+def _params(tmpdir) -> list:
+    return [{"name": "model.n_layer", "type": "categorical", "values": [1, 2]}]
+
+
+def _install_fake(monkeypatch, loss_fn, fail=None):
+    """Replace sweep's ExperimentRunner with a fake that writes minimal
+    run artifacts and scripted loss values. `fail`: set of config_hashes
+    that raise (simulated candidate failure)."""
+    class FakeRunner:
+        def __init__(self, cfg, runs_dir):
+            self.cfg, self.runs_dir = cfg, Path(runs_dir)
+            self.run_id = "fk" + uuid.uuid4().hex[:6]
+
+        def run(self):
+            h = self.cfg.config_hash()
+            if fail and h in fail:
+                raise RuntimeError("simulated candidate failure")
+            rd = self.runs_dir / self.run_id
+            rd.mkdir(parents=True)
+            cfg = self.cfg
+            val = cfg.dataset.validation_path
+            _write_json(rd / "metadata.json", {
+                "run_id": self.run_id,
+                "experiment_name": cfg.experiment_name,
+                "status": "COMPLETED",
+                "seed": cfg.seed,
+                "config_hash": h,
+                "config": cfg.to_dict(),
+                "train_dataset_hash": cfg.dataset_hash(cfg.dataset.train_path),
+                "val_dataset_hash": cfg.dataset_hash(val) if val else None,
+                "torch_threads": 1,
+            })
+            _write_json(rd / "summary.json", {
+                "run_id": self.run_id,
+                "status": "COMPLETED",
+                "final_val_loss": loss_fn(cfg),
+            })
+            return {"run_id": self.run_id, "status": "COMPLETED",
+                    "run_dir": str(rd)}
+
+    monkeypatch.setattr(sweep_mod, "ExperimentRunner", FakeRunner)
+
+
+def _session_path(runs, session) -> str:
+    return str(Path(runs) / "rsi" / f'{session["session_id"]}.json')
+
+
+def _loss_by_nlayer(map_):
+    return lambda cfg: map_[cfg.model.n_layer]
+
+
+# ===========================================================================
+# Session creation
+# ===========================================================================
+
+def test_rsi_session_created_persisted_no_runs(tmp_path):
+    s = create_session(_spec(tmp_path, _params(tmp_path)),
+                       runs_dir=str(tmp_path / "runs"))
+    p = _session_path(tmp_path / "runs", s)
+    assert Path(p).exists()
+    reloaded = json.loads(Path(p).read_text())
+    assert reloaded["status"] == "active"
+    assert reloaded["best"] is None
+    assert reloaded["iterations"] == []
+    assert not (tmp_path / "runs" / "studies").exists()
+
+
+# ===========================================================================
+# Core loop: single iteration
+# ===========================================================================
+
+def test_rsi_single_iteration_records_winner_and_best(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert result["status"] == "completed"
+    it = result["iterations"][0]
+    assert it["winner"]["candidate_id"] == "cand_002"      # lower loss wins
+    assert it["winner"]["metric_value"] == 2.0
+    assert result["best"]["metric_value"] == 2.0
+    assert result["best"]["iteration"] == 1
+
+
+def test_rsi_budgets_forwarded_to_study(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path),
+                             max_iterations=1, max_candidates=1,
+                             max_total_time_sec=999.0),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    study = load_study(str(Path(tmp_path / "runs" / "studies"
+                                / f'{result["iterations"][0]["study_id"]}.json')))
+    assert len(study["candidates"]) == 1          # max_candidates capped
+    # session-wide remainder forwarded, not a full copy: at iteration 1
+    # the remainder is ~999.0 minus a few ms of call-internal elapsed time
+    assert 998.0 < study["max_total_time_sec"] <= 999.0
+
+
+def _session_usage(runs) -> tuple:
+    """Cumulative session usage derived from the persisted study manifests
+    (the same accounting the engine is audited to respect):
+    (candidates_started, run_attempts)."""
+    started = attempts = 0
+    d = Path(runs) / "studies"
+    for p in sorted(d.glob("*.json")) if d.exists() else []:
+        m = json.loads(p.read_text())
+        for c in m["candidates"]:
+            if c["status"] != "pending":
+                started += 1
+                attempts += c.get("retry_count", 0) + 1
+    return started, attempts
+
+
+# ===========================================================================
+# Session-wide budgets (Mark 4.0 audit)
+# ===========================================================================
+
+def test_rsi_candidate_budget_is_cumulative_across_iterations(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0, 3: 1.5}))
+    params = [{"name": "model.n_layer", "type": "categorical", "values": [1, 2, 3]}]
+    s = create_session(_spec(tmp_path, params, max_iterations=3,
+                             max_candidates=2),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    # session cap is 2 candidates total: iteration 1 uses them, no
+    # candidate may start on iteration 2
+    assert result["status"] == "stopped_budget_exhausted"
+    started, _ = _session_usage(tmp_path / "runs")
+    assert started == 2
+    assert len(result["iterations"]) == 1
+    assert len(list((tmp_path / "runs" / "studies").glob("*.json"))) == 1
+
+
+def test_rsi_run_budget_is_cumulative_across_iterations(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=3,
+                             max_runs=2),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    # session cap is 2 run attempts total: iteration 1 starts both
+    # candidates, so no attempt may start on iteration 2
+    assert result["status"] == "stopped_budget_exhausted"
+    _, attempts = _session_usage(tmp_path / "runs")
+    assert attempts == 2
+    assert len(result["iterations"]) == 1
+    assert len(list((tmp_path / "runs" / "studies").glob("*.json"))) == 1
+
+
+def test_rsi_zero_time_budget_starts_nothing(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=2,
+                             max_total_time_sec=0.0),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    # the global time budget is exhausted before any iteration: no study,
+    # no candidate, no run
+    assert result["status"] == "stopped_budget_exhausted"
+    assert result["iterations"] == []
+    assert result["best"] is None
+    assert not (tmp_path / "runs" / "studies").exists()
+
+
+def test_rsi_budget_accounting_survives_resume(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=3,
+                             max_candidates=4),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+    runs = tmp_path / "runs"
+
+    real_run_study = rsi_mod.run_study
+    flaky = {"n": 0}
+
+    def flaky_run_study(path):
+        flaky["n"] += 1
+        res = real_run_study(path)
+        if flaky["n"] == 2:
+            # study 2 has already started both of its candidates; the crash
+            # after execution leaves iteration 2 unwon but the budget spent
+            raise RuntimeError("crash after study completion")
+        return res
+
+    monkeypatch.setattr(rsi_mod, "run_study", flaky_run_study)
+    r1 = run_rsi_session(spath)
+    assert r1["status"] == "interrupted"
+    assert len(r1["iterations"]) == 1
+
+    monkeypatch.setattr(rsi_mod, "run_study", real_run_study)
+    result = run_rsi_session(spath)
+    # call 1 consumed the whole candidate budget: iteration 1 started 2
+    # candidates and the crashed iteration-2 study started 2 more, so the
+    # resumed call must stop without creating a third study
+    assert result["status"] == "stopped_budget_exhausted"
+    assert len(result["iterations"]) == 1
+    studies = list((runs / "studies").glob("*.json"))
+    assert len(studies) == 2
+    total = sum(len(json.loads(p.read_text())["candidates"]) for p in studies)
+    assert total == 4
+
+
+# ===========================================================================
+# Multi-iteration lineage
+# ===========================================================================
+
+def test_rsi_time_budget_restarts_on_resumed_call(tmp_path, monkeypatch):
+    """Time budget is invocation-scoped: after crash+resume the remainder
+    is measured from the new call's clock, not the previous call's elapsed
+    (documented best-effort). Within a call it still accumulates.
+
+    A deterministic advancing fake clock (no sleeps): each time() call
+    advances 1000s, so a second call's baseline is 3000s of fake wall
+    time after the first call's baseline.
+    """
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=2,
+                             max_total_time_sec=5000.0),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+    runs = tmp_path / "runs"
+
+    class FakeClock:
+        now = 1_000_000.0
+        def time(self):
+            FakeClock.now += 1000.0
+            return FakeClock.now
+
+    real_run_study = rsi_mod.run_study
+    flaky = {"n": 0}
+
+    def flaky_run_study(path):
+        flaky["n"] += 1
+        res = real_run_study(path)
+        if flaky["n"] == 1:
+            # crash after study 1 executes: iteration 1 has no winner record
+            raise RuntimeError("crash after study 1")
+        return res
+
+    monkeypatch.setattr(rsi_mod, "run_study", flaky_run_study)
+    monkeypatch.setattr(rsi_mod, "time", FakeClock())
+    r1 = run_rsi_session(spath)
+    assert r1["status"] == "interrupted"
+
+    monkeypatch.setattr(rsi_mod, "run_study", real_run_study)
+    result = run_rsi_session(spath)
+    assert result["status"] == "stopped_no_improvement"
+
+    def rem(sid):
+        m = json.loads((runs / "studies" / f"{sid}.json").read_text())
+        return m["max_total_time_sec"]
+
+    s1, s2, s3 = result["study_ids"]
+    # call 1: study 1 gets cap minus one 1000s step of its own elapsed
+    assert rem(s1) == 4000.0
+    # call 2 (resume): fresh baseline -> study 2 also 4000.0 (NOT 3000.0
+    # that carry-over accounting would give after 3000s of fake wall time)
+    assert rem(s2) == 4000.0
+    # within call 2 the clock still accumulates: study 3 is 5000 - 2000
+    assert rem(s3) == 3000.0
+
+
+# ===========================================================================
+# Multi-iteration lineage
+# ===========================================================================
+
+def test_rsi_carry_forward_uses_winner_config(tmp_path, monkeypatch):
+    losses = {
+        1: _loss_by_nlayer({1: 2.5, 2: 2.0}),
+        2: (lambda cfg: 1.8 if cfg.model.n_layer == 2 else 1.9),
+    }
+    _install_fake(monkeypatch, losses[1])
+    spec = _spec(tmp_path, _params(tmp_path), max_iterations=2,
+                 metric="final_val_loss")
+    s = create_session(spec, runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+
+    # complete iteration 1 only (crash the second study), then swap the
+    # loss schedule and resume
+    real_run_study = rsi_mod.run_study
+    flaky = {"n": 0}
+
+    def flaky_run_study(path):
+        flaky["n"] += 1
+        if flaky["n"] == 2:
+            raise RuntimeError("stop after iteration 1")
+        return real_run_study(path)
+
+    monkeypatch.setattr(rsi_mod, "run_study", flaky_run_study)
+    r1 = run_rsi_session(spath)
+    assert r1["status"] == "interrupted"
+
+    monkeypatch.setattr(rsi_mod, "run_study", real_run_study)
+    _install_fake(monkeypatch, losses[2])
+    result = run_rsi_session(spath)
+    assert result["status"] == "completed"
+    it1, it2 = result["iterations"]
+    study2 = load_study(str(Path(tmp_path / "runs" / "studies"
+                                  / f'{it2["study_id"]}.json')))
+    # iteration 2's baseline is iteration 1's winner config
+    assert study2["baseline_config_hash"] == it1["winner"]["config_hash"]
+    # the baseline candidate equals the winner config carried forward
+    base_cands = [c for c in study2["candidates"]
+                  if c["config_hash"] == study2["baseline_config_hash"]]
+    assert base_cands and base_cands[0]["config"]["model"]["n_layer"] == 2
+    assert result["best"]["metric_value"] == 1.8
+    assert it2["winner"]["beats_previous"] is True
+
+
+def test_rsi_stops_on_no_improvement(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.0, 2: 2.5}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=3),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert result["status"] == "stopped_no_improvement"
+    # iteration 1 establishes the best (2.0); iteration 2's winners
+    # (2.0, 2.5) beat nothing strictly -> stop after iteration 1...
+    # (grid here: n_layer=1 -> 2.0 ties, n_layer=2 -> 2.5 worse, so
+    # iteration 2 stops.)
+    assert len(result["iterations"]) == 2
+    assert result["best"]["metric_value"] == 2.0
+
+
+# ===========================================================================
+# Failures and clean stops
+# ===========================================================================
+
+def test_rsi_stops_when_no_candidate_recommended(tmp_path, monkeypatch):
+    losses = _loss_by_nlayer({1: 2.0, 2: 2.0})
+    fail = None
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+
+    # iteration 1 fails entirely
+    fail_hashes = None
+    captured = {}
+
+    def losing(cfg):
+        captured["h"] = cfg.config_hash()
+        return 2.0
+
+    def _install_fail():
+        nonlocal fail
+        import src.research.rsi as r
+        # mark every candidate of the first study failed via runner raise
+        def fake_factory():
+            class F:
+                def __init__(self, cfg, runs_dir):
+                    self.cfg, self.runs_dir = cfg, Path(runs_dir)
+                    self.run_id = "fx" + uuid.uuid4().hex[:6]
+                def run(self):
+                    raise RuntimeError("boom")
+            return F
+        monkeypatch.setattr(sweep_mod, "ExperimentRunner", fake_factory())
+    _install_fail()
+    r1 = run_rsi_session(spath)
+    assert r1["status"] == "stopped_no_recommendation"
+    assert r1["best"] is None
+
+    # healthy again: resume establishes a best
+    _install_fake(monkeypatch, losses)
+    r2 = run_rsi_session(spath)
+    assert r2["best"] is not None
+
+
+def test_rsi_interrupted_study_failure_is_safe_and_resumable(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=2),
+                       runs_dir=str(tmp_path / "runs"))
+    spath = _session_path(tmp_path / "runs", s)
+
+    real_run_study = rsi_mod.run_study
+    flaky = {"n": 0}
+
+    def flaky_run_study(path):
+        flaky["n"] += 1
+        if flaky["n"] == 2:
+            raise RuntimeError("simulated crash mid-session")
+        return real_run_study(path)
+
+    monkeypatch.setattr(rsi_mod, "run_study", flaky_run_study)
+    r1 = run_rsi_session(spath)
+    assert r1["status"] == "interrupted"
+    assert len(r1["iterations"]) == 1
+    first_study = r1["iterations"][0]["study_id"]
+
+    monkeypatch.setattr(rsi_mod, "run_study", real_run_study)
+    # iteration 1 is reused; iteration 2 gets a strictly better loss
+    # schedule so its winner beats iteration 1's best (2.0) instead of
+    # tying the carried-forward baseline under the same constant schedule
+    _install_fake(monkeypatch, (lambda cfg: 1.8 if cfg.model.n_layer == 2
+                                else 1.9))
+    r2 = run_rsi_session(spath)
+    assert r2["status"] == "completed"
+    assert len(r2["iterations"]) == 2
+    # iteration 1 reused, not recreated
+    assert r2["iterations"][0]["study_id"] == first_study
+
+
+# ===========================================================================
+# Boundaries
+# ===========================================================================
+
+def test_rsi_never_promotes_automatically(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path)),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert result["status"] == "completed"
+    runs = tmp_path / "runs"
+    assert not (runs / "promotion_requests").exists()
+    assert not (tmp_path / "versions").exists()
+    assert result["best"].get("promoted_version") is None
+
+
+def test_rsi_baseline_config_never_mutated(tmp_path, monkeypatch):
+    original = _tiny_config(tmp_path)
+    original_hash = original.config_hash()
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s = create_session(_spec(tmp_path, _params(tmp_path)),
+                       runs_dir=str(tmp_path / "runs"))
+    run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert original.config_hash() == original_hash
+    # session kept the original baseline untouched
+    on_disk = json.loads(Path(_session_path(tmp_path / "runs", s)).read_text())
+    assert on_disk["original_baseline_config_hash"] == original_hash
+
+
+def test_rsi_deterministic_proposals_across_sessions(tmp_path, monkeypatch):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    s1 = create_session(_spec(tmp_path, _params(tmp_path)),
+                        runs_dir=str(tmp_path / "a"))
+    s2 = create_session(_spec(tmp_path, _params(tmp_path)),
+                        runs_dir=str(tmp_path / "b"))
+    r1 = run_rsi_session(_session_path(tmp_path / "a", s1))
+    r2 = run_rsi_session(_session_path(tmp_path / "b", s2))
+    st1 = load_study(str(tmp_path / "a" / "studies"
+                         / f'{r1["iterations"][0]["study_id"]}.json'))
+    st2 = load_study(str(tmp_path / "b" / "studies"
+                         / f'{r2["iterations"][0]["study_id"]}.json'))
+    h1 = [c["config_hash"] for c in st1["candidates"]]
+    h2 = [c["config_hash"] for c in st2["candidates"]]
+    assert h1 == h2
+    assert st1["study_id"] != st2["study_id"]
+
+
+def test_rsi_metric_direction_maximize(tmp_path, monkeypatch):
+    # tokens_per_sec: higher wins
+    _install_fake(monkeypatch,
+                  (lambda cfg: None))  # placeholder, overridden below
+
+    class MaxFake:
+        def __init__(self, cfg, runs_dir):
+            self.cfg, self.runs_dir = cfg, Path(runs_dir)
+            self.run_id = "mx" + uuid.uuid4().hex[:6]
+        def run(self):
+            rd = self.runs_dir / self.run_id
+            rd.mkdir(parents=True)
+            cfg = self.cfg
+            val = cfg.dataset.validation_path
+            tps = 100.0 if cfg.model.n_layer == 1 else 50.0
+            _write_json(rd / "metadata.json", {
+                "run_id": self.run_id, "status": "COMPLETED",
+                "seed": cfg.seed, "config_hash": cfg.config_hash(),
+                "config": cfg.to_dict(),
+                "train_dataset_hash": cfg.dataset_hash(cfg.dataset.train_path),
+                "val_dataset_hash": cfg.dataset_hash(val) if val else None,
+                "torch_threads": 1,
+                "num_threads": cfg.training.num_threads,
+                "system_info": {}, "git_commit": "unknown",
+                "core_file_hashes": {},
+            })
+            _write_json(rd / "summary.json", {
+                "run_id": self.run_id, "status": "COMPLETED",
+                "final_val_loss": 2.0, "tokens_per_sec": tps,
+            })
+            return {"run_id": self.run_id, "status": "COMPLETED"}
+
+    monkeypatch.setattr(sweep_mod, "ExperimentRunner", MaxFake)
+    s = create_session(_spec(tmp_path, _params(tmp_path),
+                             metric="tokens_per_sec", max_iterations=1),
+                       runs_dir=str(tmp_path / "runs"))
+    result = run_rsi_session(_session_path(tmp_path / "runs", s))
+    assert result["iterations"][0]["winner"]["candidate_id"] == "cand_001"
+
+
+# ===========================================================================
+# CLI
+# ===========================================================================
+
+def _rsi_cli_fixture(tmp_path, **kw):
+    base = _tiny_config(tmp_path)
+    cfg_path = tmp_path / "baseline.json"
+    _write_json(cfg_path, base.to_dict())
+    spec = {
+        "name": "rsi-cli",
+        "params": _params(tmp_path),
+        **kw,
+    }
+    spec_path = tmp_path / "rsi_spec.json"
+    _write_json(spec_path, spec)
+    return str(cfg_path), str(spec_path)
+
+
+def test_rsi_cli_create_run_status(tmp_path, monkeypatch, capsys):
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    cfg, spec = _rsi_cli_fixture(tmp_path, max_iterations=1)
+    runs = tmp_path / "runs"
+
+    import src.research.cli as cli
+
+    monkeypatch.setattr(sys, "argv", [
+        "ryukai", "--runs-dir", str(runs), "rsi", "create",
+        "--baseline", cfg, "--spec", spec,
+    ])
+    assert cli.main() == 0
+    sfiles = sorted((runs / "rsi").iterdir())
+    assert len(sfiles) == 1 and sfiles[0].name.startswith("rsi_")
+
+    monkeypatch.setattr(sys, "argv", [
+        "ryukai", "--runs-dir", str(runs), "rsi", "run", sfiles[0].name,
+    ])
+    assert cli.main() == 0
+
+    sess = json.loads(Path(sfiles[0]).read_text())
+    assert sess["status"] == "completed"
+
+    monkeypatch.setattr(sys, "argv", [
+        "ryukai", "--runs-dir", str(runs), "rsi", "status", sfiles[0].name,
+    ])
+    assert cli.main() == 0
+    out = capsys.readouterr().out
+    assert "completed" in out and "cand_002" in out

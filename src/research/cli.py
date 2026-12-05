@@ -43,6 +43,7 @@ from src.research.promotion import (
 )
 from src.research.timeline import build_study_timeline
 from src.research.checkpoint import CheckpointError, resume_from_checkpoint
+from src.research.rsi import RSISpec, create_session, run_rsi_session
 
 
 def _resolve_study(args) -> Path:
@@ -567,6 +568,91 @@ def cmd_study_timeline(args: argparse.Namespace) -> int:
     return 0
 
 
+def _resolve_session(args, session_name: str) -> Path:
+    """Find an RSI session file by ID or filename under runs_dir/rsi."""
+    base = Path(args.runs_dir) / "rsi"
+    for cand in (session_name, session_name + ".json"):
+        p = base / cand
+        if p.exists():
+            return p
+    print(f"RSI session not found: {session_name}")
+    return None
+
+
+def cmd_rsi_create(args: argparse.Namespace) -> int:
+    """Create a bounded RSI session from a baseline config + spec JSON."""
+    try:
+        baseline = ExperimentConfig.from_file(args.baseline)
+        with open(args.spec) as f:
+            spec = json.load(f)
+        spec_obj = RSISpec(
+            name=spec.get("name", "rsi"),
+            baseline=baseline,
+            params=[SweepParam(**p) for p in spec.get("params", [])],
+            metric=spec.get("metric", "final_val_loss"),
+            max_iterations=spec.get("max_iterations", 1),
+            max_candidates=spec.get("max_candidates"),
+            max_runs=spec.get("max_runs"),
+            max_total_time_sec=spec.get("max_total_time_sec"),
+            tiebreaker=spec.get("tiebreaker"),
+            seed=spec.get("seed"),
+        )
+        session = create_session(spec_obj, runs_dir=args.runs_dir)
+    except (ValueError, json.JSONDecodeError, OSError) as e:
+        print(f"Cannot create RSI session: {e}")
+        return 1
+    print(f"Created RSI session: {session['session_id']}")
+    print(f"Max iterations: {session['max_iterations']}")
+    return 0
+
+
+def cmd_rsi_run(args: argparse.Namespace) -> int:
+    """Run or resume an RSI session to a terminal status."""
+    p = _resolve_session(args, args.session)
+    if p is None:
+        return 1
+    session = run_rsi_session(str(p))
+    print(f"RSI session: {session['session_id']}")
+    print(f"Status: {session['status']}")
+    for i, it in enumerate(session["iterations"], 1):
+        w = it["winner"]
+        if w:
+            print(f"  iter {i}: winner {w['candidate_id']} "
+                  f"({session['metric']}={w['metric_value']})")
+        else:
+            print(f"  iter {i}: no recommendation")
+    if session["best"]:
+        b = session["best"]
+        print(f"Best: iter {b['iteration']} {b['candidate_id']} "
+              f"({session['metric']}={b['metric_value']})")
+        print("No automatic promotion: use study promotion-propose / "
+              "promotion-approve for the Mark 3.4 approval workflow.")
+    return 0
+
+
+def cmd_rsi_status(args: argparse.Namespace) -> int:
+    """Show an RSI session's persisted state (read-only)."""
+    p = _resolve_session(args, args.session)
+    if p is None:
+        return 1
+    session = json.loads(p.read_text(encoding="utf-8"))
+    print(f"RSI session: {session['session_id']}")
+    print(f"Status: {session['status']}")
+    for i, it in enumerate(session["iterations"], 1):
+        w = it["winner"]
+        if w:
+            print(f"  iter {i}: winner {w['candidate_id']} "
+                  f"({session['metric']}={w['metric_value']}, "
+                  f"beats_previous={w['beats_previous']})")
+        else:
+            print(f"  iter {i}: no recommendation")
+    if session["best"]:
+        b = session["best"]
+        print(f"Best: iter {b['iteration']} {b['candidate_id']} "
+              f"({session['metric']}={b['metric_value']})")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="ryukai",
@@ -721,6 +807,25 @@ def main():
     p_stl.add_argument("study", help="Study ID (e.g. study-abc123)")
     p_stl.set_defaults(func=cmd_study_timeline)
 
+    # rsi (Mark 4.0: bounded recursive self-improvement sessions)
+    p_rsi = subparsers.add_parser(
+        "rsi", help="Create/run/inspect a bounded RSI session")
+    rsi_sub = p_rsi.add_subparsers(dest="rsi_command", help="RSI operations")
+
+    p_rc = rsi_sub.add_parser("create", help="Create a bounded RSI session")
+    p_rc.add_argument("--baseline", required=True, help="Baseline config JSON")
+    p_rc.add_argument("--spec", required=True,
+                      help="RSI spec JSON (params, metric, budgets)")
+    p_rc.set_defaults(func=cmd_rsi_create)
+
+    p_rr = rsi_sub.add_parser("run", help="Run or resume an RSI session")
+    p_rr.add_argument("session", help="Session ID or file name")
+    p_rr.set_defaults(func=cmd_rsi_run)
+
+    p_rs = rsi_sub.add_parser("status", help="Show RSI session state (read-only)")
+    p_rs.add_argument("session", help="Session ID or file name")
+    p_rs.set_defaults(func=cmd_rsi_status)
+
     args = parser.parse_args()
 
     if not args.command:
@@ -729,6 +834,10 @@ def main():
 
     if args.command == "study" and not getattr(args, "study_command", None):
         p_study.print_help()
+        return 1
+
+    if args.command == "rsi" and not getattr(args, "rsi_command", None):
+        p_rsi.print_help()
         return 1
 
     return args.func(args)
