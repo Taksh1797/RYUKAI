@@ -41,6 +41,7 @@ from src.research.reports import generate_report
 from src.research.promotion import (
     prepare_promotion, inspect_promotion, approve_promotion,
 )
+from src.research.timeline import build_study_timeline
 
 
 def _resolve_study(args) -> Path:
@@ -526,6 +527,26 @@ def cmd_study_promotion_approve(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_study_timeline(args: argparse.Namespace) -> int:
+    """Reconstruct this study's chronological event history (read-only)."""
+    if _resolve_study(args) is None:
+        return 1
+    try:
+        tl = build_study_timeline(args.runs_dir, args.versions_dir,
+                                  args.study)
+    except ValueError as e:
+        print(str(e))
+        return 1
+    print(f"Study {tl['study_id']}: {len(tl['events'])} event(s)")
+    for ev in tl["events"]:
+        ts = ev["timestamp"] or "unknown"
+        print(f"  {ts:24s}  {ev['event']:<20s}  {ev['description']}")
+        print(f"  source: {ev['source']}")
+    for w in tl["warnings"]:
+        print(f"  warning: {w}")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="ryukai",
@@ -662,6 +683,13 @@ def main():
     p_sap.add_argument("--confirm-run-id", required=True,
                        help="Run ID that must match the proposal's run")
     p_sap.set_defaults(func=cmd_study_promotion_approve)
+
+    p_stl = study_sub.add_parser(
+        "timeline",
+        help="Reconstruct the study's chronological event history "
+             "(read-only, from durable records only)")
+    p_stl.add_argument("study", help="Study ID (e.g. study-abc123)")
+    p_stl.set_defaults(func=cmd_study_timeline)
 
     args = parser.parse_args()
 
