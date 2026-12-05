@@ -1,0 +1,23 @@
+{
+  "name": "validation-cpu",
+  "baseline_checkpoint": "checkpoints/final_step_1000.pt",
+  "metric": "final_val_loss",
+  "max_iterations": 3,
+  "max_candidates": 15,
+  "max_runs": 15,
+  "max_total_time_sec": 600,
+  "tiebreaker": "perplexity",
+  "seed": 42,
+  "params": [
+    {
+      "name": "training.learning_rate",
+      "type": "log_uniform",
+      "values": { "low": -4.0, "high": -2.0, "samples": 5 }
+    },
+    {
+      "name": "training.batch_size",
+      "type": "categorical",
+      "values": [2, 4, 8]
+    }
+  ]
+}
