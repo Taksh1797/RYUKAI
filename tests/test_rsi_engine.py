@@ -863,6 +863,8 @@ def test_rsi_baseline_checkpoint_seeds_iteration_1(tmp_path, monkeypatch):
     on_disk = json.loads(Path(_session_path(tmp_path / "runs", s)).read_text())
     assert on_disk["baseline_checkpoint"] == str(ext)
     _install_fake_ckpt(monkeypatch, _lr_sched(2.5, 2.0))
+    # Also install fake baseline evaluator since the real one can't load the fake checkpoint format
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 2.2)
     result = run_rsi_session(_session_path(tmp_path / "runs", s))
     assert result["status"] == "completed"
     m = json.loads((tmp_path / "runs" / "studies"
@@ -910,6 +912,272 @@ def test_rsi_real_runner_later_iteration_starts_from_winner_weights(tmp_path):
     assert seen >= 1
     assert result["iterations"][1]["winner"]["parent_run_id"] == \
         it1["winner"]["run_id"]
+
+
+# ===========================================================================
+# Mark 4.2 baseline evaluation
+# ===========================================================================
+
+def _install_fake_baseline_eval(monkeypatch, loss_fn):
+    """Monkeypatch the rsi module's baseline evaluator to return a scripted
+    loss without doing real model loading. Computes real val_dataset_hash
+    from the config so the incompatibility gate passes for consistent setups."""
+    class FakeBaselineEvaluator:
+        def __init__(self):
+            pass
+        def __call__(self, checkpoint_path, baseline_config, eval_config, metric):
+            # Validate checkpoint exists and is loadable (checkpoint.py)
+            from src.research.checkpoint import load_checkpoint_state
+            load_checkpoint_state(checkpoint_path,
+                                  expected_model_config=baseline_config.model)
+            # Compute real val dataset hash (same as candidates will use)
+            val_hash = (baseline_config.dataset_hash(baseline_config.dataset.validation_path)
+                       if baseline_config.dataset.validation_path else None)
+            return {
+                "checkpoint": checkpoint_path,
+                "metric_value": loss_fn(baseline_config),
+                "metric_name": "final_val_loss",
+                "direction": "minimize",
+                "val_dataset_hash": val_hash,
+                "eval_config": {
+                    "eval_batches": baseline_config.evaluation.eval_batches,
+                    "eval_interval": baseline_config.evaluation.eval_interval,
+                },
+                "compatibility_fingerprint": baseline_config.compatibility_fingerprint(),
+                "checkpoint_sha256": hashlib.sha256(
+                    Path(checkpoint_path).read_bytes()).hexdigest(),
+            }
+    import src.research.rsi as rsi_mod
+    monkeypatch.setattr(rsi_mod, "_evaluate_baseline_checkpoint", FakeBaselineEvaluator())
+
+
+def test_rsi_baseline_evaluation_persists_record(tmp_path, monkeypatch):
+    """When session has baseline_checkpoint, a baseline evaluation record is
+    persisted before iteration 1: checkpoint path+SHA-256, metric name/value/
+    direction, val dataset fingerprint, eval config, compatibility metadata.
+    First winner has is_bootstrap=False and beats_previous against baseline."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 2.2)  # baseline better than both candidates
+    # Create a fake parent checkpoint that the fake evaluator can validate
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+    parent_dir = runs / "parent_run"
+    parent_dir.mkdir(parents=True)
+    base = _tiny_config(tmp_path)
+    torch.save(_ckpt_payload(base, 7.0), parent_dir / "checkpoint.pt")
+    parent_ckpt = str(parent_dir / "checkpoint.pt")
+
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                             baseline_checkpoint=parent_ckpt),
+                       runs_dir=str(runs))
+    result = run_rsi_session(_session_path(runs, s))
+
+    # Baseline record exists
+    assert "baseline" in result
+    base_rec = result["baseline"]
+    assert base_rec["checkpoint"] == parent_ckpt
+    assert "checkpoint_sha256" in base_rec
+    assert base_rec["metric_name"] == "final_val_loss"
+    assert base_rec["metric_value"] == 2.2
+    assert base_rec["direction"] == "minimize"
+    expected_val_hash = (base.dataset_hash(base.dataset.validation_path)
+                         if base.dataset.validation_path else None)
+    assert base_rec["val_dataset_hash"] == expected_val_hash
+    assert "eval_config" in base_rec
+    assert "compatibility_fingerprint" in base_rec
+
+    # First winner is NOT bootstrap and beats baseline
+    it = result["iterations"][0]
+    assert it["winner"]["is_bootstrap"] is False
+    assert it["winner"]["beats_previous"] is True  # 2.0 < 2.2
+    assert result["best"]["metric_value"] == 2.0
+
+
+def test_rsi_baseline_strict_improvement_gates_first_winner(tmp_path, monkeypatch):
+    """Candidates worse/tied to baseline -> no best, stopped_no_improvement.
+    Strictly improving -> winner recorded, is_bootstrap=False, beats_previous=True,
+    session['best'] set from candidate."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    # Baseline equals best candidate (tie)
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 2.0)
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+    parent_dir = runs / "parent_run"
+    parent_dir.mkdir(parents=True)
+    base = _tiny_config(tmp_path)
+    torch.save(_ckpt_payload(base, 7.0), parent_dir / "checkpoint.pt")
+    parent_ckpt = str(parent_dir / "checkpoint.pt")
+
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                             baseline_checkpoint=parent_ckpt),
+                       runs_dir=str(runs))
+    result = run_rsi_session(_session_path(runs, s))
+
+    # Tie -> no improvement -> stopped_no_improvement, no best
+    assert result["status"] == "stopped_no_improvement"
+    assert result["best"] is None
+    assert result["iterations"][0]["winner"]["is_bootstrap"] is False
+    assert result["iterations"][0]["winner"]["beats_previous"] is False
+
+
+def test_rsi_missing_corrupt_baseline_stops_before_candidates(tmp_path, monkeypatch):
+    """Missing/corrupt/arch-mismatch baseline_checkpoint -> terminal stop
+    with 0 study manifests, no winner, no best."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+
+    # Missing checkpoint
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                             baseline_checkpoint=str(runs / "missing.pt")),
+                       runs_dir=str(runs))
+    result = run_rsi_session(_session_path(runs, s))
+    assert result["status"] == "stopped_baseline_unverified"
+    assert len(result["iterations"]) == 0
+    assert result["best"] is None
+    assert list((runs / "studies").glob("*.json")) == []  # 0 study manifests
+
+    # Corrupt checkpoint
+    corrupt = runs / "corrupt.pt"
+    corrupt.write_text("not a checkpoint")
+    s2 = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                              baseline_checkpoint=str(corrupt)),
+                        runs_dir=str(runs))
+    result2 = run_rsi_session(_session_path(runs, s2))
+    assert result2["status"] == "stopped_baseline_unverified"
+    assert len(result2["iterations"]) == 0
+    assert list((runs / "studies").glob("*.json")) == []  # still 0
+
+    # Architecture mismatch
+    base_mismatch = _tiny_config(tmp_path)
+    base_mismatch.model.n_layer = 5  # different arch
+    mismatch_dir = runs / "mismatch_run"
+    mismatch_dir.mkdir(parents=True)
+    torch.save(_ckpt_payload(base_mismatch, 7.0), mismatch_dir / "checkpoint.pt")
+    s3 = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                              baseline_checkpoint=str(mismatch_dir / "checkpoint.pt")),
+                        runs_dir=str(runs))
+    result3 = run_rsi_session(_session_path(runs, s3))
+    assert result3["status"] == "stopped_baseline_unverified"
+    assert len(result3["iterations"]) == 0
+    assert list((runs / "studies").glob("*.json")) == []  # still 0
+
+
+def test_rsi_baseline_evaluation_recovery_idempotent(tmp_path, monkeypatch):
+    """Existing persisted baseline record is NOT re-evaluated or replaced
+    on resume; the original value is kept."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 2.2)
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+    parent_dir = runs / "parent_run"
+    parent_dir.mkdir(parents=True)
+    base = _tiny_config(tmp_path)
+    torch.save(_ckpt_payload(base, 7.0), parent_dir / "checkpoint.pt")
+    parent_ckpt = str(parent_dir / "checkpoint.pt")
+
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                             baseline_checkpoint=parent_ckpt),
+                       runs_dir=str(runs))
+    # First call completes iteration 1
+    result = run_rsi_session(_session_path(runs, s))
+    assert result["status"] == "completed"
+    original_baseline_value = result["baseline"]["metric_value"]
+
+    # Second call (recovery) - should reuse baseline record
+    # Change the fake evaluator to return a DIFFERENT value to prove
+    # the original is preserved
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 999.0)
+    result2 = run_rsi_session(_session_path(runs, s))
+    assert result2["baseline"]["metric_value"] == original_baseline_value
+    assert result2["baseline"]["metric_value"] != 999.0
+
+
+def test_rsi_baseline_regression_no_best(tmp_path, monkeypatch):
+    """Baseline strictly better than every candidate -> winner recorded with
+    beats_previous=False (is_bootstrap=False), no session best, terminal
+    stopped_no_improvement. This is the pure-regression case, distinct from
+    the tie case (2.0 == 2.0)."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 1.5)  # strictly better than both
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+    parent_dir = runs / "parent_run"
+    parent_dir.mkdir(parents=True)
+    base = _tiny_config(tmp_path)
+    torch.save(_ckpt_payload(base, 7.0), parent_dir / "checkpoint.pt")
+    parent_ckpt = str(parent_dir / "checkpoint.pt")
+
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                             baseline_checkpoint=parent_ckpt),
+                       runs_dir=str(runs))
+    result = run_rsi_session(_session_path(runs, s))
+
+    assert result["status"] == "stopped_no_improvement"
+    assert result["best"] is None
+    it = result["iterations"][0]
+    assert it["winner"] is not None
+    assert it["winner"]["is_bootstrap"] is False
+    assert it["winner"]["beats_previous"] is False  # 2.0 not < 1.5
+    assert result["baseline"]["metric_value"] == 1.5
+
+
+def test_rsi_baseline_incompatible_comparison_stops(tmp_path, monkeypatch):
+    """A persisted baseline record whose validation-dataset fingerprint does
+    not match the candidates' is an incompatible comparison: terminal safe
+    stop, winner not recorded as an improvement."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    _install_fake_baseline_eval(monkeypatch, lambda cfg: 2.2)
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+    parent_dir = runs / "parent_run"
+    parent_dir.mkdir(parents=True)
+    base = _tiny_config(tmp_path)
+    torch.save(_ckpt_payload(base, 7.0), parent_dir / "checkpoint.pt")
+    parent_ckpt = str(parent_dir / "checkpoint.pt")
+
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1,
+                             baseline_checkpoint=parent_ckpt),
+                       runs_dir=str(runs))
+    # Simulate a persisted baseline evaluated against a DIFFERENT val dataset
+    # than the candidates will use (tampered/inconsistent record).
+    s["baseline"] = {
+        "checkpoint": parent_ckpt,
+        "metric_value": 2.2,
+        "metric_name": "final_val_loss",
+        "direction": "minimize",
+        "val_dataset_hash": "different-dataset-hash",
+        "eval_config": {"eval_batches": 2, "eval_interval": 5},
+        "compatibility_fingerprint": base.compatibility_fingerprint(),
+        "checkpoint_sha256": hashlib.sha256(
+            Path(parent_ckpt).read_bytes()).hexdigest(),
+    }
+    _write_json(Path(_session_path(runs, s)), s)
+    result = run_rsi_session(_session_path(runs, s))
+
+    assert result["status"] == "stopped_baseline_incompatible"
+    assert result["best"] is None
+    # The incompatible winner is not recorded
+    assert all(rec.get("winner") is None for rec in result["iterations"])
+
+
+def test_rsi_no_baseline_bootstrap_unchanged(tmp_path, monkeypatch):
+    """No-baseline sessions keep exact 4.0/4.1 bootstrap semantics
+    (guarded by test_rsi_first_winner_flagged_bootstrap)."""
+    _install_fake(monkeypatch, _loss_by_nlayer({1: 2.5, 2: 2.0}))
+    runs = tmp_path / "runs"
+    runs.mkdir(parents=True)
+
+    s = create_session(_spec(tmp_path, _params(tmp_path), max_iterations=1),
+                       runs_dir=str(runs))
+    result = run_rsi_session(_session_path(runs, s))
+
+    # No baseline record
+    assert "baseline" not in result
+    # First winner IS bootstrap
+    assert result["iterations"][0]["winner"]["is_bootstrap"] is True
+    assert result["iterations"][0]["winner"]["beats_previous"] is True
+    assert result["best"]["metric_value"] == 2.0
 
 
 def _rsi_cli_fixture(tmp_path, **kw):

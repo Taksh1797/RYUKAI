@@ -1,5 +1,5 @@
-"""Mark 4.1: bounded recursive self-improvement (RSI) session engine
-with weight-level carry-forward.
+"""Mark 4.2: bounded recursive self-improvement (RSI) session engine
+with weight-level carry-forward and baseline evaluation.
 
 Orchestrates existing Mark 3.1 sweep execution and Mark 3.3 selection
 into a bounded loop: each iteration runs a sweep study against the
@@ -8,6 +8,18 @@ carries the winner's *model weights* forward — iteration i+1's
 candidates initialize from the previous winner's checkpoint
 (<runs_dir>/<winner_run_id>/checkpoint.pt). An optional session
 baseline_checkpoint seeds iteration 1 instead of random init.
+
+When baseline_checkpoint is supplied, that exact checkpoint is evaluated
+BEFORE iteration 1 using the same validation dataset, metric, optimization
+direction, and evaluation settings used by candidate experiments. The
+baseline evaluation record persists: checkpoint path + SHA-256, metric
+name/value/direction, validation dataset fingerprint, eval config, and
+compatibility metadata. The first candidate winner is compared against
+this measured baseline (is_bootstrap=False, strict improvement required);
+subsequent winners are compared against the running session best.
+Incompatible comparisons (metric/direction/dataset/eval mismatch) are
+rejected with a terminal safe stop. Sessions without a baseline preserve
+exact 4.0/4.1 bootstrap semantics (first winner is_bootstrap=True).
 
 Weight carry-forward is strict: a missing, corrupt or
 architecture-incompatible parent fails the candidate — no silent random-
@@ -58,11 +70,12 @@ Bounded and safe by construction:
   with status "stopped_unverified_checkpoint" (no new study created,
   previous winner and best retained) — an unverified or missing
   checkpoint is never carried forward.
-- Bootstrap vs proven improvement: a winner's beats_previous is True
-  for the very first winner merely because there was no prior session
-  best; that record is additionally flagged is_bootstrap=True, while
-  later winners (compared against the running best) are is_bootstrap=
-  False.
+- Baseline evaluation gates (Mark 4.2 audit): when baseline_checkpoint
+  is supplied, it is evaluated once before iteration 1; failure to
+  evaluate (missing/corrupt/incompatible checkpoint or non-finite
+  metric) stops the session with status "stopped_baseline_unverified"
+  before any study is created. The persisted baseline record is never
+  re-evaluated on recovery (idempotent).
 """
 
 import hashlib
@@ -215,6 +228,136 @@ def _checkpoint_intact(path: str, expected_model_config,
     return True
 
 
+def _evaluate_baseline_checkpoint(checkpoint_path: str,
+                                   baseline_config: ExperimentConfig,
+                                   eval_config: ExperimentConfig,
+                                   metric: str) -> Dict[str, Any]:
+    """Evaluate a baseline checkpoint without training.
+
+    Reuses the checkpoint.py resume_from_checkpoint recipe but skips
+    optimizer load and training; only runs trainer.evaluate(max_batches).
+    Returns a record with metric value, direction, val_dataset_hash,
+    eval config, and compatibility metadata. Raises CheckpointError on
+    any validation failure or non-finite metric.
+    """
+    import math
+    import tempfile
+
+    # Validate checkpoint against baseline config's model
+    ckpt_state = load_checkpoint_state(
+        checkpoint_path,
+        expected_model_config=baseline_config.model)
+
+    # Build tokenizer and dataloaders (same as resume_from_checkpoint)
+    from src import create_tokenizer, create_dataloader, create_model, create_trainer
+
+    tokenizer = create_tokenizer([], vocab_size=baseline_config.model.vocab_size)
+
+    # Load datasets
+    def _load_dataset(path: str) -> list:
+        p = Path(path)
+        text = p.read_text(encoding="utf-8") if p.is_file() else load_text_files(path)
+        return tokenizer.encode(text)
+
+    train_tokens = _load_dataset(baseline_config.dataset.train_path)
+    val_tokens = []
+    if baseline_config.dataset.validation_path:
+        val_tokens = _load_dataset(baseline_config.dataset.validation_path)
+
+    # Create dataloaders (train loader needed for Trainer init even though we don't train)
+    train_loader = create_dataloader(
+        train_tokens,
+        context_length=baseline_config.model.block_size,
+        batch_size=baseline_config.training.batch_size,
+        stride=128,
+        shuffle=True,
+        num_workers=0,
+    )
+
+    val_loader = None
+    if val_tokens:
+        val_loader = create_dataloader(
+            val_tokens,
+            context_length=baseline_config.model.block_size,
+            batch_size=baseline_config.training.batch_size,
+            stride=128,
+            shuffle=False,
+            num_workers=0,
+            allow_empty=True,
+        )
+
+    # Create model and load checkpoint weights
+    model = create_model(
+        vocab_size=baseline_config.model.vocab_size,
+        n_layer=baseline_config.model.n_layer,
+        n_head=baseline_config.model.n_head,
+        n_embd=baseline_config.model.n_embd,
+        block_size=baseline_config.model.block_size,
+        dropout=baseline_config.model.dropout,
+        bias=baseline_config.model.bias,
+    )
+    model.load_state_dict(ckpt_state["model_state_dict"])
+
+    # Create trainer with a temp output dir (no training, no checkpoints saved)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        trainer = create_trainer(
+            model=model,
+            train_loader=train_loader,
+            val_loader=val_loader,
+            learning_rate=baseline_config.training.learning_rate,
+            weight_decay=baseline_config.training.weight_decay,
+            betas=baseline_config.training.betas,
+            grad_clip=baseline_config.training.grad_clip,
+            log_interval=baseline_config.training.log_interval,
+            eval_interval=baseline_config.training.eval_interval,
+            save_interval=baseline_config.training.save_interval,
+            device="cpu",
+            output_dir=tmpdir,
+        )
+
+        # Run evaluation (mirrors ExperimentRunner final eval)
+        final_val_loss = float('inf')
+        if val_loader:
+            final_val_loss = trainer.evaluate(max_batches=eval_config.evaluation.eval_batches)
+
+    # Validate metric is finite
+    if not math.isfinite(final_val_loss):
+        raise CheckpointError(f"baseline evaluation produced non-finite metric: {final_val_loss}")
+
+    # Get metric direction from registry
+    metric_entry = validate_metric(metric)
+    direction = metric_entry["direction"]
+
+    # Derive metric value (final_val_loss, perplexity, or performance)
+    metric_value = final_val_loss
+    metric_name = metric
+    if metric_name == "perplexity":
+        if final_val_loss == float('inf'):
+            metric_value = float('inf')
+        else:
+            metric_value = math.exp(min(final_val_loss, 20))
+    elif metric_name in ("tokens_per_sec", "samples_per_sec"):
+        # Performance metrics cannot be measured on static checkpoint
+        raise CheckpointError(f"performance metric '{metric_name}' cannot be evaluated on a static baseline checkpoint")
+
+    # Build compatibility fingerprint (excludes lr/weight_decay/batch_size)
+    compat_fp = eval_config.compatibility_fingerprint()
+
+    return {
+        "checkpoint": checkpoint_path,
+        "metric_value": metric_value,
+        "metric_name": metric_name,
+        "direction": direction,
+        "val_dataset_hash": eval_config.dataset_hash(eval_config.dataset.validation_path) if eval_config.dataset.validation_path else None,
+        "eval_config": {
+            "eval_batches": eval_config.evaluation.eval_batches,
+            "eval_interval": eval_config.evaluation.eval_interval,
+        },
+        "compatibility_fingerprint": compat_fp,
+        "checkpoint_sha256": _file_sha256(Path(checkpoint_path)),
+    }
+
+
 def run_rsi_session(session_path: str) -> Dict[str, Any]:
     """Run or resume an RSI session to a terminal status; returns it.
 
@@ -237,6 +380,13 @@ def run_rsi_session(session_path: str) -> Dict[str, Any]:
     session about to carry an unverified winner checkpoint forward as
     the next iteration's parent, stops terminally with status
     "stopped_unverified_checkpoint".
+
+    When baseline_checkpoint is supplied and no baseline record exists
+    yet, the baseline is evaluated before iteration 1. Failure to evaluate
+    (missing/corrupt/incompatible checkpoint or non-finite metric) stops
+    the session with status "stopped_baseline_unverified" before any
+    study is created. The persisted baseline record is never re-evaluated
+    on recovery (idempotent).
     """
     session = json.loads(Path(session_path).read_text(encoding="utf-8"))
     runs_dir = Path(session_path).parent.parent
@@ -244,6 +394,25 @@ def run_rsi_session(session_path: str) -> Dict[str, Any]:
     direction = validate_metric(metric)["direction"]
     iterations = session["iterations"]
     call_start = time.time()
+
+    # Baseline evaluation (Mark 4.2): evaluate baseline_checkpoint once
+    # before iteration 1 if supplied and not already evaluated.
+    baseline_checkpoint = session.get("baseline_checkpoint")
+    if baseline_checkpoint and "baseline" not in session:
+        try:
+            eval_config = ExperimentConfig.from_dict(
+                _current_baseline_config(session))
+            baseline_record = _evaluate_baseline_checkpoint(
+                baseline_checkpoint,
+                eval_config,  # baseline config = eval config
+                eval_config,
+                metric)
+            session["baseline"] = baseline_record
+            _persist(session_path, session)
+        except CheckpointError:
+            session["status"] = "stopped_baseline_unverified"
+            _persist(session_path, session)
+            return session
 
     for i in range(1, session["max_iterations"] + 1):
         # completed iteration: reuse its recorded study, skip execution
@@ -347,18 +516,47 @@ def run_rsi_session(session_path: str) -> Dict[str, Any]:
             wcand = next(c for c in study["candidates"]
                          if c["candidate_id"] == winner_id)
             value = rec["recommended_metric_value"]
-            old_best = session["best"]
-            beats = _beats(value,
-                           old_best["metric_value"]
-                           if old_best else None,
-                           direction)
+
+            # Determine comparison reference: baseline (iter 1) or session best (iter > 1)
+            has_baseline = "baseline" in session
+            if i == 1 and has_baseline:
+                # Incompatibility gate: reject a persisted baseline whose
+                # metric/direction/val_dataset/eval_config does not match what
+                # the candidates were evaluated with. Architecture may differ
+                # (sweep changes it); do NOT compare compatibility_fingerprint.
+                base = session["baseline"]
+                cand_cfg = ExperimentConfig.from_dict(wcand["config"])
+                cand_val_hash = (cand_cfg.dataset_hash(cand_cfg.dataset.validation_path)
+                                 if cand_cfg.dataset.validation_path else None)
+                mismatches = (
+                    base["metric_name"] != metric
+                    or base["direction"] != direction
+                    or base.get("val_dataset_hash") != cand_val_hash
+                    or base.get("eval_config", {}).get("eval_batches") != cand_cfg.evaluation.eval_batches
+                    or base.get("eval_config", {}).get("eval_interval") != cand_cfg.evaluation.eval_interval
+                )
+                if mismatches:
+                    session["status"] = "stopped_baseline_incompatible"
+                    _persist(session_path, session)
+                    return session
+                ref_value = base["metric_value"]
+                ref_direction = base["direction"]
+                is_bootstrap = False
+            else:
+                # Compare against session best (which may be baseline if no winner yet)
+                old_best = session["best"]
+                ref_value = old_best["metric_value"] if old_best else None
+                ref_direction = direction
+                is_bootstrap = old_best is None
+
+            beats = _beats(value, ref_value, ref_direction)
             record["winner"] = {
                 "candidate_id": winner_id,
                 "config_hash": wcand["config_hash"],
                 "metric_value": value,
                 "run_id": rec["recommended_run_id"],
                 "beats_previous": beats,
-                "is_bootstrap": old_best is None,
+                "is_bootstrap": is_bootstrap,
                 "config": wcand["config"],
                 "parent_run_id": (iterations[i - 2]["winner"]["run_id"]
                                   if i >= 2 else None),
