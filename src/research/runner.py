@@ -322,6 +322,17 @@ class ExperimentRunner:
             error = traceback.format_exc()
             log(f"Experiment failed: {e}")
             log(error)
+            # Persist last completed state so an interrupted/failed run can
+            # be resumed (atomic write into this run's own dir; never
+            # touches any external checkpoint).
+            if trainer is not None:
+                try:
+                    trainer.save_checkpoint(
+                        str(self.run_dir / "checkpoint.pt"))
+                    log(f"Interruption checkpoint saved to "
+                        f"{self.run_dir / 'checkpoint.pt'}")
+                except Exception as ce:
+                    log(f"Failed to save interruption checkpoint: {ce}")
 
         finally:
             end_time = time.time()

@@ -42,6 +42,7 @@ from src.research.promotion import (
     prepare_promotion, inspect_promotion, approve_promotion,
 )
 from src.research.timeline import build_study_timeline
+from src.research.checkpoint import CheckpointError, resume_from_checkpoint
 
 
 def _resolve_study(args) -> Path:
@@ -109,6 +110,25 @@ def cmd_run(args: argparse.Namespace) -> int:
             print(f"Total time: {total_time:.1f}s" if total_time else "Total time: N/A")
 
     return 0 if result['status'] == "COMPLETED" else 1
+
+
+def cmd_resume(args: argparse.Namespace) -> int:
+    """Resume training from a validated checkpoint (explicit selection)."""
+    try:
+        config = ExperimentConfig.from_file(args.config)
+    except Exception as e:
+        print(f"Config error: {e}")
+        return 1
+    try:
+        result = resume_from_checkpoint(config, args.checkpoint,
+                                         runs_dir=args.runs_dir)
+    except CheckpointError as e:
+        print(f"Resume rejected: {e}")
+        return 1
+    print(f"Resumed {Path(args.checkpoint).name} "
+          f"(from step {result['resumed_from_step']}) -> "
+          f"run {result['run_id']}: {result['status']} ({result['run_dir']})")
+    return 0 if result["status"] == "COMPLETED" else 1
 
 
 def cmd_list(args: argparse.Namespace) -> int:
@@ -569,6 +589,16 @@ def main():
     p_run = subparsers.add_parser("run", help="Run experiment from config")
     p_run.add_argument("config", help="Experiment config file")
     p_run.set_defaults(func=cmd_run)
+
+    # resume
+    p_res = subparsers.add_parser(
+        "resume",
+        help="Resume training from a validated checkpoint; a failed resume "
+             "creates no fresh run and never modifies the source checkpoint")
+    p_res.add_argument("checkpoint", help="Path to the checkpoint .pt to resume from")
+    p_res.add_argument("--config", required=True,
+                       help="Experiment config JSON (must be compatible with the checkpoint)")
+    p_res.set_defaults(func=cmd_resume)
 
     # list
     p_list = subparsers.add_parser("list", help="List experiment runs")
