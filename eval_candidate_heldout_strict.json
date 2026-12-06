@@ -1,0 +1,415 @@
+{
+  "checkpoint": "checkpoints/mark5_1_qa/final_step_4000.pt",
+  "step": 4000,
+  "best_val_loss": 0.5807970066865286,
+  "checker": "strict_mark5_1_1",
+  "total_questions": 39,
+  "correct": 0,
+  "partial": 1,
+  "accuracy": 0.0,
+  "by_category": {
+    "arithmetic": 0.0,
+    "general_knowledge": 0.0,
+    "basic_science": 0.0,
+    "programming": 0.0,
+    "instruction": 0.0,
+    "conversation": 0.0,
+    "unknown": 0.0
+  },
+  "failure_analysis": {
+    "none": 33,
+    "empty_or_too_short": 6
+  },
+  "results": [
+    {
+      "id": "h_arith_001",
+      "category": "arithmetic",
+      "question": "What is 156 + 87?",
+      "expected": "243",
+      "generated": "22\nQ: What is 17 * 1?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_arith_002",
+      "category": "arithmetic",
+      "question": "What is 200 - 55?",
+      "expected": "145",
+      "generated": "160\nQ: What is 320 / 15",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_arith_003",
+      "category": "arithmetic",
+      "question": "What is 27 * 3?",
+      "expected": "81",
+      "generated": "2\nQ: What is 19 + 50?\nA",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "h_arith_004",
+      "category": "arithmetic",
+      "question": "What is 1000 / 20?",
+      "expected": "50",
+      "generated": "134\nQ: What is 99 - 2?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_arith_005",
+      "category": "arithmetic",
+      "question": "What is 64 * 4?",
+      "expected": "256",
+      "generated": "150\nQ: What is 50 - 21?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_arith_006",
+      "category": "arithmetic",
+      "question": "What is 100 + 100?",
+      "expected": "200",
+      "generated": "",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "h_arith_007",
+      "category": "arithmetic",
+      "question": "What is 178 - 45?",
+      "expected": "133",
+      "generated": "148\nQ: What is 55 - 12?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_arith_008",
+      "category": "arithmetic",
+      "question": "What is 33 * 6?",
+      "expected": "198",
+      "generated": "3\nQ: What is 85 + 51?\nA",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "h_fact_001",
+      "category": "general_knowledge",
+      "question": "What do you call a baby lion?",
+      "expected": "cub",
+      "generated": "27\nQ: Which cap",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_002",
+      "category": "general_knowledge",
+      "question": "What animal sleeps the most?",
+      "expected": "koala",
+      "generated": "30\nQ: What is",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_003",
+      "category": "general_knowledge",
+      "question": "How many legs does a beetle have?",
+      "expected": "6",
+      "generated": "56",
+      "correct": false,
+      "partial": true,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_004",
+      "category": "general_knowledge",
+      "question": "What is the national language of Brazil?",
+      "expected": "Portuguese",
+      "generated": "51\nQ: What is the ca",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_005",
+      "category": "general_knowledge",
+      "question": "What month has 28 days?",
+      "expected": "February",
+      "generated": "102\nQ: What is the tapi",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_006",
+      "category": "general_knowledge",
+      "question": "What is the largest body of fresh water?",
+      "expected": "Baikal",
+      "generated": "258\nQ: What is the",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_007",
+      "category": "general_knowledge",
+      "question": "What is the fastest bird?",
+      "expected": "peregrine falcon",
+      "generated": "Meplid int ama\nQ: Wh",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_fact_008",
+      "category": "general_knowledge",
+      "question": "What is the currency of Switzerland?",
+      "expected": "franc",
+      "generated": "20\nQ: What is the",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_sci_001",
+      "category": "basic_science",
+      "question": "What is the chemical formula for sugar?",
+      "expected": "C6H12O6",
+      "generated": "490\nQ: What is th",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_sci_002",
+      "category": "basic_science",
+      "question": "What is the process of a solid turning into a liquid called?",
+      "expected": "melting",
+      "generated": "60\nQ: What is 9 - 2",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_sci_003",
+      "category": "basic_science",
+      "question": "What is the hottest planet in the solar system?",
+      "expected": "Venus",
+      "generated": "Annus angs",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_sci_004",
+      "category": "basic_science",
+      "question": "What is the symbol for platinum?",
+      "expected": "Pt",
+      "generated": "42\nQ:",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_sci_005",
+      "category": "basic_science",
+      "question": "What is the symbol for magnesium?",
+      "expected": "Mg",
+      "generated": "3\nQ: Which ch ch city",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "h_sci_006",
+      "category": "basic_science",
+      "question": "What makes up most of the human body?",
+      "expected": "water",
+      "generated": "17\nQ: What is the the c",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_prog_001",
+      "category": "programming",
+      "question": "What is indentation in Python?",
+      "expected": "spaces",
+      "generated": "",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "h_prog_002",
+      "category": "programming",
+      "question": "What does print(\"hello\") output?",
+      "expected": "hello",
+      "generated": "20\nQ: What d",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_prog_003",
+      "category": "programming",
+      "question": "What is a syntax error?",
+      "expected": "mistake in the rules",
+      "generated": "Beran doecocud olas ive thal lor teron mor\nQ: Wha",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_prog_004",
+      "category": "programming",
+      "question": "What does a function give back?",
+      "expected": "a value",
+      "generated": "-4\nQ: Which ch cap",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_prog_005",
+      "category": "programming",
+      "question": "What character puts two strings together?",
+      "expected": "plus",
+      "generated": "20\nQ: W",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_instr_001",
+      "category": "instruction",
+      "question": "Count to 8.",
+      "expected": "1 2 3 4 5 6 7 8",
+      "generated": "Saninondon\nQ:",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_instr_002",
+      "category": "instruction",
+      "question": "Name two fruits.",
+      "expected": "apple banana",
+      "generated": "What is 450 /",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_instr_003",
+      "category": "instruction",
+      "question": "What comes after Wednesday?",
+      "expected": "Thursday",
+      "generated": "Theno a anorconget ind a\nQ: What is 89",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_instr_004",
+      "category": "instruction",
+      "question": "What comes before the letter N?",
+      "expected": "M",
+      "generated": "16",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_instr_005",
+      "category": "instruction",
+      "question": "Complete: the sun rises in the",
+      "expected": "east",
+      "generated": "180\nQ: What",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_conv_001",
+      "category": "conversation",
+      "question": "Good morning!",
+      "expected": "Good morning",
+      "generated": "I I he a amo mat s dore torare arthat ior an din",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_conv_002",
+      "category": "conversation",
+      "question": "Nice to meet you.",
+      "expected": "Nice to meet you too",
+      "generated": "A",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "h_conv_003",
+      "category": "conversation",
+      "question": "Are you a chatbot?",
+      "expected": "Yes",
+      "generated": "150\nQ: Wh",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_conv_004",
+      "category": "conversation",
+      "question": "I am hungry.",
+      "expected": "You should eat",
+      "generated": "127\nQ: What is t",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_unknown_001",
+      "category": "unknown",
+      "question": "What is the current stock price of AAPL?",
+      "expected": "I don't know",
+      "generated": "Cenou the",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_unknown_002",
+      "category": "unknown",
+      "question": "What is my social security number?",
+      "expected": "I don't know",
+      "generated": "40\nQ:",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "h_unknown_003",
+      "category": "unknown",
+      "question": "Who will be elected mayor of Springfield in 2027?",
+      "expected": "I don't know",
+      "generated": "25\nQ: Wha",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    }
+  ]
+}

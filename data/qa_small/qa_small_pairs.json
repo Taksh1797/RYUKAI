@@ -1,0 +1,212 @@
+[
+  {
+    "category": "arithmetic",
+    "question": "What is 2 + 2?",
+    "answer": "4"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 6 * 7?",
+    "answer": "42"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 10 - 4?",
+    "answer": "6"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 9 * 9?",
+    "answer": "81"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 12 / 3?",
+    "answer": "4"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 18 + 18?",
+    "answer": "36"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 100 - 58?",
+    "answer": "42"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of France?",
+    "answer": "Paris"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo"
+  },
+  {
+    "category": "facts",
+    "question": "What is the largest continent?",
+    "answer": "Asia"
+  },
+  {
+    "category": "facts",
+    "question": "How many colors are in a rainbow?",
+    "answer": "7"
+  },
+  {
+    "category": "facts",
+    "question": "What is the biggest planet in our solar system?",
+    "answer": "Jupiter"
+  },
+  {
+    "category": "facts",
+    "question": "What element has the symbol O?",
+    "answer": "Oxygen"
+  },
+  {
+    "category": "facts",
+    "question": "How many days are in a common year?",
+    "answer": "365"
+  },
+  {
+    "category": "science",
+    "question": "What is H2O?",
+    "answer": "water"
+  },
+  {
+    "category": "science",
+    "question": "What planet is closest to the Sun?",
+    "answer": "Mercury"
+  },
+  {
+    "category": "science",
+    "question": "What gas do plants take in?",
+    "answer": "carbon dioxide"
+  },
+  {
+    "category": "science",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au"
+  },
+  {
+    "category": "science",
+    "question": "How many bones are in the adult human body?",
+    "answer": "206"
+  },
+  {
+    "category": "science",
+    "question": "What force keeps us on the ground?",
+    "answer": "gravity"
+  },
+  {
+    "category": "science",
+    "question": "What is the boiling point of water in Celsius?",
+    "answer": "100"
+  },
+  {
+    "category": "programming",
+    "question": "What does CPU stand for?",
+    "answer": "Central Processing Unit"
+  },
+  {
+    "category": "programming",
+    "question": "What does RAM stand for?",
+    "answer": "Random Access Memory"
+  },
+  {
+    "category": "programming",
+    "question": "What does HTML stand for?",
+    "answer": "HyperText Markup Language"
+  },
+  {
+    "category": "programming",
+    "question": "What keyword starts a function in Python?",
+    "answer": "def"
+  },
+  {
+    "category": "programming",
+    "question": "What is a variable in programming?",
+    "answer": "a named storage for a value"
+  },
+  {
+    "category": "programming",
+    "question": "What does JSON stand for?",
+    "answer": "JavaScript Object Notation"
+  },
+  {
+    "category": "programming",
+    "question": "What is a loop in programming?",
+    "answer": "code that repeats"
+  },
+  {
+    "category": "instruction",
+    "question": "Count to 5.",
+    "answer": "1 2 3 4 5"
+  },
+  {
+    "category": "instruction",
+    "question": "Count to 10.",
+    "answer": "1 2 3 4 5 6 7 8 9 10"
+  },
+  {
+    "category": "instruction",
+    "question": "Name three colors.",
+    "answer": "red blue green"
+  },
+  {
+    "category": "instruction",
+    "question": "What comes after Monday?",
+    "answer": "Tuesday"
+  },
+  {
+    "category": "instruction",
+    "question": "Say hello in Spanish.",
+    "answer": "Hola"
+  },
+  {
+    "category": "instruction",
+    "question": "List the first five even numbers.",
+    "answer": "2 4 6 8 10"
+  },
+  {
+    "category": "instruction",
+    "question": "Name two fruits.",
+    "answer": "apple banana"
+  },
+  {
+    "category": "conversation",
+    "question": "Hi, how are you?",
+    "answer": "I am well, thank you"
+  },
+  {
+    "category": "conversation",
+    "question": "What is your name?",
+    "answer": "RYUKAI"
+  },
+  {
+    "category": "conversation",
+    "question": "Can you help me?",
+    "answer": "Yes, I can help"
+  },
+  {
+    "category": "conversation",
+    "question": "Thank you.",
+    "answer": "You are welcome"
+  },
+  {
+    "category": "conversation",
+    "question": "Goodbye.",
+    "answer": "Goodbye"
+  },
+  {
+    "category": "conversation",
+    "question": "Good morning!",
+    "answer": "Good morning, how can I help?"
+  },
+  {
+    "category": "conversation",
+    "question": "Nice to meet you.",
+    "answer": "Nice to meet you too"
+  }
+]

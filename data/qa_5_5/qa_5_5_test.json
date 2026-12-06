@@ -1,0 +1,144 @@
+{
+  "questions": [
+    {
+      "id": "tst_000",
+      "category": "arithmetic",
+      "question": "Calculate 18 + 18.",
+      "expected": "36",
+      "acceptable": [
+        "36"
+      ],
+      "concept": "add_18_18"
+    },
+    {
+      "id": "tst_001",
+      "category": "arithmetic",
+      "question": "What does 12 / 3 equal?",
+      "expected": "4",
+      "acceptable": [
+        "4"
+      ],
+      "concept": "div_12_3"
+    },
+    {
+      "id": "tst_002",
+      "category": "arithmetic",
+      "question": "Solve 100 - 58.",
+      "expected": "42",
+      "acceptable": [
+        "42"
+      ],
+      "concept": "sub_100_58"
+    },
+    {
+      "id": "tst_003",
+      "category": "facts",
+      "question": "What city is the capital of France?",
+      "expected": "Paris",
+      "acceptable": [
+        "Paris"
+      ],
+      "concept": "cap_france"
+    },
+    {
+      "id": "tst_004",
+      "category": "facts",
+      "question": "How many days does a non-leap year have?",
+      "expected": "365",
+      "acceptable": [
+        "365"
+      ],
+      "concept": "common_year_days"
+    },
+    {
+      "id": "tst_005",
+      "category": "science",
+      "question": "What gas do plants absorb from the air?",
+      "expected": "carbon dioxide",
+      "acceptable": [
+        "carbon dioxide"
+      ],
+      "concept": "plant_gas"
+    },
+    {
+      "id": "tst_006",
+      "category": "science",
+      "question": "At what Celsius temperature does water boil?",
+      "expected": "100",
+      "acceptable": [
+        "100"
+      ],
+      "concept": "boiling_point"
+    },
+    {
+      "id": "tst_007",
+      "category": "programming",
+      "question": "CPU expands to what?",
+      "expected": "Central Processing Unit",
+      "acceptable": [
+        "Central Processing Unit"
+      ],
+      "concept": "cpu"
+    },
+    {
+      "id": "tst_008",
+      "category": "programming",
+      "question": "HTML stands for what?",
+      "expected": "HyperText Markup Language",
+      "acceptable": [
+        "HyperText Markup Language"
+      ],
+      "concept": "html"
+    },
+    {
+      "id": "tst_009",
+      "category": "instruction",
+      "question": "Greet someone in Spanish.",
+      "expected": "Hola",
+      "acceptable": [
+        "Hola"
+      ],
+      "concept": "hello_spanish"
+    },
+    {
+      "id": "tst_010",
+      "category": "instruction",
+      "question": "Name the first five even numbers.",
+      "expected": "2 4 6 8 10",
+      "acceptable": [
+        "2 4 6 8 10"
+      ],
+      "concept": "first_five_even"
+    },
+    {
+      "id": "tst_011",
+      "category": "conversation",
+      "question": "I would like to say thanks.",
+      "expected": "You are welcome",
+      "acceptable": [
+        "You are welcome"
+      ],
+      "concept": "conv_thanks"
+    },
+    {
+      "id": "tst_012",
+      "category": "conversation",
+      "question": "How should I greet you in the morning?",
+      "expected": "Good morning, how can I help?",
+      "acceptable": [
+        "Good morning, how can I help?"
+      ],
+      "concept": "conv_goodmorning"
+    },
+    {
+      "id": "tst_013",
+      "category": "unknown",
+      "question": "What will the sun do next week?",
+      "expected": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "concept": "unk_sunblue"
+    }
+  ]
+}

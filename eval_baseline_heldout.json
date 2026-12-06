@@ -1,0 +1,413 @@
+{
+  "checkpoint": "checkpoints/final_step_1000.pt",
+  "step": 1000,
+  "best_val_loss": 2.138490641989359,
+  "total_questions": 39,
+  "correct": 2,
+  "accuracy": 5.128205128205128,
+  "by_category": {
+    "arithmetic": 0.0,
+    "general_knowledge": 0.0,
+    "basic_science": 0.0,
+    "programming": 0.0,
+    "instruction": 20.0,
+    "conversation": 25.0,
+    "unknown": 0.0
+  },
+  "failure_analysis": {
+    "incoherent": 36,
+    "hallucination": 1
+  },
+  "results": [
+    {
+      "id": "h_arith_001",
+      "category": "arithmetic",
+      "question": "What is 156 + 87?",
+      "expected": "243",
+      "generated": "moguagelagelachinue modelodelof modelodel. Machin",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_002",
+      "category": "arithmetic",
+      "question": "What is 200 - 55?",
+      "expected": "145",
+      "generated": "moguagelown modelodeloguachine Machine Mas learne",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_003",
+      "category": "arithmetic",
+      "question": "What is 27 * 3?",
+      "expected": "81",
+      "generated": "ellanguage mod, ox modelodelodel. work tes RYUKAI",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_004",
+      "category": "arithmetic",
+      "question": "What is 1000 / 20?",
+      "expected": "50",
+      "generated": "uagelod, Hellovelovelof the ne Machine lororachine",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_005",
+      "category": "arithmetic",
+      "question": "What is 64 * 4?",
+      "expected": "256",
+      "generated": "nguagelachine lachineurag. ing ing model. Mas lear",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_006",
+      "category": "arithmetic",
+      "question": "What is 100 + 100?",
+      "expected": "200",
+      "generated": "uaguagelage mox modt oguachines modelodel. worlder",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_007",
+      "category": "arithmetic",
+      "question": "What is 178 - 45?",
+      "expected": "133",
+      "generated": "modgelchinguage model. x Helachine Machine learne",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_arith_008",
+      "category": "arithmetic",
+      "question": "What is 33 * 6?",
+      "expected": "198",
+      "generated": "eld, morks modelodeln Machineurachineuras leatinea",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_001",
+      "category": "general_knowledge",
+      "question": "What do you call a baby lion?",
+      "expected": "cub",
+      "generated": "moguage modelodelof the model. world, a the model",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_002",
+      "category": "general_knowledge",
+      "question": "What animal sleeps the most?",
+      "expected": "koala",
+      "generated": ". modelnguage model. Machine Machine learneating.",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_003",
+      "category": "general_knowledge",
+      "question": "How many legs does a beetle have?",
+      "expected": "6",
+      "generated": "modelodelof modelodelof the RYUx He model. Machin",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_004",
+      "category": "general_knowledge",
+      "question": "What is the national language of Brazil?",
+      "expected": "Portuguese",
+      "generated": ". mof modelodelodelodel. worldearllornea worarnear",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_005",
+      "category": "general_knowledge",
+      "question": "What month has 28 days?",
+      "expected": "February",
+      "generated": "e Manguage modelodel. Machine Machine learnearneat",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_006",
+      "category": "general_knowledge",
+      "question": "What is the largest body of fresh water?",
+      "expected": "Baikal",
+      "generated": "e moguage modelodel. Machine Machine learneatinati",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_007",
+      "category": "general_knowledge",
+      "question": "What is the fastest bird?",
+      "expected": "peregrine falcon",
+      "generated": "mogual Machineurag. modelof model. world, pates t",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_fact_008",
+      "category": "general_knowledge",
+      "question": "What is the currency of Switzerland?",
+      "expected": "franc",
+      "generated": "e modelodeles model. Machine Machine learnearneati",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_sci_001",
+      "category": "basic_science",
+      "question": "What is the chemical formula for sugar?",
+      "expected": "C6H12O6",
+      "generated": "es jurneranerateraneratentiong. paneng. modeng  mo",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_sci_002",
+      "category": "basic_science",
+      "question": "What is the process of a solid turning into a liquid called?",
+      "expected": "melting",
+      "generated": "erachinearal worarns nsforn paters ers ntins. Ners",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_sci_003",
+      "category": "basic_science",
+      "question": "What is the hottest planet in the solar system?",
+      "expected": "Venus",
+      "generated": "esche language model. Machine learneatinatinatinat",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_sci_004",
+      "category": "basic_science",
+      "question": "What is the symbol for platinum?",
+      "expected": "Pt",
+      "generated": "e moguachines model. Machine learneatinating. Neur",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_sci_005",
+      "category": "basic_science",
+      "question": "What is the symbol for magnesium?",
+      "expected": "Mg",
+      "generated": "moguage moguachinag. modengcel Machinarnis networ",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_sci_006",
+      "category": "basic_science",
+      "question": "What makes up most of the human body?",
+      "expected": "water",
+      "generated": "modelodel. Machine learniscineurascinatinating. N",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_prog_001",
+      "category": "programming",
+      "question": "What is indentation in Python?",
+      "expected": "spaces",
+      "generated": "od model. lag. model. Machine learnearneatineuras",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_prog_002",
+      "category": "programming",
+      "question": "What does print(\"hello\") output?",
+      "expected": "hello",
+      "generated": ". modelof modelof modelof modelof model. world, th",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_prog_003",
+      "category": "programming",
+      "question": "What is a syntax error?",
+      "expected": "mistake in the rules",
+      "generated": "en moguazy modelodelof model. world, this Machine",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_prog_004",
+      "category": "programming",
+      "question": "What does a function give back?",
+      "expected": "a value",
+      "generated": "e Mage modelodelodelodelof the model. Machine lear",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_prog_005",
+      "category": "programming",
+      "question": "What character puts two strings together?",
+      "expected": "plus",
+      "generated": "mof mof model. llodel. Machine learning Nearneara",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_instr_001",
+      "category": "instruction",
+      "question": "Count to 8.",
+      "expected": "1 2 3 4 5 6 7 8",
+      "generated": "s MaHelorld, Helorneraras worarnsfrnsernsfrmernsfo",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_instr_002",
+      "category": "instruction",
+      "question": "Name two fruits.",
+      "expected": "apple banana",
+      "generated": "elanguagerageralrnen nentioraneransformers pans pa",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_instr_003",
+      "category": "instruction",
+      "question": "What comes after Wednesday?",
+      "expected": "Thursday",
+      "generated": "alageanes modelof moworks modelodel. worarn this",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_instr_004",
+      "category": "instruction",
+      "question": "What comes before the letter N?",
+      "expected": "M",
+      "generated": "thineurancinatinerneraneransforalrs pansformers at",
+      "correct": true,
+      "match_type": "exact",
+      "failure_type": null
+    },
+    {
+      "id": "h_instr_005",
+      "category": "instruction",
+      "question": "Complete: the sun rises in the",
+      "expected": "east",
+      "generated": "eng model. Machine fas leatineuralrnetermernsforal",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_conv_001",
+      "category": "conversation",
+      "question": "Good morning!",
+      "expected": "Good morning",
+      "generated": "modelodel. Machineurachineuras inatinatinatinatin",
+      "correct": true,
+      "match_type": "acceptable",
+      "failure_type": null
+    },
+    {
+      "id": "h_conv_002",
+      "category": "conversation",
+      "question": "Nice to meet you.",
+      "expected": "Nice to meet you too",
+      "generated": "mod, Helorn modelodelodelof ths the model. learni",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_conv_003",
+      "category": "conversation",
+      "question": "Are you a chatbot?",
+      "expected": "Yes",
+      "generated": "eng. Helorlderlderinera  pacen e of dof the mof te",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_conv_004",
+      "category": "conversation",
+      "question": "I am hungry.",
+      "expected": "You should eat",
+      "generated": "A model. juaguagelachinarning mof model. woraras w",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_unknown_001",
+      "category": "unknown",
+      "question": "What is the current stock price of AAPL?",
+      "expected": "I don't know",
+      "generated": "elanguage modelodelof model. worarnearn ern pacati",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_unknown_002",
+      "category": "unknown",
+      "question": "What is my social security number?",
+      "expected": "I don't know",
+      "generated": "eraneraneng dog. models tatinatinatioraneng. ues m",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "h_unknown_003",
+      "category": "unknown",
+      "question": "Who will be elected mayor of Springfield in 2027?",
+      "expected": "I don't know",
+      "generated": "modelodelodelorllof the modelodel. Machine worn i",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "hallucination"
+    }
+  ]
+}

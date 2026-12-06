@@ -1,0 +1,145 @@
+{
+  "questions": [
+    {
+      "id": "val_000",
+      "category": "arithmetic",
+      "question": "Calculate 2 + 2.",
+      "expected": "4",
+      "acceptable": [
+        "4"
+      ],
+      "concept": "add_2_2"
+    },
+    {
+      "id": "val_001",
+      "category": "arithmetic",
+      "question": "Solve 6 * 7.",
+      "expected": "42",
+      "acceptable": [
+        "42"
+      ],
+      "concept": "mult_6_7"
+    },
+    {
+      "id": "val_002",
+      "category": "arithmetic",
+      "question": "Work out 10 - 4.",
+      "expected": "6",
+      "acceptable": [
+        "6"
+      ],
+      "concept": "sub_10_4"
+    },
+    {
+      "id": "val_003",
+      "category": "arithmetic",
+      "question": "What does 9 * 9 equal?",
+      "expected": "81",
+      "acceptable": [
+        "81"
+      ],
+      "concept": "mult_9_9"
+    },
+    {
+      "id": "val_004",
+      "category": "facts",
+      "question": "Name the largest continent on Earth.",
+      "expected": "Asia",
+      "acceptable": [
+        "Asia"
+      ],
+      "concept": "largest_continent"
+    },
+    {
+      "id": "val_005",
+      "category": "facts",
+      "question": "In which country is Tokyo the capital?",
+      "expected": "Japan",
+      "acceptable": [
+        "Japan"
+      ],
+      "concept": "cap_japan"
+    },
+    {
+      "id": "val_006",
+      "category": "science",
+      "question": "What is the chemical formula for water?",
+      "expected": "H2O",
+      "acceptable": [
+        "H2O",
+        "h2o"
+      ],
+      "concept": "h2o"
+    },
+    {
+      "id": "val_007",
+      "category": "science",
+      "question": "Which planet orbits closest to the Sun?",
+      "expected": "Mercury",
+      "acceptable": [
+        "Mercury"
+      ],
+      "concept": "closest_planet"
+    },
+    {
+      "id": "val_008",
+      "category": "programming",
+      "question": "What is the full name of RAM?",
+      "expected": "Random Access Memory",
+      "acceptable": [
+        "Random Access Memory"
+      ],
+      "concept": "ram"
+    },
+    {
+      "id": "val_009",
+      "category": "programming",
+      "question": "Which Python keyword defines a function?",
+      "expected": "def",
+      "acceptable": [
+        "def"
+      ],
+      "concept": "python_func_kw"
+    },
+    {
+      "id": "val_010",
+      "category": "instruction",
+      "question": "Give the numbers from 1 to 5.",
+      "expected": "1 2 3 4 5",
+      "acceptable": [
+        "1 2 3 4 5"
+      ],
+      "concept": "count_5"
+    },
+    {
+      "id": "val_011",
+      "category": "instruction",
+      "question": "Which day of the week follows Monday?",
+      "expected": "Tuesday",
+      "acceptable": [
+        "Tuesday"
+      ],
+      "concept": "after_monday"
+    },
+    {
+      "id": "val_012",
+      "category": "conversation",
+      "question": "Hello! How are you doing?",
+      "expected": "I am well, thank you",
+      "acceptable": [
+        "I am well, thank you"
+      ],
+      "concept": "conv_hi"
+    },
+    {
+      "id": "val_013",
+      "category": "unknown",
+      "question": "What is the weather like on Planet Zeta?",
+      "expected": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "concept": "unk_lottery"
+    }
+  ]
+}

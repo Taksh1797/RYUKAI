@@ -1,0 +1,249 @@
+{
+  "questions": [
+    {
+      "id": "arith_001",
+      "category": "arithmetic",
+      "question": "What is 2 + 2?",
+      "expected": "4",
+      "acceptable": ["4", "four"]
+    },
+    {
+      "id": "arith_002",
+      "category": "arithmetic",
+      "question": "What is 5 * 6?",
+      "expected": "30",
+      "acceptable": ["30", "thirty"]
+    },
+    {
+      "id": "arith_003",
+      "category": "arithmetic",
+      "question": "What is 10 - 3?",
+      "expected": "7",
+      "acceptable": ["7", "seven"]
+    },
+    {
+      "id": "arith_004",
+      "category": "arithmetic",
+      "question": "What is 8 / 2?",
+      "expected": "4",
+      "acceptable": ["4", "four"]
+    },
+    {
+      "id": "arith_005",
+      "category": "arithmetic",
+      "question": "What is 7 + 8?",
+      "expected": "15",
+      "acceptable": ["15", "fifteen"]
+    },
+    {
+      "id": "geo_001",
+      "category": "general_knowledge",
+      "question": "What is the capital of France?",
+      "expected": "Paris",
+      "acceptable": ["Paris"]
+    },
+    {
+      "id": "geo_002",
+      "category": "general_knowledge",
+      "question": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "acceptable": ["Tokyo"]
+    },
+    {
+      "id": "geo_003",
+      "category": "general_knowledge",
+      "question": "What is the capital of Germany?",
+      "expected": "Berlin",
+      "acceptable": ["Berlin"]
+    },
+    {
+      "id": "geo_004",
+      "category": "general_knowledge",
+      "question": "What is the largest ocean?",
+      "expected": "Pacific",
+      "acceptable": ["Pacific", "Pacific Ocean"]
+    },
+    {
+      "id": "geo_005",
+      "category": "general_knowledge",
+      "question": "What is the tallest mountain?",
+      "expected": "Mount Everest",
+      "acceptable": ["Mount Everest", "Everest"]
+    },
+    {
+      "id": "sci_001",
+      "category": "basic_science",
+      "question": "What is H2O?",
+      "expected": "water",
+      "acceptable": ["water", "Water"]
+    },
+    {
+      "id": "sci_002",
+      "category": "basic_science",
+      "question": "What planet is closest to the Sun?",
+      "expected": "Mercury",
+      "acceptable": ["Mercury"]
+    },
+    {
+      "id": "sci_003",
+      "category": "basic_science",
+      "question": "What gas do plants produce?",
+      "expected": "oxygen",
+      "acceptable": ["oxygen", "Oxygen", "O2"]
+    },
+    {
+      "id": "sci_004",
+      "category": "basic_science",
+      "question": "What is the chemical symbol for gold?",
+      "expected": "Au",
+      "acceptable": ["Au"]
+    },
+    {
+      "id": "sci_005",
+      "category": "basic_science",
+      "question": "How many bones in an adult human body?",
+      "expected": "206",
+      "acceptable": ["206", "two hundred six"]
+    },
+    {
+      "id": "prog_001",
+      "category": "programming",
+      "question": "What does CPU stand for?",
+      "expected": "Central Processing Unit",
+      "acceptable": ["Central Processing Unit", "central processing unit"]
+    },
+    {
+      "id": "prog_002",
+      "category": "programming",
+      "question": "What does RAM stand for?",
+      "expected": "Random Access Memory",
+      "acceptable": ["Random Access Memory", "random access memory"]
+    },
+    {
+      "id": "prog_003",
+      "category": "programming",
+      "question": "What is a loop in programming?",
+      "expected": "repeats code",
+      "acceptable": ["repeats", "repeat", "iteration", "iterates"]
+    },
+    {
+      "id": "prog_004",
+      "category": "programming",
+      "question": "What does HTML stand for?",
+      "expected": "HyperText Markup Language",
+      "acceptable": ["HyperText Markup Language", "hypertext markup language"]
+    },
+    {
+      "id": "prog_005",
+      "category": "programming",
+      "question": "What is a variable?",
+      "expected": "stores a value",
+      "acceptable": ["stores", "value", "holds", "data"]
+    },
+    {
+      "id": "instr_001",
+      "category": "instruction",
+      "question": "Count to 5.",
+      "expected": "1 2 3 4 5",
+      "acceptable": ["1", "2", "3", "4", "5"]
+    },
+    {
+      "id": "instr_002",
+      "category": "instruction",
+      "question": "Name three colors.",
+      "expected": "red blue green",
+      "acceptable": ["red", "blue", "green", "yellow", "orange", "purple", "black", "white"]
+    },
+    {
+      "id": "instr_003",
+      "category": "instruction",
+      "question": "Complete: The cat sat on the",
+      "expected": "mat",
+      "acceptable": ["mat", "floor", "chair", "bed", "sofa"]
+    },
+    {
+      "id": "instr_004",
+      "category": "instruction",
+      "question": "Say hello in Spanish.",
+      "expected": "Hola",
+      "acceptable": ["Hola", "hola"]
+    },
+    {
+      "id": "instr_005",
+      "category": "instruction",
+      "question": "What comes after Monday?",
+      "expected": "Tuesday",
+      "acceptable": ["Tuesday"]
+    },
+    {
+      "id": "conv_001",
+      "category": "conversation",
+      "question": "Hi, how are you?",
+      "expected": "I am well",
+      "acceptable": ["well", "good", "fine", "okay", "great"]
+    },
+    {
+      "id": "conv_002",
+      "category": "conversation",
+      "question": "What is your name?",
+      "expected": "RYUKAI",
+      "acceptable": ["RYUKAI", "Ryukai", "ryukai", "model", "assistant"]
+    },
+    {
+      "id": "conv_003",
+      "category": "conversation",
+      "question": "Can you help me?",
+      "expected": "Yes, I can help",
+      "acceptable": ["yes", "help", "sure", "can"]
+    },
+    {
+      "id": "conv_004",
+      "category": "conversation",
+      "question": "Thank you.",
+      "expected": "You're welcome",
+      "acceptable": ["welcome", "welcome", "you're welcome", "anytime"]
+    },
+    {
+      "id": "conv_005",
+      "category": "conversation",
+      "question": "Goodbye.",
+      "expected": "Goodbye",
+      "acceptable": ["goodbye", "bye", "see you", "farewell"]
+    },
+    {
+      "id": "fact_001",
+      "category": "general_knowledge",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected": "Shakespeare",
+      "acceptable": ["Shakespeare", "William Shakespeare"]
+    },
+    {
+      "id": "fact_002",
+      "category": "general_knowledge",
+      "question": "What year did World War 2 end?",
+      "expected": "1945",
+      "acceptable": ["1945"]
+    },
+    {
+      "id": "fact_003",
+      "category": "general_knowledge",
+      "question": "What is the speed of light?",
+      "expected": "299792458 m/s",
+      "acceptable": ["299792458", "300000000", "3e8", "299792 km/s"]
+    },
+    {
+      "id": "fact_004",
+      "category": "general_knowledge",
+      "question": "How many continents?",
+      "expected": "7",
+      "acceptable": ["7", "seven"]
+    },
+    {
+      "id": "fact_005",
+      "category": "general_knowledge",
+      "question": "What is the largest planet?",
+      "expected": "Jupiter",
+      "acceptable": ["Jupiter"]
+    }
+  ]
+}

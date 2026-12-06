@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "aru_000",
+      "category": "arithmetic_unseen",
+      "question": "What is 13 + 14?",
+      "expected": "27",
+      "acceptable": [
+        "27"
+      ],
+      "concept": "unseen_operands"
+    },
+    {
+      "id": "aru_001",
+      "category": "arithmetic_unseen",
+      "question": "What is 21 - 8?",
+      "expected": "13",
+      "acceptable": [
+        "13"
+      ],
+      "concept": "unseen_operands"
+    },
+    {
+      "id": "aru_002",
+      "category": "arithmetic_unseen",
+      "question": "What is 14 * 15?",
+      "expected": "210",
+      "acceptable": [
+        "210"
+      ],
+      "concept": "unseen_operands"
+    },
+    {
+      "id": "aru_003",
+      "category": "arithmetic_unseen",
+      "question": "What is 64 / 8?",
+      "expected": "8",
+      "acceptable": [
+        "8"
+      ],
+      "concept": "unseen_operands"
+    },
+    {
+      "id": "aru_004",
+      "category": "arithmetic_unseen",
+      "question": "What is 11 * 13?",
+      "expected": "143",
+      "acceptable": [
+        "143"
+      ],
+      "concept": "unseen_operands"
+    },
+    {
+      "id": "aru_005",
+      "category": "arithmetic_unseen",
+      "question": "What is 33 + 19?",
+      "expected": "52",
+      "acceptable": [
+        "52"
+      ],
+      "concept": "unseen_operands"
+    }
+  ]
+}

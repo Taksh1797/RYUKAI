@@ -1,0 +1,9026 @@
+Q: What is 82 + 15?
+A: 97
+Q: What is the capital of Spain?
+A: Madrid
+Q: How many planets are in our solar system?
+A: 8
+Q: What does Python stand for?
+A: It does not stand for anything; Python is named after a snake
+Q: Name two colors.
+A: Red and blue
+Q: Hi there!
+A: Hello! How can I help you?
+Q: What is the current price of gold?
+A: I don't know. I do not have current market data.
+Q: What is 4 - 36?
+A: -32
+Q: Which city is the capital of Spain?
+A: Madrid
+Q: Which planet is known as the red planet?
+A: Mars
+Q: What is a list in Python?
+A: An ordered collection of values
+Q: Name three fruits.
+A: Apple, banana, and grape
+Q: How are you?
+A: I am doing well. How are you?
+Q: What time is it right now?
+A: I don't know. I do not have access to a clock.
+Q: What is 8 * 8?
+A: 64
+Q: What is the capital of Portugal?
+A: Lisbon
+Q: What is the Sun mostly made of?
+A: Hydrogen
+Q: What is a dictionary in Python?
+A: A collection of key and value pairs
+Q: List the first five numbers.
+A: 1 2 3 4 5
+Q: Are you a helpful assistant?
+A: Yes, I am here to help.
+Q: Who will win the next election?
+A: I don't know. I cannot predict the future.
+Q: What is 120 / 5?
+A: 24
+Q: Which city is the capital of Portugal?
+A: Lisbon
+Q: What gas do humans need to breathe?
+A: Oxygen
+Q: What keyword defines a function in Python?
+A: def
+Q: Tell me something interesting.
+A: Octopuses have three hearts.
+Q: What did I have for breakfast yesterday?
+A: I don't know. I have no memory between conversations.
+Q: What is 14 + 87?
+A: 101
+Q: What is the capital of Greece?
+A: Athens
+Q: What gas do humans exhale?
+A: Carbon dioxide
+Q: What keyword repeats a block of code in Python?
+A: for or while
+Q: Count to 20.
+A: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+Q: Tell me a short joke.
+A: Why did the computer go to school? To get a megabyte.
+Q: What is my house address?
+A: I don't know. I do not have access to your personal information.
+Q: What is 95 - 9?
+A: 86
+Q: Which city is the capital of Greece?
+A: Athens
+Q: What is the symbol for iron?
+A: Fe
+Q: What is a comment in code?
+A: Text that is ignored by the computer
+Q: What comes after Tuesday?
+A: Wednesday
+Q: I had a rough day.
+A: I am sorry to hear that. Is there anything I can do?
+Q: What is the exact answer to this question I have never seen before?
+A: I don't know. Please give me more context.
+Q: What is 3 * 19?
+A: 57
+Q: What is the capital of Turkey?
+A: Ankara
+Q: What is the symbol for silver?
+A: Ag
+Q: What symbol starts a comment in Python?
+A: The hash symbol
+Q: What comes before Friday?
+A: Thursday
+Q: That is very kind of you.
+A: Thank you, that is what I am here for.
+Q: When will it rain tomorrow?
+A: I don't know. I cannot see the weather.
+Q: What is 28 / 14?
+A: 2
+Q: Which city is the capital of Turkey?
+A: Ankara
+Q: What is the symbol for sodium?
+A: Na
+Q: What is a boolean?
+A: A value that is either true or false
+Q: Say thanks in French.
+A: Merci
+Q: Can we talk about animals?
+A: Of course. What animal would you like to talk about?
+Q: What is a brand name that does not exist?
+A: I don't know. I cannot make up facts about things that do not exist.
+Q: What is 4 + 12?
+A: 16
+Q: What is the capital of Poland?
+A: Warsaw
+Q: What is the symbol for nitrogen?
+A: N
+Q: What does a variable store?
+A: A value for later use
+Q: Say good morning in French.
+A: Bonjour
+Q: What is your favorite animal?
+A: I like octopuses because they are very clever.
+Q: How many steps did I walk today?
+A: I don't know. I do not have access to your devices.
+Q: What is 28 - 2?
+A: 26
+Q: Which city is the capital of Poland?
+A: Warsaw
+Q: What is the symbol for carbon?
+A: C
+Q: What is an array called in Python?
+A: A list
+Q: Say goodbye in French.
+A: Au revoir
+Q: Thanks a lot.
+A: You are welcome. Anything else I can help with?
+Q: What was the population of the fictional town of Millbrook in 1999?
+A: I don't know. That town is not something I have information about.
+Q: What is 17 * 20?
+A: 340
+Q: What is the capital of Norway?
+A: Oslo
+Q: What is the symbol for oxygen?
+A: O
+Q: What is JSON used for?
+A: Storing and sharing data
+Q: What comes after the letter B?
+A: C
+Q: Goodbye!
+A: Goodbye! It was nice talking with you.
+Q: What is 18 / 1?
+A: 18
+Q: Which city is the capital of Norway?
+A: Oslo
+Q: What is the symbol for helium?
+A: He
+Q: What do square brackets do in a list?
+A: Held the values inside
+Q: What comes before the letter M?
+A: L
+Q: See you soon.
+A: See you soon. Take care!
+Q: What is 26 + 92?
+A: 118
+Q: What is the capital of Sweden?
+A: Stockholm
+Q: What is the symbol for copper?
+A: Cu
+Q: What do curly braces do in a dictionary?
+A: Hold the key and value pairs
+Q: How do you greet someone kindly?
+A: With hello and a smile
+Q: I like the color blue.
+A: Blue is a nice calm color.
+Q: What is 84 - 23?
+A: 61
+Q: Which city is the capital of Sweden?
+A: Stockholm
+Q: What is the symbol for zinc?
+A: Zn
+Q: What is an if statement used for?
+A: Choosing between actions
+Q: How do you say please in Spanish?
+A: Por favor
+Q: Which is better, cats or dogs?
+A: Both are wonderful. Do you have one at home?
+Q: What is 18 * 14?
+A: 252
+Q: What is the capital of Denmark?
+A: Copenhagen
+Q: What is the symbol for potassium?
+A: K
+Q: What does an import statement do?
+A: Loads another module into your program
+Q: Complete: two plus two is
+A: four
+Q: What should I do to learn something new?
+A: Start small, practice daily, and ask questions.
+Q: What is 120 / 8?
+A: 15
+Q: Which city is the capital of Denmark?
+A: Copenhagen
+Q: What is the symbol for calcium?
+A: Ca
+Q: What is a string?
+A: Text enclosed in quotes
+Q: Complete: the moon orbits the
+A: Earth
+Q: Hello
+A: Hello! How can I help you today?
+Q: What is 76 + 36?
+A: 112
+Q: What is the capital of Netherlands?
+A: Amsterdam
+Q: What is the symbol for chlorine?
+A: Cl
+Q: What is an integer?
+A: A whole number
+Q: Complete: a fish lives in
+A: water
+Q: What is 1 - 21?
+A: -20
+Q: Which city is the capital of Netherlands?
+A: Amsterdam
+Q: What is the formula for carbon dioxide?
+A: CO2
+Q: What is a float?
+A: A number with a decimal point
+Q: Complete: birds build a
+A: nest
+Q: What is 23 * 14?
+A: 322
+Q: What is the capital of Belgium?
+A: Brussels
+Q: What is the formula for table salt?
+A: NaCl
+Q: What operator adds two numbers?
+A: The plus sign
+Q: Give one good habit.
+A: Drinking water every day
+Q: What is 99 / 11?
+A: 9
+Q: Which city is the capital of Belgium?
+A: Brussels
+Q: What is the formula for hydrogen peroxide?
+A: H2O2
+Q: What operator multiplies two numbers?
+A: The asterisk
+Q: Give one healthy food.
+A: An apple
+Q: What is 20 + 28?
+A: 48
+Q: What is the capital of Ireland?
+A: Dublin
+Q: What is the formula for methane?
+A: CH4
+Q: What does a print function do?
+A: Shows text on the screen
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: What is 98 - 11?
+A: 87
+Q: Which city is the capital of Ireland?
+A: Dublin
+Q: What is the formula for ammonia?
+A: NH3
+Q: What does a bug mean in code?
+A: A mistake that makes the program misbehave
+Q: What is 4 * 3?
+A: 12
+Q: What is the capital of Finland?
+A: Helsinki
+Q: What force pulls objects toward the Earth?
+A: Gravity
+Q: What is debugging?
+A: Finding and fixing bugs
+Q: What is 52 / 13?
+A: 4
+Q: Which city is the capital of Finland?
+A: Helsinki
+Q: What is the force of objects rubbing together called?
+A: Friction
+Q: What is an algorithm?
+A: A step by step set of instructions
+Q: What is 46 + 45?
+A: 91
+Q: What is the capital of Switzerland?
+A: Bern
+Q: What is the energy the Sun gives called?
+A: Light energy
+Q: What does a loop do?
+A: Repeats code
+Q: What is 78 - 17?
+A: 61
+Q: Which city is the capital of Switzerland?
+A: Bern
+Q: What is the process of water turning to vapor?
+A: Evaporation
+Q: What does a conditional do?
+A: Checks a condition before acting
+Q: What is 2 * 24?
+A: 48
+Q: What is the capital of Austria?
+A: Vienna
+Q: What is the process of vapor turning to liquid?
+A: Condensation
+Q: What is a parameter?
+A: A value a function accepts
+Q: What is 270 / 15?
+A: 18
+Q: Which city is the capital of Austria?
+A: Vienna
+Q: What do flowers need from the Sun to grow?
+A: Sunlight
+Q: What is a return value?
+A: The result a function gives back
+Q: What is 16 + 49?
+A: 65
+Q: What is the capital of Canada?
+A: Ottawa
+Q: What is the largest organ of the human body?
+A: The skin
+Q: What is an object in object oriented code?
+A: A thing that bundles data and behavior
+Q: What is 11 - 10?
+A: 1
+Q: Which city is the capital of Canada?
+A: Ottawa
+Q: What pumps blood through the body?
+A: The heart
+Q: What is an interface?
+A: The way two systems talk to each other
+Q: What is 21 * 20?
+A: 420
+Q: What is the capital of Brazil?
+A: Brasilia
+Q: What is the chemical formula for water?
+A: H2O
+Q: What does GPU stand for?
+A: Graphics Processing Unit
+Q: What is 228 / 12?
+A: 19
+Q: Which city is the capital of Brazil?
+A: Brasilia
+Q: What is 25 + 91?
+A: 116
+Q: What is the capital of Mexico?
+A: Mexico City
+Q: What is 9 - 2?
+A: 7
+Q: Which city is the capital of Mexico?
+A: Mexico City
+Q: What is 22 * 8?
+A: 176
+Q: What is the capital of Egypt?
+A: Cairo
+Q: What is 250 / 25?
+A: 10
+Q: Which city is the capital of Egypt?
+A: Cairo
+Q: What is 11 + 30?
+A: 41
+Q: What is the capital of India?
+A: New Delhi
+Q: What is 13 - 7?
+A: 6
+Q: Which city is the capital of India?
+A: New Delhi
+Q: What is 9 * 15?
+A: 135
+Q: What is the capital of China?
+A: Beijing
+Q: What is 252 / 21?
+A: 12
+Q: Which city is the capital of China?
+A: Beijing
+Q: What is 21 + 48?
+A: 69
+Q: What is the capital of Russia?
+A: Moscow
+Q: What is 46 - 7?
+A: 39
+Q: Which city is the capital of Russia?
+A: Moscow
+Q: What is 22 * 9?
+A: 198
+Q: What is the capital of Australia?
+A: Canberra
+Q: What is 506 / 23?
+A: 22
+Q: Which city is the capital of Australia?
+A: Canberra
+Q: What is 83 + 10?
+A: 93
+Q: What is the capital of South Korea?
+A: Seoul
+Q: What is 78 - 82?
+A: -4
+Q: Which city is the capital of South Korea?
+A: Seoul
+Q: What is 6 * 18?
+A: 108
+Q: What is the capital of Thailand?
+A: Bangkok
+Q: What is 192 / 24?
+A: 8
+Q: Which city is the capital of Thailand?
+A: Bangkok
+Q: What is 21 + 60?
+A: 81
+Q: What is the capital of Vietnam?
+A: Hanoi
+Q: What is 49 - 9?
+A: 40
+Q: Which city is the capital of Vietnam?
+A: Hanoi
+Q: What is 21 * 23?
+A: 483
+Q: What is the smallest planet in the solar system?
+A: Mercury
+Q: What is 144 / 18?
+A: 8
+Q: What is the deepest ocean?
+A: The Pacific Ocean
+Q: What is 88 + 42?
+A: 130
+Q: How many continents are there on Earth?
+A: 7
+Q: What is 99 - 8?
+A: 91
+Q: What planet do we live on?
+A: Earth
+Q: What is 8 * 2?
+A: 16
+Q: How many days are in a common year?
+A: 365
+Q: What is 143 / 11?
+A: 13
+Q: How many days are in a leap year?
+A: 366
+Q: What is 35 + 9?
+A: 44
+Q: What is the largest desert on Earth?
+A: The Sahara
+Q: What is 28 - 21?
+A: 7
+Q: What is the longest river in the world?
+A: The Nile
+Q: What is 7 * 21?
+A: 147
+Q: What color is the sky on a clear day?
+A: Blue
+Q: What is 208 / 16?
+A: 13
+Q: What do bees make?
+A: Honey
+Q: What is 83 + 59?
+A: 142
+Q: What is the largest land animal?
+A: The elephant
+Q: What is 19 - 34?
+A: -15
+Q: What is the fastest land animal?
+A: The cheetah
+Q: What is 5 * 8?
+A: 40
+Q: What is the national currency of Japan?
+A: The yen
+Q: What is 432 / 24?
+A: 18
+Q: What is the national currency of the United Kingdom?
+A: The pound
+Q: What is 69 + 34?
+A: 103
+Q: What is the national currency of the Eurozone?
+A: The euro
+Q: What is 96 - 55?
+A: 41
+Q: How many legs does a spider have?
+A: 8
+Q: What is 19 * 13?
+A: 247
+Q: How many legs does a dog have?
+A: 4
+Q: What is 96 / 12?
+A: 8
+Q: What season follows winter?
+A: Spring
+Q: What is 18 + 66?
+A: 84
+Q: What month comes after July?
+A: August
+Q: What is 64 - 3?
+A: 61
+Q: How many hours are in a day?
+A: 24
+Q: What is 25 * 2?
+A: 50
+Q: How many minutes are in an hour?
+A: 60
+Q: What is 20 / 4?
+A: 5
+Q: How many seconds are in a minute?
+A: 60
+Q: What is 81 + 21?
+A: 102
+Q: What is the boiling point of water in Celsius?
+A: 100 degrees
+Q: What is 88 - 55?
+A: 33
+Q: What is the freezing point of water in Celsius?
+A: 0 degrees
+Q: What is 20 * 3?
+A: 60
+Q: What sound does a dog make?
+A: A bark
+Q: What is 169 / 13?
+A: 13
+Q: What sound does a cat make?
+A: A meow
+Q: What is 77 + 60?
+A: 137
+Q: What sound does a cow make?
+A: A moo
+Q: What is 68 - 33?
+A: 35
+Q: What sound does a sheep make?
+A: A baa
+Q: What is 18 * 1?
+A: 18
+Q: What sound does a duck make?
+A: A quack
+Q: What is 528 / 22?
+A: 24
+Q: What sound does a chicken make?
+A: A cluck or cock-a-doodle-do
+Q: What is 15 + 88?
+A: 103
+Q: What sound does a horse make?
+A: A neigh
+Q: What is 69 - 13?
+A: 56
+Q: What sound does a frog make?
+A: A croak
+Q: What is 9 * 25?
+A: 225
+Q: What sound does an owl make?
+A: A hoot
+Q: What is 231 / 21?
+A: 11
+Q: What does a bee make?
+A: Honey
+Q: What is 15 + 38?
+A: 53
+Q: Where does a bird live?
+A: In a nest
+Q: What is 56 - 3?
+A: 53
+Q: Where does a fish live?
+A: In water
+Q: What is 15 * 1?
+A: 15
+Q: Where does a rabbit live?
+A: In a burrow
+Q: What is 576 / 24?
+A: 24
+Q: Where does a spider live?
+A: In a web
+Q: What is 34 + 65?
+A: 99
+Q: What do caterpillars become?
+A: Butterflies
+Q: What is 98 - 12?
+A: 86
+Q: What do tadpoles become?
+A: Frogs
+Q: What is 17 * 4?
+A: 68
+Q: What do larvae become?
+A: Adult insects, usually through metamorphosis
+Q: What is 210 / 21?
+A: 10
+Q: Are whales fish?
+A: No, whales are mammals
+Q: What is 82 + 65?
+A: 147
+Q: Are sharks fish?
+A: Yes, sharks are fish
+Q: What is 78 - 26?
+A: 52
+Q: Are dolphins mammals?
+A: Yes, dolphins are mammals
+Q: What is 5 * 12?
+A: 60
+Q: What do herbivores eat?
+A: Plants
+Q: What is 150 / 25?
+A: 6
+Q: What do carnivores eat?
+A: Meat
+Q: What is 70 + 68?
+A: 138
+Q: What do omnivores eat?
+A: Both plants and animals
+Q: What is 1 - 42?
+A: -41
+Q: What is a group of lions called?
+A: A pride
+Q: What is 16 * 1?
+A: 16
+Q: What is a group of sheep called?
+A: A flock
+Q: What is 48 / 4?
+A: 12
+Q: What is a group of fish called?
+A: A school
+Q: What is 40 + 31?
+A: 71
+Q: What is a baby horse called?
+A: A foal
+Q: What is 8 - 16?
+A: -8
+Q: What is a baby cat called?
+A: A kitten
+Q: What is 19 * 3?
+A: 57
+Q: What is a baby dog called?
+A: A puppy
+Q: What is 72 / 3?
+A: 24
+Q: What is a baby bird called?
+A: A chick
+Q: What is 63 + 9?
+A: 72
+Q: What are mammals?
+A: Animals that nurse their young with milk
+Q: What is 98 - 35?
+A: 63
+Q: What do reptiles lay?
+A: Eggs, usually
+Q: What is 25 * 5?
+A: 125
+Q: What is migration?
+A: When animals travel between habitats each season
+Q: What is 110 / 5?
+A: 22
+Q: How does a tortoise move?
+A: Slowly, with four legs and a shell on its back
+Q: What is 61 + 71?
+A: 132
+Q: What covers the body of a fish?
+A: Scales
+Q: What is 22 - 17?
+A: 5
+Q: What covers the body of a bird?
+A: Feathers
+Q: What is 98 / 14?
+A: 7
+Q: What do insects have?
+A: Six legs and three body parts
+Q: What is 70 + 97?
+A: 167
+Q: What is the largest animal in the world?
+A: The blue whale
+Q: What is 94 - 26?
+A: 68
+Q: What is the tallest animal?
+A: The giraffe
+Q: What is 23 * 10?
+A: 230
+Q: What animal carries its babies in a pouch?
+A: The kangaroo
+Q: What is 286 / 13?
+A: 22
+Q: What is the capital of Italy?
+A: Rome
+Q: What is 84 + 48?
+A: 132
+Q: What is 57 - 67?
+A: -10
+Q: What is 15 * 4?
+A: 60
+Q: What is 64 / 8?
+A: 8
+Q: What is 9 + 44?
+A: 53
+Q: What is 3 - 9?
+A: -6
+Q: What is 8 * 19?
+A: 152
+Q: What is 8 / 8?
+A: 1
+Q: What is 10 + 91?
+A: 101
+Q: What is 81 - 1?
+A: 80
+Q: What is 8 * 3?
+A: 24
+Q: What is 22 / 2?
+A: 11
+Q: What is 10 + 66?
+A: 76
+Q: What is 31 - 5?
+A: 26
+Q: What is 22 * 16?
+A: 352
+Q: What is 126 / 7?
+A: 18
+Q: What is 17 + 93?
+A: 110
+Q: What is 74 - 16?
+A: 58
+Q: What is 8 * 16?
+A: 128
+Q: What is 13 + 13?
+A: 26
+Q: What is 85 - 7?
+A: 78
+Q: What is 12 * 14?
+A: 168
+Q: What is 210 / 14?
+A: 15
+Q: What is 94 + 7?
+A: 101
+Q: What is 87 - 84?
+A: 3
+Q: What is 21 * 4?
+A: 84
+Q: What is 26 / 2?
+A: 13
+Q: What is 94 + 44?
+A: 138
+Q: What is 14 - 32?
+A: -18
+Q: What is 7 * 7?
+A: 49
+Q: What is 270 / 18?
+A: 15
+Q: What is 18 + 55?
+A: 73
+Q: What is 24 - 9?
+A: 15
+Q: What is 15 * 8?
+A: 120
+Q: What is 45 / 3?
+A: 15
+Q: What is 71 + 13?
+A: 84
+Q: What is 7 - 70?
+A: -63
+Q: What is 1 * 3?
+A: 3
+Q: What is 200 / 25?
+A: 8
+Q: What is 22 + 53?
+A: 75
+Q: What is 63 - 16?
+A: 47
+Q: What is 7 * 13?
+A: 91
+Q: What is 12 / 2?
+A: 6
+Q: What is 49 + 1?
+A: 50
+Q: What is 50 - 17?
+A: 33
+Q: What is 15 * 10?
+A: 150
+Q: What is 322 / 14?
+A: 23
+Q: What is 94 + 72?
+A: 166
+Q: What is 85 - 92?
+A: -7
+Q: What is 16 * 5?
+A: 80
+Q: What is 70 / 7?
+A: 10
+Q: What is 28 + 8?
+A: 36
+Q: What is 75 - 24?
+A: 51
+Q: What is 18 * 2?
+A: 36
+Q: What is 264 / 24?
+A: 11
+Q: What is 8 + 7?
+A: 15
+Q: What is 75 - 8?
+A: 67
+Q: What is 17 * 17?
+A: 289
+Q: What is 12 / 6?
+A: 2
+Q: What is 66 + 11?
+A: 77
+Q: What is 176 / 22?
+A: 8
+Q: What is 52 + 16?
+A: 68
+Q: What is 73 - 16?
+A: 57
+Q: What is 19 * 20?
+A: 380
+Q: What is 40 / 2?
+A: 20
+Q: What is 11 + 54?
+A: 65
+Q: What is 85 - 10?
+A: 75
+Q: What is 19 * 17?
+A: 323
+Q: What is 27 + 86?
+A: 113
+Q: What is 92 - 11?
+A: 81
+Q: What is 8 * 9?
+A: 72
+Q: What is 65 / 13?
+A: 5
+Q: What is 86 + 83?
+A: 169
+Q: What is 39 - 59?
+A: -20
+Q: What is 11 * 25?
+A: 275
+Q: What is 3 / 3?
+A: 1
+Q: What is 59 + 80?
+A: 139
+Q: What is 73 - 7?
+A: 66
+Q: What is 3 * 18?
+A: 54
+Q: What is 119 / 7?
+A: 17
+Q: What is 34 + 17?
+A: 51
+Q: What is 45 - 5?
+A: 40
+Q: What is 8 * 12?
+A: 96
+Q: What is 60 / 10?
+A: 6
+Q: What is 57 + 70?
+A: 127
+Q: What is 91 - 20?
+A: 71
+Q: What is 20 * 21?
+A: 420
+Q: What is 17 / 17?
+A: 1
+Q: What is 86 + 71?
+A: 157
+Q: What is 39 - 85?
+A: -46
+Q: What is 4 * 5?
+A: 20
+Q: What is 36 / 9?
+A: 4
+Q: What is 14 + 96?
+A: 110
+Q: What is 71 - 3?
+A: 68
+Q: What is 9 * 10?
+A: 90
+Q: What is 140 / 20?
+A: 7
+Q: What is 92 + 44?
+A: 136
+Q: What is 27 - 88?
+A: -61
+Q: What is 21 * 9?
+A: 189
+Q: What is 272 / 17?
+A: 16
+Q: What is 33 + 7?
+A: 40
+Q: What is 12 - 28?
+A: -16
+Q: What is 9 * 2?
+A: 18
+Q: What is 11 / 1?
+A: 11
+Q: What is 99 + 17?
+A: 116
+Q: What is 82 - 34?
+A: 48
+Q: What is 6 * 24?
+A: 144
+Q: What is 91 + 55?
+A: 146
+Q: What is 72 - 2?
+A: 70
+Q: What is 115 / 23?
+A: 5
+Q: What is 70 + 5?
+A: 75
+Q: What is 48 - 19?
+A: 29
+Q: What is 14 * 5?
+A: 70
+Q: What is 20 / 2?
+A: 10
+Q: What is 47 + 6?
+A: 53
+Q: What is 46 - 14?
+A: 32
+Q: What is 88 / 22?
+A: 4
+Q: What is 46 + 72?
+A: 118
+Q: What is 53 - 40?
+A: 13
+Q: What is 24 * 5?
+A: 120
+Q: What is 48 / 8?
+A: 6
+Q: What is 23 + 53?
+A: 76
+Q: What is 4 - 6?
+A: -2
+Q: What is 24 * 11?
+A: 264
+Q: What is 308 / 14?
+A: 22
+Q: What is 95 + 32?
+A: 127
+Q: What is 35 - 21?
+A: 14
+Q: What is 23 * 4?
+A: 92
+Q: What is 26 / 13?
+A: 2
+Q: What is 61 + 29?
+A: 90
+Q: What is 26 - 53?
+A: -27
+Q: What is 15 * 12?
+A: 180
+Q: What is 80 / 10?
+A: 8
+Q: What is 29 + 4?
+A: 33
+Q: What is 13 * 11?
+A: 143
+Q: What is 27 / 9?
+A: 3
+Q: What is 99 + 36?
+A: 135
+Q: What is 45 - 83?
+A: -38
+Q: What is 17 * 13?
+A: 221
+Q: What is 396 / 22?
+A: 18
+Q: What is 43 + 4?
+A: 47
+Q: What is 15 - 17?
+A: -2
+Q: What is 6 * 19?
+A: 114
+Q: What is 18 / 9?
+A: 2
+Q: What is 14 + 77?
+A: 91
+Q: What is 56 - 6?
+A: 50
+Q: What is 280 / 14?
+A: 20
+Q: What is 66 + 15?
+A: 81
+Q: What is 50 - 25?
+A: 25
+Q: What is 322 / 23?
+A: 14
+Q: What is 1 + 67?
+A: 68
+Q: What is 69 - 1?
+A: 68
+Q: What is 66 / 3?
+A: 22
+Q: What is 43 + 80?
+A: 123
+Q: What is 41 - 43?
+A: -2
+Q: What is 4 * 24?
+A: 96
+Q: What is 170 / 10?
+A: 17
+Q: What is 40 + 86?
+A: 126
+Q: What is 53 - 21?
+A: 32
+Q: What is 13 * 23?
+A: 299
+Q: What is 180 / 10?
+A: 18
+Q: What is 17 + 25?
+A: 42
+Q: What is 54 - 13?
+A: 41
+Q: What is 22 * 24?
+A: 528
+Q: What is 120 / 6?
+A: 20
+Q: What is 73 + 39?
+A: 112
+Q: What is 52 - 71?
+A: -19
+Q: What is 1 * 10?
+A: 10
+Q: What is 70 / 10?
+A: 7
+Q: What is 56 + 75?
+A: 131
+Q: What is 78 - 42?
+A: 36
+Q: What is 11 * 15?
+A: 165
+Q: What is 225 / 15?
+A: 15
+Q: What is 87 + 28?
+A: 115
+Q: What is 66 - 61?
+A: 5
+Q: What is 24 * 6?
+A: 144
+Q: What is 66 / 22?
+A: 3
+Q: What is 37 + 66?
+A: 103
+Q: What is 85 - 22?
+A: 63
+Q: What is 3 * 25?
+A: 75
+Q: What is 176 / 8?
+A: 22
+Q: What is 40 + 29?
+A: 69
+Q: What is 26 - 10?
+A: 16
+Q: What is 1 * 2?
+A: 2
+Q: What is 128 / 8?
+A: 16
+Q: What is 79 + 99?
+A: 178
+Q: What is 10 - 59?
+A: -49
+Q: What is 14 * 21?
+A: 294
+Q: What is 133 / 19?
+A: 7
+Q: What is 92 + 90?
+A: 182
+Q: What is 50 - 64?
+A: -14
+Q: What is 13 * 8?
+A: 104
+Q: What is 105 / 5?
+A: 21
+Q: What is 89 + 1?
+A: 90
+Q: What is 97 - 14?
+A: 83
+Q: What is 25 * 14?
+A: 350
+Q: What is 90 + 67?
+A: 157
+Q: What is 60 - 7?
+A: 53
+Q: What is 18 * 8?
+A: 144
+Q: What is 60 / 4?
+A: 15
+Q: What is 18 + 60?
+A: 78
+Q: What is 86 - 17?
+A: 69
+Q: What is 18 * 20?
+A: 360
+Q: What is 275 / 11?
+A: 25
+Q: What is 57 + 79?
+A: 136
+Q: What is 93 - 33?
+A: 60
+Q: What is 14 * 18?
+A: 252
+Q: What is 90 / 15?
+A: 6
+Q: What is 96 + 61?
+A: 157
+Q: What is 58 - 34?
+A: 24
+Q: What is 25 * 8?
+A: 200
+Q: What is 189 / 21?
+A: 9
+Q: What is 99 + 67?
+A: 166
+Q: What is 63 - 81?
+A: -18
+Q: What is 45 / 15?
+A: 3
+Q: What is 92 + 37?
+A: 129
+Q: What is 31 - 35?
+A: -4
+Q: What is 11 * 11?
+A: 121
+Q: What is 54 / 18?
+A: 3
+Q: What is 18 + 20?
+A: 38
+Q: What is 30 - 13?
+A: 17
+Q: What is 23 * 5?
+A: 115
+Q: What is 161 / 23?
+A: 7
+Q: What is 9 + 54?
+A: 63
+Q: What is 53 - 6?
+A: 47
+Q: What is 18 * 15?
+A: 270
+Q: What is 27 + 54?
+A: 81
+Q: What is 19 * 23?
+A: 437
+Q: What is 25 / 1?
+A: 25
+Q: What is 74 + 49?
+A: 123
+Q: What is 62 - 1?
+A: 61
+Q: What is 12 * 10?
+A: 120
+Q: What is 325 / 25?
+A: 13
+Q: What is 54 + 69?
+A: 123
+Q: What is 96 - 48?
+A: 48
+Q: What is 29 + 35?
+A: 64
+Q: What is 56 - 16?
+A: 40
+Q: What is 1 * 13?
+A: 13
+Q: What is 242 / 11?
+A: 22
+Q: What is 87 + 52?
+A: 139
+Q: What is 93 - 22?
+A: 71
+Q: What is 15 * 5?
+A: 75
+Q: What is 360 / 20?
+A: 18
+Q: What is 4 + 51?
+A: 55
+Q: What is 76 - 1?
+A: 75
+Q: What is 3 * 21?
+A: 63
+Q: What is 70 / 14?
+A: 5
+Q: What is 60 + 24?
+A: 84
+Q: What is 7 - 17?
+A: -10
+Q: What is 105 / 7?
+A: 15
+Q: What is 42 + 44?
+A: 86
+Q: What is 98 - 25?
+A: 73
+Q: What is 126 / 14?
+A: 9
+Q: What is 11 + 61?
+A: 72
+Q: What is 2 * 12?
+A: 24
+Q: What is 168 / 8?
+A: 21
+Q: What is 9 + 84?
+A: 93
+Q: What is 6 - 1?
+A: 5
+Q: What is 8 * 7?
+A: 56
+Q: What is 20 / 1?
+A: 20
+Q: What is 20 + 31?
+A: 51
+Q: What is 17 - 16?
+A: 1
+Q: What is 22 * 4?
+A: 88
+Q: What is 60 + 90?
+A: 150
+Q: What is 33 - 50?
+A: -17
+Q: What is 12 * 6?
+A: 72
+Q: What is 400 / 20?
+A: 20
+Q: What is 96 + 92?
+A: 188
+Q: What is 15 - 21?
+A: -6
+Q: What is 10 * 4?
+A: 40
+Q: What is 19 / 19?
+A: 1
+Q: What is 40 + 74?
+A: 114
+Q: What is 87 - 25?
+A: 62
+Q: What is 21 / 7?
+A: 3
+Q: What is 76 + 89?
+A: 165
+Q: What is 81 - 32?
+A: 49
+Q: What is 4 * 23?
+A: 92
+Q: What is 88 + 77?
+A: 165
+Q: What is 16 - 73?
+A: -57
+Q: What is 252 / 18?
+A: 14
+Q: What is 85 + 48?
+A: 133
+Q: What is 9 - 65?
+A: -56
+Q: What is 21 * 11?
+A: 231
+Q: What is 14 / 1?
+A: 14
+Q: What is 63 + 14?
+A: 77
+Q: What is 56 - 62?
+A: -6
+Q: What is 12 * 21?
+A: 252
+Q: What is 345 / 15?
+A: 23
+Q: What is 20 + 56?
+A: 76
+Q: What is 23 - 17?
+A: 6
+Q: What is 62 + 60?
+A: 122
+Q: What is 56 - 53?
+A: 3
+Q: What is 24 * 19?
+A: 456
+Q: What is 99 / 9?
+A: 11
+Q: What is 32 + 12?
+A: 44
+Q: What is 36 - 29?
+A: 7
+Q: What is 8 * 25?
+A: 200
+Q: What is 285 / 15?
+A: 19
+Q: What is 79 + 86?
+A: 165
+Q: What is 49 - 44?
+A: 5
+Q: What is 1 * 16?
+A: 16
+Q: What is 66 / 11?
+A: 6
+Q: What is 63 + 28?
+A: 91
+Q: What is 46 - 52?
+A: -6
+Q: What is 9 * 11?
+A: 99
+Q: What is 180 / 9?
+A: 20
+Q: What is 90 + 36?
+A: 126
+Q: What is 17 * 7?
+A: 119
+Q: What is 24 / 3?
+A: 8
+Q: What is 93 + 53?
+A: 146
+Q: What is 63 - 72?
+A: -9
+Q: What is 368 / 23?
+A: 16
+Q: What is 83 + 92?
+A: 175
+Q: What is 63 - 58?
+A: 5
+Q: What is 52 + 89?
+A: 141
+Q: What is 32 - 20?
+A: 12
+Q: What is 22 * 19?
+A: 418
+Q: What is 192 / 12?
+A: 16
+Q: What is 71 + 68?
+A: 139
+Q: What is 45 - 55?
+A: -10
+Q: What is 24 * 18?
+A: 432
+Q: What is 132 / 11?
+A: 12
+Q: What is 90 + 59?
+A: 149
+Q: What is 35 - 40?
+A: -5
+Q: What is 9 * 8?
+A: 72
+Q: What is 96 / 4?
+A: 24
+Q: What is 25 + 41?
+A: 66
+Q: What is 16 - 24?
+A: -8
+Q: What is 18 * 25?
+A: 450
+Q: What is 138 / 23?
+A: 6
+Q: What is 25 + 28?
+A: 53
+Q: What is 95 - 16?
+A: 79
+Q: What is 9 * 24?
+A: 216
+Q: What is 475 / 19?
+A: 25
+Q: What is 68 + 77?
+A: 145
+Q: What is 37 - 13?
+A: 24
+Q: What is 7 * 10?
+A: 70
+Q: What is 96 / 8?
+A: 12
+Q: What is 23 + 39?
+A: 62
+Q: What is 2 - 23?
+A: -21
+Q: What is 18 * 5?
+A: 90
+Q: What is 7 + 71?
+A: 78
+Q: What is 38 - 6?
+A: 32
+Q: What is 5 * 21?
+A: 105
+Q: What is 400 / 25?
+A: 16
+Q: What is 14 + 2?
+A: 16
+Q: What is 74 - 5?
+A: 69
+Q: What is 16 * 16?
+A: 256
+Q: What is 165 / 15?
+A: 11
+Q: What is 24 + 7?
+A: 31
+Q: What is 33 - 16?
+A: 17
+Q: What is 208 / 13?
+A: 16
+Q: What is 10 + 74?
+A: 84
+Q: What is 5 * 5?
+A: 25
+Q: What is 190 / 19?
+A: 10
+Q: What is 11 + 32?
+A: 43
+Q: What is 16 - 9?
+A: 7
+Q: What is 80 + 29?
+A: 109
+Q: What is 67 - 49?
+A: 18
+Q: What is 15 * 15?
+A: 225
+Q: What is 190 / 10?
+A: 19
+Q: What is 55 + 40?
+A: 95
+Q: What is 73 - 40?
+A: 33
+Q: What is 2 * 20?
+A: 40
+Q: What is 96 / 24?
+A: 4
+Q: What is 98 + 27?
+A: 125
+Q: What is 81 - 28?
+A: 53
+Q: What is 9 * 22?
+A: 198
+Q: What is 18 / 3?
+A: 6
+Q: What is 31 + 23?
+A: 54
+Q: What is 6 * 1?
+A: 6
+Q: What is 89 + 77?
+A: 166
+Q: What is 61 - 38?
+A: 23
+Q: What is 2 * 8?
+A: 16
+Q: What is 230 / 10?
+A: 23
+Q: What is 37 + 90?
+A: 127
+Q: What is 59 - 5?
+A: 54
+Q: What is 189 / 9?
+A: 21
+Q: What is 76 + 85?
+A: 161
+Q: What is 26 - 55?
+A: -29
+Q: What is 4 * 18?
+A: 72
+Q: What is 20 + 35?
+A: 55
+Q: What is 19 - 3?
+A: 16
+Q: What is 2 * 6?
+A: 12
+Q: What is 200 / 10?
+A: 20
+Q: What is 96 + 73?
+A: 169
+Q: What is 37 - 57?
+A: -20
+Q: What is 4 * 15?
+A: 60
+Q: What is 230 / 23?
+A: 10
+Q: What is 90 + 52?
+A: 142
+Q: What is 35 - 65?
+A: -30
+Q: What is 18 * 16?
+A: 288
+Q: What is 77 + 6?
+A: 83
+Q: What is 56 - 42?
+A: 14
+Q: What is 20 * 9?
+A: 180
+Q: What is 3 / 1?
+A: 3
+Q: What is 30 + 87?
+A: 117
+Q: What is 74 - 19?
+A: 55
+Q: What is 1 * 25?
+A: 25
+Q: What is 198 / 22?
+A: 9
+Q: What is 74 + 6?
+A: 80
+Q: What is 98 - 23?
+A: 75
+Q: What is 16 * 17?
+A: 272
+Q: What is 315 / 21?
+A: 15
+Q: What is 36 + 24?
+A: 60
+Q: What is 75 - 28?
+A: 47
+Q: What is 21 * 16?
+A: 336
+Q: What is 48 / 3?
+A: 16
+Q: What is 45 + 53?
+A: 98
+Q: What is 43 - 21?
+A: 22
+Q: What is 66 / 6?
+A: 11
+Q: What is 53 + 89?
+A: 142
+Q: What is 64 - 19?
+A: 45
+Q: What is 22 * 13?
+A: 286
+Q: What is 450 / 25?
+A: 18
+Q: What is 5 + 59?
+A: 64
+Q: What is 12 - 3?
+A: 9
+Q: What is 100 / 4?
+A: 25
+Q: What is 52 + 66?
+A: 118
+Q: What is 1 - 43?
+A: -42
+Q: What is 25 + 67?
+A: 92
+Q: What is 47 - 20?
+A: 27
+Q: What is 25 * 16?
+A: 400
+Q: What is 98 + 7?
+A: 105
+Q: What is 27 - 35?
+A: -8
+Q: What is 150 / 10?
+A: 15
+Q: What is 90 + 63?
+A: 153
+Q: What is 16 - 4?
+A: 12
+Q: What is 184 / 8?
+A: 23
+Q: What is 21 + 40?
+A: 61
+Q: What is 71 - 1?
+A: 70
+Q: What is 15 + 60?
+A: 75
+Q: What is 16 - 11?
+A: 5
+Q: What is 5 * 16?
+A: 80
+Q: What is 66 + 91?
+A: 157
+Q: What is 35 - 54?
+A: -19
+Q: What is 71 + 19?
+A: 90
+Q: What is 20 * 17?
+A: 340
+Q: What is 120 / 24?
+A: 5
+Q: What is 9 + 36?
+A: 45
+Q: What is 99 - 7?
+A: 92
+Q: What is 11 * 17?
+A: 187
+Q: What is 9 / 9?
+A: 1
+Q: What is 37 + 93?
+A: 130
+Q: What is 39 - 32?
+A: 7
+Q: What is 5 * 15?
+A: 75
+Q: What is 288 / 18?
+A: 16
+Q: What is 45 + 43?
+A: 88
+Q: What is 71 - 35?
+A: 36
+Q: What is 13 * 15?
+A: 195
+Q: What is 77 / 11?
+A: 7
+Q: What is 90 + 31?
+A: 121
+Q: What is 74 - 50?
+A: 24
+Q: What is 41 + 96?
+A: 137
+Q: What is 61 - 25?
+A: 36
+Q: What is 13 * 22?
+A: 286
+Q: What is 105 / 21?
+A: 5
+Q: What is 64 + 5?
+A: 69
+Q: What is 17 - 43?
+A: -26
+Q: What is 68 / 4?
+A: 17
+Q: What is 59 + 2?
+A: 61
+Q: What is 93 - 10?
+A: 83
+Q: What is 15 / 5?
+A: 3
+Q: What is 61 + 34?
+A: 95
+Q: What is 44 - 40?
+A: 4
+Q: What is 23 * 13?
+A: 299
+Q: What is 63 / 21?
+A: 3
+Q: What is 43 + 87?
+A: 130
+Q: What is 69 - 25?
+A: 44
+Q: What is 11 * 21?
+A: 231
+Q: What is 575 / 23?
+A: 25
+Q: What is 63 + 70?
+A: 133
+Q: What is 5 - 40?
+A: -35
+Q: What is 3 * 8?
+A: 24
+Q: What is 462 / 21?
+A: 22
+Q: What is 37 + 30?
+A: 67
+Q: What is 96 - 6?
+A: 90
+Q: What is 14 * 4?
+A: 56
+Q: What is 525 / 25?
+A: 21
+Q: What is 91 + 13?
+A: 104
+Q: What is 57 - 22?
+A: 35
+Q: What is 2 / 1?
+A: 2
+Q: What is 42 + 8?
+A: 50
+Q: What is 38 - 23?
+A: 15
+Q: What is 40 / 5?
+A: 8
+Q: What is 68 + 53?
+A: 121
+Q: What is 73 - 24?
+A: 49
+Q: What is 6 * 6?
+A: 36
+Q: What is 60 / 3?
+A: 20
+Q: What is 49 + 80?
+A: 129
+Q: What is 88 - 16?
+A: 72
+Q: What is 16 * 19?
+A: 304
+Q: What is 60 + 82?
+A: 142
+Q: What is 33 - 30?
+A: 3
+Q: What is 15 / 1?
+A: 15
+Q: What is 37 + 87?
+A: 124
+Q: What is 70 - 11?
+A: 59
+Q: What is 3 * 15?
+A: 45
+Q: What is 39 + 82?
+A: 121
+Q: What is 55 - 17?
+A: 38
+Q: What is 91 / 7?
+A: 13
+Q: What is 62 + 14?
+A: 76
+Q: What is 31 - 25?
+A: 6
+Q: What is 19 * 12?
+A: 228
+Q: What is 90 + 38?
+A: 128
+Q: What is 3 - 85?
+A: -82
+Q: What is 13 * 9?
+A: 117
+Q: What is 19 / 1?
+A: 19
+Q: What is 88 + 96?
+A: 184
+Q: What is 7 - 78?
+A: -71
+Q: What is 24 * 16?
+A: 384
+Q: What is 250 / 10?
+A: 25
+Q: What is 30 + 78?
+A: 108
+Q: What is 46 - 8?
+A: 38
+Q: What is 21 * 7?
+A: 147
+Q: What is 180 / 20?
+A: 9
+Q: What is 87 + 97?
+A: 184
+Q: What is 93 - 85?
+A: 8
+Q: What is 22 * 5?
+A: 110
+Q: What is 84 / 21?
+A: 4
+Q: What is 81 + 83?
+A: 164
+Q: What is 6 - 40?
+A: -34
+Q: What is 15 * 2?
+A: 30
+Q: What is 228 / 19?
+A: 12
+Q: What is 94 + 17?
+A: 111
+Q: What is 12 - 38?
+A: -26
+Q: What is 11 * 24?
+A: 264
+Q: What is 84 / 14?
+A: 6
+Q: What is 26 + 17?
+A: 43
+Q: What is 70 - 12?
+A: 58
+Q: What is 54 / 9?
+A: 6
+Q: What is 33 + 62?
+A: 95
+Q: What is 38 - 22?
+A: 16
+Q: What is 15 / 3?
+A: 5
+Q: What is 97 + 29?
+A: 126
+Q: What is 87 - 93?
+A: -6
+Q: What is 216 / 18?
+A: 12
+Q: What is 12 + 51?
+A: 63
+Q: What is 2 - 5?
+A: -3
+Q: What is 18 * 4?
+A: 72
+Q: What is 180 / 15?
+A: 12
+Q: What is 87 + 96?
+A: 183
+Q: What is 87 - 34?
+A: 53
+Q: What is 30 - 8?
+A: 22
+Q: What is 1 * 20?
+A: 20
+Q: What is 198 / 18?
+A: 11
+Q: What is 79 + 29?
+A: 108
+Q: What is 83 - 9?
+A: 74
+Q: What is 21 * 15?
+A: 315
+Q: What is 84 + 53?
+A: 137
+Q: What is 15 - 18?
+A: -3
+Q: What is 2 * 2?
+A: 4
+Q: What is 160 / 10?
+A: 16
+Q: What is 15 + 13?
+A: 28
+Q: What is 31 - 15?
+A: 16
+Q: What is 195 / 13?
+A: 15
+Q: What is 48 + 86?
+A: 134
+Q: What is 96 - 45?
+A: 51
+Q: What is 456 / 19?
+A: 24
+Q: What is 94 + 20?
+A: 114
+Q: What is 54 - 84?
+A: -30
+Q: What is 4 * 16?
+A: 64
+Q: What is 280 / 20?
+A: 14
+Q: What is 36 + 5?
+A: 41
+Q: What is 89 - 24?
+A: 65
+Q: What is 7 * 15?
+A: 105
+Q: What is 120 / 15?
+A: 8
+Q: What is 47 + 13?
+A: 60
+Q: What is 88 - 24?
+A: 64
+Q: What is 18 * 21?
+A: 378
+Q: What is 24 / 12?
+A: 2
+Q: What is 51 + 36?
+A: 87
+Q: What is 25 - 8?
+A: 17
+Q: What is 15 * 3?
+A: 45
+Q: What is 154 / 22?
+A: 7
+Q: What is 83 + 82?
+A: 165
+Q: What is 77 - 3?
+A: 74
+Q: What is 2 * 11?
+A: 22
+Q: What is 40 / 8?
+A: 5
+Q: What is 73 + 27?
+A: 100
+Q: What is 9 - 71?
+A: -62
+Q: What is 7 * 19?
+A: 133
+Q: What is 56 / 7?
+A: 8
+Q: What is 43 + 19?
+A: 62
+Q: What is 77 - 1?
+A: 76
+Q: What is 9 * 5?
+A: 45
+Q: What is 90 / 5?
+A: 18
+Q: What is 33 + 23?
+A: 56
+Q: What is 15 - 2?
+A: 13
+Q: What is 5 * 1?
+A: 5
+Q: What is 76 + 42?
+A: 118
+Q: What is 3 - 23?
+A: -20
+Q: What is 54 + 68?
+A: 122
+Q: What is 15 - 48?
+A: -33
+Q: What is 3 * 16?
+A: 48
+Q: What is 375 / 15?
+A: 25
+Q: What is 47 + 66?
+A: 113
+Q: What is 76 - 7?
+A: 69
+Q: What is 15 * 17?
+A: 255
+Q: What is 160 / 8?
+A: 20
+Q: What is 6 + 94?
+A: 100
+Q: What is 85 - 5?
+A: 80
+Q: What is 10 * 15?
+A: 150
+Q: What is 21 / 21?
+A: 1
+Q: What is 8 + 62?
+A: 70
+Q: What is 52 - 7?
+A: 45
+Q: What is 368 / 16?
+A: 23
+Q: What is 57 + 10?
+A: 67
+Q: What is 11 - 21?
+A: -10
+Q: What is 20 * 5?
+A: 100
+Q: What is 36 + 80?
+A: 116
+Q: What is 82 - 36?
+A: 46
+Q: What is 23 * 11?
+A: 253
+Q: What is 260 / 13?
+A: 20
+Q: What is 68 + 38?
+A: 106
+Q: What is 59 - 65?
+A: -6
+Q: What is 20 * 14?
+A: 280
+Q: What is 92 / 4?
+A: 23
+Q: What is 15 + 84?
+A: 99
+Q: What is 84 - 15?
+A: 69
+Q: What is 25 * 18?
+A: 450
+Q: What is 168 / 24?
+A: 7
+Q: What is 56 + 58?
+A: 114
+Q: What is 30 - 27?
+A: 3
+Q: What is 182 / 13?
+A: 14
+Q: What is 94 + 13?
+A: 107
+Q: What is 41 - 55?
+A: -14
+Q: What is 11 * 22?
+A: 242
+Q: What is 108 / 9?
+A: 12
+Q: What is 20 + 88?
+A: 108
+Q: What is 61 - 3?
+A: 58
+Q: What is 3 * 3?
+A: 9
+Q: What is 42 / 3?
+A: 14
+Q: What is 13 + 96?
+A: 109
+Q: What is 95 - 6?
+A: 89
+Q: What is 5 * 18?
+A: 90
+Q: What is 38 / 2?
+A: 19
+Q: What is 72 + 72?
+A: 144
+Q: What is 43 - 16?
+A: 27
+Q: What is 14 * 12?
+A: 168
+Q: What is 550 / 22?
+A: 25
+Q: What is 55 + 93?
+A: 148
+Q: What is 7 - 19?
+A: -12
+Q: What is 20 * 10?
+A: 200
+Q: What is 48 / 12?
+A: 4
+Q: What is 74 + 65?
+A: 139
+Q: What is 28 - 20?
+A: 8
+Q: What is 32 / 8?
+A: 4
+Q: What is 45 + 72?
+A: 117
+Q: What is 48 - 8?
+A: 40
+Q: What is 25 * 9?
+A: 225
+Q: What is 152 / 19?
+A: 8
+Q: What is 55 + 72?
+A: 127
+Q: What is 99 - 53?
+A: 46
+Q: What is 20 * 20?
+A: 400
+Q: What is 462 / 22?
+A: 21
+Q: What is 72 + 4?
+A: 76
+Q: What is 78 - 35?
+A: 43
+Q: What is 1 * 6?
+A: 6
+Q: What is 207 / 9?
+A: 23
+Q: What is 98 + 40?
+A: 138
+Q: What is 44 - 45?
+A: -1
+Q: What is 95 / 5?
+A: 19
+Q: What is 85 + 52?
+A: 137
+Q: What is 9 - 19?
+A: -10
+Q: What is 24 * 21?
+A: 504
+Q: What is 96 + 68?
+A: 164
+Q: What is 28 - 49?
+A: -21
+Q: What is 14 * 15?
+A: 210
+Q: What is 48 + 40?
+A: 88
+Q: What is 93 - 21?
+A: 72
+Q: What is 25 * 19?
+A: 475
+Q: What is 60 / 20?
+A: 3
+Q: What is 7 + 20?
+A: 27
+Q: What is 21 - 7?
+A: 14
+Q: What is 20 * 2?
+A: 40
+Q: What is 35 + 57?
+A: 92
+Q: What is 85 - 28?
+A: 57
+Q: What is 16 * 20?
+A: 320
+Q: What is 210 / 15?
+A: 14
+Q: What is 35 + 28?
+A: 63
+Q: What is 97 - 33?
+A: 64
+Q: What is 4 * 12?
+A: 48
+Q: What is 56 / 14?
+A: 4
+Q: What is 87 - 32?
+A: 55
+Q: What is 17 * 22?
+A: 374
+Q: What is 20 / 10?
+A: 2
+Q: What is 29 + 51?
+A: 80
+Q: What is 77 - 2?
+A: 75
+Q: What is 1 * 7?
+A: 7
+Q: What is 99 + 18?
+A: 117
+Q: What is 98 - 33?
+A: 65
+Q: What is 10 * 11?
+A: 110
+Q: What is 4 / 4?
+A: 1
+Q: What is 64 + 96?
+A: 160
+Q: What is 56 - 23?
+A: 33
+Q: What is 5 * 13?
+A: 65
+Q: What is 414 / 18?
+A: 23
+Q: What is 30 + 65?
+A: 95
+Q: What is 72 - 27?
+A: 45
+Q: What is 22 * 12?
+A: 264
+Q: What is 39 / 3?
+A: 13
+Q: What is 95 + 6?
+A: 101
+Q: What is 209 / 11?
+A: 19
+Q: What is 55 + 74?
+A: 129
+Q: What is 52 - 46?
+A: 6
+Q: What is 21 * 14?
+A: 294
+Q: What is 40 / 10?
+A: 4
+Q: What is 52 + 3?
+A: 55
+Q: What is 42 - 11?
+A: 31
+Q: What is 20 * 15?
+A: 300
+Q: What is 276 / 23?
+A: 12
+Q: What is 12 + 56?
+A: 68
+Q: What is 14 - 4?
+A: 10
+Q: What is 14 * 19?
+A: 266
+Q: What is 221 / 13?
+A: 17
+Q: What is 11 + 51?
+A: 62
+Q: What is 40 - 6?
+A: 34
+Q: What is 8 * 11?
+A: 88
+Q: What is 82 - 2?
+A: 80
+Q: What is 175 / 7?
+A: 25
+Q: What is 45 + 45?
+A: 90
+Q: What is 94 - 42?
+A: 52
+Q: What is 33 + 26?
+A: 59
+Q: What is 23 - 10?
+A: 13
+Q: What is 25 * 25?
+A: 625
+Q: What is 23 + 99?
+A: 122
+Q: What is 81 - 16?
+A: 65
+Q: What is 15 * 25?
+A: 375
+Q: What is 75 + 58?
+A: 133
+Q: What is 88 - 73?
+A: 15
+Q: What is 21 * 21?
+A: 441
+Q: What is 220 / 20?
+A: 11
+Q: What is 81 + 41?
+A: 122
+Q: What is 20 - 57?
+A: -37
+Q: What is 315 / 15?
+A: 21
+Q: What is 39 + 36?
+A: 75
+Q: What is 76 - 4?
+A: 72
+Q: What is 12 * 17?
+A: 204
+Q: What is 30 / 3?
+A: 10
+Q: What is 60 + 58?
+A: 118
+Q: What is 5 - 4?
+A: 1
+Q: What is 63 / 3?
+A: 21
+Q: What is 12 + 79?
+A: 91
+Q: What is 77 - 9?
+A: 68
+Q: What is 342 / 19?
+A: 18
+Q: What is 58 - 74?
+A: -16
+Q: What is 220 / 11?
+A: 20
+Q: What is 61 + 65?
+A: 126
+Q: What is 20 - 4?
+A: 16
+Q: What is 253 / 11?
+A: 23
+Q: What is 11 + 65?
+A: 76
+Q: What is 83 - 3?
+A: 80
+Q: What is 345 / 23?
+A: 15
+Q: What is 57 + 68?
+A: 125
+Q: What is 67 - 40?
+A: 27
+Q: What is 6 * 12?
+A: 72
+Q: What is 120 / 12?
+A: 10
+Q: What is 50 + 53?
+A: 103
+Q: What is 44 - 44?
+A: 0
+Q: What is 441 / 21?
+A: 21
+Q: What is 43 + 9?
+A: 52
+Q: What is 43 - 7?
+A: 36
+Q: What is 18 * 22?
+A: 396
+Q: What is 130 / 13?
+A: 10
+Q: What is 33 + 93?
+A: 126
+Q: What is 11 * 3?
+A: 33
+Q: What is 418 / 19?
+A: 22
+Q: What is 19 + 45?
+A: 64
+Q: What is 40 - 13?
+A: 27
+Q: What is 5 * 20?
+A: 100
+Q: What is 69 / 23?
+A: 3
+Q: What is 40 + 72?
+A: 112
+Q: What is 49 - 22?
+A: 27
+Q: What is 5 * 22?
+A: 110
+Q: What is 552 / 23?
+A: 24
+Q: What is 88 + 68?
+A: 156
+Q: What is 12 - 83?
+A: -71
+Q: What is 22 * 14?
+A: 308
+Q: What is 204 / 17?
+A: 12
+Q: What is 3 + 47?
+A: 50
+Q: What is 40 - 1?
+A: 39
+Q: What is 7 * 11?
+A: 77
+Q: What is 25 + 29?
+A: 54
+Q: What is 18 - 5?
+A: 13
+Q: What is 3 * 10?
+A: 30
+Q: What is 99 + 70?
+A: 169
+Q: What is 95 - 68?
+A: 27
+Q: What is 2 * 22?
+A: 44
+Q: What is 80 + 17?
+A: 97
+Q: What is 77 - 49?
+A: 28
+Q: What is 138 / 6?
+A: 23
+Q: What is 99 + 80?
+A: 179
+Q: What is 22 - 93?
+A: -71
+Q: What is 168 / 14?
+A: 12
+Q: What is 87 + 93?
+A: 180
+Q: What is 31 - 57?
+A: -26
+Q: What is 600 / 25?
+A: 24
+Q: What is 58 + 30?
+A: 88
+Q: What is 69 - 16?
+A: 53
+Q: What is 10 * 16?
+A: 160
+Q: What is 84 / 7?
+A: 12
+Q: What is 87 + 74?
+A: 161
+Q: What is 57 - 60?
+A: -3
+Q: What is 25 * 10?
+A: 250
+Q: What is 65 + 68?
+A: 133
+Q: What is 54 - 21?
+A: 33
+Q: What is 7 * 20?
+A: 140
+Q: What is 45 / 5?
+A: 9
+Q: What is 7 + 83?
+A: 90
+Q: What is 62 - 7?
+A: 55
+Q: What is 12 * 18?
+A: 216
+Q: What is 67 + 16?
+A: 83
+Q: What is 37 - 11?
+A: 26
+Q: What is 25 * 6?
+A: 150
+Q: What is 135 / 9?
+A: 15
+Q: What is 66 + 19?
+A: 85
+Q: What is 56 - 12?
+A: 44
+Q: What is 8 * 15?
+A: 120
+Q: What is 12 / 12?
+A: 1
+Q: What is 54 + 7?
+A: 61
+Q: What is 51 - 33?
+A: 18
+Q: What is 12 * 8?
+A: 96
+Q: What is 39 / 13?
+A: 3
+Q: What is 48 + 29?
+A: 77
+Q: What is 4 - 21?
+A: -17
+Q: What is 19 + 18?
+A: 37
+Q: What is 5 - 10?
+A: -5
+Q: What is 16 * 23?
+A: 368
+Q: What is 125 / 5?
+A: 25
+Q: What is 91 + 61?
+A: 152
+Q: What is 58 - 79?
+A: -21
+Q: What is 9 / 1?
+A: 9
+Q: What is 28 + 20?
+A: 48
+Q: What is 71 - 24?
+A: 47
+Q: What is 37 + 31?
+A: 68
+Q: What is 39 - 8?
+A: 31
+Q: What is 294 / 14?
+A: 21
+Q: What is 80 + 59?
+A: 139
+Q: What is 9 - 15?
+A: -6
+Q: What is 18 / 18?
+A: 1
+Q: What is 81 + 66?
+A: 147
+Q: What is 74 - 31?
+A: 43
+Q: What is 140 / 10?
+A: 14
+Q: What is 1 + 79?
+A: 80
+Q: What is 46 - 1?
+A: 45
+Q: What is 19 * 14?
+A: 266
+Q: What is 132 / 6?
+A: 22
+Q: What is 86 + 11?
+A: 97
+Q: What is 68 - 47?
+A: 21
+Q: What is 3 * 17?
+A: 51
+Q: What is 306 / 18?
+A: 17
+Q: What is 65 + 71?
+A: 136
+Q: What is 3 - 50?
+A: -47
+Q: What is 16 * 2?
+A: 32
+Q: What is 273 / 21?
+A: 13
+Q: What is 48 + 33?
+A: 81
+Q: What is 96 - 2?
+A: 94
+Q: What is 12 * 3?
+A: 36
+Q: What is 94 + 85?
+A: 179
+Q: What is 81 - 14?
+A: 67
+Q: What is 600 / 24?
+A: 25
+Q: What is 43 + 18?
+A: 61
+Q: What is 6 - 23?
+A: -17
+Q: What is 18 * 11?
+A: 198
+Q: What is 126 / 21?
+A: 6
+Q: What is 88 + 60?
+A: 148
+Q: What is 90 - 62?
+A: 28
+Q: What is 21 * 6?
+A: 126
+Q: What is 92 + 59?
+A: 151
+Q: What is 5 - 38?
+A: -33
+Q: What is 7 * 2?
+A: 14
+Q: What is 14 / 7?
+A: 2
+Q: What is 41 + 40?
+A: 81
+Q: What is 66 - 26?
+A: 40
+Q: What is 97 + 83?
+A: 180
+Q: What is 25 - 37?
+A: -12
+Q: What is 12 * 25?
+A: 300
+Q: What is 42 / 2?
+A: 21
+Q: What is 43 + 35?
+A: 78
+Q: What is 14 * 13?
+A: 182
+Q: What is 360 / 24?
+A: 15
+Q: What is 50 + 44?
+A: 94
+Q: What is 24 - 32?
+A: -8
+Q: What is 23 * 16?
+A: 368
+Q: What is 204 / 12?
+A: 17
+Q: What is 35 + 11?
+A: 46
+Q: What is 94 - 28?
+A: 66
+Q: What is 3 * 14?
+A: 42
+Q: What is 120 / 20?
+A: 6
+Q: What is 70 + 38?
+A: 108
+Q: What is 42 - 14?
+A: 28
+Q: What is 3 * 11?
+A: 33
+Q: What is 220 / 22?
+A: 10
+Q: What is 40 + 58?
+A: 98
+Q: What is 78 - 28?
+A: 50
+Q: What is 6 * 23?
+A: 138
+Q: What is 58 + 6?
+A: 64
+Q: What is 94 - 56?
+A: 38
+Q: What is 12 * 20?
+A: 240
+Q: What is 82 + 8?
+A: 90
+Q: What is 10 - 82?
+A: -72
+Q: What is 13 * 12?
+A: 156
+Q: What is 408 / 17?
+A: 24
+Q: What is 87 + 21?
+A: 108
+Q: What is 4 - 19?
+A: -15
+Q: What is 20 * 22?
+A: 440
+Q: What is 30 / 15?
+A: 2
+Q: What is 17 + 9?
+A: 26
+Q: What is 31 - 12?
+A: 19
+Q: What is 12 * 13?
+A: 156
+Q: What is 38 / 19?
+A: 2
+Q: What is 78 + 20?
+A: 98
+Q: What is 87 - 58?
+A: 29
+Q: What is 12 * 12?
+A: 144
+Q: What is 18 - 9?
+A: 9
+Q: What is 231 / 11?
+A: 21
+Q: What is 36 + 32?
+A: 68
+Q: What is 272 / 16?
+A: 17
+Q: What is 50 + 72?
+A: 122
+Q: What is 16 - 17?
+A: -1
+Q: What is 28 + 79?
+A: 107
+Q: What is 37 - 23?
+A: 14
+Q: What is 16 * 7?
+A: 112
+Q: What is 10 + 58?
+A: 68
+Q: What is 23 - 8?
+A: 15
+Q: What is 3 * 22?
+A: 66
+Q: What is 45 + 91?
+A: 136
+Q: What is 9 - 36?
+A: -27
+Q: What is 18 * 10?
+A: 180
+Q: What is 92 + 91?
+A: 183
+Q: What is 90 - 82?
+A: 8
+Q: What is 136 / 17?
+A: 8
+Q: What is 16 + 26?
+A: 42
+Q: What is 18 - 8?
+A: 10
+Q: What is 216 / 12?
+A: 18
+Q: What is 74 + 48?
+A: 122
+Q: What is 60 - 71?
+A: -11
+Q: What is 9 / 3?
+A: 3
+Q: What is 40 + 51?
+A: 91
+Q: What is 92 - 31?
+A: 61
+Q: What is 17 * 14?
+A: 238
+Q: What is 350 / 25?
+A: 14
+Q: What is 74 + 10?
+A: 84
+Q: What is 17 - 41?
+A: -24
+Q: What is 21 * 3?
+A: 63
+Q: What is 88 + 67?
+A: 155
+Q: What is 45 - 17?
+A: 28
+Q: What is 399 / 21?
+A: 19
+Q: What is 24 + 99?
+A: 123
+Q: What is 17 - 14?
+A: 3
+Q: What is 17 * 2?
+A: 34
+Q: What is 20 + 39?
+A: 59
+Q: What is 22 - 6?
+A: 16
+Q: What is 11 * 23?
+A: 253
+Q: What is 67 + 37?
+A: 104
+Q: What is 11 - 33?
+A: -22
+Q: What is 162 / 18?
+A: 9
+Q: What is 17 + 81?
+A: 98
+Q: What is 39 - 3?
+A: 36
+Q: What is 17 * 21?
+A: 357
+Q: What is 114 / 6?
+A: 19
+Q: What is 75 + 20?
+A: 95
+Q: What is 22 - 44?
+A: -22
+Q: What is 19 * 2?
+A: 38
+Q: What is 6 + 83?
+A: 89
+Q: What is 99 - 5?
+A: 94
+Q: What is 9 * 21?
+A: 189
+Q: What is 74 + 54?
+A: 128
+Q: What is 80 - 4?
+A: 76
+Q: What is 16 * 21?
+A: 336
+Q: What is 180 / 18?
+A: 10
+Q: What is 83 + 39?
+A: 122
+Q: What is 62 - 32?
+A: 30
+Q: What is 10 + 89?
+A: 99
+Q: What is 8 - 3?
+A: 5
+Q: What is 15 * 14?
+A: 210
+Q: What is 240 / 16?
+A: 15
+Q: What is 27 + 44?
+A: 71
+Q: What is 78 - 5?
+A: 73
+Q: What is 264 / 11?
+A: 24
+Q: What is 45 + 52?
+A: 97
+Q: What is 17 - 24?
+A: -7
+Q: What is 17 * 18?
+A: 306
+Q: What is 44 / 4?
+A: 11
+Q: What is 31 + 60?
+A: 91
+Q: What is 20 / 5?
+A: 4
+Q: What is 7 + 38?
+A: 45
+Q: What is 50 - 7?
+A: 43
+Q: What is 42 + 74?
+A: 116
+Q: What is 7 * 25?
+A: 175
+Q: What is 96 / 6?
+A: 16
+Q: What is 66 + 60?
+A: 126
+Q: What is 64 - 40?
+A: 24
+Q: What is 65 + 59?
+A: 124
+Q: What is 31 - 28?
+A: 3
+Q: What is 4 / 2?
+A: 2
+Q: What is 37 + 64?
+A: 101
+Q: What is 77 - 31?
+A: 46
+Q: What is 10 * 18?
+A: 180
+Q: What is 4 / 1?
+A: 4
+Q: What is 56 + 18?
+A: 74
+Q: What is 34 - 47?
+A: -13
+Q: What is 156 / 13?
+A: 12
+Q: What is 6 + 52?
+A: 58
+Q: What is 7 - 5?
+A: 2
+Q: What is 18 * 7?
+A: 126
+Q: What is 37 + 10?
+A: 47
+Q: What is 50 - 33?
+A: 17
+Q: What is 80 + 88?
+A: 168
+Q: What is 79 - 16?
+A: 63
+Q: What is 5 * 4?
+A: 20
+Q: What is 44 + 72?
+A: 116
+Q: What is 47 - 10?
+A: 37
+Q: What is 221 / 17?
+A: 13
+Q: What is 65 + 6?
+A: 71
+Q: What is 6 - 5?
+A: 1
+Q: What is 5 * 23?
+A: 115
+Q: What is 176 / 11?
+A: 16
+Q: What is 67 + 59?
+A: 126
+Q: What is 20 - 66?
+A: -46
+Q: What is 5 * 11?
+A: 55
+Q: What is 21 + 51?
+A: 72
+Q: What is 79 - 10?
+A: 69
+Q: What is 19 * 11?
+A: 209
+Q: What is 289 / 17?
+A: 17
+Q: What is 69 + 63?
+A: 132
+Q: What is 91 - 39?
+A: 52
+Q: What is 132 / 12?
+A: 11
+Q: What is 87 + 15?
+A: 102
+Q: What is 54 - 75?
+A: -21
+Q: What is 10 * 24?
+A: 240
+Q: What is 483 / 23?
+A: 21
+Q: What is 4 + 77?
+A: 81
+Q: What is 21 * 25?
+A: 525
+Q: What is 361 / 19?
+A: 19
+Q: What is 30 + 93?
+A: 123
+Q: What is 16 * 6?
+A: 96
+Q: What is 357 / 17?
+A: 21
+Q: What is 93 + 80?
+A: 173
+Q: What is 49 - 19?
+A: 30
+Q: What is 90 + 15?
+A: 105
+Q: What is 25 - 3?
+A: 22
+Q: What is 15 * 11?
+A: 165
+Q: What is 27 - 27?
+A: 0
+Q: What is 17 * 25?
+A: 425
+Q: What is 320 / 20?
+A: 16
+Q: What is 95 + 94?
+A: 189
+Q: What is 8 - 91?
+A: -83
+Q: What is 5 * 17?
+A: 85
+Q: What is 42 + 85?
+A: 127
+Q: What is 62 - 34?
+A: 28
+Q: What is 90 / 6?
+A: 15
+Q: What is 69 + 44?
+A: 113
+Q: What is 70 - 46?
+A: 24
+Q: What is 22 * 25?
+A: 550
+Q: What is 528 / 24?
+A: 22
+Q: What is 83 + 89?
+A: 172
+Q: What is 34 - 79?
+A: -45
+Q: What is 72 / 8?
+A: 9
+Q: What is 72 + 39?
+A: 111
+Q: What is 29 - 39?
+A: -10
+Q: What is 89 + 91?
+A: 180
+Q: What is 63 - 41?
+A: 22
+Q: What is 16 * 12?
+A: 192
+Q: What is 432 / 18?
+A: 24
+Q: What is 36 + 37?
+A: 73
+Q: What is 16 - 35?
+A: -19
+Q: What is 13 * 13?
+A: 169
+Q: What is 300 / 12?
+A: 25
+Q: What is 19 + 38?
+A: 57
+Q: What is 6 - 10?
+A: -4
+Q: What is 23 * 3?
+A: 69
+Q: What is 180 / 12?
+A: 15
+Q: What is 84 + 33?
+A: 117
+Q: What is 96 - 62?
+A: 34
+Q: What is 72 + 90?
+A: 162
+Q: What is 35 - 18?
+A: 17
+Q: What is 4 * 20?
+A: 80
+Q: What is 456 / 24?
+A: 19
+Q: What is 31 + 32?
+A: 63
+Q: What is 7 - 22?
+A: -15
+Q: What is 17 * 8?
+A: 136
+Q: What is 168 / 21?
+A: 8
+Q: What is 7 + 13?
+A: 20
+Q: What is 53 - 3?
+A: 50
+Q: What is 88 / 4?
+A: 22
+Q: What is 1 - 71?
+A: -70
+Q: What is 6 * 14?
+A: 84
+Q: What is 336 / 21?
+A: 16
+Q: What is 62 + 84?
+A: 146
+Q: What is 26 - 49?
+A: -23
+Q: What is 210 / 10?
+A: 21
+Q: What is 8 + 99?
+A: 107
+Q: What is 12 - 4?
+A: 8
+Q: What is 18 * 24?
+A: 432
+Q: What is 48 / 24?
+A: 2
+Q: What is 23 + 54?
+A: 77
+Q: What is 23 - 2?
+A: 21
+Q: What is 13 * 16?
+A: 208
+Q: What is 144 / 6?
+A: 24
+Q: What is 38 + 5?
+A: 43
+Q: What is 2 - 20?
+A: -18
+Q: What is 37 + 59?
+A: 96
+Q: What is 83 - 35?
+A: 48
+Q: What is 17 * 16?
+A: 272
+Q: What is 85 / 5?
+A: 17
+Q: What is 60 + 35?
+A: 95
+Q: What is 25 - 52?
+A: -27
+Q: What is 4 * 11?
+A: 44
+Q: What is 59 + 83?
+A: 142
+Q: What is 33 - 46?
+A: -13
+Q: What is 38 + 73?
+A: 111
+Q: What is 87 - 13?
+A: 74
+Q: What is 6 * 20?
+A: 120
+Q: What is 55 + 66?
+A: 121
+Q: What is 42 - 6?
+A: 36
+Q: What is 24 / 4?
+A: 6
+Q: What is 18 + 62?
+A: 80
+Q: What is 42 - 8?
+A: 34
+Q: What is 1 * 9?
+A: 9
+Q: What is 104 / 13?
+A: 8
+Q: What is 58 + 97?
+A: 155
+Q: What is 35 - 22?
+A: 13
+Q: What is 10 * 19?
+A: 190
+Q: What is 2 + 34?
+A: 36
+Q: What is 84 - 2?
+A: 82
+Q: What is 23 * 8?
+A: 184
+Q: What is 44 / 2?
+A: 22
+Q: What is 16 + 60?
+A: 76
+Q: What is 391 / 17?
+A: 23
+Q: What is 99 + 40?
+A: 139
+Q: What is 89 - 16?
+A: 73
+Q: What is 21 * 10?
+A: 210
+Q: What is 240 / 12?
+A: 20
+Q: What is 29 + 29?
+A: 58
+Q: What is 18 - 16?
+A: 2
+Q: What is 480 / 24?
+A: 20
+Q: What is 48 + 54?
+A: 102
+Q: What is 90 - 36?
+A: 54
+Q: What is 16 * 25?
+A: 400
+Q: What is 396 / 18?
+A: 22
+Q: What is 28 + 98?
+A: 126
+Q: What is 32 - 22?
+A: 10
+Q: What is 25 * 20?
+A: 500
+Q: What is 51 / 3?
+A: 17
+Q: What is 58 + 68?
+A: 126
+Q: What is 91 - 24?
+A: 67
+Q: What is 8 / 4?
+A: 2
+Q: What is 71 + 65?
+A: 136
+Q: What is 26 - 69?
+A: -43
+Q: What is 187 / 11?
+A: 17
+Q: What is 57 + 15?
+A: 72
+Q: What is 88 - 14?
+A: 74
+Q: What is 23 * 19?
+A: 437
+Q: What is 48 / 16?
+A: 3
+Q: What is 66 + 58?
+A: 124
+Q: What is 8 - 59?
+A: -51
+Q: What is 73 + 8?
+A: 81
+Q: What is 72 - 60?
+A: 12
+Q: What is 22 * 10?
+A: 220
+Q: What is 24 / 24?
+A: 1
+Q: What is 51 + 33?
+A: 84
+Q: What is 1 - 48?
+A: -47
+Q: What is 6 / 3?
+A: 2
+Q: What is 55 + 45?
+A: 100
+Q: What is 90 - 5?
+A: 85
+Q: What is 5 + 37?
+A: 42
+Q: What is 53 - 2?
+A: 51
+Q: What is 94 + 83?
+A: 177
+Q: What is 54 - 48?
+A: 6
+Q: What is 11 + 88?
+A: 99
+Q: What is 85 - 9?
+A: 76
+Q: What is 23 + 69?
+A: 92
+Q: What is 51 - 17?
+A: 34
+Q: What is 5 * 24?
+A: 120
+Q: What is 97 + 3?
+A: 100
+Q: What is 39 - 60?
+A: -21
+Q: What is 69 + 49?
+A: 118
+Q: What is 30 - 32?
+A: -2
+Q: What is 25 + 93?
+A: 118
+Q: What is 98 - 4?
+A: 94
+Q: What is 99 + 3?
+A: 102
+Q: What is 31 - 27?
+A: 4
+Q: What is 3 * 4?
+A: 12
+Q: What is 40 / 20?
+A: 2
+Q: What is 58 + 77?
+A: 135
+Q: What is 87 - 46?
+A: 41
+Q: What is 52 + 57?
+A: 109
+Q: What is 30 - 35?
+A: -5
+Q: What is 50 / 25?
+A: 2
+Q: What is 18 + 65?
+A: 83
+Q: What is 38 - 8?
+A: 30
+Q: What is 77 + 99?
+A: 176
+Q: What is 87 - 42?
+A: 45
+Q: What is 8 * 10?
+A: 80
+Q: What is 67 + 29?
+A: 96
+Q: What is 53 - 39?
+A: 14
+Q: What is 342 / 18?
+A: 19
+Q: What is 95 + 23?
+A: 118
+Q: What is 81 - 87?
+A: -6
+Q: What is 32 / 16?
+A: 2
+Q: What is 45 + 83?
+A: 128
+Q: What is 86 - 25?
+A: 61
+Q: What is 17 * 11?
+A: 187
+Q: What is 53 + 20?
+A: 73
+Q: What is 39 - 25?
+A: 14
+Q: What is 6 * 25?
+A: 150
+Q: What is 31 + 29?
+A: 60
+Q: What is 39 - 28?
+A: 11
+Q: What is 72 + 53?
+A: 125
+Q: What is 54 - 72?
+A: -18
+Q: What is 17 * 5?
+A: 85
+Q: What is 33 + 27?
+A: 60
+Q: What is 43 - 6?
+A: 37
+Q: What is 54 / 3?
+A: 18
+Q: What is 93 + 25?
+A: 118
+Q: What is 7 - 35?
+A: -28
+Q: What is 6 + 10?
+A: 16
+Q: What is 25 - 5?
+A: 20
+Q: What is 24 * 22?
+A: 528
+Q: What is 126 / 18?
+A: 7
+Q: What is 62 + 27?
+A: 89
+Q: What is 43 - 20?
+A: 23
+Q: What is 168 / 7?
+A: 24
+Q: What is 16 + 96?
+A: 112
+Q: What is 97 - 16?
+A: 81
+Q: What is 8 * 23?
+A: 184
+Q: What is 460 / 20?
+A: 23
+Q: What is 27 + 51?
+A: 78
+Q: What is 31 - 18?
+A: 13
+Q: What is 130 / 10?
+A: 13
+Q: What is 60 + 69?
+A: 129
+Q: What is 10 * 9?
+A: 90
+Q: What is 64 + 60?
+A: 124
+Q: What is 13 - 61?
+A: -48
+Q: What is 25 * 11?
+A: 275
+Q: What is 41 + 53?
+A: 94
+Q: What is 6 - 37?
+A: -31
+Q: What is 8 * 24?
+A: 192
+Q: What is 5 / 5?
+A: 1
+Q: What is 34 + 71?
+A: 105
+Q: What is 75 - 27?
+A: 48
+Q: What is 10 * 5?
+A: 50
+Q: What is 77 / 7?
+A: 11
+Q: What is 30 + 49?
+A: 79
+Q: What is 73 - 27?
+A: 46
+Q: What is 378 / 18?
+A: 21
+Q: What is 88 + 44?
+A: 132
+Q: What is 33 - 63?
+A: -30
+Q: What is 384 / 24?
+A: 16
+Q: What is 59 + 22?
+A: 81
+Q: What is 94 - 51?
+A: 43
+Q: What is 70 + 63?
+A: 133
+Q: What is 24 - 70?
+A: -46
+Q: What is 21 * 2?
+A: 42
+Q: What is 34 / 17?
+A: 2
+Q: What is 10 + 86?
+A: 96
+Q: What is 7 - 1?
+A: 6
+Q: What is 9 + 91?
+A: 100
+Q: What is 20 - 1?
+A: 19
+Q: What is 7 * 17?
+A: 119
+Q: What is 8 + 80?
+A: 88
+Q: What is 82 - 8?
+A: 74
+Q: What is 1 / 1?
+A: 1
+Q: What is 69 + 71?
+A: 140
+Q: What is 1 * 17?
+A: 17
+Q: What is 216 / 24?
+A: 9
+Q: What is 69 + 37?
+A: 106
+Q: What is 3 - 65?
+A: -62
+Q: What is 23 * 22?
+A: 506
+Q: What is 14 + 13?
+A: 27
+Q: What is 68 - 3?
+A: 65
+Q: What is 340 / 20?
+A: 17
+Q: What is 33 + 46?
+A: 79
+Q: What is 35 - 26?
+A: 9
+Q: What is 3 * 12?
+A: 36
+Q: What is 73 + 32?
+A: 105
+Q: What is 90 - 29?
+A: 61
+Q: What is 10 * 22?
+A: 220
+Q: What is 84 + 98?
+A: 182
+Q: What is 5 - 12?
+A: -7
+Q: What is 234 / 13?
+A: 18
+Q: What is 61 + 8?
+A: 69
+Q: What is 82 - 1?
+A: 81
+Q: What is 23 * 6?
+A: 138
+Q: What is 56 + 83?
+A: 139
+Q: What is 43 - 37?
+A: 6
+Q: What is 4 * 17?
+A: 68
+Q: What is 16 / 2?
+A: 8
+Q: What is 28 + 89?
+A: 117
+Q: What is 36 + 70?
+A: 106
+Q: What is 73 - 3?
+A: 70
+Q: What is 6 * 11?
+A: 66
+Q: What is 7 / 1?
+A: 7
+Q: What is 76 + 19?
+A: 95
+Q: What is 97 - 51?
+A: 46
+Q: What is 31 + 73?
+A: 104
+Q: What is 50 - 22?
+A: 28
+Q: What is 325 / 13?
+A: 25
+Q: What is 95 + 18?
+A: 113
+Q: What is 89 - 93?
+A: -4
+Q: What is 288 / 24?
+A: 12
+Q: What is 56 - 2?
+A: 54
+Q: What is 500 / 20?
+A: 25
+Q: What is 79 + 77?
+A: 156
+Q: What is 51 - 42?
+A: 9
+Q: What is 1 * 21?
+A: 21
+Q: What is 63 + 30?
+A: 93
+Q: What is 46 - 36?
+A: 10
+Q: What is 13 * 14?
+A: 182
+Q: What is 75 + 85?
+A: 160
+Q: What is 49 - 11?
+A: 38
+Q: What is 92 + 10?
+A: 102
+Q: What is 11 - 35?
+A: -24
+Q: What is 20 + 95?
+A: 115
+Q: What is 50 - 11?
+A: 39
+Q: What is 12 * 4?
+A: 48
+Q: What is 40 + 57?
+A: 97
+Q: What is 47 - 18?
+A: 29
+Q: What is 72 - 36?
+A: 36
+Q: What is 12 + 46?
+A: 58
+Q: What is 71 - 2?
+A: 69
+Q: What is 2 + 38?
+A: 40
+Q: What is 25 * 3?
+A: 75
+Q: What is 32 + 74?
+A: 106
+Q: What is 67 - 11?
+A: 56
+Q: What is 30 / 6?
+A: 5
+Q: What is 35 + 39?
+A: 74
+Q: What is 35 - 32?
+A: 3
+Q: What is 5 * 3?
+A: 15
+Q: What is 84 / 6?
+A: 14
+Q: What is 36 + 54?
+A: 90
+Q: What is 39 - 31?
+A: 8
+Q: What is 72 / 9?
+A: 8
+Q: What is 93 + 81?
+A: 174
+Q: What is 64 - 77?
+A: -13
+Q: What is 20 * 7?
+A: 140
+Q: What is 60 / 15?
+A: 4
+Q: What is 18 + 39?
+A: 57
+Q: What is 1 - 13?
+A: -12
+Q: What is 11 * 20?
+A: 220
+Q: What is 143 / 13?
+A: 11
+Q: What is 57 + 43?
+A: 100
+Q: What is 50 / 5?
+A: 10
+Q: What is 42 + 78?
+A: 120
+Q: What is 89 - 13?
+A: 76
+Q: What is 16 * 11?
+A: 176
+Q: What is 78 / 6?
+A: 13
+Q: What is 41 + 38?
+A: 79
+Q: What is 95 - 41?
+A: 54
+Q: What is 88 / 8?
+A: 11
+Q: What is 49 + 36?
+A: 85
+Q: What is 51 - 24?
+A: 27
+Q: What is 4 * 19?
+A: 76
+Q: What is 133 / 7?
+A: 19
+Q: What is 70 + 24?
+A: 94
+Q: What is 88 - 4?
+A: 84
+Q: What is 24 * 15?
+A: 360
+Q: What is 57 + 38?
+A: 95
+Q: What is 89 - 5?
+A: 84
+Q: What is 14 * 22?
+A: 308
+Q: What is 80 / 16?
+A: 5
+Q: What is 82 + 39?
+A: 121
+Q: What is 31 - 33?
+A: -2
+Q: What is 49 + 10?
+A: 59
+Q: What is 58 - 39?
+A: 19
+Q: What is 65 + 89?
+A: 154
+Q: What is 54 - 5?
+A: 49
+Q: What is 12 * 23?
+A: 276
+Q: What is 360 / 18?
+A: 20
+Q: What is 82 + 11?
+A: 93
+Q: What is 22 * 22?
+A: 484
+Q: What is 72 / 12?
+A: 6
+Q: What is 83 + 79?
+A: 162
+Q: What is 6 - 73?
+A: -67
+Q: What is 21 * 22?
+A: 462
+Q: What is 97 + 43?
+A: 140
+Q: What is 56 - 14?
+A: 42
+Q: What is 1 * 4?
+A: 4
+Q: What is 66 + 96?
+A: 162
+Q: What is 67 - 29?
+A: 38
+Q: What is 99 + 87?
+A: 186
+Q: What is 76 - 89?
+A: -13
+Q: What is 38 - 27?
+A: 11
+Q: What is 45 + 40?
+A: 85
+Q: What is 44 - 30?
+A: 14
+Q: What is 192 / 16?
+A: 12
+Q: What is 61 + 13?
+A: 74
+Q: What is 57 - 47?
+A: 10
+Q: What is 23 * 15?
+A: 345
+Q: What is 33 / 11?
+A: 3
+Q: What is 39 + 6?
+A: 45
+Q: What is 91 - 8?
+A: 83
+Q: What is 1 * 11?
+A: 11
+Q: What is 87 + 22?
+A: 109
+Q: What is 95 - 32?
+A: 63
+Q: What is 17 * 6?
+A: 102
+Q: What is 108 / 18?
+A: 6
+Q: What is 43 + 72?
+A: 115
+Q: What is 55 - 30?
+A: 25
+Q: What is 8 * 13?
+A: 104
+Q: What is 24 + 82?
+A: 106
+Q: What is 85 - 14?
+A: 71
+Q: What is 13 * 1?
+A: 13
+Q: What is 26 + 58?
+A: 84
+Q: What is 76 - 14?
+A: 62
+Q: What is 27 + 36?
+A: 63
+Q: What is 97 - 23?
+A: 74
+Q: What is 72 / 4?
+A: 18
+Q: What is 24 + 47?
+A: 71
+Q: What is 42 - 7?
+A: 35
+Q: What is 198 / 9?
+A: 22
+Q: What is 63 + 68?
+A: 131
+Q: What is 82 - 21?
+A: 61
+Q: What is 20 * 13?
+A: 260
+Q: What is 260 / 20?
+A: 13
+Q: What is 76 + 15?
+A: 91
+Q: What is 45 - 46?
+A: -1
+Q: What is 15 * 20?
+A: 300
+Q: What is 91 + 39?
+A: 130
+Q: What is 79 - 76?
+A: 3
+Q: What is 55 / 5?
+A: 11
+Q: What is 16 + 31?
+A: 47
+Q: What is 40 - 4?
+A: 36
+Q: What is 66 + 50?
+A: 116
+Q: What is 54 - 18?
+A: 36
+Q: What is 63 + 82?
+A: 145
+Q: What is 69 - 45?
+A: 24
+Q: What is 63 + 37?
+A: 100
+Q: What is 18 - 12?
+A: 6
+Q: What is 46 + 2?
+A: 48
+Q: What is 63 - 9?
+A: 54
+Q: What is 84 + 64?
+A: 148
+Q: What is 53 - 63?
+A: -10
+Q: What is 14 * 23?
+A: 322
+Q: What is 240 / 15?
+A: 16
+Q: What is 22 + 11?
+A: 33
+Q: What is 73 - 1?
+A: 72
+Q: What is 36 + 29?
+A: 65
+Q: What is 69 - 19?
+A: 50
+Q: What is 96 + 99?
+A: 195
+Q: What is 99 - 64?
+A: 35
+Q: What is 18 * 17?
+A: 306
+Q: What is 76 / 4?
+A: 19
+Q: What is 15 + 35?
+A: 50
+Q: What is 70 - 14?
+A: 56
+Q: What is 98 + 93?
+A: 191
+Q: What is 57 - 70?
+A: -13
+Q: What is 7 * 14?
+A: 98
+Q: What is 84 + 97?
+A: 181
+Q: What is 32 - 39?
+A: -7
+Q: What is 2 * 15?
+A: 30
+Q: What is 12 + 57?
+A: 69
+Q: What is 7 * 24?
+A: 168
+Q: What is 437 / 19?
+A: 23
+Q: What is 79 - 41?
+A: 38
+Q: What is 14 * 6?
+A: 84
+Q: What is 100 / 20?
+A: 5
+Q: What is 27 + 27?
+A: 54
+Q: What is 8 - 19?
+A: -11
+Q: What is 69 + 22?
+A: 91
+Q: What is 42 - 38?
+A: 4
+Q: What is 153 / 9?
+A: 17
+Q: What is 87 + 13?
+A: 100
+Q: What is 18 - 53?
+A: -35
+Q: What is 2 * 9?
+A: 18
+Q: What is 90 + 17?
+A: 107
+Q: What is 32 - 19?
+A: 13
+Q: What is 200 / 8?
+A: 25
+Q: What is 87 + 51?
+A: 138
+Q: What is 63 - 19?
+A: 44
+Q: What is 19 * 21?
+A: 399
+Q: What is 54 + 49?
+A: 103
+Q: What is 58 - 5?
+A: 53
+Q: What is 36 - 48?
+A: -12
+Q: What is 15 * 16?
+A: 240
+Q: What is 1 + 94?
+A: 95
+Q: What is 12 - 1?
+A: 11
+Q: What is 9 + 69?
+A: 78
+Q: What is 51 - 4?
+A: 47
+Q: What is 14 * 7?
+A: 98
+Q: What is 144 / 16?
+A: 9
+Q: What is 42 + 37?
+A: 79
+Q: What is 44 - 36?
+A: 8
+Q: What is 19 * 5?
+A: 95
+Q: What is 304 / 19?
+A: 16
+Q: What is 44 + 88?
+A: 132
+Q: What is 2 * 4?
+A: 8
+Q: What is 3 + 16?
+A: 19
+Q: What is 21 - 2?
+A: 19
+Q: What is 89 + 17?
+A: 106
+Q: What is 84 - 39?
+A: 45
+Q: What is 6 * 9?
+A: 54
+Q: What is 47 + 33?
+A: 80
+Q: What is 11 - 24?
+A: -13
+Q: What is 22 * 21?
+A: 462
+Q: What is 51 + 81?
+A: 132
+Q: What is 40 - 47?
+A: -7
+Q: What is 23 * 25?
+A: 575
+Q: What is 112 / 8?
+A: 14
+Q: What is 84 + 12?
+A: 96
+Q: What is 91 - 13?
+A: 78
+Q: What is 17 + 76?
+A: 93
+Q: What is 29 - 17?
+A: 12
+Q: What is 22 * 15?
+A: 330
+Q: What is 90 + 44?
+A: 134
+Q: What is 16 - 55?
+A: -39
+Q: What is 30 + 50?
+A: 80
+Q: What is 12 - 24?
+A: -12
+Q: What is 4 * 4?
+A: 16
+Q: What is 39 + 18?
+A: 57
+Q: What is 68 + 73?
+A: 141
+Q: What is 2 - 22?
+A: -20
+Q: What is 81 + 96?
+A: 177
+Q: What is 20 - 53?
+A: -33
+Q: What is 105 / 15?
+A: 7
+Q: What is 12 + 13?
+A: 25
+Q: What is 18 - 2?
+A: 16
+Q: What is 19 * 24?
+A: 456
+Q: What is 55 + 41?
+A: 96
+Q: What is 71 + 77?
+A: 148
+Q: What is 77 - 37?
+A: 40
+Q: What is 25 * 23?
+A: 575
+Q: What is 22 / 1?
+A: 22
+Q: What is 39 + 27?
+A: 66
+Q: What is 67 - 39?
+A: 28
+Q: What is 312 / 24?
+A: 13
+Q: What is 38 + 83?
+A: 121
+Q: What is 7 - 16?
+A: -9
+Q: What is 16 * 13?
+A: 208
+Q: What is 32 / 4?
+A: 8
+Q: What is 64 + 82?
+A: 146
+Q: What is 77 - 10?
+A: 67
+Q: What is 17 * 1?
+A: 17
+Q: What is 17 + 50?
+A: 67
+Q: What is 73 - 14?
+A: 59
+Q: What is 132 / 22?
+A: 6
+Q: What is 98 + 61?
+A: 159
+Q: What is 99 - 10?
+A: 89
+Q: What is 1 * 19?
+A: 19
+Q: What is 34 + 28?
+A: 62
+Q: What is 6 - 4?
+A: 2
+Q: What is 13 * 17?
+A: 221
+Q: What is 92 + 65?
+A: 157
+Q: What is 99 - 54?
+A: 45
+Q: What is 82 + 69?
+A: 151
+Q: What is 69 - 79?
+A: -10
+Q: What is 5 * 9?
+A: 45
+Q: What is 11 + 66?
+A: 77
+Q: What is 27 - 3?
+A: 24
+Q: What is 247 / 13?
+A: 19
+Q: What is 82 + 98?
+A: 180
+Q: What is 84 - 9?
+A: 75
+Q: What is 10 * 23?
+A: 230
+Q: What is 336 / 14?
+A: 24
+Q: What is 31 + 8?
+A: 39
+Q: What is 32 - 3?
+A: 29
+Q: What is 300 / 15?
+A: 20
+Q: What is 78 + 8?
+A: 86
+Q: What is 40 - 23?
+A: 17
+Q: What is 4 * 1?
+A: 4
+Q: What is 90 + 2?
+A: 92
+Q: What is 21 - 64?
+A: -43
+Q: What is 34 + 22?
+A: 56
+Q: What is 48 - 9?
+A: 39
+Q: What is 24 * 25?
+A: 600
+Q: What is 216 / 9?
+A: 24
+Q: What is 16 + 99?
+A: 115
+Q: What is 4 - 11?
+A: -7
+Q: What is 14 * 9?
+A: 126
+Q: What is 51 / 17?
+A: 3
+Q: What is 34 + 92?
+A: 126
+Q: What is 16 * 15?
+A: 240
+Q: What is 8 + 64?
+A: 72
+Q: What is 225 / 9?
+A: 25
+Q: What is 14 + 74?
+A: 88
+Q: What is 87 - 12?
+A: 75
+Q: What is 4 * 8?
+A: 32
+Q: What is 408 / 24?
+A: 17
+Q: What is 1 + 6?
+A: 7
+Q: What is 2 - 1?
+A: 1
+Q: What is 2 * 16?
+A: 32
+Q: What is 156 / 12?
+A: 13
+Q: What is 20 + 23?
+A: 43
+Q: What is 5 - 18?
+A: -13
+Q: What is 23 * 24?
+A: 552
+Q: What is 294 / 21?
+A: 14
+Q: What is 29 + 42?
+A: 71
+Q: What is 32 - 14?
+A: 18
+Q: What is 16 - 65?
+A: -49
+Q: What is 22 * 2?
+A: 44
+Q: What is 48 / 6?
+A: 8
+Q: What is 67 + 6?
+A: 73
+Q: What is 52 - 9?
+A: 43
+Q: What is 42 + 12?
+A: 54
+Q: What is 71 - 30?
+A: 41
+Q: What is 1 * 12?
+A: 12
+Q: What is 99 + 26?
+A: 125
+Q: What is 94 - 70?
+A: 24
+Q: What is 53 + 4?
+A: 57
+Q: What is 23 / 23?
+A: 1
+Q: What is 43 + 1?
+A: 44
+Q: What is 98 - 43?
+A: 55
+Q: What is 13 * 24?
+A: 312
+Q: What is 240 / 24?
+A: 10
+Q: What is 14 + 27?
+A: 41
+Q: What is 68 - 4?
+A: 64
+Q: What is 14 * 16?
+A: 224
+Q: What is 10 / 2?
+A: 5
+Q: What is 92 + 36?
+A: 128
+Q: What is 12 - 6?
+A: 6
+Q: What is 8 * 17?
+A: 136
+Q: What is 48 + 59?
+A: 107
+Q: What is 19 * 4?
+A: 76
+Q: What is 85 / 17?
+A: 5
+Q: What is 82 + 51?
+A: 133
+Q: What is 10 - 76?
+A: -66
+Q: What is 17 + 31?
+A: 48
+Q: What is 38 - 9?
+A: 29
+Q: What is 11 * 13?
+A: 143
+Q: What is 42 + 41?
+A: 83
+Q: What is 58 - 18?
+A: 40
+Q: What is 35 / 7?
+A: 5
+Q: What is 99 + 75?
+A: 174
+Q: What is 14 - 20?
+A: -6
+Q: What is 4 * 6?
+A: 24
+Q: What is 40 + 60?
+A: 100
+Q: What is 34 - 8?
+A: 26
+Q: What is 3 * 6?
+A: 18
+Q: What is 91 + 90?
+A: 181
+Q: What is 78 - 6?
+A: 72
+Q: What is 92 + 32?
+A: 124
+Q: What is 46 - 51?
+A: -5
+Q: What is 34 + 23?
+A: 57
+Q: What is 4 - 26?
+A: -22
+Q: What is 15 * 18?
+A: 270
+Q: What is 32 + 13?
+A: 45
+Q: What is 29 + 17?
+A: 46
+Q: What is 26 - 27?
+A: -1
+Q: What is 83 + 11?
+A: 94
+Q: What is 75 - 76?
+A: -1
+Q: What is 9 * 3?
+A: 27
+Q: What is 26 + 83?
+A: 109
+Q: What is 57 - 26?
+A: 31
+Q: What is 44 / 11?
+A: 4
+Q: What is 6 + 60?
+A: 66
+Q: What is 7 - 2?
+A: 5
+Q: What is 64 + 4?
+A: 68
+Q: What is 49 - 55?
+A: -6
+Q: What is 42 / 7?
+A: 6
+Q: What is 36 + 36?
+A: 72
+Q: What is 58 - 10?
+A: 48
+Q: What is 32 + 83?
+A: 115
+Q: What is 38 - 32?
+A: 6
+Q: What is 12 + 36?
+A: 48
+Q: What is 50 - 3?
+A: 47
+Q: What is 357 / 21?
+A: 17
+Q: What is 32 + 81?
+A: 113
+Q: What is 70 - 2?
+A: 68
+Q: What is 45 - 65?
+A: -20
+Q: What is 4 + 41?
+A: 45
+Q: What is 61 + 68?
+A: 129
+Q: What is 46 - 50?
+A: -4
+Q: What is 19 * 8?
+A: 152
+Q: What is 24 / 6?
+A: 4
+Q: What is 32 + 85?
+A: 117
+Q: What is 50 / 2?
+A: 25
+Q: What is 29 + 74?
+A: 103
+Q: What is 50 - 12?
+A: 38
+Q: What is 152 / 8?
+A: 19
+Q: What is 41 + 95?
+A: 136
+Q: What is 90 - 23?
+A: 67
+Q: What is 19 * 1?
+A: 19
+Q: What is 529 / 23?
+A: 23
+Q: What is 46 + 73?
+A: 119
+Q: What is 73 - 10?
+A: 63
+Q: What is 19 * 7?
+A: 133
+Q: What is 288 / 16?
+A: 18
+Q: What is 40 + 23?
+A: 63
+Q: What is 63 - 3?
+A: 60
+Q: What is 3 * 2?
+A: 6
+Q: What is 29 + 3?
+A: 32
+Q: What is 68 - 16?
+A: 52
+Q: What is 17 + 44?
+A: 61
+Q: What is 92 - 6?
+A: 86
+Q: What is 11 * 2?
+A: 22
+Q: What is 5 / 1?
+A: 5
+Q: What is 76 + 91?
+A: 167
+Q: What is 19 - 15?
+A: 4
+Q: What is 17 * 12?
+A: 204
+Q: What is 36 / 3?
+A: 12
+Q: What is 91 + 85?
+A: 176
+Q: What is 51 - 76?
+A: -25
+Q: What is 110 / 10?
+A: 11
+Q: What is 18 + 21?
+A: 39
+Q: What is 94 - 14?
+A: 80
+Q: What is 23 + 91?
+A: 114
+Q: What is 72 - 23?
+A: 49
+Q: What is 20 * 12?
+A: 240
+Q: What is 76 + 23?
+A: 99
+Q: What is 49 - 40?
+A: 9
+Q: What is 24 * 23?
+A: 552
+Q: What is 50 / 10?
+A: 5
+Q: What is 23 + 94?
+A: 117
+Q: What is 1 - 23?
+A: -22
+Q: What is 475 / 25?
+A: 19
+Q: What is 5 + 24?
+A: 29
+Q: What is 78 - 3?
+A: 75
+Q: What is 20 * 8?
+A: 160
+Q: What is 14 + 64?
+A: 78
+Q: What is 19 - 6?
+A: 13
+Q: What is 24 * 3?
+A: 72
+Q: What is 41 + 22?
+A: 63
+Q: What is 82 - 6?
+A: 76
+Q: What is 504 / 21?
+A: 24
+Q: What is 43 + 58?
+A: 101
+Q: What is 2 - 17?
+A: -15
+Q: What is 7 * 8?
+A: 56
+Q: What is 45 + 33?
+A: 78
+Q: What is 14 - 1?
+A: 13
+Q: What is 2 * 13?
+A: 26
+Q: What is 360 / 15?
+A: 24
+Q: What is 54 + 22?
+A: 76
+Q: What is 53 - 32?
+A: 21
+Q: What is 234 / 18?
+A: 13
+Q: What is 13 + 62?
+A: 75
+Q: What is 74 - 11?
+A: 63
+Q: What is 25 * 22?
+A: 550
+Q: What is 58 + 10?
+A: 68
+Q: What is 5 - 19?
+A: -14
+Q: What is 10 + 44?
+A: 54
+Q: What is 22 - 7?
+A: 15
+Q: What is 12 + 44?
+A: 56
+Q: What is 84 + 22?
+A: 106
+Q: What is 78 - 56?
+A: 22
+Q: What is 6 * 2?
+A: 12
+Q: What is 27 + 25?
+A: 52
+Q: What is 53 - 23?
+A: 30
+Q: What is 34 + 85?
+A: 119
+Q: What is 37 - 20?
+A: 17
+Q: What is 8 * 4?
+A: 32
+Q: What is 74 + 71?
+A: 145
+Q: What is 63 - 20?
+A: 43
+Q: What is 12 + 38?
+A: 50
+Q: What is 85 - 11?
+A: 74
+Q: What is 20 * 16?
+A: 320
+Q: What is 28 / 7?
+A: 4
+Q: What is 4 + 27?
+A: 31
+Q: What is 22 - 3?
+A: 19
+Q: What is 40 / 4?
+A: 10
+Q: What is 51 + 61?
+A: 112
+Q: What is 63 - 43?
+A: 20
+Q: What is 378 / 21?
+A: 18
+Q: What is 50 + 24?
+A: 74
+Q: What is 48 - 25?
+A: 23
+Q: What is 34 + 57?
+A: 91
+Q: What is 60 - 17?
+A: 43
+Q: What is 20 + 97?
+A: 117
+Q: What is 90 - 4?
+A: 86
+Q: What is 53 + 97?
+A: 150
+Q: What is 76 - 15?
+A: 61
+Q: What is 88 - 31?
+A: 57
+Q: What is 160 / 16?
+A: 10
+Q: What is 92 - 1?
+A: 91
+Q: What is 17 * 19?
+A: 323
+Q: What is 323 / 17?
+A: 19
+Q: What is 87 + 80?
+A: 167
+Q: What is 19 - 16?
+A: 3
+Q: What is 25 * 15?
+A: 375
+Q: What is 36 / 6?
+A: 6
+Q: What is 28 + 25?
+A: 53
+Q: What is 17 - 2?
+A: 15
+Q: What is 14 * 3?
+A: 42
+Q: What is 308 / 22?
+A: 14
+Q: What is 26 + 81?
+A: 107
+Q: What is 19 - 20?
+A: -1
+Q: What is 72 / 24?
+A: 3
+Q: What is 12 + 50?
+A: 62
+Q: What is 72 - 7?
+A: 65
+Q: What is 90 - 40?
+A: 50
+Q: What is 54 + 20?
+A: 74
+Q: What is 19 - 37?
+A: -18
+Q: What is 19 * 19?
+A: 361
+Q: What is 100 / 25?
+A: 4
+Q: What is 14 + 73?
+A: 87
+Q: What is 13 - 13?
+A: 0
+Q: What is 168 / 12?
+A: 14
+Q: What is 34 + 50?
+A: 84
+Q: What is 84 - 32?
+A: 52
+Q: What is 23 + 36?
+A: 59
+Q: What is 52 - 5?
+A: 47
+Q: What is 506 / 22?
+A: 23
+Q: What is 52 + 5?
+A: 57
+Q: What is 51 - 22?
+A: 29
+Q: What is 48 / 2?
+A: 24
+Q: What is 61 + 35?
+A: 96
+Q: What is 48 - 2?
+A: 46
+Q: What is 11 * 10?
+A: 110
+Q: What is 90 / 10?
+A: 9
+Q: What is 63 + 90?
+A: 153
+Q: What is 88 - 7?
+A: 81
+Q: What is 8 * 5?
+A: 40
+Q: What is 240 / 10?
+A: 24
+Q: What is 57 + 42?
+A: 99
+Q: What is 35 - 47?
+A: -12
+Q: What is 14 * 20?
+A: 280
+Q: What is 25 + 57?
+A: 82
+Q: What is 28 - 14?
+A: 14
+Q: What is 425 / 25?
+A: 17
+Q: What is 48 + 8?
+A: 56
+Q: What is 66 - 11?
+A: 55
+Q: What is 391 / 23?
+A: 17
+Q: What is 52 + 18?
+A: 70
+Q: What is 68 - 37?
+A: 31
+Q: What is 49 / 7?
+A: 7
+Q: What is 8 + 32?
+A: 40
+Q: What is 5 - 8?
+A: -3
+Q: What is 36 + 48?
+A: 84
+Q: What is 60 - 33?
+A: 27
+Q: What is 13 * 21?
+A: 273
+Q: What is 4 + 31?
+A: 35
+Q: What is 48 - 4?
+A: 44
+Q: What is 76 + 71?
+A: 147
+Q: What is 45 - 45?
+A: 0
+Q: What is 552 / 24?
+A: 23
+Q: What is 12 + 37?
+A: 49
+Q: What is 4 - 7?
+A: -3
+Q: What is 28 + 29?
+A: 57
+Q: What is 83 - 8?
+A: 75
+Q: What is 22 * 7?
+A: 154
+Q: What is 53 + 66?
+A: 119
+Q: What is 16 / 1?
+A: 16
+Q: What is 17 + 83?
+A: 100
+Q: What is 23 - 1?
+A: 22
+Q: What is 200 / 20?
+A: 10
+Q: What is 83 - 36?
+A: 47
+Q: What is 33 + 28?
+A: 61
+Q: What is 60 - 20?
+A: 40
+Q: What is 22 * 17?
+A: 374
+Q: What is 75 + 14?
+A: 89
+Q: What is 1 - 66?
+A: -65
+Q: What is 77 + 78?
+A: 155
+Q: What is 37 - 39?
+A: -2
+Q: What is 44 + 36?
+A: 80
+Q: What is 9 * 9?
+A: 81
+Q: What is 483 / 21?
+A: 23
+Q: What is 84 + 39?
+A: 123
+Q: What is 25 - 20?
+A: 5
+Q: What is 16 / 8?
+A: 2
+Q: What is 77 + 52?
+A: 129
+Q: What is 85 - 41?
+A: 44
+Q: What is 38 - 34?
+A: 4
+Q: What is 312 / 13?
+A: 24
+Q: What is 5 + 75?
+A: 80
+Q: What is 91 - 5?
+A: 86
+Q: What is 29 + 88?
+A: 117
+Q: What is 69 - 21?
+A: 48
+Q: What is 16 * 22?
+A: 352
+Q: What is 39 + 22?
+A: 61
+Q: What is 85 - 36?
+A: 49
+Q: What is 6 * 10?
+A: 60
+Q: What is 64 / 4?
+A: 16
+Q: What is 17 + 95?
+A: 112
+Q: What is 34 - 6?
+A: 28
+Q: What is 22 * 11?
+A: 242
+Q: What is 29 + 46?
+A: 75
+Q: What is 29 - 24?
+A: 5
+Q: What is 10 * 14?
+A: 140
+Q: What is 34 + 75?
+A: 109
+Q: What is 38 - 30?
+A: 8
+Q: What is 75 + 75?
+A: 150
+Q: What is 80 - 10?
+A: 70
+Q: What is 68 / 17?
+A: 4
+Q: What is 88 + 49?
+A: 137
+Q: What is 68 - 39?
+A: 29
+Q: What is 14 * 2?
+A: 28
+Q: What is 25 / 5?
+A: 5
+Q: What is 26 + 44?
+A: 70
+Q: What is 53 - 19?
+A: 34
+Q: What is 24 + 11?
+A: 35
+Q: What is 63 - 11?
+A: 52
+Q: What is 8 + 1?
+A: 9
+Q: What is 74 + 98?
+A: 172
+Q: What is 21 - 63?
+A: -42
+Q: What is 79 + 56?
+A: 135
+Q: What is 82 - 55?
+A: 27
+Q: What is 1 + 5?
+A: 6
+Q: What is 24 * 12?
+A: 288
+Q: What is 97 + 68?
+A: 165
+Q: What is 22 * 1?
+A: 22
+Q: What is 32 + 29?
+A: 61
+Q: What is 89 - 23?
+A: 66
+Q: What is 52 / 4?
+A: 13
+Q: What is 65 + 76?
+A: 141
+Q: What is 40 - 22?
+A: 18
+Q: What is 100 / 10?
+A: 10
+Q: What is 59 + 94?
+A: 153
+Q: What is 18 + 44?
+A: 62
+Q: What is 63 - 12?
+A: 51
+Q: What is 25 * 7?
+A: 175
+Q: What is 3 + 30?
+A: 33
+Q: What is 29 - 3?
+A: 26
+Q: What is 5 * 7?
+A: 35
+Q: What is 76 + 65?
+A: 141
+Q: What is 22 - 16?
+A: 6
+Q: What is 42 / 21?
+A: 2
+Q: What is 49 + 82?
+A: 131
+Q: What is 33 - 35?
+A: -2
+Q: What is 85 + 14?
+A: 99
+Q: What is 84 - 3?
+A: 81
+Q: What is 2 * 23?
+A: 46
+Q: What is 56 / 4?
+A: 14
+Q: What is 57 + 49?
+A: 106
+Q: What is 16 - 36?
+A: -20
+Q: What is 9 * 16?
+A: 144
+Q: What is 27 + 89?
+A: 116
+Q: What is 88 - 21?
+A: 67
+Q: What is 13 + 85?
+A: 98
+Q: What is 67 - 5?
+A: 62
+Q: What is 54 + 14?
+A: 68
+Q: What is 66 - 47?
+A: 19
+Q: What is 20 * 4?
+A: 80
+Q: What is 26 + 46?
+A: 72
+Q: What is 91 - 14?
+A: 77
+Q: What is 10 * 6?
+A: 60
+Q: What is 36 / 2?
+A: 18
+Q: What is 64 + 27?
+A: 91
+Q: What is 89 - 62?
+A: 27
+Q: What is 11 * 8?
+A: 88
+Q: What is 86 + 12?
+A: 98
+Q: What is 15 - 74?
+A: -59
+Q: What is 66 + 10?
+A: 76
+Q: What is 93 - 13?
+A: 80
+Q: What is 38 + 34?
+A: 72
+Q: What is 60 - 4?
+A: 56
+Q: What is 47 + 87?
+A: 134
+Q: What is 41 - 28?
+A: 13
+Q: What is 24 * 4?
+A: 96
+Q: What is 6 + 2?
+A: 8
+Q: What is 18 - 6?
+A: 12
+Q: What is 57 + 80?
+A: 137
+Q: What is 35 - 57?
+A: -22
+Q: What is 24 + 15?
+A: 39
+Q: What is 52 - 13?
+A: 39
+Q: What is 15 * 9?
+A: 135
+Q: What is 299 / 13?
+A: 23
+Q: What is 62 + 54?
+A: 116
+Q: What is 84 - 57?
+A: 27
+Q: What is 6 * 4?
+A: 24
+Q: What is 115 / 5?
+A: 23
+Q: What is 93 + 8?
+A: 101
+Q: What is 21 - 14?
+A: 7
+Q: What is 304 / 16?
+A: 19
+Q: What is 87 + 57?
+A: 144
+Q: What is 24 - 79?
+A: -55
+Q: What is 13 * 25?
+A: 325
+Q: What is 4 + 88?
+A: 92
+Q: What is 94 - 2?
+A: 92
+Q: What is 57 + 6?
+A: 63
+Q: What is 9 - 17?
+A: -8
+Q: What is 23 / 1?
+A: 23
+Q: What is 87 + 68?
+A: 155
+Q: What is 99 - 74?
+A: 25
+Q: What is 44 + 67?
+A: 111
+Q: What is 4 * 14?
+A: 56
+Q: What is 32 + 62?
+A: 94
+Q: What is 45 - 25?
+A: 20
+Q: What is 2 + 83?
+A: 85
+Q: What is 75 / 3?
+A: 25
+Q: What is 63 + 42?
+A: 105
+Q: What is 31 - 22?
+A: 9
+Q: What is 71 + 83?
+A: 154
+Q: What is 49 - 52?
+A: -3
+Q: What is 74 + 58?
+A: 132
+Q: What is 12 - 64?
+A: -52
+Q: What is 96 + 84?
+A: 180
+Q: What is 3 - 14?
+A: -11
+Q: What is 71 + 1?
+A: 72
+Q: What is 12 - 39?
+A: -27
+Q: What is 147 / 7?
+A: 21
+Q: What is 86 + 59?
+A: 145
+Q: What is 44 - 47?
+A: -3
+Q: What is 72 + 99?
+A: 171
+Q: What is 80 - 61?
+A: 19
+Q: What is 276 / 12?
+A: 23
+Q: What is 58 + 15?
+A: 73
+Q: What is 13 - 49?
+A: -36
+Q: What is 46 + 82?
+A: 128
+Q: What is 38 - 36?
+A: 2
+Q: What is 92 / 23?
+A: 4
+Q: What is 6 + 22?
+A: 28
+Q: What is 64 - 2?
+A: 62
+Q: What is 336 / 24?
+A: 14
+Q: What is 14 + 33?
+A: 47
+Q: What is 79 - 4?
+A: 75
+Q: What is 7 * 4?
+A: 28
+Q: What is 91 / 13?
+A: 7
+Q: What is 59 + 25?
+A: 84
+Q: What is 92 - 22?
+A: 70
+Q: What is 4 * 25?
+A: 100
+Q: What is 82 + 87?
+A: 169
+Q: What is 76 - 16?
+A: 60
+Q: What is 330 / 15?
+A: 22
+Q: What is 18 - 64?
+A: -46
+Q: What is 71 + 56?
+A: 127
+Q: What is 75 - 62?
+A: 13
+Q: What is 75 + 23?
+A: 98
+Q: What is 94 - 17?
+A: 77
+Q: What is 4 * 13?
+A: 52
+Q: What is 440 / 22?
+A: 20
+Q: What is 78 + 42?
+A: 120
+Q: What is 65 - 50?
+A: 15
+Q: What is 32 + 36?
+A: 68
+Q: What is 53 + 78?
+A: 131
+Q: What is 90 - 48?
+A: 42
+Q: What is 17 * 10?
+A: 170
+Q: What is 414 / 23?
+A: 18
+Q: What is 41 + 92?
+A: 133
+Q: What is 95 - 36?
+A: 59
+Q: What is 80 + 92?
+A: 172
+Q: What is 38 - 45?
+A: -7
+Q: What is 23 + 65?
+A: 88
+Q: What is 70 - 23?
+A: 47
+Q: What is 98 + 46?
+A: 144
+Q: What is 72 - 62?
+A: 10
+Q: What is 54 + 87?
+A: 141
+Q: What is 96 - 54?
+A: 42
+Q: What is 14 / 14?
+A: 1
+Q: What is 67 + 14?
+A: 81
+Q: What is 4 - 49?
+A: -45
+Q: What is 5 * 2?
+A: 10
+Q: What is 44 / 22?
+A: 2
+Q: What is 26 + 35?
+A: 61
+Q: What is 97 - 26?
+A: 71
+Q: What is 19 + 8?
+A: 27
+Q: What is 89 - 10?
+A: 79
+Q: What is 36 / 18?
+A: 2
+Q: What is 46 + 58?
+A: 104
+Q: What is 14 - 40?
+A: -26
+Q: What is 96 + 83?
+A: 179
+Q: What is 72 - 50?
+A: 22
+Q: What is 89 + 86?
+A: 175
+Q: What is 7 - 49?
+A: -42
+Q: What is 242 / 22?
+A: 11
+Q: What is 71 + 7?
+A: 78
+Q: What is 2 - 33?
+A: -31
+Q: What is 375 / 25?
+A: 15
+Q: What is 29 + 82?
+A: 111
+Q: What is 91 - 23?
+A: 68
+Q: What is 21 * 12?
+A: 252
+Q: What is 70 + 95?
+A: 165
+Q: What is 25 * 24?
+A: 600
+Q: What is 58 + 23?
+A: 81
+Q: What is 88 - 5?
+A: 83
+Q: What is 6 - 14?
+A: -8
+Q: What is 9 * 18?
+A: 162
+Q: What is 45 / 9?
+A: 5
+Q: What is 21 + 75?
+A: 96
+Q: What is 33 - 1?
+A: 32
+Q: What is 6 + 20?
+A: 26
+Q: What is 42 - 5?
+A: 37
+Q: What is 2 * 25?
+A: 50
+Q: What is 420 / 21?
+A: 20
+Q: What is 85 + 39?
+A: 124
+Q: What is 63 - 74?
+A: -11
+Q: What is 18 * 12?
+A: 216
+Q: What is 69 / 3?
+A: 23
+Q: What is 41 + 68?
+A: 109
+Q: What is 29 - 12?
+A: 17
+Q: What is 17 * 3?
+A: 51
+Q: What is 102 / 17?
+A: 6
+Q: What is 54 + 70?
+A: 124
+Q: What is 69 - 26?
+A: 43
+Q: What is 56 / 8?
+A: 7
+Q: What is 85 + 43?
+A: 128
+Q: What is 43 - 47?
+A: -4
+Q: What is 10 * 7?
+A: 70
+Q: What is 500 / 25?
+A: 20
+Q: What is 68 + 61?
+A: 129
+Q: What is 4 * 22?
+A: 88
+Q: What is 31 + 83?
+A: 114
+Q: What is 79 - 30?
+A: 49
+Q: What is 42 + 49?
+A: 91
+Q: What is 15 - 25?
+A: -10
+Q: What is 4 + 67?
+A: 71
+Q: What is 99 - 3?
+A: 96
+Q: What is 6 + 38?
+A: 44
+Q: What is 12 / 3?
+A: 4
+Q: What is 22 + 99?
+A: 121
+Q: What is 69 - 18?
+A: 51
+Q: What is 21 / 3?
+A: 7
+Q: What is 86 + 81?
+A: 167
+Q: What is 28 - 55?
+A: -27
+Q: What is 4 * 7?
+A: 28
+Q: What is 95 + 56?
+A: 151
+Q: What is 83 - 10?
+A: 73
+Q: What is 59 + 92?
+A: 151
+Q: What is 43 - 3?
+A: 40
+Q: What is 33 + 72?
+A: 105
+Q: What is 10 - 15?
+A: -5
+Q: What is 9 * 14?
+A: 126
+Q: What is 81 + 52?
+A: 133
+Q: What is 56 - 41?
+A: 15
+Q: What is 69 + 1?
+A: 70
+Q: What is 90 + 10?
+A: 100
+Q: What is 46 - 65?
+A: -19
+Q: What is 4 * 10?
+A: 40
+Q: What is 78 + 12?
+A: 90
+Q: What is 22 / 22?
+A: 1
+Q: What is 61 + 21?
+A: 82
+Q: What is 69 - 15?
+A: 54
+Q: What is 38 + 82?
+A: 120
+Q: What is 2 + 71?
+A: 73
+Q: What is 72 - 1?
+A: 71
+Q: What is 4 * 2?
+A: 8
+Q: What is 77 + 51?
+A: 128
+Q: What is 69 - 71?
+A: -2
+Q: What is 95 + 93?
+A: 188
+Q: What is 45 - 28?
+A: 17
+Q: What is 21 + 24?
+A: 45
+Q: What is 29 - 20?
+A: 9
+Q: What is 9 * 7?
+A: 63
+Q: What is 86 + 73?
+A: 159
+Q: What is 7 - 71?
+A: -64
+Q: What is 15 * 21?
+A: 315
+Q: What is 38 + 86?
+A: 124
+Q: What is 63 + 43?
+A: 106
+Q: What is 46 - 9?
+A: 37
+Q: What is 37 + 80?
+A: 117
+Q: What is 9 - 13?
+A: -4
+Q: What is 11 * 16?
+A: 176
+Q: What is 79 + 85?
+A: 164
+Q: What is 40 - 75?
+A: -35
+Q: What is 5 * 19?
+A: 95
+Q: What is 41 + 55?
+A: 96
+Q: What is 22 - 1?
+A: 21
+Q: What is 95 + 83?
+A: 178
+Q: What is 56 - 36?
+A: 20
+Q: What is 12 * 5?
+A: 60
+Q: What is 43 + 62?
+A: 105
+Q: What is 60 - 29?
+A: 31
+Q: What is 71 + 14?
+A: 85
+Q: What is 23 - 11?
+A: 12
+Q: What is 34 + 94?
+A: 128
+Q: What is 81 - 5?
+A: 76
+Q: What is 17 / 1?
+A: 17
+Q: What is 81 + 4?
+A: 85
+Q: What is 75 - 75?
+A: 0
+Q: What is 5 + 71?
+A: 76
+Q: What is 34 - 5?
+A: 29
+Q: What is 525 / 21?
+A: 25
+Q: What is 20 + 47?
+A: 67
+Q: What is 51 - 8?
+A: 43
+Q: What is 65 - 17?
+A: 48
+Q: What is 3 * 13?
+A: 39
+Q: What is 2 + 85?
+A: 87
+Q: What is 31 - 1?
+A: 30
+Q: What is 25 * 17?
+A: 425
+Q: What is 75 / 5?
+A: 15
+Q: What is 21 + 23?
+A: 44
+Q: What is 73 - 19?
+A: 54
+Q: What is 62 + 46?
+A: 108
+Q: What is 6 - 15?
+A: -9
+Q: What is 24 / 8?
+A: 3
+Q: What is 34 + 48?
+A: 82
+Q: What is 30 - 3?
+A: 27
+Q: What is 50 + 61?
+A: 111
+Q: What is 59 - 3?
+A: 56
+Q: What is 2 * 21?
+A: 42
+Q: What is 91 + 67?
+A: 158
+Q: What is 24 * 9?
+A: 216
+Q: What is 73 + 23?
+A: 96
+Q: What is 49 - 49?
+A: 0
+Q: What is 12 * 19?
+A: 228
+Q: What is 67 + 33?
+A: 100
+Q: What is 49 - 29?
+A: 20
+Q: What is 144 / 12?
+A: 12
+Q: What is 63 + 62?
+A: 125
+Q: What is 78 - 1?
+A: 77
+Q: What is 30 + 10?
+A: 40
+Q: What is 66 - 21?
+A: 45
+Q: What is 30 / 5?
+A: 6
+Q: What is 21 + 47?
+A: 68
+Q: What is 78 - 4?
+A: 74
+Q: What is 154 / 14?
+A: 11
+Q: What is 93 + 15?
+A: 108
+Q: What is 62 - 87?
+A: -25
+Q: What is 21 + 83?
+A: 104
+Q: What is 53 - 1?
+A: 52
+Q: What is 76 + 21?
+A: 97
+Q: What is 18 - 66?
+A: -48
+Q: What is 2 * 19?
+A: 38
+Q: What is 10 / 5?
+A: 2
+Q: What is 22 + 34?
+A: 56
+Q: What is 24 - 17?
+A: 7
+Q: What is 13 * 20?
+A: 260
+Q: What is 399 / 19?
+A: 21
+Q: What is 3 + 93?
+A: 96
+Q: What is 94 - 3?
+A: 91
+Q: What is 10 * 3?
+A: 30
+Q: What is 78 + 61?
+A: 139
+Q: What is 62 - 22?
+A: 40
+Q: What is 8 * 14?
+A: 112
+Q: What is 75 + 99?
+A: 174
+Q: What is 24 - 66?
+A: -42
+Q: What is 9 * 6?
+A: 54
+Q: What is 44 + 59?
+A: 103
+Q: What is 77 - 38?
+A: 39
+Q: What is 17 + 14?
+A: 31
+Q: What is 3 - 7?
+A: -4
+Q: What is 20 + 78?
+A: 98
+Q: What is 13 - 6?
+A: 7
+Q: What is 69 + 65?
+A: 134
+Q: What is 110 / 22?
+A: 5
+Q: What is 78 + 70?
+A: 148
+Q: What is 1 - 56?
+A: -55
+Q: What is 90 + 68?
+A: 158
+Q: What is 76 + 95?
+A: 171
+Q: What is 98 - 74?
+A: 24
+Q: What is 62 + 99?
+A: 161
+Q: What is 30 - 59?
+A: -29
+Q: What is 53 + 33?
+A: 86
+Q: What is 25 - 1?
+A: 24
+Q: What is 67 - 1?
+A: 66
+Q: What is 161 / 7?
+A: 23
+Q: What is 47 - 7?
+A: 40
+Q: What is 5 * 14?
+A: 70
+Q: What is 33 + 34?
+A: 67
+Q: What is 69 - 28?
+A: 41
+Q: What is 88 + 51?
+A: 139
+Q: What is 97 - 27?
+A: 70
+Q: What is 23 + 48?
+A: 71
+Q: What is 72 - 18?
+A: 54
+Q: What is 16 * 9?
+A: 144
+Q: What is 51 - 9?
+A: 42
+Q: What is 58 + 90?
+A: 148
+Q: What is 71 + 79?
+A: 150
+Q: What is 90 - 7?
+A: 83
+Q: What is 6 * 13?
+A: 78
+Q: What is 12 + 19?
+A: 31
+Q: What is 61 - 10?
+A: 51
+Q: What is 27 / 3?
+A: 9
+Q: What is 29 + 48?
+A: 77
+Q: What is 11 - 20?
+A: -9
+Q: What is 79 + 84?
+A: 163
+Q: What is 67 - 37?
+A: 30
+Q: What is 23 * 20?
+A: 460
+Q: What is 23 + 82?
+A: 105
+Q: What is 64 - 15?
+A: 49
+Q: What is 374 / 22?
+A: 17
+Q: What is 37 + 25?
+A: 62
+Q: What is 5 - 33?
+A: -28
+Q: What is 17 * 23?
+A: 391
+Q: What is 22 + 87?
+A: 109
+Q: What is 8 * 21?
+A: 168
+Q: What is 6 / 1?
+A: 6
+Q: What is 52 - 6?
+A: 46
+Q: What is 26 + 67?
+A: 93
+Q: What is 2 - 24?
+A: -22
+Q: What is 12 * 9?
+A: 108
+Q: What is 25 + 59?
+A: 84
+Q: What is 52 - 19?
+A: 33
+Q: What is 65 + 14?
+A: 79
+Q: What is 72 - 10?
+A: 62
+Q: What is 66 + 33?
+A: 99
+Q: What is 69 - 33?
+A: 36
+Q: What is 32 - 49?
+A: -17
+Q: What is 59 + 76?
+A: 135
+Q: What is 4 - 31?
+A: -27
+Q: What is 4 * 9?
+A: 36
+Q: What is 82 + 29?
+A: 111
+Q: What is 87 - 30?
+A: 57
+Q: What is 11 * 14?
+A: 154
+Q: What is 69 + 2?
+A: 71
+Q: What is 90 - 34?
+A: 56
+Q: What is 44 - 10?
+A: 34
+Q: What is 18 * 6?
+A: 108
+Q: What is 176 / 16?
+A: 11
+Q: What is 46 + 28?
+A: 74
+Q: What is 74 - 18?
+A: 56
+Q: What is 64 + 95?
+A: 159
+Q: What is 26 - 31?
+A: -5
+Q: What is 24 * 8?
+A: 192
+Q: What is 63 / 9?
+A: 7
+Q: What is 30 + 26?
+A: 56
+Q: What is 32 - 27?
+A: 5
+Q: What is 14 + 16?
+A: 30
+Q: What is 11 - 11?
+A: 0
+Q: What is 20 / 20?
+A: 1
+Q: What is 98 + 70?
+A: 168
+Q: What is 6 - 62?
+A: -56
+Q: What is 74 + 36?
+A: 110
+Q: What is 63 - 24?
+A: 39
+Q: What is 117 / 9?
+A: 13
+Q: What is 29 + 97?
+A: 126
+Q: What is 2 * 17?
+A: 34
+Q: What is 224 / 14?
+A: 16
+Q: What is 65 - 45?
+A: 20
+Q: What is 59 + 16?
+A: 75
+Q: What is 2 + 87?
+A: 89
+Q: What is 27 - 2?
+A: 25
+Q: What is 79 + 34?
+A: 113
+Q: What is 24 - 71?
+A: -47
+Q: What is 144 / 9?
+A: 16
+Q: What is 79 + 44?
+A: 123
+Q: What is 47 - 24?
+A: 23
+Q: What is 16 * 14?
+A: 224
+Q: What is 98 / 7?
+A: 14
+Q: What is 90 + 97?
+A: 187
+Q: What is 48 - 47?
+A: 1
+Q: What is 74 + 17?
+A: 91
+Q: What is 74 - 30?
+A: 44
+Q: What is 72 + 56?
+A: 128
+Q: What is 49 - 26?
+A: 23
+Q: What is 80 / 5?
+A: 16
+Q: What is 2 + 23?
+A: 25
+Q: What is 54 - 2?
+A: 52
+Q: What is 306 / 17?
+A: 18
+Q: What is 93 + 41?
+A: 134
+Q: What is 63 - 39?
+A: 24
+Q: What is 51 + 13?
+A: 64
+Q: What is 89 - 11?
+A: 78
+Q: What is 2 * 7?
+A: 14
+Q: What is 81 + 13?
+A: 94
+Q: What is 58 - 43?
+A: 15
+Q: What is 9 * 12?
+A: 108
+Q: What is 72 + 33?
+A: 105
+Q: What is 45 - 3?
+A: 42
+Q: What is 264 / 12?
+A: 22
+Q: What is 78 + 26?
+A: 104
+Q: What is 74 - 74?
+A: 0
+Q: What is 37 + 46?
+A: 83
+Q: What is 42 - 33?
+A: 9
+Q: What is 11 + 49?
+A: 60
+Q: What is 79 - 5?
+A: 74
+Q: What is 82 + 44?
+A: 126
+Q: What is 54 - 81?
+A: -27
+Q: What is 20 * 19?
+A: 380
+Q: What is 11 + 21?
+A: 32
+Q: What is 44 - 4?
+A: 40
+Q: What is 91 + 35?
+A: 126
+Q: What is 78 - 83?
+A: -5
+Q: What is 47 + 96?
+A: 143
+Q: What is 76 - 34?
+A: 42
+Q: What is 3 + 17?
+A: 20
+Q: What is 94 - 1?
+A: 93
+Q: What is 96 + 11?
+A: 107
+Q: What is 27 - 22?
+A: 5
+Q: What is 13 * 4?
+A: 52
+Q: What is 12 / 4?
+A: 3
+Q: What is 25 * 13?
+A: 325
+Q: What is 425 / 17?
+A: 25
+Q: What is 11 + 14?
+A: 25
+Q: What is 34 - 10?
+A: 24
+Q: What is 40 + 30?
+A: 70
+Q: What is 68 + 22?
+A: 90
+Q: What is 4 - 5?
+A: -1
+Q: What is 60 + 70?
+A: 130
+Q: What is 35 - 36?
+A: -1
+Q: What is 23 + 76?
+A: 99
+Q: What is 77 - 15?
+A: 62
+Q: What is 21 * 24?
+A: 504
+Q: What is 56 + 68?
+A: 124
+Q: What is 82 - 41?
+A: 41
+Q: What is 70 + 30?
+A: 100
+Q: What is 12 - 57?
+A: -45
+Q: What is 10 * 12?
+A: 120
+Q: What is 60 / 5?
+A: 12
+Q: What is 37 + 61?
+A: 98
+Q: What is 39 + 2?
+A: 41
+Q: What is 99 - 28?
+A: 71
+Q: What is 10 * 20?
+A: 200
+Q: What is 71 + 48?
+A: 119
+Q: What is 25 - 53?
+A: -28
+Q: What is 21 + 92?
+A: 113
+Q: What is 95 - 21?
+A: 74
+Q: What is 11 + 55?
+A: 66
+Q: What is 81 - 4?
+A: 77
+Q: What is 88 + 35?
+A: 123
+Q: What is 37 - 84?
+A: -47
+Q: What is 126 / 9?
+A: 14
+Q: What is 25 + 9?
+A: 34
+Q: What is 24 - 5?
+A: 19
+Q: What is 80 + 58?
+A: 138
+Q: What is 35 - 80?
+A: -45
+Q: What is 11 / 11?
+A: 1
+Q: What is 20 + 7?
+A: 27
+Q: What is 17 + 92?
+A: 109
+Q: What is 57 - 1?
+A: 56
+Q: What is 64 + 28?
+A: 92
+Q: What is 44 - 54?
+A: -10
+Q: What is 90 + 5?
+A: 95
+Q: What is 43 - 11?
+A: 32
+Q: What is 18 / 2?
+A: 9
+Q: What is 51 + 10?
+A: 61
+Q: What is 70 - 31?
+A: 39
+Q: What is 6 * 7?
+A: 42
+Q: What is 2 + 16?
+A: 18
+Q: What is 99 - 1?
+A: 98
+Q: What is 95 + 5?
+A: 100
+Q: What is 26 - 59?
+A: -33
+Q: What is 86 + 27?
+A: 113
+Q: What is 61 - 50?
+A: 11
+Q: What is 81 + 94?
+A: 175
+Q: What is 6 - 71?
+A: -65
+Q: What is 26 - 47?
+A: -21
+Q: What is 31 + 82?
+A: 113
+Q: What is 56 - 11?
+A: 45
+Q: What is 171 / 9?
+A: 19
+Q: What is 16 + 51?
+A: 67
+Q: What is 32 - 1?
+A: 31
+Q: What is 20 - 48?
+A: -28
+Q: What is 64 + 12?
+A: 76
+Q: What is 88 - 44?
+A: 44
+Q: What is 25 * 21?
+A: 525
+Q: What is 46 + 83?
+A: 129
+Q: What is 20 - 45?
+A: -25
+Q: What is 30 + 41?
+A: 71
+Q: What is 72 - 26?
+A: 46
+Q: What is 94 + 25?
+A: 119
+Q: What is 3 - 89?
+A: -86
+Q: What is 33 + 6?
+A: 39
+Q: What is 63 - 29?
+A: 34
+Q: What is 63 + 25?
+A: 88
+Q: What is 73 - 12?
+A: 61
+Q: What is 60 + 36?
+A: 96
+Q: What is 77 - 59?
+A: 18
+Q: What is 20 + 58?
+A: 78
+Q: What is 15 / 15?
+A: 1
+Q: What is 49 - 24?
+A: 25
+Q: What is 80 + 31?
+A: 111
+Q: What is 42 - 9?
+A: 33
+Q: What is 22 * 18?
+A: 396
+Q: What is 68 + 88?
+A: 156
+Q: What is 64 - 20?
+A: 44
+Q: What is 154 / 11?
+A: 14
+Q: What is 83 + 42?
+A: 125
+Q: What is 15 - 13?
+A: 2
+Q: What is 17 + 23?
+A: 40
+Q: What is 5 - 7?
+A: -2
+Q: What is 5 + 74?
+A: 79
+Q: What is 83 - 4?
+A: 79
+Q: What is 340 / 17?
+A: 20
+Q: What is 90 + 76?
+A: 166
+Q: What is 33 - 7?
+A: 26
+Q: What is 10 + 2?
+A: 12
+Q: What is 27 - 8?
+A: 19
+Q: What is 47 + 72?
+A: 119
+Q: What is 96 - 27?
+A: 69
+Q: What is 35 + 68?
+A: 103
+Q: What is 93 - 4?
+A: 89
+Q: What is 18 * 13?
+A: 234
+Q: What is 68 + 85?
+A: 153
+Q: What is 32 - 23?
+A: 9
+Q: What is 96 + 14?
+A: 110
+Q: What is 99 - 82?
+A: 17
+Q: What is 330 / 22?
+A: 15
+Q: What is 90 + 86?
+A: 176
+Q: What is 55 - 14?
+A: 41
+Q: What is 65 + 44?
+A: 109
+Q: What is 85 - 21?
+A: 64
+Q: What is 41 + 71?
+A: 112
+Q: What is 42 - 24?
+A: 18
+Q: What is 14 * 25?
+A: 350
+Q: What is 93 + 42?
+A: 135
+Q: What is 78 - 31?
+A: 47
+Q: What is 19 * 18?
+A: 342
+Q: What is 99 + 71?
+A: 170
+Q: What is 96 - 33?
+A: 63
+Q: What is 12 * 15?
+A: 180
+Q: What is 195 / 15?
+A: 13
+Q: What is 1 + 93?
+A: 94
+Q: What is 5 - 1?
+A: 4
+Q: What is 20 * 1?
+A: 20
+Q: What is 39 + 1?
+A: 40
+Q: What is 39 - 15?
+A: 24
+Q: What is 89 + 36?
+A: 125
+Q: What is 71 - 66?
+A: 5
+Q: What is 18 * 19?
+A: 342
+Q: What is 95 / 19?
+A: 5
+Q: What is 13 + 5?
+A: 18
+Q: What is 59 - 6?
+A: 53
+Q: What is 75 + 32?
+A: 107
+Q: What is 30 - 33?
+A: -3
+Q: What is 247 / 19?
+A: 13
+Q: What is 73 + 28?
+A: 101
+Q: What is 94 - 10?
+A: 84
+Q: What is 96 / 16?
+A: 6
+Q: What is 63 + 89?
+A: 152
+Q: What is 90 - 37?
+A: 53
+Q: What is 5 + 94?
+A: 99
+Q: What is 74 - 4?
+A: 70
+Q: What is 43 + 45?
+A: 88
+Q: What is 56 - 27?
+A: 29
+Q: What is 192 / 8?
+A: 24
+Q: What is 84 + 78?
+A: 162
+Q: What is 2 - 82?
+A: -80
+Q: What is 40 + 68?
+A: 108
+Q: What is 6 - 21?
+A: -15
+Q: What is 65 + 90?
+A: 155
+Q: What is 38 + 51?
+A: 89
+Q: What is 19 - 9?
+A: 10
+Q: What is 96 + 7?
+A: 103
+Q: What is 71 - 52?
+A: 19
+Q: What is 56 + 90?
+A: 146
+Q: What is 17 - 49?
+A: -32
+Q: What is 63 + 51?
+A: 114
+Q: What is 84 - 37?
+A: 47
+Q: What is 7 * 18?
+A: 126
+Q: What is 480 / 20?
+A: 24
+Q: What is 68 + 32?
+A: 100
+Q: What is 32 - 10?
+A: 22
+Q: What is 88 + 74?
+A: 162
+Q: What is 12 - 15?
+A: -3
+Q: What is 45 + 25?
+A: 70
+Q: What is 42 - 23?
+A: 19
+Q: What is 40 + 22?
+A: 62
+Q: What is 45 - 40?
+A: 5
+Q: What is 6 + 30?
+A: 36
+Q: What is 26 - 6?
+A: 20
+Q: What is 11 + 15?
+A: 26
+Q: What is 95 - 1?
+A: 94
+Q: What is 8 * 20?
+A: 160
+Q: What is 2 + 44?
+A: 46
+Q: What is 89 - 1?
+A: 88
+Q: What is 16 / 16?
+A: 1
+Q: What is 43 + 27?
+A: 70
+Q: What is 95 - 35?
+A: 60
+Q: What is 97 + 34?
+A: 131
+Q: What is 71 - 62?
+A: 9
+Q: What is 20 * 24?
+A: 480
+Q: What is 3 - 49?
+A: -46
+Q: What is 19 * 22?
+A: 418
+Q: What is 33 + 22?
+A: 55
+Q: What is 7 * 23?
+A: 161
+Q: What is 7 + 60?
+A: 67
+Q: What is 84 - 1?
+A: 83
+Q: What is 85 + 85?
+A: 170
+Q: What is 47 - 14?
+A: 33
+Q: What is 66 - 23?
+A: 43
+Q: What is 320 / 16?
+A: 20
+Q: What is 69 + 12?
+A: 81
+Q: What is 24 - 26?
+A: -2
+Q: What is 17 * 15?
+A: 255
+Q: What is 3 + 6?
+A: 9
+Q: What is 96 + 21?
+A: 117
+Q: What is 3 - 45?
+A: -42
+Q: What is 252 / 12?
+A: 21
+Q: What is 39 + 31?
+A: 70
+Q: What is 65 - 18?
+A: 47
+Q: What is 4 + 72?
+A: 76
+Q: What is 36 - 2?
+A: 34
+Q: What is 18 + 12?
+A: 30
+Q: What is 94 - 13?
+A: 81
+Q: What is 420 / 20?
+A: 21
+Q: What is 88 + 30?
+A: 118
+Q: What is 54 - 31?
+A: 23
+Q: What is 140 / 14?
+A: 10
+Q: What is 78 + 43?
+A: 121
+Q: What is 58 - 70?
+A: -12
+Q: What is 75 + 70?
+A: 145
+Q: What is 88 - 26?
+A: 62
+Q: What is 5 * 10?
+A: 50
+Q: What is 68 + 18?
+A: 86
+Q: What is 56 - 19?
+A: 37
+Q: What is 21 * 19?
+A: 399
+Q: What is 9 + 72?
+A: 81
+Q: What is 69 - 2?
+A: 67
+Q: What is 4 + 98?
+A: 102
+Q: What is 41 - 4?
+A: 37
+Q: What is 14 * 10?
+A: 140
+Q: What is 82 + 95?
+A: 177
+Q: What is 36 - 20?
+A: 16
+Q: What is 24 + 4?
+A: 28
+Q: What is 98 - 20?
+A: 78
+Q: What is 380 / 20?
+A: 19
+Q: What is 79 + 30?
+A: 109
+Q: What is 77 - 30?
+A: 47
+Q: What is 8 * 22?
+A: 176
+Q: What is 12 / 1?
+A: 12
+Q: What is 11 + 89?
+A: 100
+Q: What is 62 - 3?
+A: 59
+Q: What is 24 - 50?
+A: -26
+Q: What is 5 - 14?
+A: -9
+Q: What is 25 * 1?
+A: 25
+Q: What is 29 + 96?
+A: 125
+Q: What is 86 - 7?
+A: 79
+Q: What is 63 - 45?
+A: 18
+Q: What is 52 + 6?
+A: 58
+Q: What is 78 - 48?
+A: 30
+Q: What is 79 + 96?
+A: 175
+Q: What is 74 - 77?
+A: -3
+Q: What is 5 + 67?
+A: 72
+Q: What is 136 / 8?
+A: 17
+Q: What is 69 + 51?
+A: 120
+Q: What is 81 + 7?
+A: 88
+Q: What is 25 - 38?
+A: -13
+Q: What is 15 * 13?
+A: 195
+Q: What is 37 + 60?
+A: 97
+Q: What is 22 - 28?
+A: -6
+Q: What is 46 / 2?
+A: 23
+Q: What is 67 + 19?
+A: 86
+Q: What is 60 - 58?
+A: 2
+Q: What is 3 * 24?
+A: 72
+Q: What is 24 + 75?
+A: 99
+Q: What is 90 - 18?
+A: 72
+Q: What is 58 + 4?
+A: 62
+Q: What is 23 - 30?
+A: -7
+Q: What is 12 + 33?
+A: 45
+Q: What is 42 - 12?
+A: 30
+Q: What is 94 + 16?
+A: 110
+Q: What is 11 + 68?
+A: 79
+Q: What is 91 - 7?
+A: 84
+Q: What is 24 * 17?
+A: 408
+Q: What is 49 + 71?
+A: 120
+Q: What is 49 - 3?
+A: 46
+Q: What is 85 + 20?
+A: 105
+Q: What is 21 - 19?
+A: 2
+Q: What is 46 / 23?
+A: 2
+Q: What is 54 + 40?
+A: 94
+Q: What is 24 + 16?
+A: 40
+Q: What is 17 - 7?
+A: 10
+Q: What is 225 / 25?
+A: 9
+Q: What is 2 + 59?
+A: 61
+Q: What is 31 + 28?
+A: 59
+Q: What is 76 - 22?
+A: 54
+Q: What is 11 + 77?
+A: 88
+Q: What is 8 * 18?
+A: 144
+Q: What is 81 + 72?
+A: 153
+Q: What is 27 - 7?
+A: 20
+Q: What is 6 * 5?
+A: 30
+Q: What is 45 + 5?
+A: 50
+Q: What is 43 + 12?
+A: 55
+Q: What is 7 - 7?
+A: 0
+Q: What is 37 + 79?
+A: 116
+Q: What is 85 - 37?
+A: 48
+Q: What is 75 + 47?
+A: 122
+Q: What is 49 + 9?
+A: 58
+Q: What is 98 - 28?
+A: 70
+Q: What is 18 * 3?
+A: 54
+Q: What is 18 + 16?
+A: 34
+Q: What is 89 - 9?
+A: 80
+Q: What is 238 / 14?
+A: 17
+Q: What is 27 + 90?
+A: 117
+Q: What is 27 - 20?
+A: 7
+Q: What is 81 + 68?
+A: 149
+Q: What is 12 - 62?
+A: -50
+Q: What is 37 + 55?
+A: 92
+Q: What is 78 - 21?
+A: 57
+Q: What is 9 * 17?
+A: 153
+Q: What is 380 / 19?
+A: 20
+Q: What is 46 + 17?
+A: 63
+Q: What is 79 - 37?
+A: 42
+Q: What is 504 / 24?
+A: 21
+Q: What is 64 + 64?
+A: 128
+Q: What is 24 - 30?
+A: -6
+Q: What is 7 / 7?
+A: 1
+Q: What is 16 + 4?
+A: 20
+Q: What is 24 * 7?
+A: 168
+Q: What is 53 + 6?
+A: 59
+Q: What is 43 - 23?
+A: 20
+Q: What is 82 + 26?
+A: 108
+Q: What is 89 - 37?
+A: 52
+Q: What is 42 - 1?
+A: 41
+Q: What is 121 / 11?
+A: 11
+Q: What is 51 + 93?
+A: 144
+Q: What is 44 + 87?
+A: 131
+Q: What is 62 - 31?
+A: 31
+Q: What is 20 + 81?
+A: 101
+Q: What is 59 - 18?
+A: 41
+Q: What is 8 + 67?
+A: 75
+Q: What is 39 - 6?
+A: 33
+Q: What is 18 * 18?
+A: 324
+Q: What is 74 + 88?
+A: 162
+Q: What is 43 - 46?
+A: -3
+Q: What is 3 * 5?
+A: 15
+Q: What is 44 + 49?
+A: 93
+Q: What is 81 - 35?
+A: 46
+Q: What is 24 + 77?
+A: 101
+Q: What is 15 - 10?
+A: 5
+Q: What is 35 + 53?
+A: 88
+Q: What is 12 - 32?
+A: -20
+Q: What is 150 / 15?
+A: 10
+Q: What is 28 + 68?
+A: 96
+Q: What is 26 + 12?
+A: 38
+Q: What is 57 - 17?
+A: 40
+Q: What is 25 + 44?
+A: 69
+Q: What is 62 - 24?
+A: 38
+Q: What is 275 / 25?
+A: 11
+Q: What is 19 + 99?
+A: 118
+Q: What is 13 - 17?
+A: -4
+Q: What is 50 - 5?
+A: 45
+Q: What is 12 - 43?
+A: -31
+Q: What is 99 + 85?
+A: 184
+Q: What is 96 - 40?
+A: 56
+Q: What is 82 + 27?
+A: 109
+Q: What is 42 - 26?
+A: 16
+Q: What is 162 / 9?
+A: 18
+Q: What is 41 + 99?
+A: 140
+Q: What is 57 - 8?
+A: 49
+Q: What is 54 / 6?
+A: 9
+Q: What is 15 + 2?
+A: 17
+Q: What is 80 - 9?
+A: 71
+Q: What is 45 + 71?
+A: 116
+Q: What is 41 - 18?
+A: 23
+Q: What is 32 + 22?
+A: 54
+Q: What is 10 - 20?
+A: -10
+Q: What is 20 * 11?
+A: 220
+Q: What is 7 + 17?
+A: 24
+Q: What is 4 - 4?
+A: 0
+Q: What is 7 + 12?
+A: 19
+Q: What is 55 - 4?
+A: 51
+Q: What is 81 + 89?
+A: 170
+Q: What is 90 - 58?
+A: 32
+Q: What is 98 - 22?
+A: 76
+Q: What is 625 / 25?
+A: 25
+Q: What is 60 + 73?
+A: 133
+Q: What is 17 - 6?
+A: 11
+Q: What is 40 + 88?
+A: 128
+Q: What is 83 - 30?
+A: 53
+Q: What is 16 * 8?
+A: 128
+Q: What is 47 - 51?
+A: -4
+Q: What is 42 + 59?
+A: 101
+Q: What is 63 - 2?
+A: 61
+Q: What is 22 - 19?
+A: 3
+Q: What is 25 * 12?
+A: 300
+Q: What is 17 + 66?
+A: 83
+Q: What is 14 - 13?
+A: 1
+Q: What is 198 / 11?
+A: 18
+Q: What is 84 + 10?
+A: 94
+Q: What is 39 - 69?
+A: -30
+Q: What is 266 / 19?
+A: 14
+Q: What is 31 + 80?
+A: 111
+Q: What is 32 - 18?
+A: 14
+Q: What is 6 * 16?
+A: 96
+Q: What is 44 + 27?
+A: 71
+Q: What is 89 - 38?
+A: 51
+Q: What is 14 * 14?
+A: 196
+Q: What is 209 / 19?
+A: 11
+Q: What is 70 + 89?
+A: 159
+Q: What is 31 - 23?
+A: 8
+Q: What is 92 + 74?
+A: 166
+Q: What is 63 - 15?
+A: 48
+Q: What is 72 + 13?
+A: 85
+Q: What is 57 - 23?
+A: 34
+Q: What is 10 * 13?
+A: 130
+Q: What is 14 + 88?
+A: 102
+Q: What is 77 - 13?
+A: 64
+Q: What is 336 / 16?
+A: 21
+Q: What is 85 + 8?
+A: 93
+Q: What is 1 + 97?
+A: 98
+Q: What is 19 - 1?
+A: 18
+Q: What is 79 + 74?
+A: 153
+Q: What is 58 - 26?
+A: 32
+Q: What is 7 * 22?
+A: 154
+Q: What is 110 / 11?
+A: 10
+Q: What is 73 + 87?
+A: 160
+Q: What is 39 - 56?
+A: -17
+Q: What is 23 * 12?
+A: 276
+Q: What is 57 / 3?
+A: 19
+Q: What is 2 + 79?
+A: 81
+Q: What is 66 - 2?
+A: 64
+Q: What is 24 / 2?
+A: 12
+Q: What is 1 - 46?
+A: -45
+Q: What is 8 / 1?
+A: 8
+Q: What is 76 - 26?
+A: 50
+Q: What is 299 / 23?
+A: 13
+Q: What is 52 + 49?
+A: 101
+Q: What is 56 - 35?
+A: 21
+Q: What is 18 + 25?
+A: 43
+Q: What is 72 - 13?
+A: 59
+Q: What is 86 + 17?
+A: 103
+Q: What is 93 + 63?
+A: 156
+Q: What is 85 - 56?
+A: 29
+Q: What is 54 + 59?
+A: 113
+Q: What is 90 - 39?
+A: 51
+Q: What is 66 + 55?
+A: 121
+Q: What is 71 - 58?
+A: 13
+Q: What is 55 + 78?
+A: 133
+Q: What is 1 - 37?
+A: -36
+Q: What is 16 * 24?
+A: 384
+Q: What is 65 + 35?
+A: 100
+Q: What is 53 - 47?
+A: 6
+Q: What is 91 + 48?
+A: 139
+Q: What is 15 - 75?
+A: -60
+Q: What is 94 + 94?
+A: 188
+Q: What is 68 - 36?
+A: 32
+Q: What is 79 + 12?
+A: 91
+Q: What is 32 - 61?
+A: -29
+Q: What is 484 / 22?
+A: 22
+Q: What is 10 + 88?
+A: 98
+Q: What is 82 - 9?
+A: 73
+Q: What is 19 * 10?
+A: 190
+Q: What is 44 + 69?
+A: 113
+Q: What is 2 - 31?
+A: -29
+Q: What is 94 + 43?
+A: 137
+Q: What is 54 - 46?
+A: 8
+Q: What is 10 * 10?
+A: 100
+Q: What is 96 - 39?
+A: 57
+Q: What is 81 + 61?
+A: 142
+Q: What is 75 - 22?
+A: 53
+Q: What is 95 + 80?
+A: 175
+Q: What is 4 - 37?
+A: -33
+Q: What is 16 * 3?
+A: 48
+Q: What is 10 + 36?
+A: 46
+Q: What is 33 - 3?
+A: 30
+Q: What is 81 / 9?
+A: 9
+Q: What is 2 + 95?
+A: 97
+Q: What is 15 - 1?
+A: 14
+Q: What is 58 + 48?
+A: 106
+Q: What is 68 + 5?
+A: 73
+Q: What is 44 - 11?
+A: 33
+Q: What is 97 + 53?
+A: 150
+Q: What is 99 - 50?
+A: 49
+Q: What is 82 + 22?
+A: 104
+Q: What is 27 - 74?
+A: -47
+Q: What is 34 + 97?
+A: 131
+Q: What is 15 - 4?
+A: 11
+Q: What is 6 * 15?
+A: 90
+Q: What is 39 + 61?
+A: 100
+Q: What is 96 - 35?
+A: 61
+Q: What is 10 / 1?
+A: 10
+Q: What is 58 + 49?
+A: 107
+Q: What is 87 - 21?
+A: 66
+Q: What is 69 + 82?
+A: 151
+Q: What is 46 - 56?
+A: -10
+Q: What is 35 + 35?
+A: 70
+Q: What is 96 - 31?
+A: 65
+Q: What is 44 - 22?
+A: 22
+Q: What is 1 * 14?
+A: 14
+Q: What is 58 - 6?
+A: 52
+Q: What is 25 + 5?
+A: 30
+Q: What is 4 - 20?
+A: -16
+Q: What is 440 / 20?
+A: 22
+Q: What is 28 + 77?
+A: 105
+Q: What is 82 - 4?
+A: 78
+Q: What is 17 + 49?
+A: 66
+Q: What is 85 - 6?
+A: 79
+Q: What is 38 + 60?
+A: 98
+Q: What is 55 + 89?
+A: 144
+Q: What is 86 - 50?
+A: 36
+Q: What is 8 - 7?
+A: 1
+Q: What is 57 - 5?
+A: 52
+Q: What is 23 + 83?
+A: 106
+Q: What is 63 - 4?
+A: 59
+Q: What is 15 * 23?
+A: 345
+Q: What is 5 + 10?
+A: 15
+Q: What is 10 - 5?
+A: 5
+Q: What is 3 + 64?
+A: 67
+Q: What is 20 - 3?
+A: 17
+Q: What is 21 * 1?
+A: 21
+Q: What is 50 + 35?
+A: 85
+Q: What is 99 - 63?
+A: 36
+Q: What is 9 + 70?
+A: 79
+Q: What is 29 - 1?
+A: 28
+Q: What is 16 + 73?
+A: 89
+Q: What is 69 - 12?
+A: 57
+Q: What is 8 + 81?
+A: 89
+Q: What is 83 - 2?
+A: 81
+Q: What is 59 + 98?
+A: 157
+Q: What is 99 - 19?
+A: 80
+Q: What is 108 / 6?
+A: 18
+Q: What is 6 + 50?
+A: 56
+Q: What is 85 - 2?
+A: 83
+Q: What is 46 - 63?
+A: -17
+Q: What is 25 + 18?
+A: 43
+Q: What is 1 * 24?
+A: 24
+Q: What is 63 + 50?
+A: 113
+Q: What is 9 - 51?
+A: -42
+Q: What is 69 + 58?
+A: 127
+Q: What is 3 - 5?
+A: -2
+Q: What is 16 - 2?
+A: 14
+Q: What is 255 / 17?
+A: 15
+Q: What is 87 + 69?
+A: 156
+Q: What is 20 - 75?
+A: -55
+Q: What is 19 + 63?
+A: 82
+Q: What is 90 + 84?
+A: 174
+Q: What is 6 * 21?
+A: 126
+Q: What is 13 + 59?
+A: 72
+Q: What is 79 - 3?
+A: 76
+Q: What is 16 / 4?
+A: 4
+Q: What is 64 + 77?
+A: 141
+Q: What is 79 - 29?
+A: 50
+Q: What is 3 * 7?
+A: 21
+Q: What is 95 + 87?
+A: 182
+Q: What is 52 - 42?
+A: 10
+Q: What is 18 + 42?
+A: 60
+Q: What is 19 * 6?
+A: 114
+Q: What is 16 + 36?
+A: 52
+Q: What is 19 - 14?
+A: 5
+Q: What is 22 + 57?
+A: 79
+Q: What is 2 * 5?
+A: 10
+Q: What is 84 / 4?
+A: 21
+Q: What is 79 + 49?
+A: 128
+Q: What is 21 - 3?
+A: 18
+Q: What is 23 + 12?
+A: 35
+Q: What is 91 - 21?
+A: 70
+Q: What is 99 + 61?
+A: 160
+Q: What is 89 - 17?
+A: 72
+Q: What is 7 * 5?
+A: 35
+Q: What is 67 + 58?
+A: 125
+Q: What is 53 - 31?
+A: 22
+Q: What is 77 + 24?
+A: 101
+Q: What is 92 - 64?
+A: 28
+Q: What is 45 + 54?
+A: 99
+Q: What is 1 - 36?
+A: -35
+Q: What is 13 + 80?
+A: 93
+Q: What is 47 - 13?
+A: 34
+Q: What is 99 + 81?
+A: 180
+Q: What is 85 - 27?
+A: 58
+Q: What is 61 - 16?
+A: 45
+Q: What is 47 - 3?
+A: 44
+Q: What is 79 + 98?
+A: 177
+Q: What is 23 + 21?
+A: 44
+Q: What is 4 - 16?
+A: -12
+Q: What is 93 + 57?
+A: 150
+Q: What is 76 - 75?
+A: 1
+Q: What is 87 + 42?
+A: 129
+Q: What is 30 - 15?
+A: 15
+Q: What is 95 + 53?
+A: 148
+Q: What is 63 + 7?
+A: 70
+Q: What is 56 - 10?
+A: 46
+Q: What is 50 + 48?
+A: 98
+Q: What is 18 - 30?
+A: -12
+Q: What is 35 + 26?
+A: 61
+Q: What is 43 - 9?
+A: 34
+Q: What is 36 + 18?
+A: 54
+Q: What is 15 - 30?
+A: -15
+Q: What is 150 / 6?
+A: 25
+Q: What is 44 + 29?
+A: 73
+Q: What is 38 - 39?
+A: -1
+Q: What is 30 - 12?
+A: 18
+Q: What is 14 * 17?
+A: 238
+Q: What is 112 / 16?
+A: 7
+Q: What is 76 + 61?
+A: 137
+Q: What is 60 - 36?
+A: 24
+Q: What is 32 + 32?
+A: 64
+Q: What is 42 - 28?
+A: 14
+Q: What is 74 + 1?
+A: 75
+Q: What is 54 - 6?
+A: 48
+Q: What is 65 + 5?
+A: 70
+Q: What is 55 - 51?
+A: 4
+Q: What is 64 + 31?
+A: 95
+Q: What is 11 - 2?
+A: 9
+Q: What is 17 + 46?
+A: 63
+Q: What is 86 + 40?
+A: 126
+Q: What is 21 - 59?
+A: -38
+Q: What is 59 + 60?
+A: 119
+Q: What is 99 - 9?
+A: 90
+Q: What is 72 / 6?
+A: 12
+Q: What is 81 + 60?
+A: 141
+Q: What is 91 - 1?
+A: 90
+Q: What is 43 + 68?
+A: 111
+Q: What is 79 + 70?
+A: 149
+Q: What is 74 - 27?
+A: 47
+Q: What is 22 * 3?
+A: 66
+Q: What is 95 + 8?
+A: 103
+Q: What is 66 - 87?
+A: -21
+Q: What is 12 * 2?
+A: 24
+Q: What is 47 + 60?
+A: 107
+Q: What is 80 - 3?
+A: 77
+Q: What is 126 / 6?
+A: 21
+Q: What is 72 + 91?
+A: 163
+Q: What is 9 - 72?
+A: -63
+Q: What is 43 + 31?
+A: 74
+Q: What is 70 - 8?
+A: 62
+Q: What is 75 + 90?
+A: 165
+Q: What is 27 - 29?
+A: -2
+Q: What is 11 * 12?
+A: 132
+Q: What is 88 + 55?
+A: 143
+Q: What is 36 - 7?
+A: 29
+Q: What is 63 + 65?
+A: 128
+Q: What is 68 - 54?
+A: 14
+Q: What is 38 - 58?
+A: -20
+Q: What is 9 + 25?
+A: 34
+Q: What is 59 - 2?
+A: 57
+Q: What is 60 / 6?
+A: 10
+Q: What is 10 + 14?
+A: 24
+Q: What is 22 - 5?
+A: 17
+Q: What is 20 + 27?
+A: 47
+Q: What is 17 + 61?
+A: 78
+Q: What is 45 - 14?
+A: 31
+Q: What is 15 * 24?
+A: 360
+Q: What is 38 + 25?
+A: 63
+Q: What is 53 + 75?
+A: 128
+Q: What is 44 - 42?
+A: 2
+Q: What is 86 + 90?
+A: 176
+Q: What is 68 - 71?
+A: -3
+Q: What is 17 + 40?
+A: 57
+Q: What is 22 - 9?
+A: 13
+Q: What is 99 + 7?
+A: 106
+Q: What is 19 - 46?
+A: -27
+Q: What is 69 - 10?
+A: 59
+Q: What is 86 + 20?
+A: 106
+Q: What is 21 - 31?
+A: -10
+Q: What is 17 + 57?
+A: 74
+Q: What is 34 - 12?
+A: 22
+Q: What is 5 + 86?
+A: 91
+Q: What is 41 - 3?
+A: 38
+Q: What is 21 + 69?
+A: 90
+Q: What is 39 - 4?
+A: 35
+Q: What is 400 / 16?
+A: 25
+Q: What is 19 + 59?
+A: 78
+Q: What is 41 - 5?
+A: 36
+Q: What is 43 + 83?
+A: 126
+Q: What is 91 - 19?
+A: 72
+Q: What is 16 * 10?
+A: 160
+Q: What is 86 + 19?
+A: 105
+Q: What is 73 - 57?
+A: 16
+Q: What is 62 + 6?
+A: 68
+Q: What is 18 - 44?
+A: -26
+Q: What is 10 / 10?
+A: 1
+Q: What is 52 + 80?
+A: 132
+Q: What is 29 - 29?
+A: 0
+Q: What is 22 / 11?
+A: 2
+Q: What is 78 + 83?
+A: 161
+Q: What is 25 - 75?
+A: -50
+Q: What is 26 + 3?
+A: 29
+Q: What is 11 - 18?
+A: -7
+Q: What is 15 * 22?
+A: 330
+Q: What is 66 + 51?
+A: 117
+Q: What is 25 - 63?
+A: -38
+Q: What is 8 + 86?
+A: 94
+Q: What is 2 - 19?
+A: -17
+Q: What is 72 + 12?
+A: 84
+Q: What is 28 - 57?
+A: -29
+Q: What is 24 * 14?
+A: 336
+Q: What is 21 + 94?
+A: 115
+Q: What is 19 + 27?
+A: 46
+Q: What is 39 - 16?
+A: 23
+Q: What is 97 + 49?
+A: 146
+Q: What is 23 + 72?
+A: 95
+Q: What is 60 - 23?
+A: 37
+Q: What is 19 * 25?
+A: 475
+Q: What is 35 / 5?
+A: 7
+Q: What is 24 + 49?
+A: 73
+Q: What is 38 - 18?
+A: 20
+Q: What is 39 + 64?
+A: 103
+Q: What is 72 - 30?
+A: 42
+Q: What is 8 * 1?
+A: 8
+Q: What is 34 + 39?
+A: 73
+Q: What is 82 - 31?
+A: 51
+Q: What is 4 * 21?
+A: 84
+Q: What is 54 + 23?
+A: 77
+Q: What is 21 * 8?
+A: 168
+Q: What is 98 + 36?
+A: 134
+Q: What is 64 - 9?
+A: 55
+Q: What is 62 + 73?
+A: 135
+Q: What is 56 - 56?
+A: 0
+Q: What is 352 / 22?
+A: 16
+Q: What is 89 + 16?
+A: 105
+Q: What is 48 - 66?
+A: -18
+Q: What is 8 - 5?
+A: 3
+Q: What is 46 + 21?
+A: 67
+Q: What is 7 - 18?
+A: -11
+Q: What is 38 - 5?
+A: 33
+Q: What is 119 / 17?
+A: 7
+Q: What is 24 - 98?
+A: -74
+Q: What is 70 + 42?
+A: 112
+Q: What is 41 - 39?
+A: 2
+Q: What is 69 - 38?
+A: 31
+Q: What is 48 - 63?
+A: -15
+Q: What is 14 * 11?
+A: 154
+Q: What is 65 - 8?
+A: 57
+Q: What is 68 + 69?
+A: 137
+Q: What is 92 - 15?
+A: 77
+Q: What is 17 + 3?
+A: 20
+Q: What is 62 - 12?
+A: 50
+Q: What is 60 / 12?
+A: 5
+Q: What is 57 + 77?
+A: 134
+Q: What is 11 * 6?
+A: 66
+Q: What is 4 + 96?
+A: 100
+Q: What is 30 + 40?
+A: 70
+Q: What is 98 + 15?
+A: 113
+Q: What is 6 + 26?
+A: 32
+Q: What is 61 + 16?
+A: 77
+Q: What is 97 + 13?
+A: 110
+Q: What is 16 - 78?
+A: -62
+Q: What is 86 + 45?
+A: 131
+Q: What is 4 - 12?
+A: -8
+Q: What is 45 + 46?
+A: 91
+Q: What is 21 - 33?
+A: -12
+Q: What is 160 / 20?
+A: 8
+Q: What is 65 + 73?
+A: 138
+Q: What is 28 + 92?
+A: 120
+Q: What is 25 - 10?
+A: 15
+Q: What is 93 + 13?
+A: 106
+Q: What is 28 - 65?
+A: -37
+Q: What is 76 + 24?
+A: 100
+Q: What is 57 - 14?
+A: 43
+Q: What is 28 + 66?
+A: 94
+Q: What is 30 - 14?
+A: 16
+Q: What is 60 + 15?
+A: 75
+Q: What is 67 - 9?
+A: 58
+Q: What is 37 + 72?
+A: 109
+Q: What is 93 - 3?
+A: 90
+Q: What is 64 / 16?
+A: 4
+Q: What is 50 + 37?
+A: 87
+Q: What is 59 - 39?
+A: 20
+Q: What is 24 * 10?
+A: 240
+Q: What is 29 + 71?
+A: 100
+Q: What is 53 - 10?
+A: 43
+Q: What is 87 + 48?
+A: 135
+Q: What is 51 + 57?
+A: 108
+Q: What is 67 - 43?
+A: 24
+Q: What is 51 + 52?
+A: 103
+Q: What is 18 / 6?
+A: 3
+Q: What is 47 + 26?
+A: 73
+Q: What is 44 - 13?
+A: 31
+Q: What is 64 - 18?
+A: 46
+Q: What is 76 + 35?
+A: 111
+Q: What is 97 - 52?
+A: 45
+Q: What is 12 * 16?
+A: 192
+Q: What is 52 + 63?
+A: 115
+Q: What is 66 - 18?
+A: 48
+Q: What is 5 * 25?
+A: 125
+Q: What is 16 + 33?
+A: 49
+Q: What is 13 + 95?
+A: 108
+Q: What is 49 + 78?
+A: 127
+Q: What is 13 + 98?
+A: 111
+Q: What is 10 - 11?
+A: -1
+Q: What is 60 + 26?
+A: 86
+Q: What is 38 - 43?
+A: -5
+Q: What is 153 / 17?
+A: 9
+Q: What is 70 + 44?
+A: 114
+Q: What is 70 - 70?
+A: 0
+Q: What is 28 / 2?
+A: 14
+Q: What is 16 + 50?
+A: 66
+Q: What is 58 - 11?
+A: 47
+Q: What is 5 + 23?
+A: 28
+Q: What is 72 - 3?
+A: 69
+Q: What is 224 / 16?
+A: 14
+Q: What is 18 + 40?
+A: 58
+Q: What is 92 - 13?
+A: 79
+Q: What is 87 + 63?
+A: 150
+Q: What is 85 - 71?
+A: 14
+Q: What is 61 + 72?
+A: 133
+Q: What is 76 + 49?
+A: 125
+Q: What is 79 - 46?
+A: 33
+Q: What is 4 + 76?
+A: 80
+Q: What is 6 - 2?
+A: 4
+Q: What is 81 - 3?
+A: 78
+Q: What is 46 + 53?
+A: 99
+Q: What is 45 - 4?
+A: 41
+Q: What is 83 + 40?
+A: 123
+Q: What is 76 - 11?
+A: 65
+Q: What is 44 + 22?
+A: 66
+Q: What is 3 - 35?
+A: -32
+Q: What is 55 + 73?
+A: 128
+Q: What is 66 - 27?
+A: 39
+Q: What is 9 * 1?
+A: 9
+Q: What is 76 + 3?
+A: 79
+Q: What is 41 - 49?
+A: -8
+Q: What is 13 + 63?
+A: 76
+Q: What is 13 - 12?
+A: 1
+Q: What is 65 + 98?
+A: 163
+Q: What is 86 - 44?
+A: 42
+Q: What is 120 / 10?
+A: 12
+Q: What is 56 + 26?
+A: 82
+Q: What is 64 - 41?
+A: 23
+Q: What is 34 + 7?
+A: 41
+Q: What is 39 - 26?
+A: 13
+Q: What is 92 + 75?
+A: 167
+Q: What is 13 - 76?
+A: -63
+Q: What is 11 * 9?
+A: 99
+Q: What is 55 - 27?
+A: 28
+Q: What is 65 + 39?
+A: 104
+Q: What is 117 / 13?
+A: 9
+Q: What is 80 + 66?
+A: 146
+Q: What is 59 - 71?
+A: -12
+Q: What is 67 + 24?
+A: 91
+Q: What is 74 - 64?
+A: 10
+Q: What is 35 + 82?
+A: 117
+Q: What is 67 + 26?
+A: 93
+Q: What is 47 - 60?
+A: -13
+Q: What is 88 + 98?
+A: 186
+Q: What is 27 + 53?
+A: 80
+Q: What is 35 - 27?
+A: 8
+Q: What is 10 * 21?
+A: 210
+Q: What is 31 - 52?
+A: -21
+Q: What is 4 + 32?
+A: 36
+Q: What is 16 * 18?
+A: 288
+Q: What is 196 / 14?
+A: 14
+Q: What is 83 + 5?
+A: 88
+Q: What is 26 - 21?
+A: 5
+Q: What is 36 + 85?
+A: 121
+Q: What is 71 - 12?
+A: 59
+Q: What is 3 + 8?
+A: 11
+Q: What is 47 + 86?
+A: 133
+Q: What is 15 + 74?
+A: 89
+Q: What is 418 / 22?
+A: 19
+Q: What is 68 + 33?
+A: 101
+Q: What is 64 - 12?
+A: 52
+Q: What is 41 + 43?
+A: 84
+Q: What is 75 - 25?
+A: 50
+Q: What is 24 * 24?
+A: 576
+Q: What is 28 + 19?
+A: 47
+Q: What is 14 - 6?
+A: 8
+Q: What is 7 * 9?
+A: 63
+Q: What is 33 + 76?
+A: 109
+Q: What is 8 - 32?
+A: -24
+Q: What is 41 + 70?
+A: 111
+Q: What is 55 - 31?
+A: 24
+Q: What is 47 + 61?
+A: 108
+Q: What is 92 - 24?
+A: 68
+Q: What is 10 * 1?
+A: 10
+Q: What is 5 + 95?
+A: 100
+Q: What is 85 - 1?
+A: 84
+Q: What is 71 + 50?
+A: 121
+Q: What is 57 + 50?
+A: 107
+Q: What is 2 - 26?
+A: -24
+Q: What is 31 + 39?
+A: 70
+Q: What is 27 - 28?
+A: -1
+Q: What is 99 + 83?
+A: 182
+Q: What is 53 - 5?
+A: 48
+Q: What is 61 + 95?
+A: 156
+Q: What is 53 - 60?
+A: -7
+Q: What is 21 + 90?
+A: 111
+Q: What is 34 - 17?
+A: 17
+Q: What is 94 + 71?
+A: 165
+Q: What is 95 - 42?
+A: 53
+Q: What is 1 + 52?
+A: 53
+Q: What is 26 - 1?
+A: 25
+Q: What is 11 * 19?
+A: 209
+Q: What is 21 + 32?
+A: 53
+Q: What is 67 - 21?
+A: 46
+Q: What is 53 + 41?
+A: 94
+Q: What is 58 - 31?
+A: 27
+Q: What is 88 + 76?
+A: 164
+Q: What is 42 - 37?
+A: 5
+Q: What is 7 * 3?
+A: 21
+Q: What is 24 + 51?
+A: 75
+Q: What is 81 - 30?
+A: 51
+Q: What is 63 / 7?
+A: 9
+Q: What is 90 + 22?
+A: 112
+Q: What is 7 - 52?
+A: -45
+Q: What is 20 + 12?
+A: 32
+Q: What is 48 - 6?
+A: 42
+Q: What is 68 + 56?
+A: 124
+Q: What is 99 - 59?
+A: 40
+Q: What is 92 + 27?
+A: 119
+Q: What is 25 - 35?
+A: -10
+Q: What is 17 + 56?
+A: 73
+Q: What is 54 + 24?
+A: 78
+Q: What is 53 - 51?
+A: 2
+Q: What is 58 - 30?
+A: 28
+Q: What is 51 + 88?
+A: 139
+Q: What is 28 - 46?
+A: -18
+Q: What is 77 + 33?
+A: 110
+Q: What is 10 - 13?
+A: -3
+Q: What is 31 + 61?
+A: 92
+Q: What is 46 - 20?
+A: 26
+Q: What is 22 * 20?
+A: 440
+Q: What is 6 + 1?
+A: 7
+Q: What is 33 - 5?
+A: 28
+Q: What is 86 + 48?
+A: 134
+Q: What is 17 - 72?
+A: -55
+Q: What is 22 + 65?
+A: 87
+Q: What is 64 - 11?
+A: 53
+Q: What is 33 / 3?
+A: 11
+Q: What is 91 + 68?
+A: 159
+Q: What is 9 * 4?
+A: 36
+Q: What is 17 + 64?
+A: 81
+Q: What is 36 - 12?
+A: 24
+Q: What is 98 + 34?
+A: 132
+Q: What is 67 - 41?
+A: 26
+Q: What is 63 + 98?
+A: 161
+Q: What is 20 - 36?
+A: -16
+Q: What is 25 + 20?
+A: 45
+Q: What is 7 - 8?
+A: -1
+Q: What is 21 + 91?
+A: 112
+Q: What is 60 - 14?
+A: 46
+Q: What is 30 / 2?
+A: 15
+Q: What is 46 + 91?
+A: 137
+Q: What is 72 - 32?
+A: 40
+Q: What is 19 + 16?
+A: 35
+Q: What is 96 + 66?
+A: 162
+Q: What is 35 - 73?
+A: -38
+Q: What is 1 + 68?
+A: 69
+Q: What is 64 + 87?
+A: 151
+Q: What is 13 - 43?
+A: -30
+Q: What is 11 * 5?
+A: 55
+Q: What is 59 + 91?
+A: 150
+Q: What is 85 - 31?
+A: 54
+Q: What is 85 + 1?
+A: 86
+Q: What is 73 - 17?
+A: 56
+Q: What is 96 - 5?
+A: 91
+Q: What is 52 + 33?
+A: 85
+Q: What is 23 - 16?
+A: 7
+Q: What is 27 + 21?
+A: 48
+Q: What is 13 * 10?
+A: 130
+Q: What is 84 + 20?
+A: 104
+Q: What is 16 - 39?
+A: -23
+Q: What is 88 + 78?
+A: 166
+Q: What is 17 - 46?
+A: -29
+Q: What is 26 + 63?
+A: 89
+Q: What is 58 - 13?
+A: 45
+Q: What is 55 + 12?
+A: 67
+Q: What is 97 - 28?
+A: 69
+Q: What is 81 + 55?
+A: 136
+Q: What is 29 + 83?
+A: 112
+Q: What is 88 - 23?
+A: 65
+Q: What is 83 + 68?
+A: 151
+Q: What is 11 - 38?
+A: -27
+Q: What is 39 + 20?
+A: 59
+Q: What is 17 - 20?
+A: -3
+Q: What is 73 + 7?
+A: 80
+Q: What is 71 - 10?
+A: 61
+Q: What is 55 + 53?
+A: 108
+Q: What is 13 - 30?
+A: -17
+Q: What is 171 / 19?
+A: 9
+Q: What is 46 + 33?
+A: 79
+Q: What is 75 - 6?
+A: 69
+Q: What is 95 + 85?
+A: 180
+Q: What is 6 / 2?
+A: 3
+Q: What is 54 + 91?
+A: 145
+Q: What is 39 - 21?
+A: 18
+Q: What is 86 + 58?
+A: 144
+Q: What is 80 - 34?
+A: 46
+Q: What is 11 + 96?
+A: 107
+Q: What is 252 / 14?
+A: 18
+Q: What is 3 + 1?
+A: 4
+Q: What is 51 - 1?
+A: 50
+Q: What is 59 + 89?
+A: 148
+Q: What is 52 - 56?
+A: -4
+Q: What is 63 + 39?
+A: 102
+Q: What is 80 - 53?
+A: 27
+Q: What is 89 + 87?
+A: 176
+Q: What is 51 - 39?
+A: 12
+Q: What is 25 + 15?
+A: 40
+Q: What is 7 * 1?
+A: 7
+Q: What is 112 / 7?
+A: 16
+Q: What is 84 + 19?
+A: 103
+Q: What is 84 - 31?
+A: 53
+Q: What is 12 + 39?
+A: 51
+Q: What is 15 + 22?
+A: 37
+Q: What is 20 - 12?
+A: 8
+Q: What is 256 / 16?
+A: 16
+Q: What is 3 + 58?
+A: 61
+Q: What is 75 - 1?
+A: 74
+Q: What is 7 + 43?
+A: 50
+Q: What is 75 - 38?
+A: 37
+Q: What is 66 + 76?
+A: 142
+Q: What is 93 - 63?
+A: 30
+Q: What is 34 / 2?
+A: 17
+Q: What is 3 + 55?
+A: 58
+Q: What is 74 - 2?
+A: 72
+Q: What is 54 + 61?
+A: 115
+Q: What is 15 - 32?
+A: -17
+Q: What is 90 + 56?
+A: 146
+Q: What is 3 - 21?
+A: -18
+Q: What is 45 + 57?
+A: 102
+Q: What is 78 + 92?
+A: 170
+Q: What is 85 - 60?
+A: 25
+Q: What is 50 + 54?
+A: 104
+Q: What is 80 + 27?
+A: 107
+Q: What is 37 - 12?
+A: 25
+Q: What is 26 + 21?
+A: 47
+Q: What is 78 - 16?
+A: 62
+Q: What is 31 + 27?
+A: 58
+Q: What is 23 - 65?
+A: -42
+Q: What is 2 * 3?
+A: 6
+Q: What is 15 + 80?
+A: 95
+Q: What is 30 - 2?
+A: 28
+Q: What is 44 + 46?
+A: 90
+Q: What is 89 + 66?
+A: 155
+Q: What is 78 - 86?
+A: -8
+Q: What is 59 + 97?
+A: 156
+Q: What is 15 - 7?
+A: 8
+Q: What is 6 + 65?
+A: 71
+Q: What is 14 - 2?
+A: 12
+Q: What is 38 - 15?
+A: 23
+Q: What is 384 / 16?
+A: 24
+Q: What is 13 + 20?
+A: 33
+Q: What is 83 - 6?
+A: 77
+Q: What is 28 / 4?
+A: 7
+Q: What is 57 + 54?
+A: 111
+Q: What is 1 * 8?
+A: 8
+Q: What is 37 + 65?
+A: 102
+Q: What is 54 + 47?
+A: 101
+Q: What is 81 - 43?
+A: 38
+Q: What is 68 + 54?
+A: 122
+Q: What is 30 - 18?
+A: 12
+Q: What is 67 + 88?
+A: 155
+Q: What is 47 - 4?
+A: 43
+Q: What is 25 / 25?
+A: 1
+Q: What is 92 + 67?
+A: 159
+Q: What is 9 - 11?
+A: -2
+Q: What is 22 + 56?
+A: 78
+Q: What is 8 - 13?
+A: -5
+Q: What is 20 + 74?
+A: 94
+Q: What is 8 - 17?
+A: -9
+Q: What is 90 + 71?
+A: 161
+Q: What is 39 - 41?
+A: -2
+Q: What is 12 * 1?
+A: 12
+Q: What is 79 + 19?
+A: 98
+Q: What is 90 - 52?
+A: 38
+Q: What is 80 + 80?
+A: 160
+Q: What is 26 + 39?
+A: 65
+Q: What is 93 + 95?
+A: 188
+Q: What is 17 - 67?
+A: -50
+Q: What is 66 + 71?
+A: 137
+Q: What is 40 - 44?
+A: -4
+Q: What is 6 / 6?
+A: 1
+Q: What is 4 + 70?
+A: 74
+Q: What is 76 - 3?
+A: 73
+Q: What is 55 + 65?
+A: 120
+Q: What is 15 - 47?
+A: -32
+Q: What is 65 + 46?
+A: 111
+Q: What is 16 - 7?
+A: 9
+Q: What is 39 + 74?
+A: 113
+Q: What is 75 + 73?
+A: 148
+Q: What is 92 - 69?
+A: 23
+Q: What is 37 + 86?
+A: 123
+Q: What is 92 - 37?
+A: 55
+Q: What is 67 + 95?
+A: 162
+Q: What is 47 + 59?
+A: 106
+Q: What is 13 - 10?
+A: 3
+Q: What is 42 / 14?
+A: 3
+Q: What is 12 + 8?
+A: 20
+Q: What is 55 - 3?
+A: 52
+Q: What is 48 + 87?
+A: 135
+Q: What is 68 - 26?
+A: 42
+Q: What is 51 + 34?
+A: 85
+Q: What is 75 - 32?
+A: 43
+Q: What is 63 + 94?
+A: 157
+Q: What is 54 - 53?
+A: 1
+Q: What is 63 + 92?
+A: 155
+Q: What is 59 - 9?
+A: 50
+Q: What is 23 * 17?
+A: 391
+Q: What is 89 + 28?
+A: 117
+Q: What is 59 - 61?
+A: -2
+Q: What is 48 + 16?
+A: 64
+Q: What is 78 - 27?
+A: 51
+Q: What is 38 + 6?
+A: 44
+Q: What is 67 - 10?
+A: 57
+Q: What is 39 + 38?
+A: 77
+Q: What is 7 + 40?
+A: 47
+Q: What is 37 - 2?
+A: 35
+Q: What is 16 + 71?
+A: 87
+Q: What is 2 * 14?
+A: 28
+Q: What is 40 + 73?
+A: 113
+Q: What is 58 - 22?
+A: 36
+Q: What is 17 + 98?
+A: 115
+Q: What is 18 - 17?
+A: 1
+Q: What is 20 - 42?
+A: -22
+Q: What is 3 * 20?
+A: 60
+Q: What is 53 + 50?
+A: 103
+Q: What is 30 - 26?
+A: 4
+Q: What is 11 * 18?
+A: 198
+Q: What is 57 + 95?
+A: 152
+Q: What is 36 - 42?
+A: -6
+Q: What is 74 + 81?
+A: 155
+Q: What is 99 - 40?
+A: 59
+Q: What is 72 + 11?
+A: 83
+Q: What is 25 - 70?
+A: -45
+Q: What is 67 + 25?
+A: 92
+Q: What is 97 - 61?
+A: 36
+Q: What is 69 + 24?
+A: 93
+Q: What is 3 - 36?
+A: -33
+Q: What is 437 / 23?
+A: 19
+Q: What is 57 + 11?
+A: 68
+Q: What is 69 - 39?
+A: 30
+Q: What is 63 + 3?
+A: 66
+Q: What is 44 - 28?
+A: 16
+Q: What is 41 + 49?
+A: 90
+Q: What is 33 - 6?
+A: 27
+Q: What is 37 + 19?
+A: 56
+Q: What is 53 + 87?
+A: 140
+Q: What is 22 - 4?
+A: 18
+Q: What is 92 + 8?
+A: 100
+Q: What is 39 - 50?
+A: -11
+Q: What is 70 / 5?
+A: 14
+Q: What is 42 + 34?
+A: 76
+Q: What is 49 - 8?
+A: 41
+Q: What is 77 + 76?
+A: 153
+Q: What is 31 - 64?
+A: -33
+Q: What is 8 - 6?
+A: 2
+Q: What is 62 + 4?
+A: 66
+Q: What is 53 - 41?
+A: 12
+Q: What is 76 + 87?
+A: 163
+Q: What is 13 - 32?
+A: -19
+Q: What is 39 + 73?
+A: 112
+Q: What is 53 - 29?
+A: 24
+Q: What is 19 + 48?
+A: 67
+Q: What is 70 - 6?
+A: 64
+Q: What is 1 - 53?
+A: -52
+Q: What is 22 + 1?
+A: 23
+Q: What is 9 * 20?
+A: 180
+Q: What is 49 + 45?
+A: 94
+Q: What is 21 + 95?
+A: 116
+Q: What is 90 + 16?
+A: 106
+Q: What is 18 - 72?
+A: -54
+Q: What is 140 / 7?
+A: 20
+Q: What is 65 + 41?
+A: 106
+Q: What is 575 / 25?
+A: 23
+Q: What is 58 + 35?
+A: 93
+Q: What is 32 - 43?
+A: -11
+Q: What is 77 + 43?
+A: 120
+Q: What is 3 - 18?
+A: -15
+Q: What is 1 + 2?
+A: 3
+Q: What is 87 - 1?
+A: 86
+Q: What is 51 - 35?
+A: 16
+Q: What is 69 + 4?
+A: 73
+Q: What is 86 - 57?
+A: 29
+Q: What is 77 + 46?
+A: 123
+Q: What is 50 - 23?
+A: 27
+Q: What is 60 + 48?
+A: 108
+Q: What is 25 - 29?
+A: -4
+Q: What is 88 - 91?
+A: -3
+Q: What is 12 * 7?
+A: 84
+Q: What is 81 + 39?
+A: 120
+Q: What is 92 - 29?
+A: 63
+Q: What is 36 + 64?
+A: 100
+Q: What is 15 + 36?
+A: 51
+Q: What is 73 - 9?
+A: 64
+Q: What is 85 + 95?
+A: 180
+Q: What is 73 - 78?
+A: -5
+Q: What is 17 + 96?
+A: 113
+Q: What is 9 - 5?
+A: 4
+Q: What is 9 * 19?
+A: 171
+Q: What is 94 + 36?
+A: 130
+Q: What is 25 - 87?
+A: -62
+Q: What is 1 * 23?
+A: 23
+Q: What is 79 + 33?
+A: 112
+Q: What is 88 - 72?
+A: 16
+Q: What is 87 + 84?
+A: 171
+Q: What is 7 - 42?
+A: -35
+Q: What is 60 - 64?
+A: -4
+Q: What is 93 + 29?
+A: 122
+Q: What is 7 - 36?
+A: -29
+Q: What is 1 + 51?
+A: 52
+Q: What is 24 / 1?
+A: 24
+Q: What is 29 + 89?
+A: 118
+Q: What is 40 + 9?
+A: 49
+Q: What is 81 - 7?
+A: 74
+Q: What is 76 + 81?
+A: 157
+Q: What is 43 - 33?
+A: 10
+Q: What is 128 / 16?
+A: 8
+Q: What is 44 + 7?
+A: 51
+Q: What is 43 - 34?
+A: 9
+Q: What is 80 + 57?
+A: 137
+Q: What is 98 - 13?
+A: 85
+Q: What is 76 / 19?
+A: 4
+Q: What is 11 + 8?
+A: 19
+Q: What is 8 + 57?
+A: 65
+Q: What is 8 - 9?
+A: -1
+Q: What is 2 * 10?
+A: 20
+Q: What is 97 - 7?
+A: 90
+Q: What is 50 - 2?
+A: 48
+Q: What is 80 / 20?
+A: 4
+Q: What is 44 + 84?
+A: 128
+Q: What is 87 - 2?
+A: 85
+Q: What is 25 + 14?
+A: 39
+Q: What is 20 * 23?
+A: 460
+Q: What is 25 + 74?
+A: 99
+Q: What is 17 - 21?
+A: -4
+Q: What is 17 * 9?
+A: 153
+Q: What is 62 + 93?
+A: 155
+Q: What is 80 - 29?
+A: 51
+Q: What is 6 * 8?
+A: 48
+Q: What is 8 + 17?
+A: 25
+Q: What is 40 - 7?
+A: 33
+Q: What is 300 / 25?
+A: 12
+Q: What is 40 + 75?
+A: 115
+Q: What is 70 - 10?
+A: 60
+Q: What is 44 + 38?
+A: 82
+Q: What is 48 - 1?
+A: 47
+Q: What is 31 - 17?
+A: 14
+Q: What is 26 + 26?
+A: 52
+Q: What is 82 - 7?
+A: 75
+Q: What is 154 / 7?
+A: 22
+Q: What is 61 + 89?
+A: 150
+Q: What is 89 - 30?
+A: 59
+Q: What is 73 + 43?
+A: 116
+Q: What is 79 - 39?
+A: 40
+Q: What is 59 + 6?
+A: 65
+Q: What is 30 + 60?
+A: 90
+Q: What is 80 - 7?
+A: 73
+Q: What is 43 + 95?
+A: 138
+Q: What is 49 - 14?
+A: 35
+Q: What is 13 * 6?
+A: 78
+Q: What is 2 + 10?
+A: 12
+Q: What is 57 + 25?
+A: 82
+Q: What is 81 - 38?
+A: 43
+Q: What is 2 / 2?
+A: 1
+Q: What is 37 - 6?
+A: 31
+Q: What is 144 / 24?
+A: 6
+Q: What is 44 + 71?
+A: 115
+Q: What is 32 - 12?
+A: 20
+Q: What is 13 + 3?
+A: 16
+Q: What is 87 - 3?
+A: 84
+Q: What is 27 + 40?
+A: 67
+Q: What is 59 - 8?
+A: 51
+Q: What is 68 + 80?
+A: 148
+Q: What is 56 - 9?
+A: 47
+Q: What is 25 + 69?
+A: 94
+Q: What is 49 - 23?
+A: 26
+Q: What is 12 * 11?
+A: 132
+Q: What is 82 + 32?
+A: 114
+Q: What is 6 - 79?
+A: -73
+Q: What is 20 + 42?
+A: 62
+Q: What is 32 - 2?
+A: 30
+Q: What is 75 + 63?
+A: 138
+Q: What is 27 - 11?
+A: 16
+Q: What is 22 + 66?
+A: 88
+Q: What is 50 - 21?
+A: 29
+Q: What is 67 + 60?
+A: 127
+Q: What is 23 - 42?
+A: -19
+Q: What is 62 + 92?
+A: 154
+Q: What is 64 - 31?
+A: 33
+Q: What is 273 / 13?
+A: 21
+Q: What is 75 + 84?
+A: 159
+Q: What is 5 - 27?
+A: -22
+Q: What is 51 + 28?
+A: 79
+Q: What is 40 - 28?
+A: 12
+Q: What is 13 * 19?
+A: 247
+Q: What is 33 + 71?
+A: 104
+Q: What is 11 - 9?
+A: 2
+Q: What is 67 + 46?
+A: 113
+Q: What is 30 - 6?
+A: 24
+Q: What is 55 + 58?
+A: 113
+Q: What is 60 - 28?
+A: 32
+Q: What is 35 + 49?
+A: 84
+Q: What is 10 + 46?
+A: 56
+Q: What is 11 - 5?
+A: 6
+Q: What is 11 + 36?
+A: 47
+Q: What is 70 + 26?
+A: 96
+Q: What is 43 - 26?
+A: 17
+Q: What is 90 / 9?
+A: 10
+Q: What is 88 - 36?
+A: 52
+Q: What is 97 + 92?
+A: 189
+Q: What is 95 - 70?
+A: 25
+Q: What is 37 + 45?
+A: 82
+Q: What is 52 - 26?
+A: 26
+Q: What is 61 + 84?
+A: 145
+Q: What is 66 - 49?
+A: 17
+Q: What is 93 + 96?
+A: 189
+Q: What is 27 - 61?
+A: -34
+Q: What is 97 + 60?
+A: 157
+Q: What is 93 - 60?
+A: 33
+Q: What is 55 + 99?
+A: 154
+Q: What is 90 - 27?
+A: 63
+Q: What is 4 + 48?
+A: 52
+Q: What is 85 + 46?
+A: 131
+Q: What is 44 - 29?
+A: 15
+Q: What is 52 + 98?
+A: 150
+Q: What is 89 - 35?
+A: 54
+Q: What is 73 + 5?
+A: 78
+Q: What is 18 - 20?
+A: -2
+Q: What is 78 + 74?
+A: 152
+Q: What is 51 - 49?
+A: 2
+Q: What is 50 + 25?
+A: 75
+Q: What is 61 - 7?
+A: 54
+Q: What is 39 + 12?
+A: 51
+Q: What is 89 + 78?
+A: 167
+Q: What is 37 + 27?
+A: 64
+Q: What is 30 - 19?
+A: 11
+Q: What is 8 + 48?
+A: 56
+Q: What is 182 / 14?
+A: 13
+Q: What is 21 + 15?
+A: 36
+Q: What is 17 - 18?
+A: -1
+Q: What is 50 + 27?
+A: 77
+Q: What is 78 - 37?
+A: 41
+Q: What is 92 + 88?
+A: 180
+Q: What is 59 - 36?
+A: 23
+Q: What is 9 + 52?
+A: 61
+Q: What is 74 - 3?
+A: 71
+Q: What is 59 + 45?
+A: 104
+Q: What is 90 - 54?
+A: 36
+Q: What is 32 - 6?
+A: 26
+Q: What is 50 + 85?
+A: 135
+Q: What is 24 - 45?
+A: -21
+Q: What is 6 + 31?
+A: 37
+Q: What is 21 * 18?
+A: 378
+Q: What is 220 / 10?
+A: 22
+Q: What is 9 + 90?
+A: 99
+Q: What is 16 + 48?
+A: 64
+Q: What is 10 - 4?
+A: 6
+Q: What is 53 + 58?
+A: 111
+Q: What is 4 + 10?
+A: 14
+Q: What is 25 + 51?
+A: 76
+Q: What is 42 + 86?
+A: 128
+Q: What is 96 - 30?
+A: 66
+Q: What is 71 + 85?
+A: 156
+Q: What is 32 - 57?
+A: -25
+Q: What is 22 + 3?
+A: 25
+Q: What is 95 + 51?
+A: 146
+Q: What is 22 - 10?
+A: 12
+Q: What is 35 + 20?
+A: 55
+Q: What is 23 * 2?
+A: 46
+Q: What is 83 + 85?
+A: 168
+Q: What is 92 - 14?
+A: 78
+Q: What is 7 + 77?
+A: 84
+Q: What is 1 - 1?
+A: 0
+Q: What is 175 / 25?
+A: 7
+Q: What is 32 + 48?
+A: 80
+Q: What is 31 - 13?
+A: 18
+Q: What is 3 * 1?
+A: 3
+Q: What is 93 + 22?
+A: 115
+Q: What is 6 - 54?
+A: -48
+Q: What is 72 + 81?
+A: 153
+Q: What is 25 - 27?
+A: -2
+Q: What is 30 + 28?
+A: 58
+Q: What is 14 - 12?
+A: 2
+Q: What is 13 / 1?
+A: 13
+Q: What is 84 + 41?
+A: 125
+Q: What is 2 - 50?
+A: -48
+Q: What is 85 + 36?
+A: 121
+Q: What is 84 - 80?
+A: 4
+Q: What is 53 + 39?
+A: 92
+Q: What is 99 - 39?
+A: 60
+Q: What is 16 * 4?
+A: 64
+Q: What is 73 + 22?
+A: 95
+Q: What is 33 - 13?
+A: 20
+Q: What is 50 + 87?
+A: 137
+Q: What is 99 - 45?
+A: 54
+Q: What is 98 + 89?
+A: 187
+Q: What is 41 - 86?
+A: -45
+Q: What is 78 + 75?
+A: 153
+Q: What is 58 - 49?
+A: 9
+Q: What is 91 - 2?
+A: 89
+Q: What is 16 + 40?
+A: 56
+Q: What is 31 - 14?
+A: 17
+Q: What is 8 + 18?
+A: 26
+Q: What is 65 / 5?
+A: 13
+Q: What is 27 + 83?
+A: 110
+Q: What is 24 * 20?
+A: 480
+Q: What is 36 - 21?
+A: 15
+Q: What is 54 + 83?
+A: 137
+Q: What is 37 - 49?
+A: -12
+Q: What is 44 + 32?
+A: 76
+Q: What is 90 + 93?
+A: 183
+Q: What is 29 - 78?
+A: -49
+Q: What is 57 + 81?
+A: 138
+Q: What is 1 - 5?
+A: -4
+Q: What is 82 + 19?
+A: 101
+Q: What is 27 - 17?
+A: 10
+Q: What is 27 + 31?
+A: 58
+Q: What is 65 - 3?
+A: 62
+Q: What is 14 * 24?
+A: 336
+Q: What is 22 + 93?
+A: 115
+Q: What is 26 - 8?
+A: 18
+Q: What is 39 + 37?
+A: 76
+Q: What is 74 - 29?
+A: 45
+Q: What is 11 + 47?
+A: 58
+Q: What is 51 - 7?
+A: 44
+Q: What is 65 + 79?
+A: 144
+Q: What is 95 - 56?
+A: 39
+Q: What is 98 + 49?
+A: 147
+Q: What is 55 - 11?
+A: 44
+Q: What is 20 + 71?
+A: 91
+Q: What is 94 - 6?
+A: 88
+Q: What is 9 * 13?
+A: 117
+Q: What is 59 + 37?
+A: 96
+Q: What is 49 - 36?
+A: 13
+Q: What is 18 + 92?
+A: 110
+Q: What is 65 + 94?
+A: 159
+Q: What is 93 - 48?
+A: 45
+Q: What is 96 + 48?
+A: 144
+Q: What is 50 - 63?
+A: -13
+Q: What is 57 / 19?
+A: 3
+Q: What is 53 + 5?
+A: 58
+Q: What is 16 - 25?
+A: -9
+Q: What is 56 + 33?
+A: 89
+Q: What is 99 - 49?
+A: 50
+Q: What is 55 + 95?
+A: 150
+Q: What is 32 - 16?
+A: 16
+Q: What is 91 + 87?
+A: 178
+Q: What is 4 - 90?
+A: -86
+Q: What is 78 + 59?
+A: 137
+Q: What is 88 - 19?
+A: 69
+Q: What is 85 + 21?
+A: 106
+Q: What is 2 - 15?
+A: -13
+Q: What is 50 + 51?
+A: 101
+Q: What is 91 - 38?
+A: 53
+Q: What is 22 + 55?
+A: 77
+Q: What is 33 - 10?
+A: 23
+Q: What is 286 / 22?
+A: 13
+Q: What is 76 + 40?
+A: 116
+Q: What is 94 - 53?
+A: 41
+Q: What is 82 + 74?
+A: 156
+Q: What is 45 - 19?
+A: 26
+Q: What is 51 + 90?
+A: 141
+Q: What is 54 - 9?
+A: 45
+Q: What is 56 + 22?
+A: 78
+Q: What is 23 - 24?
+A: -1
+Q: What is 63 + 24?
+A: 87
+Q: What is 65 - 61?
+A: 4
+Q: What is 24 + 26?
+A: 50
+Q: What is 8 - 24?
+A: -16
+Q: What is 53 + 57?
+A: 110
+Q: What is 81 - 40?
+A: 41
+Q: What is 38 + 11?
+A: 49
+Q: What is 75 + 31?
+A: 106
+Q: What is 62 - 63?
+A: -1
+Q: What is 8 + 35?
+A: 43
+Q: What is 97 - 1?
+A: 96
+Q: What is 28 + 67?
+A: 95
+Q: What is 63 + 61?
+A: 124
+Q: What is 97 - 22?
+A: 75
+Q: What is 41 - 31?
+A: 10
+Q: What is 12 * 22?
+A: 264
+Q: What is 79 + 8?
+A: 87
+Q: What is 46 - 43?
+A: 3
+Q: What is 52 + 93?
+A: 145
+Q: What is 32 - 48?
+A: -16
+Q: What is 61 + 66?
+A: 127
+Q: What is 53 - 43?
+A: 10
+Q: What is 3 + 82?
+A: 85
+Q: What is 47 - 1?
+A: 46
+Q: What is 63 - 13?
+A: 50
+Q: What is 55 + 61?
+A: 116
+Q: What is 85 - 55?
+A: 30
+Q: What is 38 + 78?
+A: 116
+Q: What is 5 + 17?
+A: 22
+Q: What is 64 - 1?
+A: 63
+Q: What is 22 + 58?
+A: 80
+Q: What is 15 - 16?
+A: -1
+Q: What is 28 + 22?
+A: 50
+Q: What is 92 + 4?
+A: 96
+Q: What is 21 - 42?
+A: -21
+Q: What is 93 + 33?
+A: 126
+Q: What is 86 - 61?
+A: 25
+Q: What is 3 * 23?
+A: 69
+Q: What is 88 / 11?
+A: 8
+Q: What is 74 + 99?
+A: 173
+Q: What is 96 + 95?
+A: 191
+Q: What is 93 - 49?
+A: 44
+Q: What is 30 + 29?
+A: 59
+Q: What is 34 - 4?
+A: 30
+Q: What is 44 + 95?
+A: 139
+Q: What is 76 - 13?
+A: 63
+Q: What is 17 + 41?
+A: 58
+Q: What is 49 - 1?
+A: 48
+Q: What is 10 * 2?
+A: 20
+Q: What is 25 + 50?
+A: 75
+Q: What is 67 + 85?
+A: 152
+Q: What is 78 - 29?
+A: 49
+Q: What is 59 + 41?
+A: 100
+Q: What is 19 - 53?
+A: -34
+Q: What is 10 * 8?
+A: 80
+Q: What is 352 / 16?
+A: 22
+Q: What is 59 + 19?
+A: 78
+Q: What is 77 - 19?
+A: 58
+Q: What is 5 + 77?
+A: 82
+Q: What is 36 / 4?
+A: 9
+Q: What is 91 + 74?
+A: 165
+Q: What is 62 - 81?
+A: -19
+Q: What is 7 * 16?
+A: 112
+Q: What is 49 + 8?
+A: 57
+Q: What is 43 - 10?
+A: 33
+Q: What is 23 * 7?
+A: 161
+Q: What is 90 + 95?
+A: 185
+Q: What is 7 - 23?
+A: -16
+Q: What is 3 - 71?
+A: -68
+Q: What is 61 + 45?
+A: 106
+Q: What is 13 * 3?
+A: 39
+Q: What is 37 + 37?
+A: 74
+Q: What is 90 - 13?
+A: 77
+Q: What is 23 * 18?
+A: 414
+Q: What is 17 + 42?
+A: 59
+Q: What is 97 - 2?
+A: 95
+Q: What is 21 + 74?
+A: 95
+Q: What is 18 - 15?
+A: 3
+Q: What is 27 + 28?
+A: 55
+Q: What is 96 - 7?
+A: 89
+Q: What is 93 + 74?
+A: 167
+Q: What is 14 - 87?
+A: -73
+Q: What is 22 + 8?
+A: 30
+Q: What is 66 + 84?
+A: 150
+Q: What is 44 - 56?
+A: -12
+Q: What is 32 + 5?
+A: 37
+Q: What is 16 - 16?
+A: 0
+Q: What is 77 + 23?
+A: 100
+Q: What is 84 - 49?
+A: 35
+Q: What is 12 + 60?
+A: 72
+Q: What is 84 - 7?
+A: 77
+Q: What is 48 + 2?
+A: 50
+Q: What is 16 - 8?
+A: 8
+Q: What is 86 + 66?
+A: 152
+Q: What is 36 + 89?
+A: 125
+Q: What is 83 + 90?
+A: 173
+Q: What is 56 - 39?
+A: 17
+Q: What is 9 + 92?
+A: 101
+Q: What is 69 - 3?
+A: 66
+Q: What is 72 + 69?
+A: 141
+Q: What is 68 - 63?
+A: 5
+Q: What is 92 + 84?
+A: 176
+Q: What is 16 - 27?
+A: -11
+Q: What is 89 + 24?
+A: 113
+Q: What is 1 - 72?
+A: -71
+Q: What is 17 + 74?
+A: 91
+Q: What is 27 - 6?
+A: 21
+Q: What is 5 + 11?
+A: 16
+Q: What is 16 - 5?
+A: 11
+Q: What is 55 + 85?
+A: 140
+Q: What is 1 - 16?
+A: -15
+Q: What is 170 / 17?
+A: 10
+Q: What is 85 + 69?
+A: 154
+Q: What is 57 - 18?
+A: 39
+Q: What is 19 * 16?
+A: 304
+Q: What is 253 / 23?
+A: 11
+Q: What is 78 - 66?
+A: 12
+Q: What is 5 - 2?
+A: 3
+Q: What is 78 + 71?
+A: 149
+Q: What is 28 - 76?
+A: -48
+Q: What is 80 + 55?
+A: 135
+Q: What is 10 - 71?
+A: -61
+Q: What is 21 + 52?
+A: 73
+Q: What is 19 + 69?
+A: 88
+Q: What is 90 + 83?
+A: 173
+Q: What is 25 - 48?
+A: -23
+Q: What is 78 + 21?
+A: 99
+Q: What is 54 - 20?
+A: 34
+Q: What is 13 / 13?
+A: 1
+Q: What is 78 + 32?
+A: 110
+Q: What is 10 - 35?
+A: -25
+Q: What is 71 + 53?
+A: 124
+Q: What is 9 - 43?
+A: -34
+Q: What is 35 + 19?
+A: 54
+Q: What is 29 - 18?
+A: 11
+Q: What is 49 + 14?
+A: 63
+Q: What is 16 - 12?
+A: 4
+Q: What is 17 * 24?
+A: 408
+Q: What is 63 + 13?
+A: 76
+Q: What is 68 - 23?
+A: 45
+Q: What is 35 + 78?
+A: 113
+Q: What is 13 - 4?
+A: 9
+Q: What is 24 + 45?
+A: 69
+Q: What is 95 - 22?
+A: 73
+Q: What is 62 + 76?
+A: 138
+Q: What is 17 - 17?
+A: 0
+Q: What is 1 * 22?
+A: 22
+Q: What is 20 + 85?
+A: 105
+Q: What is 17 - 5?
+A: 12
+Q: What is 7 + 93?
+A: 100
+Q: What is 82 - 3?
+A: 79
+Q: What is 78 + 54?
+A: 132
+Q: What is 91 - 59?
+A: 32
+Q: What is 65 + 37?
+A: 102
+Q: What is 36 - 55?
+A: -19
+Q: What is 80 / 8?
+A: 10
+Q: What is 82 + 12?
+A: 94
+Q: What is 40 - 53?
+A: -13
+Q: What is 11 + 10?
+A: 21
+Q: What is 94 - 4?
+A: 90
+Q: What is 37 - 9?
+A: 28
+Q: What is 66 + 94?
+A: 160
+Q: What is 18 - 62?
+A: -44
+Q: What is 69 + 90?
+A: 159
+Q: What is 16 - 52?
+A: -36
+Q: What is 1 + 92?
+A: 93
+Q: What is 55 - 1?
+A: 54
+Q: What is 6 - 78?
+A: -72
+Q: What is 15 * 6?
+A: 90
+Q: What is 68 + 29?
+A: 97
+Q: What is 7 + 55?
+A: 62
+Q: What is 64 - 4?
+A: 60
+Q: What is 87 + 32?
+A: 119
+Q: What is 70 - 16?
+A: 54
+Q: What is 1 - 26?
+A: -25
+Q: What is 5 + 60?
+A: 65
+Q: What is 59 + 43?
+A: 102
+Q: What is 39 - 23?
+A: 16
+Q: What is 288 / 12?
+A: 24
+Q: What is 24 + 52?
+A: 76
+Q: What is 66 - 3?
+A: 63
+Q: What is 20 + 99?
+A: 119
+Q: What is 39 + 47?
+A: 86
+Q: What is 55 - 12?
+A: 43
+Q: What is 18 * 9?
+A: 162
+Q: What is 85 + 57?
+A: 142
+Q: What is 21 - 18?
+A: 3
+Q: What is 12 * 24?
+A: 288
+Q: What is 51 + 54?
+A: 105
+Q: What is 96 - 22?
+A: 74
+Q: What is 62 + 86?
+A: 148
+Q: What is 35 - 8?
+A: 27
+Q: What is 88 + 92?
+A: 180
+Q: What is 17 - 42?
+A: -25
+Q: What is 65 + 93?
+A: 158
+Q: What is 95 - 50?
+A: 45
+Q: What is 17 + 20?
+A: 37
+Q: What is 7 + 87?
+A: 94
+Q: What is 62 + 38?
+A: 100
+Q: What is 37 - 32?
+A: 5
+Q: What is 112 / 14?
+A: 8
+Q: What is 80 + 20?
+A: 100
+Q: What is 94 - 66?
+A: 28
+Q: What is 15 + 34?
+A: 49
+Q: What is 91 + 14?
+A: 105
+Q: What is 90 - 65?
+A: 25
+Q: What is 20 * 6?
+A: 120
+Q: What is 81 + 82?
+A: 163
+Q: What is 20 - 30?
+A: -10
+Q: What is 36 + 25?
+A: 61
+Q: What is 19 - 28?
+A: -9
+Q: What is 7 + 49?
+A: 56
+Q: What is 29 + 44?
+A: 73
+Q: What is 55 - 16?
+A: 39
+Q: What is 7 + 39?
+A: 46
+Q: What is 15 - 3?
+A: 12
+Q: What is 54 + 32?
+A: 86
+Q: What is 85 + 96?
+A: 181
+Q: What is 13 + 56?
+A: 69
+Q: What is 86 - 1?
+A: 85
+Q: What is 125 / 25?
+A: 5
+Q: What is 43 + 47?
+A: 90
+Q: What is 95 - 24?
+A: 71
+Q: What is 323 / 19?
+A: 17
+Q: What is 78 + 48?
+A: 126
+Q: What is 31 - 36?
+A: -5
+Q: What is 14 + 17?
+A: 31
+Q: What is 81 - 12?
+A: 69
+Q: What is 84 + 25?
+A: 109
+Q: What is 25 - 58?
+A: -33
+Q: What is 44 + 39?
+A: 83
+Q: What is 93 - 31?
+A: 62
+Q: What is 20 + 6?
+A: 26
+Q: What is 207 / 23?
+A: 9
+Q: What is 98 + 72?
+A: 170
+Q: What is 45 - 47?
+A: -2
+Q: What is 56 + 9?
+A: 65
+Q: What is 62 - 27?
+A: 35
+Q: What is 77 + 36?
+A: 113
+Q: What is 90 - 17?
+A: 73
+Q: What is 89 + 25?
+A: 114
+Q: What is 95 - 51?
+A: 44
+Q: What is 10 + 22?
+A: 32
+Q: What is 57 - 9?
+A: 48
+Q: What is 13 * 18?
+A: 234
+Q: What is 52 + 78?
+A: 130
+Q: What is 35 - 14?
+A: 21
+Q: What is 28 + 76?
+A: 104
+Q: What is 90 - 1?
+A: 89
+Q: What is 93 + 68?
+A: 161
+Q: What is 34 - 39?
+A: -5
+Q: What is 71 + 16?
+A: 87
+Q: What is 22 - 29?
+A: -7
+Q: What is 2 * 18?
+A: 36
+Q: What is 6 + 82?
+A: 88
+Q: What is 32 + 27?
+A: 59
+Q: What is 69 - 8?
+A: 61
+Q: What is 18 + 53?
+A: 71
+Q: What is 46 + 29?
+A: 75
+Q: What is 94 - 18?
+A: 76
+Q: What is 85 + 75?
+A: 160
+Q: What is 14 - 49?
+A: -35
+Q: What is 27 - 57?
+A: -30
+Q: What is 75 + 81?
+A: 156
+Q: What is 93 + 56?
+A: 149
+Q: What is 59 + 24?
+A: 83
+Q: What is 23 - 13?
+A: 10
+Q: What is 83 + 37?
+A: 120
+Q: What is 3 - 40?
+A: -37
+Q: What is 78 + 25?
+A: 103
+Q: What is 83 + 52?
+A: 135
+Q: What is 13 - 68?
+A: -55
+Q: What is 78 + 13?
+A: 91
+Q: What is 49 - 50?
+A: -1
+Q: What is 83 + 6?
+A: 89
+Q: What is 17 - 32?
+A: -15
+Q: What is 81 + 77?
+A: 158
+Q: What is 2 - 2?
+A: 0
+Q: What is 91 + 11?
+A: 102
+Q: What is 26 - 18?
+A: 8
+Q: What is 285 / 19?
+A: 15
+Q: What is 89 + 35?
+A: 124
+Q: What is 81 - 70?
+A: 11
+Q: What is 14 - 66?
+A: -52
+Q: What is 4 + 30?
+A: 34
+Q: What is 15 + 29?
+A: 44
+Q: What is 14 - 5?
+A: 9
+Q: What is 16 + 47?
+A: 63
+Q: What is 68 + 43?
+A: 111
+Q: What is 77 - 24?
+A: 53
+Q: What is 88 + 39?
+A: 127
+Q: What is 80 - 37?
+A: 43
+Q: What is 1 * 5?
+A: 5
+Q: What is 19 + 41?
+A: 60
+Q: What is 19 - 13?
+A: 6
+Q: What is 17 + 24?
+A: 41
+Q: What is 99 - 13?
+A: 86
+Q: What is 62 + 89?
+A: 151
+Q: What is 32 + 50?
+A: 82
+Q: What is 54 - 32?
+A: 22
+Q: What is 69 + 30?
+A: 99
+Q: What is 74 + 89?
+A: 163
+Q: What is 96 - 29?
+A: 67
+Q: What is 1 + 27?
+A: 28
+Q: What is 3 - 1?
+A: 2
+Q: What is 8 + 45?
+A: 53
+Q: What is 27 - 53?
+A: -26
+Q: What is 16 + 90?
+A: 106
+Q: What is 55 + 48?
+A: 103
+Q: What is 7 - 45?
+A: -38
+Q: What is 62 + 77?
+A: 139
+Q: What is 32 + 10?
+A: 42
+Q: What is 2 - 27?
+A: -25
+Q: What is 96 + 18?
+A: 114
+Q: What is 96 - 68?
+A: 28
+Q: What is 93 + 44?
+A: 137
+Q: What is 57 - 83?
+A: -26
+Q: What is 23 * 1?
+A: 23
+Q: What is 20 + 8?
+A: 28
+Q: What is 20 * 25?
+A: 500
+Q: What is 102 / 6?
+A: 17
+Q: What is 21 + 2?
+A: 23
+Q: What is 51 - 14?
+A: 37
+Q: What is 34 + 74?
+A: 108
+Q: What is 65 - 20?
+A: 45
+Q: What is 35 + 12?
+A: 47
+Q: What is 67 - 25?
+A: 42
+Q: What is 80 + 8?
+A: 88
+Q: What is 29 - 51?
+A: -22
+Q: What is 60 - 8?
+A: 52
+Q: What is 49 + 22?
+A: 71
+Q: What is 7 - 24?
+A: -17
+Q: What is 14 + 14?
+A: 28
+Q: What is 10 - 6?
+A: 4
+Q: What is 31 + 37?
+A: 68
+Q: What is 2 + 97?
+A: 99
+Q: What is 31 + 35?
+A: 66
+Q: What is 11 - 19?
+A: -8
+Q: What is 6 + 7?
+A: 13
+Q: What is 41 - 1?
+A: 40
+Q: What is 37 + 51?
+A: 88
+Q: What is 65 - 13?
+A: 52
+Q: What is 90 - 44?
+A: 46
+Q: What is 65 + 13?
+A: 78
+Q: What is 76 + 5?
+A: 81
+Q: What is 38 - 21?
+A: 17
+Q: What is 81 + 12?
+A: 93
+Q: What is 92 - 30?
+A: 62
+Q: What is 99 + 92?
+A: 191
+Q: What is 21 - 65?
+A: -44
+Q: What is 67 + 99?
+A: 166
+Q: What is 44 - 58?
+A: -14
+Q: What is 80 + 56?
+A: 136
+Q: What is 6 - 50?
+A: -44
+Q: What is 10 + 20?
+A: 30
+Q: What is 73 - 8?
+A: 65
+Q: What is 40 + 71?
+A: 111
+Q: What is 38 + 21?
+A: 59
+Q: What is 9 - 18?
+A: -9
+Q: What is 36 / 12?
+A: 3
+Q: What is 10 + 23?
+A: 33
+Q: What is 57 + 84?
+A: 141
+Q: What is 37 + 52?
+A: 89
+Q: What is 53 - 9?
+A: 44
+Q: What is 41 + 48?
+A: 89
+Q: What is 11 - 27?
+A: -16
+Q: What is 6 + 80?
+A: 86
+Q: What is 83 - 1?
+A: 82
+Q: What is 2 + 20?
+A: 22
+Q: What is 10 + 29?
+A: 39
+Q: What is 50 - 8?
+A: 42
+Q: What is 60 + 83?
+A: 143
+Q: What is 69 - 58?
+A: 11
+Q: What is 94 + 14?
+A: 108
+Q: What is 51 - 56?
+A: -5
+Q: What is 41 + 44?
+A: 85
+Q: What is 78 - 32?
+A: 46
+Q: What is 59 - 1?
+A: 58
+Q: What is 82 + 28?
+A: 110
+Q: What is 41 - 73?
+A: -32
+Q: What is 8 + 47?
+A: 55
+Q: What is 56 - 8?
+A: 48
+Q: What is 98 + 88?
+A: 186
+Q: What is 55 - 35?
+A: 20
+Q: What is 19 + 9?
+A: 28
+Q: What is 36 - 13?
+A: 23
+Q: What is 28 - 43?
+A: -15

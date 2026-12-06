@@ -1,0 +1,750 @@
+{
+  "decode": "greedy (temp 1.0, top_k 1)",
+  "heldout": {
+    "exact": 1,
+    "partial": 0,
+    "by_category": {
+      "arithmetic": {
+        "total": 8,
+        "exact": 0,
+        "partial": 0
+      },
+      "general_knowledge": {
+        "total": 8,
+        "exact": 0,
+        "partial": 0
+      },
+      "basic_science": {
+        "total": 6,
+        "exact": 0,
+        "partial": 0
+      },
+      "programming": {
+        "total": 5,
+        "exact": 0,
+        "partial": 0
+      },
+      "instruction": {
+        "total": 5,
+        "exact": 1,
+        "partial": 0
+      },
+      "conversation": {
+        "total": 4,
+        "exact": 0,
+        "partial": 0
+      },
+      "unknown": {
+        "total": 3,
+        "exact": 0,
+        "partial": 0
+      }
+    },
+    "rows": [
+      {
+        "category": "arithmetic",
+        "question": "What is 156 + 87?",
+        "expected": "243",
+        "generated": "10\nQ: What is 17 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 200 - 55?",
+        "expected": "145",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 27 * 3?",
+        "expected": "81",
+        "generated": "1\nQ: What is 44 + 89?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 1000 / 20?",
+        "expected": "50",
+        "generated": "111\nQ: What is 99 - 2?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 64 * 4?",
+        "expected": "256",
+        "generated": "1\nQ: What is 44 + 89?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 100 + 100?",
+        "expected": "200",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 178 - 45?",
+        "expected": "133",
+        "generated": "20\nQ: What is 20 / 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 33 * 6?",
+        "expected": "198",
+        "generated": "1\nQ: What is 44 + 89?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What do you call a baby lion?",
+        "expected": "cub",
+        "generated": "I don athat in a a a a arere the the ale the ther",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What animal sleeps the most?",
+        "expected": "koala",
+        "generated": "I hano are are an an athe an an anon an the the a",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "How many legs does a beetle have?",
+        "expected": "6",
+        "generated": "A I hanon an anon at an an athe an anon at athe t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the national language of Brazil?",
+        "expected": "Portuguese",
+        "generated": "A Thanoun ang an at an athe an an athe an the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What month has 28 days?",
+        "expected": "February",
+        "generated": "A anono\nQ: What i",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the largest body of fresh water?",
+        "expected": "Baikal",
+        "generated": "A I hanonon an at at an an an at an athe ton the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the fastest bird?",
+        "expected": "peregrine falcon",
+        "generated": "20\nQ: What",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the currency of Switzerland?",
+        "expected": "franc",
+        "generated": "A Thanoue at an an at are a an an athe the there",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is the chemical formula for sugar?",
+        "expected": "C6H12O6",
+        "generated": "A Thanondond at at a a a a a a a are a a a a are",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is the process of a solid turning into a liquid called?",
+        "expected": "melting",
+        "generated": "A ple at at is a a arere are ane athe an an an at",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is the hottest planet in the solar system?",
+        "expected": "Venus",
+        "generated": "Te I nonong hanon an at an anonat an the tone ton",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is the symbol for platinum?",
+        "expected": "Pt",
+        "generated": "A I hare an an an an at an an an an athe an athe",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is the symbol for magnesium?",
+        "expected": "Mg",
+        "generated": "20\nQ: What is",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What makes up most of the human body?",
+        "expected": "water",
+        "generated": "A A I hanonon at an an at an an an an the anon th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is indentation in Python?",
+        "expected": "spaces",
+        "generated": "Core wan the thererer ther an an an an the the th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does print(\"hello\") output?",
+        "expected": "hello",
+        "generated": "A I hanoue an an athe an an an athe anon athe ath",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is a syntax error?",
+        "expected": "mistake in the rules",
+        "generated": "A I hano a a a a are an anores an at an an an",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does a function give back?",
+        "expected": "a value",
+        "generated": "Thanoue an at are an at an an the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What character puts two strings together?",
+        "expected": "plus",
+        "generated": "Than dore anat an an athe an the the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Count to 8.",
+        "expected": "1 2 3 4 5 6 7 8",
+        "generated": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 10\nQ: What is 18 + 89",
+        "exact": true,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Name two fruits.",
+        "expected": "apple banana",
+        "generated": "I he anore at an athe an an an an the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes after Wednesday?",
+        "expected": "Thursday",
+        "generated": "A I anoue a a a a a a a a a a a a a a a a ishe th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes before the letter N?",
+        "expected": "M",
+        "generated": "Thanoure at an an athe an an the the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Complete: the sun rises in the",
+        "expected": "east",
+        "generated": "I he a a a anore an anon at an at the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Good morning!",
+        "expected": "Good morning",
+        "generated": "A",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "conversation",
+        "question": "Nice to meet you.",
+        "expected": "Nice to meet you too",
+        "generated": "I hano han doure at a a a a a a a anan an at anon",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Are you a chatbot?",
+        "expected": "Yes",
+        "generated": "doe dore a a a a a a a a ale are anat in an athe",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "I am hungry.",
+        "expected": "You should eat",
+        "generated": "A ha",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is the current stock price of AAPL?",
+        "expected": "I don't know",
+        "generated": "Canondo\nQ: What is the s s a she s she stalal of",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is my social security number?",
+        "expected": "I don't know",
+        "generated": "A Thanondon at at in a are a are an a an the anan",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "Who will be elected mayor of Springfield in 2027?",
+        "expected": "I don't know",
+        "generated": "200\nQ: What is the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      }
+    ]
+  },
+  "original35": {
+    "exact": 1,
+    "partial": 0,
+    "by_category": {
+      "arithmetic": {
+        "total": 5,
+        "exact": 0,
+        "partial": 0
+      },
+      "general_knowledge": {
+        "total": 10,
+        "exact": 0,
+        "partial": 0
+      },
+      "basic_science": {
+        "total": 5,
+        "exact": 0,
+        "partial": 0
+      },
+      "programming": {
+        "total": 5,
+        "exact": 0,
+        "partial": 0
+      },
+      "instruction": {
+        "total": 5,
+        "exact": 1,
+        "partial": 0
+      },
+      "conversation": {
+        "total": 5,
+        "exact": 0,
+        "partial": 0
+      }
+    },
+    "rows": [
+      {
+        "category": "arithmetic",
+        "question": "What is 2 + 2?",
+        "expected": "4",
+        "generated": "10\nQ: What is 10 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 5 * 6?",
+        "expected": "30",
+        "generated": "10\nQ: What is 40 + 89?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 10 - 3?",
+        "expected": "7",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 8 / 2?",
+        "expected": "4",
+        "generated": "111\nQ: What is 79 - 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 7 + 8?",
+        "expected": "15",
+        "generated": "10\nQ: What is 10 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the capital of France?",
+        "expected": "Paris",
+        "generated": "Canoun",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the capital of Japan?",
+        "expected": "Tokyo",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the capital of Germany?",
+        "expected": "Berlin",
+        "generated": "Bererere\nQ: What is the s arore are an the there?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the largest ocean?",
+        "expected": "Pacific",
+        "generated": "That is the calof orer orer there therer on th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the tallest mountain?",
+        "expected": "Mount Everest",
+        "generated": "I ha dorore a are at are an an at athe anon t the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is H2O?",
+        "expected": "water",
+        "generated": "1\nQ: What is the capital of B",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "basic_science",
+        "question": "What planet is closest to the Sun?",
+        "expected": "Mercury",
+        "generated": "20\nQ: What is the ca",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What gas do plants produce?",
+        "expected": "oxygen",
+        "generated": "A I hanoue at an a a a a a are the are an the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "What is the chemical symbol for gold?",
+        "expected": "Au",
+        "generated": "20\nQ: What is",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "basic_science",
+        "question": "How many bones in an adult human body?",
+        "expected": "206",
+        "generated": "A athe a a a a a a are a are an athe an athe an t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does CPU stand for?",
+        "expected": "Central Processing Unit",
+        "generated": "I dondon dor athe an at an an an an athe an athe",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does RAM stand for?",
+        "expected": "Random Access Memory",
+        "generated": "I hanoure do a a a a a a a are a are athe an an a",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is a loop in programming?",
+        "expected": "repeats code",
+        "generated": "10\nQ: What is the ca",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does HTML stand for?",
+        "expected": "HyperText Markup Language",
+        "generated": "I doue a a a a a are a a an an an at an an athe a",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is a variable?",
+        "expected": "stores a value",
+        "generated": "I dores a a a are a a arere athe an at an an the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Count to 5.",
+        "expected": "1 2 3 4 5",
+        "generated": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 10\nQ: What is 18 + 89",
+        "exact": true,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Name three colors.",
+        "expected": "red blue green",
+        "generated": "I hano an athe an athe an an an the the the the t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Complete: The cat sat on the",
+        "expected": "mat",
+        "generated": "I hanore athe an an the there the the the ton the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Say hello in Spanish.",
+        "expected": "Hola",
+        "generated": "I hanore an an athe an an an the the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes after Monday?",
+        "expected": "Tuesday",
+        "generated": "A I doure athe a a a a a a a a a are are a an an",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Hi, how are you?",
+        "expected": "I am well",
+        "generated": "I dore an a a an athe an an an athe an an the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "What is your name?",
+        "expected": "RYUKAI",
+        "generated": "I hanore at an athe are anan an the the the the t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Can you help me?",
+        "expected": "Yes, I can help",
+        "generated": "woue athe an an a a a a a anan an the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Thank you.",
+        "expected": "You're welcome",
+        "generated": "ha doue a a a a a a a a is a a a a a is the calal",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Goodbye.",
+        "expected": "Goodbye",
+        "generated": "I ha anoure a a a a a a a a a a a anore anan at i",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "Who wrote Romeo and Juliet?",
+        "expected": "Shakespeare",
+        "generated": "I dono hat at is a a a a a are are the are the th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What year did World War 2 end?",
+        "expected": "1945",
+        "generated": "A I ha a a a a a a a are a are an an at an at ana",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the speed of light?",
+        "expected": "299792458 m/s",
+        "generated": "A The soure an an an an an an athe an anon the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "How many continents?",
+        "expected": "7",
+        "generated": "I dore a a a a a a a a are are anan an an athe an",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "general_knowledge",
+        "question": "What is the largest planet?",
+        "expected": "Jupiter",
+        "generated": "Co I hanore an anan an ange athe an athe anon the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      }
+    ]
+  }
+}

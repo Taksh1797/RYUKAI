@@ -1,0 +1,372 @@
+{
+  "checkpoint": "checkpoints/mark5_1_qa/final_step_4000.pt",
+  "step": 4000,
+  "best_val_loss": 0.5807970066865286,
+  "total_questions": 35,
+  "correct": 0,
+  "accuracy": 0.0,
+  "by_category": {
+    "arithmetic": 0.0,
+    "general_knowledge": 0.0,
+    "basic_science": 0.0,
+    "programming": 0.0,
+    "instruction": 0.0,
+    "conversation": 0.0
+  },
+  "failure_analysis": {
+    "incoherent": 32,
+    "empty_or_too_short": 3
+  },
+  "results": [
+    {
+      "id": "arith_001",
+      "category": "arithmetic",
+      "question": "What is 2 + 2?",
+      "expected": "4",
+      "generated": "-3\nQ: What is 76 + 51?",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_002",
+      "category": "arithmetic",
+      "question": "What is 5 * 6?",
+      "expected": "30",
+      "generated": "10\nQ: What is 40 + 91?",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_003",
+      "category": "arithmetic",
+      "question": "What is 10 - 3?",
+      "expected": "7",
+      "generated": "44\nQ: What is 30 + 89?",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_004",
+      "category": "arithmetic",
+      "question": "What is 8 / 2?",
+      "expected": "4",
+      "generated": "60\nQ: What is 26 - 10?\nA",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_005",
+      "category": "arithmetic",
+      "question": "What is 7 + 8?",
+      "expected": "15",
+      "generated": "",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "geo_001",
+      "category": "general_knowledge",
+      "question": "What is the capital of France?",
+      "expected": "Paris",
+      "generated": "Cowhe thala",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_002",
+      "category": "general_knowledge",
+      "question": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "generated": "A Nocelicuran\nQ: Wha",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_003",
+      "category": "general_knowledge",
+      "question": "What is the capital of Germany?",
+      "expected": "Berlin",
+      "generated": "-6\nQ: Which ch",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_004",
+      "category": "general_knowledge",
+      "question": "What is the largest ocean?",
+      "expected": "Pacific",
+      "generated": "11\nQ: Which c",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_005",
+      "category": "general_knowledge",
+      "question": "What is the tallest mountain?",
+      "expected": "Mount Everest",
+      "generated": "2\nQ: Wh",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_001",
+      "category": "basic_science",
+      "question": "What is H2O?",
+      "expected": "water",
+      "generated": "30\nQ",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_002",
+      "category": "basic_science",
+      "question": "What planet is closest to the Sun?",
+      "expected": "Mercury",
+      "generated": "154\nQ: What is the",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_003",
+      "category": "basic_science",
+      "question": "What gas do plants produce?",
+      "expected": "oxygen",
+      "generated": "1\nQ: W",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_004",
+      "category": "basic_science",
+      "question": "What is the chemical symbol for gold?",
+      "expected": "Au",
+      "generated": "Besin",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_005",
+      "category": "basic_science",
+      "question": "How many bones in an adult human body?",
+      "expected": "206",
+      "generated": "17\nQ: What",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_001",
+      "category": "programming",
+      "question": "What does CPU stand for?",
+      "expected": "Central Processing Unit",
+      "generated": "Nank ang stinainow aring ar?\nQ: What doen aree",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_002",
+      "category": "programming",
+      "question": "What does RAM stand for?",
+      "expected": "Random Access Memory",
+      "generated": "Than Eans",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_003",
+      "category": "programming",
+      "question": "What is a loop in programming?",
+      "expected": "repeats code",
+      "generated": "94\nQ: W",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_004",
+      "category": "programming",
+      "question": "What does HTML stand for?",
+      "expected": "HyperText Markup Language",
+      "generated": "153\nQ: Whic",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_005",
+      "category": "programming",
+      "question": "What is a variable?",
+      "expected": "stores a value",
+      "generated": "11\nQ: Whic",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_001",
+      "category": "instruction",
+      "question": "Count to 5.",
+      "expected": "1 2 3 4 5",
+      "generated": "-",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "instr_002",
+      "category": "instruction",
+      "question": "Name three colors.",
+      "expected": "red blue green",
+      "generated": "Cois a a\nQ:",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_003",
+      "category": "instruction",
+      "question": "Complete: The cat sat on the",
+      "expected": "mat",
+      "generated": "I therany alars ar ste are thonin anatt.\nQ: What",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_004",
+      "category": "instruction",
+      "question": "Say hello in Spanish.",
+      "expected": "Hola",
+      "generated": "18\nQ: What is the cal",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_005",
+      "category": "instruction",
+      "question": "What comes after Monday?",
+      "expected": "Tuesday",
+      "generated": "25\nQ: Which ch caty",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_001",
+      "category": "conversation",
+      "question": "Hi, how are you?",
+      "expected": "I am well",
+      "generated": "moen sor a cores alicoe ale oals\nQ: What is 16 *",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_002",
+      "category": "conversation",
+      "question": "What is your name?",
+      "expected": "RYUKAI",
+      "generated": "220\nQ: Wh",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_003",
+      "category": "conversation",
+      "question": "Can you help me?",
+      "expected": "Yes, I can help",
+      "generated": "Hon",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_004",
+      "category": "conversation",
+      "question": "Thank you.",
+      "expected": "You're welcome",
+      "generated": "we hather loen worat sodotemon int e e orone ut?",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_005",
+      "category": "conversation",
+      "question": "Goodbye.",
+      "expected": "Goodbye",
+      "generated": "A",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "fact_001",
+      "category": "general_knowledge",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected": "Shakespeare",
+      "generated": "-30\nQ",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_002",
+      "category": "general_knowledge",
+      "question": "What year did World War 2 end?",
+      "expected": "1945",
+      "generated": "-15\nQ:",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_003",
+      "category": "general_knowledge",
+      "question": "What is the speed of light?",
+      "expected": "299792458 m/s",
+      "generated": "110\nQ: What is the s",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_004",
+      "category": "general_knowledge",
+      "question": "How many continents?",
+      "expected": "7",
+      "generated": "28\nQ: What is th",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_005",
+      "category": "general_knowledge",
+      "question": "What is the largest planet?",
+      "expected": "Jupiter",
+      "generated": "wanoues hen arin a a arue toumit.\nQ: What is 2 *",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    }
+  ]
+}

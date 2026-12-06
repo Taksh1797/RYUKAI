@@ -1,0 +1,371 @@
+{
+  "checkpoint": "checkpoints/final_step_1000.pt",
+  "step": 1000,
+  "best_val_loss": 2.138490641989359,
+  "total_questions": 35,
+  "correct": 1,
+  "accuracy": 2.857142857142857,
+  "by_category": {
+    "arithmetic": 0.0,
+    "general_knowledge": 0.0,
+    "basic_science": 0.0,
+    "programming": 0.0,
+    "instruction": 0.0,
+    "conversation": 20.0
+  },
+  "failure_analysis": {
+    "incoherent": 34
+  },
+  "results": [
+    {
+      "id": "arith_001",
+      "category": "arithmetic",
+      "question": "What is 2 + 2?",
+      "expected": "4",
+      "generated": "agelagelage modelodelof model. world, mpachine Mac",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_002",
+      "category": "arithmetic",
+      "question": "What is 5 * 6?",
+      "expected": "30",
+      "generated": "el language modelodelof tes mof che model. Machine",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_003",
+      "category": "arithmetic",
+      "question": "What is 10 - 3?",
+      "expected": "7",
+      "generated": "KA moguanguagelage modelodelodelof modelodel. worl",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_004",
+      "category": "arithmetic",
+      "question": "What is 8 / 2?",
+      "expected": "4",
+      "generated": "elslage moN modelodelodel. world, this world, a te",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "arith_005",
+      "category": "arithmetic",
+      "question": "What is 7 + 8?",
+      "expected": "15",
+      "generated": "agelage modelof modelodel. world, this is a model.",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_001",
+      "category": "general_knowledge",
+      "question": "What is the capital of France?",
+      "expected": "Paris",
+      "generated": "enguage mogt Hellof modelof modelodel. world, this",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_002",
+      "category": "general_knowledge",
+      "question": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "generated": "moguagellof  He modelodelodelof the model. Marld,",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_003",
+      "category": "general_knowledge",
+      "question": "What is the capital of Germany?",
+      "expected": "Berlin",
+      "generated": "odelodelof modells trn tes modelodel. worldern the",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_004",
+      "category": "general_knowledge",
+      "question": "What is the largest ocean?",
+      "expected": "Pacific",
+      "generated": "enguage mog. odelof modelodel. Machine Machine lea",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "geo_005",
+      "category": "general_knowledge",
+      "question": "What is the tallest mountain?",
+      "expected": "Mount Everest",
+      "generated": "model. Machine learneatinatinating. model. leatin",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_001",
+      "category": "basic_science",
+      "question": "What is H2O?",
+      "expected": "water",
+      "generated": "elanguagelachinacinag mox modelodel. Machine learn",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_002",
+      "category": "basic_science",
+      "question": "What planet is closest to the Sun?",
+      "expected": "Mercury",
+      "generated": "enguage modelodel. worarachinearnearnscin patterns",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_003",
+      "category": "basic_science",
+      "question": "What gas do plants produce?",
+      "expected": "oxygen",
+      "generated": "es moguachinequag. mes mog. Hellodelodelof the mof",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_004",
+      "category": "basic_science",
+      "question": "What is the chemical symbol for gold?",
+      "expected": "Au",
+      "generated": "modelof the modelodel. Machine learnearnis fas in",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "sci_005",
+      "category": "basic_science",
+      "question": "How many bones in an adult human body?",
+      "expected": "206",
+      "generated": "eng. He moguag. modelodelodelodelodelof the te Mac",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_001",
+      "category": "programming",
+      "question": "What does CPU stand for?",
+      "expected": "Central Processing Unit",
+      "generated": "elagelachineurag. mof modelodelof mhe model. Machi",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_002",
+      "category": "programming",
+      "question": "What does RAM stand for?",
+      "expected": "Random Access Memory",
+      "generated": "elage model. Machine Machine learneatinearascineur",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_003",
+      "category": "programming",
+      "question": "What is a loop in programming?",
+      "expected": "repeats code",
+      "generated": "el Machinatinating. sfodeng model. leatworarnatt o",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_004",
+      "category": "programming",
+      "question": "What does HTML stand for?",
+      "expected": "HyperText Markup Language",
+      "generated": "modelox modelof model. Machine Machine learnis le",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "prog_005",
+      "category": "programming",
+      "question": "What is a variable?",
+      "expected": "stores a value",
+      "generated": "panaguag. mogteng. modelching model. Machinarneat",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_001",
+      "category": "instruction",
+      "question": "Count to 5.",
+      "expected": "1 2 3 4 5",
+      "generated": "ellanguagerachinernetworks merneransforn pattensfo",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_002",
+      "category": "instruction",
+      "question": "Name three colors.",
+      "expected": "red blue green",
+      "generated": "eluragernerneterns. mof mof mes dodelof model. wor",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_003",
+      "category": "instruction",
+      "question": "Complete: The cat sat on the",
+      "expected": "mat",
+      "generated": "e modelodel. llof model. Machine Machine learnearn",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_004",
+      "category": "instruction",
+      "question": "Say hello in Spanish.",
+      "expected": "Hola",
+      "generated": "model. lachine learnearneatinatinating. model. ne",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "instr_005",
+      "category": "instruction",
+      "question": "What comes after Monday?",
+      "expected": "Tuesday",
+      "generated": "ellodelornis worarnearachinatinatinatneng. paneng.",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_001",
+      "category": "conversation",
+      "question": "Hi, how are you?",
+      "expected": "I am well",
+      "generated": ". moguageloraches modelodelof the model. world, a",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_002",
+      "category": "conversation",
+      "question": "What is your name?",
+      "expected": "RYUKAI",
+      "generated": "elaneng. Helora modelof twn the modelof the modelo",
+      "correct": true,
+      "match_type": "acceptable",
+      "failure_type": null
+    },
+    {
+      "id": "conv_003",
+      "category": "conversation",
+      "question": "Can you help me?",
+      "expected": "Yes, I can help",
+      "generated": ". moguagelachines model. Machine learning is fasci",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_004",
+      "category": "conversation",
+      "question": "Thank you.",
+      "expected": "You're welcome",
+      "generated": "eln model. Machine Machine learneatinating. Neural",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "conv_005",
+      "category": "conversation",
+      "question": "Goodbye.",
+      "expected": "Goodbye",
+      "generated": "Maschinguag. model. Machine worarnatinatinatinatn",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_001",
+      "category": "general_knowledge",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected": "Shakespeare",
+      "generated": "esdenguagel He mof modelodelodelof the test odelod",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_002",
+      "category": "general_knowledge",
+      "question": "What year did World War 2 end?",
+      "expected": "1945",
+      "generated": "eaguagelachinaguageralnceracen Mal fachinatinatina",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_003",
+      "category": "general_knowledge",
+      "question": "What is the speed of light?",
+      "expected": "299792458 m/s",
+      "generated": "e language modelof modelodel. Machine Machine lear",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_004",
+      "category": "general_knowledge",
+      "question": "How many continents?",
+      "expected": "7",
+      "generated": ". modelodelodel. Machine learnearning is networks",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    },
+    {
+      "id": "fact_005",
+      "category": "general_knowledge",
+      "question": "What is the largest planet?",
+      "expected": "Jupiter",
+      "generated": "es modelornisching model. Machinarning ing is fas",
+      "correct": false,
+      "match_type": "none",
+      "failure_type": "incoherent"
+    }
+  ]
+}

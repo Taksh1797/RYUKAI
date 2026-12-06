@@ -1,0 +1,590 @@
+[
+  {
+    "category": "arithmetic",
+    "question": "What is 2 + 2?",
+    "answer": "4",
+    "concept": "add_2_2"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 6 * 7?",
+    "answer": "42",
+    "concept": "mult_6_7"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 10 - 4?",
+    "answer": "6",
+    "concept": "sub_10_4"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 9 * 9?",
+    "answer": "81",
+    "concept": "mult_9_9"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 12 / 3?",
+    "answer": "4",
+    "concept": "div_12_3"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 18 + 18?",
+    "answer": "36",
+    "concept": "add_18_18"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 100 - 58?",
+    "answer": "42",
+    "concept": "sub_100_58"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of France?",
+    "answer": "Paris",
+    "concept": "cap_france"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo",
+    "concept": "cap_japan"
+  },
+  {
+    "category": "facts",
+    "question": "What is the largest continent?",
+    "answer": "Asia",
+    "concept": "largest_continent"
+  },
+  {
+    "category": "facts",
+    "question": "How many colors are in a rainbow?",
+    "answer": "7",
+    "concept": "rainbow_colors"
+  },
+  {
+    "category": "facts",
+    "question": "What is the biggest planet in our solar system?",
+    "answer": "Jupiter",
+    "concept": "largest_planet"
+  },
+  {
+    "category": "facts",
+    "question": "What element has the symbol O?",
+    "answer": "Oxygen",
+    "concept": "oxygen_symbol"
+  },
+  {
+    "category": "facts",
+    "question": "How many days are in a common year?",
+    "answer": "365",
+    "concept": "common_year_days"
+  },
+  {
+    "category": "science",
+    "question": "What is H2O?",
+    "answer": "water",
+    "concept": "h2o"
+  },
+  {
+    "category": "science",
+    "question": "What planet is closest to the Sun?",
+    "answer": "Mercury",
+    "concept": "closest_planet"
+  },
+  {
+    "category": "science",
+    "question": "What gas do plants take in?",
+    "answer": "carbon dioxide",
+    "concept": "plant_gas"
+  },
+  {
+    "category": "science",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au",
+    "concept": "gold_symbol"
+  },
+  {
+    "category": "science",
+    "question": "How many bones are in the adult human body?",
+    "answer": "206",
+    "concept": "bones"
+  },
+  {
+    "category": "science",
+    "question": "What force keeps us on the ground?",
+    "answer": "gravity",
+    "concept": "gravity"
+  },
+  {
+    "category": "science",
+    "question": "What is the boiling point of water in Celsius?",
+    "answer": "100",
+    "concept": "boiling_point"
+  },
+  {
+    "category": "programming",
+    "question": "What does CPU stand for?",
+    "answer": "Central Processing Unit",
+    "concept": "cpu"
+  },
+  {
+    "category": "programming",
+    "question": "What does RAM stand for?",
+    "answer": "Random Access Memory",
+    "concept": "ram"
+  },
+  {
+    "category": "programming",
+    "question": "What does HTML stand for?",
+    "answer": "HyperText Markup Language",
+    "concept": "html"
+  },
+  {
+    "category": "programming",
+    "question": "What keyword starts a function in Python?",
+    "answer": "def",
+    "concept": "python_func_kw"
+  },
+  {
+    "category": "programming",
+    "question": "What is a variable in programming?",
+    "answer": "a named storage for a value",
+    "concept": "variable_def"
+  },
+  {
+    "category": "programming",
+    "question": "What does JSON stand for?",
+    "answer": "JavaScript Object Notation",
+    "concept": "json"
+  },
+  {
+    "category": "programming",
+    "question": "What is a loop in programming?",
+    "answer": "code that repeats",
+    "concept": "loop_def"
+  },
+  {
+    "category": "instruction",
+    "question": "Count to 5.",
+    "answer": "1 2 3 4 5",
+    "concept": "count_5"
+  },
+  {
+    "category": "instruction",
+    "question": "Count to 10.",
+    "answer": "1 2 3 4 5 6 7 8 9 10",
+    "concept": "count_10"
+  },
+  {
+    "category": "instruction",
+    "question": "Name three colors.",
+    "answer": "red blue green",
+    "concept": "three_colors"
+  },
+  {
+    "category": "instruction",
+    "question": "What comes after Monday?",
+    "answer": "Tuesday",
+    "concept": "after_monday"
+  },
+  {
+    "category": "instruction",
+    "question": "Say hello in Spanish.",
+    "answer": "Hola",
+    "concept": "hello_spanish"
+  },
+  {
+    "category": "instruction",
+    "question": "List the first five even numbers.",
+    "answer": "2 4 6 8 10",
+    "concept": "first_five_even"
+  },
+  {
+    "category": "instruction",
+    "question": "Name two fruits.",
+    "answer": "apple banana",
+    "concept": "two_fruits"
+  },
+  {
+    "category": "conversation",
+    "question": "Hi, how are you?",
+    "answer": "I am well, thank you",
+    "concept": "conv_hi"
+  },
+  {
+    "category": "conversation",
+    "question": "What is your name?",
+    "answer": "RYUKAI",
+    "concept": "conv_name"
+  },
+  {
+    "category": "conversation",
+    "question": "Can you help me?",
+    "answer": "Yes, I can help",
+    "concept": "conv_help"
+  },
+  {
+    "category": "conversation",
+    "question": "Thank you.",
+    "answer": "You are welcome",
+    "concept": "conv_thanks"
+  },
+  {
+    "category": "conversation",
+    "question": "Goodbye.",
+    "answer": "Goodbye",
+    "concept": "conv_goodbye"
+  },
+  {
+    "category": "conversation",
+    "question": "Good morning!",
+    "answer": "Good morning, how can I help?",
+    "concept": "conv_goodmorning"
+  },
+  {
+    "category": "conversation",
+    "question": "Nice to meet you.",
+    "answer": "Nice to meet you too",
+    "concept": "conv_nice"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 5 + 3?",
+    "answer": "8",
+    "concept": "add_5_3"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 4 * 4?",
+    "answer": "16",
+    "concept": "mult_4_4"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 20 - 7?",
+    "answer": "13",
+    "concept": "sub_20_7"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 16 / 4?",
+    "answer": "4",
+    "concept": "div_16_4"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 9 + 6?",
+    "answer": "15",
+    "concept": "add_9_6"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 50 + 50?",
+    "answer": "100",
+    "concept": "add_50_50"
+  },
+  {
+    "category": "arithmetic",
+    "question": "What is 100 - 25?",
+    "answer": "75",
+    "concept": "sub_100_25"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of Canada?",
+    "answer": "Ottawa",
+    "concept": "cap_canada"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of Italy?",
+    "answer": "Rome",
+    "concept": "cap_italy"
+  },
+  {
+    "category": "facts",
+    "question": "What is the capital of China?",
+    "answer": "Beijing",
+    "concept": "cap_china"
+  },
+  {
+    "category": "facts",
+    "question": "How many months are in a year?",
+    "answer": "12",
+    "concept": "months_in_year"
+  },
+  {
+    "category": "facts",
+    "question": "What is the tallest mountain in the world?",
+    "answer": "Mount Everest",
+    "concept": "tallest_mountain"
+  },
+  {
+    "category": "facts",
+    "question": "What is the smallest prime number?",
+    "answer": "2",
+    "concept": "smallest_prime"
+  },
+  {
+    "category": "facts",
+    "question": "What is the largest ocean?",
+    "answer": "Pacific",
+    "concept": "largest_ocean"
+  },
+  {
+    "category": "science",
+    "question": "What is CO2?",
+    "answer": "carbon dioxide",
+    "concept": "co2"
+  },
+  {
+    "category": "science",
+    "question": "What is the chemical symbol for sodium?",
+    "answer": "Na",
+    "concept": "sodium_symbol"
+  },
+  {
+    "category": "science",
+    "question": "What is the chemical symbol for iron?",
+    "answer": "Fe",
+    "concept": "iron_symbol"
+  },
+  {
+    "category": "science",
+    "question": "What gas do humans breathe in?",
+    "answer": "oxygen",
+    "concept": "breathed_gas"
+  },
+  {
+    "category": "science",
+    "question": "What is the freezing point of water in Celsius?",
+    "answer": "0",
+    "concept": "freezing_point"
+  },
+  {
+    "category": "science",
+    "question": "What organ pumps blood in the human body?",
+    "answer": "heart",
+    "concept": "blood_pump"
+  },
+  {
+    "category": "science",
+    "question": "Which planet is called the Red Planet?",
+    "answer": "Mars",
+    "concept": "red_planet"
+  },
+  {
+    "category": "programming",
+    "question": "What does SSD stand for?",
+    "answer": "Solid State Drive",
+    "concept": "ssd"
+  },
+  {
+    "category": "programming",
+    "question": "What does URL stand for?",
+    "answer": "Uniform Resource Locator",
+    "concept": "url"
+  },
+  {
+    "category": "programming",
+    "question": "What keyword returns a value from a Python function?",
+    "answer": "return",
+    "concept": "return_kw"
+  },
+  {
+    "category": "programming",
+    "question": "What is a list in Python?",
+    "answer": "an ordered collection",
+    "concept": "python_list"
+  },
+  {
+    "category": "programming",
+    "question": "What is an array in programming?",
+    "answer": "an indexed collection",
+    "concept": "array_def"
+  },
+  {
+    "category": "programming",
+    "question": "What does API stand for?",
+    "answer": "Application Programming Interface",
+    "concept": "api"
+  },
+  {
+    "category": "programming",
+    "question": "What does GET do in HTTP?",
+    "answer": "request a resource",
+    "concept": "http_get"
+  },
+  {
+    "category": "instruction",
+    "question": "Count to 3.",
+    "answer": "1 2 3",
+    "concept": "count_3"
+  },
+  {
+    "category": "instruction",
+    "question": "Count backwards from 5.",
+    "answer": "5 4 3 2 1",
+    "concept": "count_back_5"
+  },
+  {
+    "category": "instruction",
+    "question": "Name two even numbers.",
+    "answer": "2 4",
+    "concept": "two_evens"
+  },
+  {
+    "category": "instruction",
+    "question": "What comes before Sunday?",
+    "answer": "Saturday",
+    "concept": "before_sunday"
+  },
+  {
+    "category": "instruction",
+    "question": "Say goodbye in French.",
+    "answer": "Au revoir",
+    "concept": "bye_french"
+  },
+  {
+    "category": "instruction",
+    "question": "List three animals.",
+    "answer": "cat dog fish",
+    "concept": "three_animals"
+  },
+  {
+    "category": "instruction",
+    "question": "Say thank you in Italian.",
+    "answer": "Grazie",
+    "concept": "thanks_italian"
+  },
+  {
+    "category": "conversation",
+    "question": "Good night.",
+    "answer": "Good night, sleep well",
+    "concept": "conv_goodnight"
+  },
+  {
+    "category": "conversation",
+    "question": "Are you there?",
+    "answer": "Yes, I am here",
+    "concept": "conv_there"
+  },
+  {
+    "category": "conversation",
+    "question": "I am happy.",
+    "answer": "That is good to hear",
+    "concept": "conv_happy"
+  },
+  {
+    "category": "conversation",
+    "question": "I am sad.",
+    "answer": "I am sorry to hear that",
+    "concept": "conv_sad"
+  },
+  {
+    "category": "conversation",
+    "question": "Are you tired?",
+    "answer": "No, I am not tired",
+    "concept": "conv_tired"
+  },
+  {
+    "category": "conversation",
+    "question": "What is your favorite color?",
+    "answer": "blue",
+    "concept": "conv_favcolor"
+  },
+  {
+    "category": "conversation",
+    "question": "Good luck.",
+    "answer": "You too",
+    "concept": "conv_goodluck"
+  },
+  {
+    "category": "unknown",
+    "question": "What is my mother's name?",
+    "answer": "I do not know",
+    "concept": "unk_momname"
+  },
+  {
+    "category": "unknown",
+    "question": "When will it rain tomorrow?",
+    "answer": "I do not know",
+    "concept": "unk_rain"
+  },
+  {
+    "category": "unknown",
+    "question": "What is the capital of Ruritania?",
+    "answer": "I do not know",
+    "concept": "unk_ruritania_cap"
+  },
+  {
+    "category": "unknown",
+    "question": "Who will win tomorrow's match?",
+    "answer": "I do not know",
+    "concept": "unk_match"
+  },
+  {
+    "category": "unknown",
+    "question": "How tall is the tallest house in Ruritania?",
+    "answer": "I do not know",
+    "concept": "unk_house"
+  },
+  {
+    "category": "unknown",
+    "question": "What is the answer to my riddle?",
+    "answer": "I do not know",
+    "concept": "unk_riddle"
+  },
+  {
+    "category": "unknown",
+    "question": "What was lunch yesterday?",
+    "answer": "I do not know",
+    "concept": "unk_lunch"
+  },
+  {
+    "category": "unknown",
+    "question": "What is your favorite food?",
+    "answer": "I do not know",
+    "concept": "unk_food"
+  },
+  {
+    "category": "unknown",
+    "question": "Which color is lucky?",
+    "answer": "I do not know",
+    "concept": "unk_lucky"
+  },
+  {
+    "category": "unknown",
+    "question": "When will the sun turn blue?",
+    "answer": "I do not know",
+    "concept": "unk_sunblue"
+  },
+  {
+    "category": "unknown",
+    "question": "What is under the seventh rock?",
+    "answer": "I do not know",
+    "concept": "unk_rock"
+  },
+  {
+    "category": "unknown",
+    "question": "Who is hiding in the basement?",
+    "answer": "I do not know",
+    "concept": "unk_basement"
+  },
+  {
+    "category": "unknown",
+    "question": "What is the password of the vault?",
+    "answer": "I do not know",
+    "concept": "unk_password"
+  },
+  {
+    "category": "unknown",
+    "question": "What will tomorrow's lottery numbers be?",
+    "answer": "I do not know",
+    "concept": "unk_lottery"
+  }
+]

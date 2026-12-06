@@ -1,0 +1,3360 @@
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too
+Q: What is 2 + 2?
+A: 4
+Q: What is 6 * 7?
+A: 42
+Q: What is 10 - 4?
+A: 6
+Q: What is 9 * 9?
+A: 81
+Q: What is 12 / 3?
+A: 4
+Q: What is 18 + 18?
+A: 36
+Q: What is 100 - 58?
+A: 42
+Q: What is the capital of France?
+A: Paris
+Q: What is the capital of Japan?
+A: Tokyo
+Q: What is the largest continent?
+A: Asia
+Q: How many colors are in a rainbow?
+A: 7
+Q: What is the biggest planet in our solar system?
+A: Jupiter
+Q: What element has the symbol O?
+A: Oxygen
+Q: How many days are in a common year?
+A: 365
+Q: What is H2O?
+A: water
+Q: What planet is closest to the Sun?
+A: Mercury
+Q: What gas do plants take in?
+A: carbon dioxide
+Q: What is the chemical symbol for gold?
+A: Au
+Q: How many bones are in the adult human body?
+A: 206
+Q: What force keeps us on the ground?
+A: gravity
+Q: What is the boiling point of water in Celsius?
+A: 100
+Q: What does CPU stand for?
+A: Central Processing Unit
+Q: What does RAM stand for?
+A: Random Access Memory
+Q: What does HTML stand for?
+A: HyperText Markup Language
+Q: What keyword starts a function in Python?
+A: def
+Q: What is a variable in programming?
+A: a named storage for a value
+Q: What does JSON stand for?
+A: JavaScript Object Notation
+Q: What is a loop in programming?
+A: code that repeats
+Q: Count to 5.
+A: 1 2 3 4 5
+Q: Count to 10.
+A: 1 2 3 4 5 6 7 8 9 10
+Q: Name three colors.
+A: red blue green
+Q: What comes after Monday?
+A: Tuesday
+Q: Say hello in Spanish.
+A: Hola
+Q: List the first five even numbers.
+A: 2 4 6 8 10
+Q: Name two fruits.
+A: apple banana
+Q: Hi, how are you?
+A: I am well, thank you
+Q: What is your name?
+A: RYUKAI
+Q: Can you help me?
+A: Yes, I can help
+Q: Thank you.
+A: You are welcome
+Q: Goodbye.
+A: Goodbye
+Q: Good morning!
+A: Good morning, how can I help?
+Q: Nice to meet you.
+A: Nice to meet you too

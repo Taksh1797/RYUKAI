@@ -1,0 +1,1918 @@
+{
+  "mode_note": "sampling = temp 0.7 top_k 50 (matches Mark 5.1 eval); greedy = temp 1.0 top_k 1",
+  "training_split_recall": {
+    "total": 100,
+    "sampling": {
+      "exact": 0,
+      "partial": 2,
+      "by_category": {
+        "arithmetic": {
+          "total": 50,
+          "exact": 0,
+          "partial": 1
+        },
+        "facts": {
+          "total": 10,
+          "exact": 0,
+          "partial": 0
+        },
+        "science": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        },
+        "programming": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        },
+        "instruction": {
+          "total": 8,
+          "exact": 0,
+          "partial": 1
+        },
+        "conversation": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        },
+        "unknown": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        }
+      }
+    },
+    "greedy": {
+      "exact": 0,
+      "partial": 2,
+      "by_category": {
+        "arithmetic": {
+          "total": 50,
+          "exact": 0,
+          "partial": 1
+        },
+        "facts": {
+          "total": 10,
+          "exact": 0,
+          "partial": 0
+        },
+        "science": {
+          "total": 8,
+          "exact": 0,
+          "partial": 1
+        },
+        "programming": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        },
+        "instruction": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        },
+        "conversation": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        },
+        "unknown": {
+          "total": 8,
+          "exact": 0,
+          "partial": 0
+        }
+      }
+    },
+    "rows_sampling": [
+      {
+        "category": "arithmetic",
+        "question": "What is 82 + 15?",
+        "expected": "97",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 77 + 60?",
+        "expected": "137",
+        "generated": "-21\nQ: What is 22 * 2?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 200 / 25?",
+        "expected": "8",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 47 + 6?",
+        "expected": "53",
+        "generated": "23\nQ: What is 6 * 2?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 50 - 64?",
+        "expected": "-14",
+        "generated": "1000\nQ: What is 3 + 83?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 96 + 92?",
+        "expected": "188",
+        "generated": "38\nQ: What is 22 * 24?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 5 * 21?",
+        "expected": "105",
+        "generated": "108\nQ: What is 34 - 27?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 1 - 43?",
+        "expected": "-42",
+        "generated": "101\nQ: What is 28 - 6?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 70 - 11?",
+        "expected": "59",
+        "generated": "1\nQ: What is 57 + 35?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 25 - 8?",
+        "expected": "17",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 45 + 72?",
+        "expected": "117",
+        "generated": "-23\nQ: What is 98 + 19?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 25 * 25?",
+        "expected": "625",
+        "generated": "10\nQ: What is 38 + 70?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 84 / 7?",
+        "expected": "12",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 12 * 25?",
+        "expected": "300",
+        "generated": "116\nQ: What is 46 - 2?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 22 - 6?",
+        "expected": "16",
+        "generated": "-36\nQ: What is 8 * 5?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 54 - 75?",
+        "expected": "-21",
+        "generated": "113\nQ: What is 73 + 24?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 85 / 5?",
+        "expected": "17",
+        "generated": "135\nQ: What is 29 - 29?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 99 + 3?",
+        "expected": "102",
+        "generated": "10\nQ: What is 62 * 18?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 9 + 91?",
+        "expected": "100",
+        "generated": "33\nQ: What is 3 / 21?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 93 + 81?",
+        "expected": "174",
+        "generated": "34\nQ: What is 23 * 13?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 42 - 7?",
+        "expected": "35",
+        "generated": "122\nQ: What is 46 - 37?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 2 * 4?",
+        "expected": "8",
+        "generated": "93\nQ: What is 92 - 17?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 34 + 22?",
+        "expected": "56",
+        "generated": "-41\nQ: What is 12 - 3?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 83 + 11?",
+        "expected": "94",
+        "generated": "3\nQ: What is 22 * 20?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 2 - 17?",
+        "expected": "-15",
+        "generated": "68\nQ: What is 92 + 43?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 52 + 5?",
+        "expected": "57",
+        "generated": "6\nQ: What is 96 + 88?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 34 + 75?",
+        "expected": "109",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 299 / 13?",
+        "expected": "23",
+        "generated": "163\nQ: What is 89 - 22?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 23 + 65?",
+        "expected": "88",
+        "generated": "71\nQ: What is 3 * 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 43 - 3?",
+        "expected": "40",
+        "generated": "350\nQ: What is 28 / 2?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 67 + 33?",
+        "expected": "100",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 37 + 25?",
+        "expected": "62",
+        "generated": "71\nQ: What is 85 + 81?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 72 + 33?",
+        "expected": "105",
+        "generated": "55\nQ: What is 46 * 18?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 81 + 94?",
+        "expected": "175",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 95 / 19?",
+        "expected": "5",
+        "generated": "75\nQ: What is 8 - 40?\nA",
+        "exact": false,
+        "partial": true,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 88 + 30?",
+        "expected": "118",
+        "generated": "23\nQ: What is 18 * 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 43 + 12?",
+        "expected": "55",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 7 + 17?",
+        "expected": "24",
+        "generated": "13\nQ: What is 20 + 14?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 15 - 75?",
+        "expected": "-60",
+        "generated": "1118\nQ: What is 57 - 5",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 99 - 19?",
+        "expected": "80",
+        "generated": "172\nQ: What is 17 - 6?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 42 - 28?",
+        "expected": "14",
+        "generated": "102\nQ: What is 8 - 44?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 29 - 29?",
+        "expected": "0",
+        "generated": "98\nQ: What is 97 - 72?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 57 - 14?",
+        "expected": "43",
+        "generated": "160\nQ: What is 24 - 2?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 65 + 39?",
+        "expected": "104",
+        "generated": "-1\nQ: What is 12 * 12?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 17 + 56?",
+        "expected": "73",
+        "generated": "88\nQ: What is 70 + 30?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 80 - 34?",
+        "expected": "46",
+        "generated": "101\nQ: What is 99 - 69?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 79 + 19?",
+        "expected": "98",
+        "generated": "-3\nQ: What is 11 * 20?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 39 - 50?",
+        "expected": "-11",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 2 * 10?",
+        "expected": "20",
+        "generated": "80\nQ: What is 18 - 28?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 10 + 46?",
+        "expected": "56",
+        "generated": "99\nQ: What is 47 + 38?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Spain?",
+        "expected": "Madrid",
+        "generated": "20\nQ: What is the ca",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Sweden?",
+        "expected": "Stockholm",
+        "generated": "I foe honothe an s amanin\nQ: What is 12 - 65?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "Which city is the capital of Finland?",
+        "expected": "Helsinki",
+        "generated": "80\nQ: What is the c",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Egypt?",
+        "expected": "Cairo",
+        "generated": "23\nQ",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Thailand?",
+        "expected": "Bangkok",
+        "generated": "20\nQ: Wha",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What color is the sky on a clear day?",
+        "expected": "Blue",
+        "generated": "12\nQ: Which city",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "How many hours are in a day?",
+        "expected": "24",
+        "generated": "I un bavat ps\nQ: What",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What sound does a horse make?",
+        "expected": "A neigh",
+        "generated": "I he sa a doe ativer ve at oran\nQ: What is 11 * 2",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "Are sharks fish?",
+        "expected": "Yes, sharks are fish",
+        "generated": "a aroue a te no bantralad ia a\nQ: What is 24 * 13",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What are mammals?",
+        "expected": "Animals that nurse their young with milk",
+        "generated": "89\nQ: What is the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "How many planets are in our solar system?",
+        "expected": "8",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "science",
+        "question": "What gas do humans exhale?",
+        "expected": "Carbon dioxide",
+        "generated": "3\nQ: Which ch ch city",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "science",
+        "question": "What is the symbol for nitrogen?",
+        "expected": "N",
+        "generated": "160\nQ: Wha",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the symbol for copper?",
+        "expected": "Cu",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "science",
+        "question": "What is the symbol for chlorine?",
+        "expected": "Cl",
+        "generated": "5",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "science",
+        "question": "What is the formula for hydrogen peroxide?",
+        "expected": "H2O2",
+        "generated": "74\nQ: What is the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the force of objects rubbing together called?",
+        "expected": "Friction",
+        "generated": "That is 23 / 22?\nQ: What is t the fora I hhove io",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What do flowers need from the Sun to grow?",
+        "expected": "Sunlight",
+        "generated": "302\nQ: What",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does Python stand for?",
+        "expected": "It does not stand for anything; Python is named after a snake",
+        "generated": "74\nQ",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What keyword repeats a block of code in Python?",
+        "expected": "for or while",
+        "generated": "Ton't dowict aranalen thin founer tow?\nQ: What is",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does a variable store?",
+        "expected": "A value for later use",
+        "generated": "16\nQ: Whi",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What do curly braces do in a dictionary?",
+        "expected": "Hold the key and value pairs",
+        "generated": "1\nQ: Which ch cal t",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "programming",
+        "question": "What is an integer?",
+        "expected": "A whole number",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "programming",
+        "question": "What operator multiplies two numbers?",
+        "expected": "The asterisk",
+        "generated": "40\nQ: What is",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is an algorithm?",
+        "expected": "A step by step set of instructions",
+        "generated": "Ne I akinonbon",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is a return value?",
+        "expected": "The result a function gives back",
+        "generated": "I nuthan dorourdo do a a avese ar w an a cake\nQ:",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Name two colors.",
+        "expected": "Red and blue",
+        "generated": "Se\nQ: What is 99",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "List the first five numbers.",
+        "expected": "1 2 3 4 5",
+        "generated": "28\nQ: Whic",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes before Friday?",
+        "expected": "Thursday",
+        "generated": "12\nQ: What is the c",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Say goodbye in French.",
+        "expected": "Au revoir",
+        "generated": "Halins\nQ: What is 14",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes before the letter M?",
+        "expected": "L",
+        "generated": "I donoeat is we acamerale\nQ: What is the coron on",
+        "exact": false,
+        "partial": true,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "How do you say please in Spanish?",
+        "expected": "Por favor",
+        "generated": "22\nQ: Which cof",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Complete: a fish lives in",
+        "expected": "water",
+        "generated": "33\nQ: Wha",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Give one healthy food.",
+        "expected": "An apple",
+        "generated": "A A noouow. I houe a an a hathe dolet s mon a he",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Hi there!",
+        "expected": "Hello! How can I help you?",
+        "generated": "A pke gopectit",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Are you a helpful assistant?",
+        "expected": "Yes, I am here to help.",
+        "generated": "50\nQ: W",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Tell me a short joke.",
+        "expected": "Why did the computer go to school? To get a megabyte.",
+        "generated": "Sondoni",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "That is very kind of you.",
+        "expected": "Thank you, that is what I am here for.",
+        "generated": "I kete don ar in t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "What is your favorite animal?",
+        "expected": "I like octopuses because they are very clever.",
+        "generated": "18\nQ: Wh",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Goodbye!",
+        "expected": "Goodbye! It was nice talking with you.",
+        "generated": "I his ama han the mon woraro I ave onanunt tees c",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "I like the color blue.",
+        "expected": "Blue is a nice calm color.",
+        "generated": "Sachack dolees ales a hin ar arinon a akathe tora",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "What should I do to learn something new?",
+        "expected": "Start small, practice daily, and ask questions.",
+        "generated": "22\nQ: Which ch ci",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is the current price of gold?",
+        "expected": "I don't know. I do not have current market data.",
+        "generated": "16\nQ: What is the ca",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What time is it right now?",
+        "expected": "I don't know. I do not have access to a clock.",
+        "generated": "I s the call ofolomes of Heers proralee\nQ: What i",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "Who will win the next election?",
+        "expected": "I don't know. I cannot predict the future.",
+        "generated": "Hopl",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is my house address?",
+        "expected": "I don't know. I do not have access to your personal information.",
+        "generated": "131\nQ: What ch ch cita",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is the exact answer to this question I have never seen before?",
+        "expected": "I don't know. Please give me more context.",
+        "generated": "10\nQ: What",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "When will it rain tomorrow?",
+        "expected": "I don't know. I cannot see the weather.",
+        "generated": "Than s be dotena in for a ake a so aa I are ro?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "How many steps did I walk today?",
+        "expected": "I don't know. I do not have access to your devices.",
+        "generated": "-15\nQ: Wha",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What was the population of the fictional town of Millbrook in 1999?",
+        "expected": "I don't know. That town is not something I have information about.",
+        "generated": "Stow soronke an atoe ase thak me ndooron are k ac",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      }
+    ],
+    "rows_greedy": [
+      {
+        "category": "arithmetic",
+        "question": "What is 82 + 15?",
+        "expected": "97",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 77 + 60?",
+        "expected": "137",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 200 / 25?",
+        "expected": "8",
+        "generated": "111\nQ: What is 99 - 2?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 47 + 6?",
+        "expected": "53",
+        "generated": "4\nQ: What is 15 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 50 - 64?",
+        "expected": "-14",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 96 + 92?",
+        "expected": "188",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 5 * 21?",
+        "expected": "105",
+        "generated": "10\nQ: What is 40 + 89?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 1 - 43?",
+        "expected": "-42",
+        "generated": "20\nQ: What is 20 / 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 70 - 11?",
+        "expected": "59",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 25 - 8?",
+        "expected": "17",
+        "generated": "20\nQ: What is 20 / 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 45 + 72?",
+        "expected": "117",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 25 * 25?",
+        "expected": "625",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 84 / 7?",
+        "expected": "12",
+        "generated": "111\nQ: What is 2 - 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 12 * 25?",
+        "expected": "300",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 22 - 6?",
+        "expected": "16",
+        "generated": "20\nQ: What is 20 / 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 54 - 75?",
+        "expected": "-21",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 85 / 5?",
+        "expected": "17",
+        "generated": "111\nQ: What is 2 - 1?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 99 + 3?",
+        "expected": "102",
+        "generated": "4\nQ: What is 15 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 9 + 91?",
+        "expected": "100",
+        "generated": "3\nQ: What is 15 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 93 + 81?",
+        "expected": "174",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 42 - 7?",
+        "expected": "35",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 2 * 4?",
+        "expected": "8",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 34 + 22?",
+        "expected": "56",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 83 + 11?",
+        "expected": "94",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 2 - 17?",
+        "expected": "-15",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 52 + 5?",
+        "expected": "57",
+        "generated": "4\nQ: What is 15 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 34 + 75?",
+        "expected": "109",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 299 / 13?",
+        "expected": "23",
+        "generated": "111\nQ: What is 99 - 2?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 23 + 65?",
+        "expected": "88",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 43 - 3?",
+        "expected": "40",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 67 + 33?",
+        "expected": "100",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 37 + 25?",
+        "expected": "62",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 72 + 33?",
+        "expected": "105",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 81 + 94?",
+        "expected": "175",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 95 / 19?",
+        "expected": "5",
+        "generated": "110\nQ: What is 20 - 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 88 + 30?",
+        "expected": "118",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 43 + 12?",
+        "expected": "55",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 7 + 17?",
+        "expected": "24",
+        "generated": "10\nQ: What is 15 * 10?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 15 - 75?",
+        "expected": "-60",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 99 - 19?",
+        "expected": "80",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 42 - 28?",
+        "expected": "14",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 29 - 29?",
+        "expected": "0",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": true,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 57 - 14?",
+        "expected": "43",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 65 + 39?",
+        "expected": "104",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 17 + 56?",
+        "expected": "73",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 80 - 34?",
+        "expected": "46",
+        "generated": "20\nQ: What is 20 / 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 79 + 19?",
+        "expected": "98",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 39 - 50?",
+        "expected": "-11",
+        "generated": "20\nQ: What is 20 / 1?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 2 * 10?",
+        "expected": "20",
+        "generated": "10\nQ: What is 40 + 89?\nA",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "arithmetic",
+        "question": "What is 10 + 46?",
+        "expected": "56",
+        "generated": "10\nQ: What is 15 * 10?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Spain?",
+        "expected": "Madrid",
+        "generated": "Canoun",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Sweden?",
+        "expected": "Stockholm",
+        "generated": "Berera\nQ: What is the cal of Surerer ther there?",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "Which city is the capital of Finland?",
+        "expected": "Helsinki",
+        "generated": "10\nQ: Which capital of",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Egypt?",
+        "expected": "Cairo",
+        "generated": "Bereres\nQ: What is the cal of Surerer ther therer",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What is the capital of Thailand?",
+        "expected": "Bangkok",
+        "generated": "20\nQ: What is th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What color is the sky on a clear day?",
+        "expected": "Blue",
+        "generated": "A Thanoure at an are a a a a a are an the anan th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "How many hours are in a day?",
+        "expected": "24",
+        "generated": "I han dore a a at a a a a are a a a anan an an th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What sound does a horse make?",
+        "expected": "A neigh",
+        "generated": "I hano at a a are are anat an an athe an the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "Are sharks fish?",
+        "expected": "Yes, sharks are fish",
+        "generated": "a a a dore a a a are a a arere athe an at an an t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "facts",
+        "question": "What are mammals?",
+        "expected": "Animals that nurse their young with milk",
+        "generated": "I hanoes a a a a a a are are anat anan in an athe",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "How many planets are in our solar system?",
+        "expected": "8",
+        "generated": "I hanono anon at at an an an anon athe aton athe",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What gas do humans exhale?",
+        "expected": "Carbon dioxide",
+        "generated": "A I hano a a a a are are anat in an athe an an th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the symbol for nitrogen?",
+        "expected": "N",
+        "generated": "A I hano an an an anon at at an an an athe the th",
+        "exact": false,
+        "partial": true,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the symbol for copper?",
+        "expected": "Cu",
+        "generated": "Canon\nQ",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the symbol for chlorine?",
+        "expected": "Cl",
+        "generated": "A Thanore an at are an at are an an the the anat",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the formula for hydrogen peroxide?",
+        "expected": "H2O2",
+        "generated": "20\nQ: What is",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What is the force of objects rubbing together called?",
+        "expected": "Friction",
+        "generated": "20\nQ: What",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "science",
+        "question": "What do flowers need from the Sun to grow?",
+        "expected": "Sunlight",
+        "generated": "A I hanon an at an at an an an athe at an the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What does Python stand for?",
+        "expected": "It does not stand for anything; Python is named after a snake",
+        "generated": "Coue the an an an an an an the the the the the th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What keyword repeats a block of code in Python?",
+        "expected": "for or while",
+        "generated": "C",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "programming",
+        "question": "What does a variable store?",
+        "expected": "A value for later use",
+        "generated": "I dore athat a are a are an at an at an an athe t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What do curly braces do in a dictionary?",
+        "expected": "Hold the key and value pairs",
+        "generated": "A I hanon at an an at athe an an the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is an integer?",
+        "expected": "A whole number",
+        "generated": "A anon an",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What operator multiplies two numbers?",
+        "expected": "The asterisk",
+        "generated": "Than I hanon anon at at an an an athe the anon th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is an algorithm?",
+        "expected": "A step by step set of instructions",
+        "generated": "I dores a a a a a a arere are anat an an athe an",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "programming",
+        "question": "What is a return value?",
+        "expected": "The result a function gives back",
+        "generated": "I hano ano at a a are a are anat an an athe an th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Name two colors.",
+        "expected": "Red and blue",
+        "generated": "I hanoue a a a a a a a a a is the the calal of Su",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "List the first five numbers.",
+        "expected": "1 2 3 4 5",
+        "generated": "I hano an an an an at anore an athe the the the t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes before Friday?",
+        "expected": "Thursday",
+        "generated": "Thanoure at a an an athe an an an athe an the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Say goodbye in French.",
+        "expected": "Au revoir",
+        "generated": "I hano don athe athe an an athe the the the the t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "What comes before the letter M?",
+        "expected": "L",
+        "generated": "I he hano an an an anon at at an the the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "How do you say please in Spanish?",
+        "expected": "Por favor",
+        "generated": "I anong an andon atin at an an an an athe the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Complete: a fish lives in",
+        "expected": "water",
+        "generated": "I an anon athe an an an an there the an the the t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "instruction",
+        "question": "Give one healthy food.",
+        "expected": "An apple",
+        "generated": "A I hanoure at a a a a a a a anan an at anon at a",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Hi there!",
+        "expected": "Hello! How can I help you?",
+        "generated": "I I hanoro andor at an a a a are anan at an an th",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Are you a helpful assistant?",
+        "expected": "Yes, I am here to help.",
+        "generated": "I ano an athe anon an an at an an athe an the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Tell me a short joke.",
+        "expected": "Why did the computer go to school? To get a megabyte.",
+        "generated": "I hano doure at a a a an a a a a anore athe an at",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "That is very kind of you.",
+        "expected": "Thank you, that is what I am here for.",
+        "generated": "I doue hat do a a are a a anore at an athe anon t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "What is your favorite animal?",
+        "expected": "I like octopuses because they are very clever.",
+        "generated": "Than I dore an an at anore an at an an athe an at",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "Goodbye!",
+        "expected": "Goodbye! It was nice talking with you.",
+        "generated": "",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "conversation",
+        "question": "I like the color blue.",
+        "expected": "Blue is a nice calm color.",
+        "generated": "I hano do a a a a a are a are an at an at an an t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "conversation",
+        "question": "What should I do to learn something new?",
+        "expected": "Start small, practice daily, and ask questions.",
+        "generated": "I hano anon at at an an an at anon the anon the t",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is the current price of gold?",
+        "expected": "I don't know. I do not have current market data.",
+        "generated": "A Thanoures a a a a are a a a a are are anat anan",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What time is it right now?",
+        "expected": "I don't know. I do not have access to a clock.",
+        "generated": "I dore at are an an an at an at an an the the the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "Who will win the next election?",
+        "expected": "I don't know. I cannot predict the future.",
+        "generated": "Cow I the an an an the an the an the the ton the",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is my house address?",
+        "expected": "I don't know. I do not have access to your personal information.",
+        "generated": "I do a a dore a a at a are are at are athe are an",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What is the exact answer to this question I have never seen before?",
+        "expected": "I don't know. Please give me more context.",
+        "generated": "2\nQ: Which city i",
+        "exact": false,
+        "partial": false,
+        "failure": "empty_or_too_short"
+      },
+      {
+        "category": "unknown",
+        "question": "When will it rain tomorrow?",
+        "expected": "I don't know. I cannot see the weather.",
+        "generated": "I dore a a a a a a a a a a are are anan an at ani",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "How many steps did I walk today?",
+        "expected": "I don't know. I do not have access to your devices.",
+        "generated": "I doue a a a a a a are a are a athe anon at athe",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      },
+      {
+        "category": "unknown",
+        "question": "What was the population of the fictional town of Millbrook in 1999?",
+        "expected": "I don't know. That town is not something I have information about.",
+        "generated": "12 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 10\nQ: What is",
+        "exact": false,
+        "partial": false,
+        "failure": "none"
+      }
+    ]
+  },
+  "signal_probe": [
+    {
+      "window": 0,
+      "answer_token_loss": 2.5347,
+      "answer_tokens": 82,
+      "other_token_loss": 1.2865
+    },
+    {
+      "window": 1,
+      "answer_token_loss": 2.1493,
+      "answer_tokens": 87,
+      "other_token_loss": 1.1204
+    },
+    {
+      "window": 2,
+      "answer_token_loss": 2.1711,
+      "answer_tokens": 130,
+      "other_token_loss": 1.5967
+    },
+    {
+      "window": 3,
+      "answer_token_loss": 2.3554,
+      "answer_tokens": 60,
+      "other_token_loss": 1.5225
+    }
+  ]
+}

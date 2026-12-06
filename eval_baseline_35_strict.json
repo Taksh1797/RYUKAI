@@ -1,0 +1,373 @@
+{
+  "checkpoint": "checkpoints/final_step_1000.pt",
+  "step": 1000,
+  "best_val_loss": 2.138490641989359,
+  "checker": "strict_mark5_1_1",
+  "total_questions": 35,
+  "correct": 0,
+  "partial": 1,
+  "accuracy": 0.0,
+  "by_category": {
+    "arithmetic": 0.0,
+    "general_knowledge": 0.0,
+    "basic_science": 0.0,
+    "programming": 0.0,
+    "instruction": 0.0,
+    "conversation": 0.0
+  },
+  "failure_analysis": {
+    "none": 35
+  },
+  "results": [
+    {
+      "id": "arith_001",
+      "category": "arithmetic",
+      "question": "What is 2 + 2?",
+      "expected": "4",
+      "generated": "elguagelad, mof mod, Hellodelorllof the te Machine",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_002",
+      "category": "arithmetic",
+      "question": "What is 5 * 6?",
+      "expected": "30",
+      "generated": "uaguadovenguagelore mox mog. Hellof thellodelof te",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_003",
+      "category": "arithmetic",
+      "question": "What is 10 - 3?",
+      "expected": "7",
+      "generated": "engenguagelachineurag. mog mog. Hellodelof modelof",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_004",
+      "category": "arithmetic",
+      "question": "What is 8 / 2?",
+      "expected": "4",
+      "generated": "elalage modelodele Machine worarnearnearn paternsf",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_005",
+      "category": "arithmetic",
+      "question": "What is 7 + 8?",
+      "expected": "15",
+      "generated": "elngelackaguageloraorks mof mof the mode ng. He mo",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_001",
+      "category": "general_knowledge",
+      "question": "What is the capital of France?",
+      "expected": "Paris",
+      "generated": "agelage modelof modelodel. worlderldearMachis pate",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_002",
+      "category": "general_knowledge",
+      "question": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "generated": "moguage modelodel. Machine ll. Machine Mararas fa",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_003",
+      "category": "general_knowledge",
+      "question": "What is the capital of Germany?",
+      "expected": "Berlin",
+      "generated": "es modelodelof mof modelodel. Machine Machine lear",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_004",
+      "category": "general_knowledge",
+      "question": "What is the largest ocean?",
+      "expected": "Pacific",
+      "generated": "enguage modelof modelodel. world, pacrld, this ine",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_005",
+      "category": "general_knowledge",
+      "question": "What is the tallest mountain?",
+      "expected": "Mount Everest",
+      "generated": "model. llodelodel. Machine learnis t of mornearni",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_001",
+      "category": "basic_science",
+      "question": "What is H2O?",
+      "expected": "water",
+      "generated": "I mod, Helage modelodelodelof che model. Machine M",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_002",
+      "category": "basic_science",
+      "question": "What planet is closest to the Sun?",
+      "expected": "Mercury",
+      "generated": "eng. odelof model. wora the model. Machine learnea",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_003",
+      "category": "basic_science",
+      "question": "What gas do plants produce?",
+      "expected": "oxygen",
+      "generated": "es moguagellodelof the modelodel. Machine Machine",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_004",
+      "category": "basic_science",
+      "question": "What is the chemical symbol for gold?",
+      "expected": "Au",
+      "generated": "modelodel. Machine Machine learnearneatinatiorane",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_005",
+      "category": "basic_science",
+      "question": "How many bones in an adult human body?",
+      "expected": "206",
+      "generated": "eng. Heloraches modelodelodelodel. world, this is",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_001",
+      "category": "programming",
+      "question": "What does CPU stand for?",
+      "expected": "Central Processing Unit",
+      "generated": "elage model. Machines model. Machine learnearneati",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_002",
+      "category": "programming",
+      "question": "What does RAM stand for?",
+      "expected": "Random Access Memory",
+      "generated": "elachineurag. modelof model. Machine learneatineur",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_003",
+      "category": "programming",
+      "question": "What is a loop in programming?",
+      "expected": "repeats code",
+      "generated": "el wora tequachinatinatinag. Heneng. models dof mo",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_004",
+      "category": "programming",
+      "question": "What does HTML stand for?",
+      "expected": "HyperText Markup Language",
+      "generated": "moguagelorlderld, pacarnerarnscioranenttentiong m",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_005",
+      "category": "programming",
+      "question": "What is a variable?",
+      "expected": "stores a value",
+      "generated": "ee moguage mof modelhe modelodel. Machine Machine",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_001",
+      "category": "instruction",
+      "question": "Count to 5.",
+      "expected": "1 2 3 4 5",
+      "generated": "ellanguagerachinatinatinationg. moral neng ders pa",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_002",
+      "category": "instruction",
+      "question": "Name three colors.",
+      "expected": "red blue green",
+      "generated": "enguage modelof model. world, this is a RYUKAI Mac",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_003",
+      "category": "instruction",
+      "question": "Complete: The cat sat on the",
+      "expected": "mat",
+      "generated": "elanguage model. Machine leatworarnearnerns patter",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_004",
+      "category": "instruction",
+      "question": "Say hello in Spanish.",
+      "expected": "Hola",
+      "generated": "model. lachinarning ing ing is fas fascinatinatin",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_005",
+      "category": "instruction",
+      "question": "What comes after Monday?",
+      "expected": "Tuesday",
+      "generated": "elanguage modelodelof mof the model. Machine Machi",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_001",
+      "category": "conversation",
+      "question": "Hi, how are you?",
+      "expected": "I am well",
+      "generated": "z moguageloraveraches modelof the modelodel. Machi",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_002",
+      "category": "conversation",
+      "question": "What is your name?",
+      "expected": "RYUKAI",
+      "generated": "els modelodelof modverld, this Machine learneatine",
+      "correct": false,
+      "partial": true,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_003",
+      "category": "conversation",
+      "question": "Can you help me?",
+      "expected": "Yes, I can help",
+      "generated": ". modelodelod, He M. worl. Helorld, works ths the",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_004",
+      "category": "conversation",
+      "question": "Thank you.",
+      "expected": "You're welcome",
+      "generated": "elngeng moguachine Machine learning ing is fas fas",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_005",
+      "category": "conversation",
+      "question": "Goodbye.",
+      "expected": "Goodbye",
+      "generated": ". modxuaggel Machine learnearnetworks mof tranenti",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_001",
+      "category": "general_knowledge",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected": "Shakespeare",
+      "generated": "euragelachinag. Herag. dornen msforals mof ternen",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_002",
+      "category": "general_knowledge",
+      "question": "What year did World War 2 end?",
+      "expected": "1945",
+      "generated": "eaguagelageragerageralrlerarns wora intten nsforme",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_003",
+      "category": "general_knowledge",
+      "question": "What is the speed of light?",
+      "expected": "299792458 m/s",
+      "generated": "es model. Machine learnis inatinatinatinating. Neu",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_004",
+      "category": "general_knowledge",
+      "question": "How many continents?",
+      "expected": "7",
+      "generated": "ellodel panarning modelof trarnatt of mof modelof",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_005",
+      "category": "general_knowledge",
+      "question": "What is the largest planet?",
+      "expected": "Jupiter",
+      "generated": "euranguageraHermpanentioraten ms. me acechanequals",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    }
+  ]
+}

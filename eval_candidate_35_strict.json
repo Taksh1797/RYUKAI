@@ -1,0 +1,374 @@
+{
+  "checkpoint": "checkpoints/mark5_1_qa/final_step_4000.pt",
+  "step": 4000,
+  "best_val_loss": 0.5807970066865286,
+  "checker": "strict_mark5_1_1",
+  "total_questions": 35,
+  "correct": 0,
+  "partial": 2,
+  "accuracy": 0.0,
+  "by_category": {
+    "arithmetic": 0.0,
+    "general_knowledge": 0.0,
+    "basic_science": 0.0,
+    "programming": 0.0,
+    "instruction": 0.0,
+    "conversation": 0.0
+  },
+  "failure_analysis": {
+    "none": 32,
+    "empty_or_too_short": 3
+  },
+  "results": [
+    {
+      "id": "arith_001",
+      "category": "arithmetic",
+      "question": "What is 2 + 2?",
+      "expected": "4",
+      "generated": "-1\nQ: What is 14 * 17?\nA",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_002",
+      "category": "arithmetic",
+      "question": "What is 5 * 6?",
+      "expected": "30",
+      "generated": "130\nQ: What is 32 - 10?",
+      "correct": false,
+      "partial": true,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_003",
+      "category": "arithmetic",
+      "question": "What is 10 - 3?",
+      "expected": "7",
+      "generated": "",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "arith_004",
+      "category": "arithmetic",
+      "question": "What is 8 / 2?",
+      "expected": "4",
+      "generated": "100\nQ: What is 84 - 29?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "arith_005",
+      "category": "arithmetic",
+      "question": "What is 7 + 8?",
+      "expected": "15",
+      "generated": "69\nQ: What is 78 + 71?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_001",
+      "category": "general_knowledge",
+      "question": "What is the capital of France?",
+      "expected": "Paris",
+      "generated": "Banhato",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_002",
+      "category": "general_knowledge",
+      "question": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "generated": "24\nQ: What is th",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_003",
+      "category": "general_knowledge",
+      "question": "What is the capital of Germany?",
+      "expected": "Berlin",
+      "generated": "376\nQ: What is",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_004",
+      "category": "general_knowledge",
+      "question": "What is the largest ocean?",
+      "expected": "Pacific",
+      "generated": "80\nQ: What",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "geo_005",
+      "category": "general_knowledge",
+      "question": "What is the tallest mountain?",
+      "expected": "Mount Everest",
+      "generated": "e wa wano yea dussh bomor atin\nQ: What is 288 / 1",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_001",
+      "category": "basic_science",
+      "question": "What is H2O?",
+      "expected": "water",
+      "generated": "Fratale for\nQ:",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_002",
+      "category": "basic_science",
+      "question": "What planet is closest to the Sun?",
+      "expected": "Mercury",
+      "generated": "A I tharo an athand doteromo\nQ: What is 58 - 11?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_003",
+      "category": "basic_science",
+      "question": "What gas do plants produce?",
+      "expected": "oxygen",
+      "generated": "That isonio fu a cur a fin a tre inangoren tid?\nA",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_004",
+      "category": "basic_science",
+      "question": "What is the chemical symbol for gold?",
+      "expected": "Au",
+      "generated": "-36\nQ: Which ch city",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "sci_005",
+      "category": "basic_science",
+      "question": "How many bones in an adult human body?",
+      "expected": "206",
+      "generated": "32\nQ: What is 80 - 9",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_001",
+      "category": "programming",
+      "question": "What does CPU stand for?",
+      "expected": "Central Processing Unit",
+      "generated": "Naralowins\nQ: What is a are aron al s thwe tenor",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_002",
+      "category": "programming",
+      "question": "What does RAM stand for?",
+      "expected": "Random Access Memory",
+      "generated": "19\nQ: Whi",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_003",
+      "category": "programming",
+      "question": "What is a loop in programming?",
+      "expected": "repeats code",
+      "generated": "5",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "prog_004",
+      "category": "programming",
+      "question": "What does HTML stand for?",
+      "expected": "HyperText Markup Language",
+      "generated": "The I nh",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "prog_005",
+      "category": "programming",
+      "question": "What is a variable?",
+      "expected": "stores a value",
+      "generated": "2\nQ: What is 21 + 82?",
+      "correct": false,
+      "partial": false,
+      "failure_type": "empty_or_too_short"
+    },
+    {
+      "id": "instr_001",
+      "category": "instruction",
+      "question": "Count to 5.",
+      "expected": "1 2 3 4 5",
+      "generated": "23\nQ: What",
+      "correct": false,
+      "partial": true,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_002",
+      "category": "instruction",
+      "question": "Name three colors.",
+      "expected": "red blue green",
+      "generated": "A ha",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_003",
+      "category": "instruction",
+      "question": "Complete: The cat sat on the",
+      "expected": "mat",
+      "generated": "118\nQ: What i",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_004",
+      "category": "instruction",
+      "question": "Say hello in Spanish.",
+      "expected": "Hola",
+      "generated": "Therin tueth in amake ato thee halan owares\nQ: Wh",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "instr_005",
+      "category": "instruction",
+      "question": "What comes after Monday?",
+      "expected": "Tuesday",
+      "generated": "22",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_001",
+      "category": "conversation",
+      "question": "Hi, how are you?",
+      "expected": "I am well",
+      "generated": "I chanith a s nataranes iveronarones\nQ: Ce dowhe",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_002",
+      "category": "conversation",
+      "question": "What is your name?",
+      "expected": "RYUKAI",
+      "generated": "19\nQ: Wh",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_003",
+      "category": "conversation",
+      "question": "Can you help me?",
+      "expected": "Yes, I can help",
+      "generated": "xhatheres aniathe ar ts alalals admaretin\nQ: What",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_004",
+      "category": "conversation",
+      "question": "Thank you.",
+      "expected": "You're welcome",
+      "generated": "30\nQ: What is 179 /",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "conv_005",
+      "category": "conversation",
+      "question": "Goodbye.",
+      "expected": "Goodbye",
+      "generated": "doudo hat ilun aymot fotoren reth bon ng Iman ive",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_001",
+      "category": "general_knowledge",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected": "Shakespeare",
+      "generated": "ka I hat acel dores\nQ: What is the the cal of Sti",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_002",
+      "category": "general_knowledge",
+      "question": "What year did World War 2 end?",
+      "expected": "1945",
+      "generated": "21\nQ: What is the c",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_003",
+      "category": "general_knowledge",
+      "question": "What is the speed of light?",
+      "expected": "299792458 m/s",
+      "generated": "I hanorat bowat is haron dalebet ales\nQ: What is",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_004",
+      "category": "general_knowledge",
+      "question": "How many continents?",
+      "expected": "7",
+      "generated": "128\nQ: What is the ca",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    },
+    {
+      "id": "fact_005",
+      "category": "general_knowledge",
+      "question": "What is the largest planet?",
+      "expected": "Jupiter",
+      "generated": "14\nQ: What is the capi",
+      "correct": false,
+      "partial": false,
+      "failure_type": "none"
+    }
+  ]
+}
