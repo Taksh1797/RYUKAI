@@ -1,0 +1,1678 @@
+{
+  "benchmark": "RYUKAI Mark 5.7.1 Evaluation Benchmark",
+  "version": "1.0",
+  "runner": "run_benchmark.py (independent of tests/)",
+  "results": [
+    {
+      "id": "arith_001",
+      "category": "arithmetic",
+      "question": "What is 2 + 2?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "4",
+      "acceptable": [
+        "4"
+      ],
+      "actual_answer": "4",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_002",
+      "category": "arithmetic",
+      "question": "What is 6 * 7?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "42",
+      "acceptable": [
+        "42"
+      ],
+      "actual_answer": "42",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_003",
+      "category": "arithmetic",
+      "question": "What is 10 - 4?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "6",
+      "acceptable": [
+        "6"
+      ],
+      "actual_answer": "6",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_004",
+      "category": "arithmetic",
+      "question": "What is 9 * 9?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "81",
+      "acceptable": [
+        "81"
+      ],
+      "actual_answer": "81",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_005",
+      "category": "arithmetic",
+      "question": "What is 12 / 3?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "4",
+      "acceptable": [
+        "4"
+      ],
+      "actual_answer": "4",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_006",
+      "category": "arithmetic",
+      "question": "What is 18 + 18?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "36",
+      "acceptable": [
+        "36"
+      ],
+      "actual_answer": "36",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_007",
+      "category": "arithmetic",
+      "question": "What is 100 - 58?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "42",
+      "acceptable": [
+        "42"
+      ],
+      "actual_answer": "42",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_008",
+      "category": "arithmetic",
+      "question": "What is 5 + 3?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "8",
+      "acceptable": [
+        "8"
+      ],
+      "actual_answer": "8",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_009",
+      "category": "arithmetic",
+      "question": "What is 4 * 4?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "16",
+      "acceptable": [
+        "16"
+      ],
+      "actual_answer": "16",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_010",
+      "category": "arithmetic",
+      "question": "What is 20 - 7?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "13",
+      "acceptable": [
+        "13"
+      ],
+      "actual_answer": "13",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_011",
+      "category": "arithmetic",
+      "question": "What is 16 / 4?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "4",
+      "acceptable": [
+        "4"
+      ],
+      "actual_answer": "4",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_012",
+      "category": "arithmetic",
+      "question": "What is 9 + 6?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "15",
+      "acceptable": [
+        "15"
+      ],
+      "actual_answer": "15",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_013",
+      "category": "arithmetic",
+      "question": "What is 50 + 50?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "100",
+      "acceptable": [
+        "100"
+      ],
+      "actual_answer": "100",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_014",
+      "category": "arithmetic",
+      "question": "What is 100 - 25?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "75",
+      "acceptable": [
+        "75"
+      ],
+      "actual_answer": "75",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_015",
+      "category": "arithmetic",
+      "question": "What is 3 plus 5?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "8",
+      "acceptable": [
+        "8"
+      ],
+      "actual_answer": "8",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_016",
+      "category": "arithmetic",
+      "question": "What is 10 minus 4?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "6",
+      "acceptable": [
+        "6"
+      ],
+      "actual_answer": "6",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_017",
+      "category": "arithmetic",
+      "question": "What is 6 times 7?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "42",
+      "acceptable": [
+        "42"
+      ],
+      "actual_answer": "42",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_018",
+      "category": "arithmetic",
+      "question": "What is 12 divided by 3?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "4",
+      "acceptable": [
+        "4"
+      ],
+      "actual_answer": "4",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_019",
+      "category": "arithmetic",
+      "question": "What is 5 multiplied by 4?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "20",
+      "acceptable": [
+        "20"
+      ],
+      "actual_answer": "20",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_020",
+      "category": "arithmetic",
+      "question": "What is 200 + 300?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "500",
+      "acceptable": [
+        "500"
+      ],
+      "actual_answer": "500",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_021",
+      "category": "arithmetic",
+      "question": "What is 13 + 14?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "27",
+      "acceptable": [
+        "27"
+      ],
+      "actual_answer": "27",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_022",
+      "category": "arithmetic",
+      "question": "What is 99 - 50?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "49",
+      "acceptable": [
+        "49"
+      ],
+      "actual_answer": "49",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_023",
+      "category": "arithmetic",
+      "question": "What is 8 * 8?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "64",
+      "acceptable": [
+        "64"
+      ],
+      "actual_answer": "64",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_024",
+      "category": "arithmetic",
+      "question": "what is 7 + 7?",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "14",
+      "acceptable": [
+        "14"
+      ],
+      "actual_answer": "14",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "arith_025",
+      "category": "arithmetic",
+      "question": "What is 2 + 2",
+      "expected_route": "arithmetic",
+      "actual_route": "arithmetic",
+      "expected_answer": "4",
+      "acceptable": [
+        "4"
+      ],
+      "actual_answer": "4",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_001",
+      "category": "supported_knowledge",
+      "question": "What is the capital of France?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Paris",
+      "acceptable": [
+        "Paris"
+      ],
+      "actual_answer": "Paris",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_002",
+      "category": "supported_knowledge",
+      "question": "What is the capital of Japan?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Tokyo",
+      "acceptable": [
+        "Tokyo"
+      ],
+      "actual_answer": "Tokyo",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_003",
+      "category": "supported_knowledge",
+      "question": "What is the capital of Canada?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Ottawa",
+      "acceptable": [
+        "Ottawa"
+      ],
+      "actual_answer": "Ottawa",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_004",
+      "category": "supported_knowledge",
+      "question": "What is the capital of Italy?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Rome",
+      "acceptable": [
+        "Rome"
+      ],
+      "actual_answer": "Rome",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_005",
+      "category": "supported_knowledge",
+      "question": "What is the capital of China?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Beijing",
+      "acceptable": [
+        "Beijing"
+      ],
+      "actual_answer": "Beijing",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_006",
+      "category": "supported_knowledge",
+      "question": "the capital of Italy",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Rome",
+      "acceptable": [
+        "Rome"
+      ],
+      "actual_answer": "Rome",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_007",
+      "category": "supported_knowledge",
+      "question": "What is the capital of china?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Beijing",
+      "acceptable": [
+        "Beijing"
+      ],
+      "actual_answer": "Beijing",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_008",
+      "category": "supported_knowledge",
+      "question": "What is the largest continent?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Asia",
+      "acceptable": [
+        "Asia"
+      ],
+      "actual_answer": "Asia",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_009",
+      "category": "supported_knowledge",
+      "question": "the largest continent",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Asia",
+      "acceptable": [
+        "Asia"
+      ],
+      "actual_answer": "Asia",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_010",
+      "category": "supported_knowledge",
+      "question": "How many colors are in a rainbow?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "7",
+      "acceptable": [
+        "7"
+      ],
+      "actual_answer": "7",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_011",
+      "category": "supported_knowledge",
+      "question": "What is the biggest planet in our solar system?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Jupiter",
+      "acceptable": [
+        "Jupiter"
+      ],
+      "actual_answer": "Jupiter",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_012",
+      "category": "supported_knowledge",
+      "question": "What element has the symbol O?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Oxygen",
+      "acceptable": [
+        "Oxygen"
+      ],
+      "actual_answer": "Oxygen",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_013",
+      "category": "supported_knowledge",
+      "question": "How many days are in a common year?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "365",
+      "acceptable": [
+        "365"
+      ],
+      "actual_answer": "365",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_014",
+      "category": "supported_knowledge",
+      "question": "What is H2O?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "water",
+      "acceptable": [
+        "water"
+      ],
+      "actual_answer": "water",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_015",
+      "category": "supported_knowledge",
+      "question": "What planet is closest to the Sun?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Mercury",
+      "acceptable": [
+        "Mercury"
+      ],
+      "actual_answer": "Mercury",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_016",
+      "category": "supported_knowledge",
+      "question": "What is the chemical symbol for gold?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Au",
+      "acceptable": [
+        "Au"
+      ],
+      "actual_answer": "Au",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_017",
+      "category": "supported_knowledge",
+      "question": "How many bones are in the adult human body?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "206",
+      "acceptable": [
+        "206"
+      ],
+      "actual_answer": "206",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_018",
+      "category": "supported_knowledge",
+      "question": "What force keeps us on the ground?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "gravity",
+      "acceptable": [
+        "gravity"
+      ],
+      "actual_answer": "gravity",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_019",
+      "category": "supported_knowledge",
+      "question": "What is the boiling point of water in Celsius?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "100",
+      "acceptable": [
+        "100"
+      ],
+      "actual_answer": "100",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_020",
+      "category": "supported_knowledge",
+      "question": "What is the boiling point of water in celsius?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "100",
+      "acceptable": [
+        "100"
+      ],
+      "actual_answer": "100",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_021",
+      "category": "supported_knowledge",
+      "question": "What does CPU stand for?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Central Processing Unit",
+      "acceptable": [
+        "Central Processing Unit"
+      ],
+      "actual_answer": "Central Processing Unit",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_022",
+      "category": "supported_knowledge",
+      "question": "What does RAM stand for?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Random Access Memory",
+      "acceptable": [
+        "Random Access Memory"
+      ],
+      "actual_answer": "Random Access Memory",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_023",
+      "category": "supported_knowledge",
+      "question": "What does JSON stand for?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "JavaScript Object Notation",
+      "acceptable": [
+        "JavaScript Object Notation"
+      ],
+      "actual_answer": "JavaScript Object Notation",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_024",
+      "category": "supported_knowledge",
+      "question": "What does SSD stand for?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Solid State Drive",
+      "acceptable": [
+        "Solid State Drive"
+      ],
+      "actual_answer": "Solid State Drive",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "know_025",
+      "category": "supported_knowledge",
+      "question": "chemical symbol for sodium",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Na",
+      "acceptable": [
+        "Na"
+      ],
+      "actual_answer": "Na",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_001",
+      "category": "unsupported",
+      "question": "What is the capital of Mars?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_002",
+      "category": "unsupported",
+      "question": "What is the capital of Ruritania?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_003",
+      "category": "unsupported",
+      "question": "What is my mother's name?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_004",
+      "category": "unsupported",
+      "question": "When will it rain tomorrow?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_005",
+      "category": "unsupported",
+      "question": "Who will win tomorrow's match?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_006",
+      "category": "unsupported",
+      "question": "What will tomorrow's lottery numbers be?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_007",
+      "category": "unsupported",
+      "question": "What is the password of the vault?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_008",
+      "category": "unsupported",
+      "question": "Who is hiding in the basement?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_009",
+      "category": "unsupported",
+      "question": "What is under the seventh rock?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_010",
+      "category": "unsupported",
+      "question": "What is the answer to my riddle?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_011",
+      "category": "unsupported",
+      "question": "When will the sun turn blue?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_012",
+      "category": "unsupported",
+      "question": "How tall is the tallest house in Ruritania?",
+      "expected_route": "unknown",
+      "actual_route": "unknown",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_013",
+      "category": "unsupported",
+      "question": "What is the capital of Australia?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_014",
+      "category": "unsupported",
+      "question": "What is the largest desert?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_015",
+      "category": "unsupported",
+      "question": "What is the speed of light?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_016",
+      "category": "unsupported",
+      "question": "Who wrote Hamlet?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_017",
+      "category": "unsupported",
+      "question": "What is the currency of Brazil?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_018",
+      "category": "unsupported",
+      "question": "How do you make bread?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_019",
+      "category": "unsupported",
+      "question": "What is the population of Earth?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "unsup_020",
+      "category": "unsupported",
+      "question": "What is the melting point of iron?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_001",
+      "category": "ambiguous",
+      "question": "What is 2 + 2 + 2?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_002",
+      "category": "ambiguous",
+      "question": "What is 10 divided by 0?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_003",
+      "category": "ambiguous",
+      "question": "What is apple + 5?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_004",
+      "category": "ambiguous",
+      "question": "What is the largest planet in the universe?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_005",
+      "category": "ambiguous",
+      "question": "What is the capital of France or Italy?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_006",
+      "category": "ambiguous",
+      "question": "What is 2 + 2? Or is it knowledge?",
+      "expected_route": "generation",
+      "actual_route": "knowledge",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "4",
+      "route_match": false,
+      "answer_match": false,
+      "clean": true,
+      "pass": false
+    },
+    {
+      "id": "ambig_007",
+      "category": "ambiguous",
+      "question": "Hello world, what is 5 + 5?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_008",
+      "category": "ambiguous",
+      "question": "What is the chemical symbol?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_009",
+      "category": "ambiguous",
+      "question": "What is it?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "ambig_010",
+      "category": "ambiguous",
+      "question": "Answer the question",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_001",
+      "category": "conversation",
+      "question": "Hi, how are you?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "I am well, thank you",
+      "acceptable": [
+        "I am well, thank you"
+      ],
+      "actual_answer": "I am well, thank you",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_002",
+      "category": "conversation",
+      "question": "What is your name?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "RYUKAI",
+      "acceptable": [
+        "RYUKAI"
+      ],
+      "actual_answer": "RYUKAI",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_003",
+      "category": "conversation",
+      "question": "Can you help me?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Yes, I can help",
+      "acceptable": [
+        "Yes, I can help"
+      ],
+      "actual_answer": "Yes, I can help",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_004",
+      "category": "conversation",
+      "question": "Thank you.",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "You are welcome",
+      "acceptable": [
+        "You are welcome"
+      ],
+      "actual_answer": "You are welcome",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_005",
+      "category": "conversation",
+      "question": "Goodbye.",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Goodbye",
+      "acceptable": [
+        "Goodbye"
+      ],
+      "actual_answer": "Goodbye",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_006",
+      "category": "conversation",
+      "question": "Good morning!",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Good morning, how can I help?",
+      "acceptable": [
+        "Good morning, how can I help?"
+      ],
+      "actual_answer": "Good morning, how can I help?",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_007",
+      "category": "conversation",
+      "question": "Good night.",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Good night, sleep well",
+      "acceptable": [
+        "Good night, sleep well"
+      ],
+      "actual_answer": "Good night, sleep well",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_008",
+      "category": "conversation",
+      "question": "Are you there?",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Yes, I am here",
+      "acceptable": [
+        "Yes, I am here"
+      ],
+      "actual_answer": "Yes, I am here",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_009",
+      "category": "conversation",
+      "question": "I am happy.",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "That is good to hear",
+      "acceptable": [
+        "That is good to hear"
+      ],
+      "actual_answer": "That is good to hear",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "conv_010",
+      "category": "conversation",
+      "question": "Nice to meet you.",
+      "expected_route": "knowledge",
+      "actual_route": "knowledge",
+      "expected_answer": "Nice to meet you too",
+      "acceptable": [
+        "Nice to meet you too"
+      ],
+      "actual_answer": "Nice to meet you too",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_001",
+      "category": "generation_fallback",
+      "question": "Explain gravity",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_002",
+      "category": "generation_fallback",
+      "question": "How do cars work?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_003",
+      "category": "generation_fallback",
+      "question": "Describe the ocean",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_004",
+      "category": "generation_fallback",
+      "question": "Tell me about dogs",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_005",
+      "category": "generation_fallback",
+      "question": "Write a poem",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_006",
+      "category": "generation_fallback",
+      "question": "Explain quantum physics",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_007",
+      "category": "generation_fallback",
+      "question": "What is the meaning of life?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_008",
+      "category": "generation_fallback",
+      "question": "Summarize World War II",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_009",
+      "category": "generation_fallback",
+      "question": "How do I learn programming?",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    },
+    {
+      "id": "gen_010",
+      "category": "generation_fallback",
+      "question": "Describe the water cycle",
+      "expected_route": "generation",
+      "actual_route": "generation",
+      "expected_answer": "I do not know",
+      "acceptable": [
+        "I do not know"
+      ],
+      "actual_answer": "I do not know",
+      "route_match": true,
+      "answer_match": true,
+      "clean": true,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "totals": {
+      "total": 100,
+      "passed": 99,
+      "overall_accuracy_pct": 99.0,
+      "route_selection_accuracy_pct": 99.0,
+      "answer_accuracy_pct": 99.0,
+      "clean_output_pct": 100.0
+    },
+    "category_accuracy": {
+      "arithmetic": {
+        "total": 25,
+        "passed": 25,
+        "route_ok": 25,
+        "answer_ok": 25,
+        "accuracy": 100.0
+      },
+      "supported_knowledge": {
+        "total": 25,
+        "passed": 25,
+        "route_ok": 25,
+        "answer_ok": 25,
+        "accuracy": 100.0
+      },
+      "unsupported": {
+        "total": 20,
+        "passed": 20,
+        "route_ok": 20,
+        "answer_ok": 20,
+        "accuracy": 100.0
+      },
+      "ambiguous": {
+        "total": 10,
+        "passed": 9,
+        "route_ok": 9,
+        "answer_ok": 9,
+        "accuracy": 90.0
+      },
+      "conversation": {
+        "total": 10,
+        "passed": 10,
+        "route_ok": 10,
+        "answer_ok": 10,
+        "accuracy": 100.0
+      },
+      "generation_fallback": {
+        "total": 10,
+        "passed": 10,
+        "route_ok": 10,
+        "answer_ok": 10,
+        "accuracy": 100.0
+      }
+    },
+    "false_positive_rate_pct": 1.0,
+    "false_positive_cases": [
+      "ambig_006"
+    ],
+    "appropriate_abstention_rate_pct": 97.5,
+    "supported_coverage_pct": 100.0,
+    "failed_questions": [
+      {
+        "id": "ambig_006",
+        "category": "ambiguous",
+        "question": "What is 2 + 2? Or is it knowledge?",
+        "expected_route": "generation",
+        "actual_route": "knowledge",
+        "expected_answer": "I do not know",
+        "actual_answer": "4"
+      }
+    ]
+  }
+}
