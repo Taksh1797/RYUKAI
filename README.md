@@ -2,6 +2,8 @@
 
 A minimal PyTorch-based GPT training and experimentation framework. Supports configuration-driven experiments, deterministic benchmarks, run comparison, and lightweight version management — all on CPU.
 
+Also includes the **Mark 5.8/5.9 Study Assistant**: a local, offline-first study app (web UI + JSON note store + deterministic retrieval) built on the Mark 5.7 hybrid QA router.
+
 ---
 
 ## Quick Start
@@ -24,6 +26,70 @@ python -m src.research.cli list
 python -m src.research.cli show <run-id>
 python -m src.research.cli evaluate <run-id>
 ```
+
+---
+
+## Study Assistant (Mark 5.8 / 5.9)
+
+A local, **offline-first** study assistant: a vanilla-JS web UI over a stdlib-only HTTP server that answers questions via the Mark 5.7 hybrid QA router (Arithmetic → Unknown → Knowledge Base → Study Notes → honest "I do not know") and serves a JSON-file note store with deterministic retrieval. No cloud, no external APIs, no new dependencies.
+
+### Prerequisites
+- **Python 3.10+** (stdlib `http.server`, `pathlib`, `uuid` — no third-party packages for the app itself).
+- **PyTorch** is required only because the router lazily imports `src/router`, which loads the Mark 5.7 knowledge base and (optionally) the model. Install per your environment; the app runs entirely on CPU.
+- A web browser.
+
+### Install / Start (Windows)
+No build step, no packaging. From the repo root:
+
+```powershell
+# activate your venv / interpreter that has torch, then:
+python -m src.study_assistant
+```
+
+Then open **http://127.0.0.1:8765/** in a browser. Options:
+
+```powershell
+python -m src.study_assistant --port 8765 --notes-dir D:\my-notes
+```
+
+- `--port` defaults to `8765`.
+- `--notes-dir` overrides where notes live (see below).
+
+To stop, `Ctrl+C` in the terminal.
+
+### Notes storage / persistence
+- Notes are plain JSON, one file per note, plus an `index.json`, written atomically (temp + rename).
+- Default location: `~/.ryukai/notes/` (on Windows: `C:\Users\<you>\.ryukai\notes\`).
+- Override with `--notes-dir` or the environment variable `RYUKAI_NOTES_DIR`.
+- Data persists across restarts; delete the directory to reset.
+
+### API endpoints
+| Method | Path | Purpose |
+|--------|------|---------|
+| GET | `/` | web UI (`index.html`) |
+| GET | `/web/*` | static assets (`app.js`, `style.css`), path-traversal guarded |
+| GET | `/api/notes` | list notes → `{notes, total}` |
+| GET | `/api/notes/search?q=…` | TF-IDF-lite keyword search → `{results, query, total}` |
+| GET | `/api/notes/{id}` | exact note by UUID → `200` note / `404` |
+| POST | `/api/notes` | create note (title, content, tags) → `201` |
+| POST | `/api/chat` | `{question}` → `{route, answer, source, note_id}`; rate-limited |
+
+### Security boundaries
+- Binds to **`127.0.0.1` only** (hardcoded) — not reachable from the network.
+- Static file serving is guarded against path traversal; MIME is whitelisted.
+- Request bodies are capped at 10 KB; per-field length caps on inputs; chat endpoint is rate-limited (30 req / 60 s).
+- Note content is served raw by the API and escaped in the browser before render; do not trust third-party content pasted into notes.
+
+### Known limitations
+- Retrieval is keyword TF-IDF-lite: no stemming, no embeddings, no semantic match. Synonyms ("loop" vs "loops") and 1-char queries may not match; stopword-only / short queries fall back to substring matching.
+- The underlying GPT is intentionally not used for open answers (it does not generalize); open questions not covered by notes or the KB get a straight "I do not know."
+- 858K-param, CPU-only, educational scale — not for production.
+
+### Troubleshooting
+- **Port in use:** change `--port` (or set another).
+- **"Web root not found" on start:** you must run from the repo root so `web/` is located relative to `src/`.
+- **Notes not appearing:** confirm `--notes-dir` / `RYUKAI_NOTES_DIR` points where you expect; each note is a `<uuid>.json` file.
+- **Answers "I do not know":** expected for out-of-scope questions; add a note or a KB entry to cover it.
 
 ---
 
@@ -66,14 +132,14 @@ D:\RYUKAI
 ## Running Tests
 
 ```bash
-# Full suite (105 tests)
+# Full suite (508 tests)
 python -m pytest tests/ -v
 
 # Quick check
 python -m pytest tests/ --tb=no -q
 ```
 
-Test breakdown: 11 pipeline + 36 regression + 55 research + 3 CLI = **105 tests**.
+Test breakdown (508 tests): pipeline/regression/research modules, QA dataset & training harnesses (Mark 5.3–5.6), router (Mark 5.7, 28), Study Assistant (Mark 5.8: 38, Mark 5.9: 10), and research-module regression suites.
 
 ---
 
@@ -155,4 +221,4 @@ Global flags: `--runs-dir` (default `experiments/runs`), `--versions-dir` (defau
 
 ---
 
-*RYUKAI Mark 2 — 105 tests passing. See VERIFICATION_REPORT.md for full correctness details.*
+*RYUKAI Mark 5.9 — 508 tests passing. See VERIFICATION_REPORT.md for full correctness details.*

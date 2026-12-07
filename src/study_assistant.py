@@ -166,9 +166,13 @@ class NoteStore:
             return []
 
         query_terms = self._tokenize(query)
-        if not query_terms:
-            return []
+        if query_terms:
+            return self._search_tfidf(query_terms)
+        # Fallback for stopword-only / single-char queries ("for", "a"):
+        # case-insensitive substring match, stable by creation order.
+        return self._search_substring(query)
 
+    def _search_tfidf(self, query_terms: List[str]) -> List[Dict[str, Any]]:
         # Load all notes
         notes = []
         for idx_entry in self._index:
@@ -214,6 +218,41 @@ class NoteStore:
                 })
 
         # Sort by score desc, limit to top-K
+        results.sort(key=lambda x: x["score"], reverse=True)
+        return results[:RETRIEVAL_TOP_K]
+
+    def _search_substring(self, query: str) -> List[Dict[str, Any]]:
+        """Fallback for queries whose terms all tokenize to nothing (e.g. 'for').
+
+        Single-char queries are too degenerate to match; they return [].
+        Otherwise: case-insensitive substring match, scored by occurrence
+        count, stable by creation order.
+        """
+        q = query.strip().lower()
+        if len(q) < 2:
+            return []
+
+        notes = []
+        for idx_entry in self._index:
+            note = self.get(idx_entry["id"])
+            if note:
+                notes.append(note)
+
+        results = []
+        for note in notes:
+            text = (note["title"] + " " + note["content"] + " " + " ".join(note["tags"])).lower()
+            count = text.count(q)
+            if count > 0:
+                results.append({
+                    "id": note["id"],
+                    "title": note["title"],
+                    "content": note["content"],
+                    "tags": note["tags"],
+                    "created": note["created"],
+                    "score": count,
+                    "matched_terms": [q]
+                })
+
         results.sort(key=lambda x: x["score"], reverse=True)
         return results[:RETRIEVAL_TOP_K]
 
@@ -267,6 +306,8 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
             self._handle_list_notes()
         elif path == "/api/notes/search":
             self._handle_search_notes(parsed)
+        elif path.startswith("/api/notes/"):
+            self._handle_get_note(path[len("/api/notes/"):])
         else:
             self._send_error(404, "NOT_FOUND", "Not found")
 
@@ -401,6 +442,13 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
     def _handle_list_notes(self):
         notes = self.note_store.list()
         self._send_json(200, {"notes": notes, "total": len(notes)})
+
+    def _handle_get_note(self, note_id: str):
+        note = self.note_store.get(note_id)
+        if note is None:
+            self._send_error(404, "NOT_FOUND", "Note not found")
+            return
+        self._send_json(200, note)
 
     def _handle_search_notes(self, parsed):
         query = parse_qs(parsed.query).get("q", [""])[0]

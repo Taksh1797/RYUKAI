@@ -1,0 +1,31 @@
+{
+  "description": "Mark 5.9 deterministic retrieval evaluation dataset. College-study notes + queries with expected behavior.",
+  "notes": [
+    {"title": "Python Loops", "content": "Python loops: for loops and while loops control flow. A for loop iterates over a sequence. A while loop repeats while a condition is true.", "tags": ["python", "loops"]},
+    {"title": "C Flow Control", "content": "C flow control uses if statements and switch statements. The goto statement is discouraged in modern C.", "tags": ["c", "control"]},
+    {"title": "Binary Search", "content": "Binary search works on sorted arrays. It halves the search range each step, giving O(log n) time complexity.", "tags": ["algorithms", "search"]},
+    {"title": "Linear Search", "content": "Linear search scans every element of a list until it finds the target. Worst case is O(n) time.", "tags": ["algorithms", "search"]},
+    {"title": "Newton's Method", "content": "Newton's method approximates roots of a function using derivatives. Each iteration uses the tangent line at the current guess.", "tags": ["numerical", "calculus"]},
+    {"title": "Binary Search Notes 2", "content": "More binary search: mid = (low + high) / 2. Watch out for integer overflow when computing mid in C.", "tags": ["algorithms"]},
+    {"title": "O(n) Big-O", "content": "Big-O notation describes upper bounds. O(n) means linear growth, O(1) means constant time.", "tags": ["complexity"]}
+  ],
+  "queries": [
+    {"query": "how does binary search work", "expect": "hit", "expect_top": "Binary Search", "category": "topic-match"},
+    {"query": "linear search complexity", "expect": "hit", "expect_top": "Linear Search", "category": "topic-match"},
+    {"query": "while loop python", "expect": "hit", "expect_top": "Python Loops", "category": "topic-match"},
+    {"query": "newton method derivatives", "expect": "hit", "expect_top": "Newton's Method", "category": "topic-match"},
+    {"query": "big o upper bound", "expect": "hit", "expect_top": "O(n) Big-O", "category": "topic-match"},
+    {"query": "search", "expect": "hit", "expect_top": "Binary Search", "category": "short-single-word"},
+    {"query": "the for loop", "expect": "hit", "expect_top": "Python Loops", "category": "stopword-plus-term"},
+    {"query": "for", "expect": "hit", "expect_top": "Python Loops", "category": "stopword-only"},
+    {"query": "a", "expect": "miss", "category": "single-char-degenerate"},
+    {"query": "quantum entanglement in physics", "expect": "miss", "category": "irrelevant"},
+    {"query": "photosynthesis chloroplast", "expect": "miss", "category": "irrelevant"},
+    {"query": "mid integer overflow", "expect": "hit", "expect_top": "Binary Search Notes 2", "category": "long-specific"},
+    {"query": "how do for loops and while loops differ in python", "expect": "hit", "expect_top": "Python Loops", "category": "long-query"},
+    {"query": "mid overflow computing", "expect": "hit", "expect_top": "Binary Search Notes 2", "category": "overlap-different-note"},
+    {"query": "", "expect": "miss", "category": "empty-input"},
+    {"query": "   ", "expect": "miss", "category": "blank-input"},
+    {"query": "!!! ???", "expect": "miss", "category": "malformed-input"}
+  ]
+}

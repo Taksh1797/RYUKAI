@@ -159,11 +159,12 @@ async function loadNotes() {
     }
 }
 
-function renderNotes(notes) {
+function renderNotes(notes, filterLabel = null) {
     notesList.innerHTML = '';
 
     if (notes.length === 0) {
-        notesList.innerHTML = '<li class="note-item empty">No notes yet. Click "Add Note" to create one.</li>';
+        const label = filterLabel ? `No notes match "${filterLabel}".` : 'No notes yet. Click "Add Note" to create one.';
+        notesList.innerHTML = `<li class="note-item empty" role="status">${escapeHtml(label)}</li>`;
         return;
     }
 
@@ -171,6 +172,7 @@ function renderNotes(notes) {
         const li = document.createElement('li');
         li.className = 'note-item';
         li.dataset.id = note.id;
+        li.tabIndex = 0;
 
         const tagsHtml = note.tags && note.tags.length
             ? note.tags.map(t => `<span class="note-tag">${escapeHtml(t)}</span>`).join('')
@@ -182,6 +184,12 @@ function renderNotes(notes) {
         `;
 
         li.addEventListener('click', () => viewNote(note.id));
+        li.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                viewNote(note.id);
+            }
+        });
         notesList.appendChild(li);
     });
 }
@@ -197,16 +205,15 @@ function filterNotes() {
         note.title.toLowerCase().includes(query) ||
         (note.tags || []).some(t => t.toLowerCase().includes(query))
     );
-    renderNotes(filtered);
+    renderNotes(filtered, query);
 }
 
 async function viewNote(noteId) {
     try {
-        const res = await fetch(`${API_BASE}/notes/search?q=${encodeURIComponent('id:' + noteId)}`);
+        const res = await fetch(`${API_BASE}/notes/${encodeURIComponent(noteId)}`);
         const data = await res.json();
-        if (res.ok && data.results.length > 0) {
-            const note = data.results[0];
-            addMessage('assistant', `**${escapeHtml(note.title)}**\n\n${escapeHtml(note.content)}`, 'Study Notes', note.id);
+        if (res.ok) {
+            addMessage('assistant', `**${escapeHtml(data.title)}**\n\n${escapeHtml(data.content)}`, 'Study Notes', data.id);
         }
     } catch (err) {
         console.error('Failed to load note:', err);

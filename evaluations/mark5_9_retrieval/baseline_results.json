@@ -1,0 +1,209 @@
+{
+  "total": 17,
+  "correct": 15,
+  "results": [
+    {
+      "query": "how does binary search work",
+      "category": "topic-match",
+      "expect": "hit",
+      "expect_top": "Binary Search",
+      "top": "Binary Search",
+      "n_results": 3,
+      "pass": true
+    },
+    {
+      "query": "linear search complexity",
+      "category": "topic-match",
+      "expect": "hit",
+      "expect_top": "Linear Search",
+      "top": "Linear Search",
+      "n_results": 4,
+      "pass": true
+    },
+    {
+      "query": "while loop python",
+      "category": "topic-match",
+      "expect": "hit",
+      "expect_top": "Python Loops",
+      "top": "Python Loops",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "newton method derivatives",
+      "category": "topic-match",
+      "expect": "hit",
+      "expect_top": "Newton's Method",
+      "top": "Newton's Method",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "big o upper bound",
+      "category": "topic-match",
+      "expect": "hit",
+      "expect_top": "O(n) Big-O",
+      "top": "O(n) Big-O",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "search",
+      "category": "short-single-word",
+      "expect": "hit",
+      "expect_top": "Binary Search",
+      "top": "Binary Search",
+      "n_results": 3,
+      "pass": true
+    },
+    {
+      "query": "the for loop",
+      "category": "stopword-plus-term",
+      "expect": "hit",
+      "expect_top": "Python Loops",
+      "top": "Python Loops",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "for",
+      "category": "stopword-only",
+      "expect": "hit",
+      "expect_top": "Python Loops",
+      "top": null,
+      "n_results": 0,
+      "pass": false
+    },
+    {
+      "query": "a",
+      "category": "single-char",
+      "expect": "hit",
+      "expect_top": "O(n) Big-O",
+      "top": null,
+      "n_results": 0,
+      "pass": false
+    },
+    {
+      "query": "quantum entanglement in physics",
+      "category": "irrelevant",
+      "expect": "miss",
+      "expect_top": null,
+      "top": null,
+      "n_results": 0,
+      "pass": true
+    },
+    {
+      "query": "photosynthesis chloroplast",
+      "category": "irrelevant",
+      "expect": "miss",
+      "expect_top": null,
+      "top": null,
+      "n_results": 0,
+      "pass": true
+    },
+    {
+      "query": "mid integer overflow",
+      "category": "long-specific",
+      "expect": "hit",
+      "expect_top": "Binary Search Notes 2",
+      "top": "Binary Search Notes 2",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "how do for loops and while loops differ in python",
+      "category": "long-query",
+      "expect": "hit",
+      "expect_top": "Python Loops",
+      "top": "Python Loops",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "mid overflow computing",
+      "category": "overlap-different-note",
+      "expect": "hit",
+      "expect_top": "Binary Search Notes 2",
+      "top": "Binary Search Notes 2",
+      "n_results": 1,
+      "pass": true
+    },
+    {
+      "query": "",
+      "category": "empty-input",
+      "expect": "miss",
+      "expect_top": null,
+      "top": null,
+      "n_results": 0,
+      "pass": true
+    },
+    {
+      "query": "   ",
+      "category": "blank-input",
+      "expect": "miss",
+      "expect_top": null,
+      "top": null,
+      "n_results": 0,
+      "pass": true
+    },
+    {
+      "query": "!!! ???",
+      "category": "malformed-input",
+      "expect": "miss",
+      "expect_top": null,
+      "top": null,
+      "n_results": 0,
+      "pass": true
+    }
+  ],
+  "by_category": {
+    "topic-match": {
+      "pass": 5,
+      "total": 5
+    },
+    "short-single-word": {
+      "pass": 1,
+      "total": 1
+    },
+    "stopword-plus-term": {
+      "pass": 1,
+      "total": 1
+    },
+    "stopword-only": {
+      "pass": 0,
+      "total": 1
+    },
+    "single-char": {
+      "pass": 0,
+      "total": 1
+    },
+    "irrelevant": {
+      "pass": 2,
+      "total": 2
+    },
+    "long-specific": {
+      "pass": 1,
+      "total": 1
+    },
+    "long-query": {
+      "pass": 1,
+      "total": 1
+    },
+    "overlap-different-note": {
+      "pass": 1,
+      "total": 1
+    },
+    "empty-input": {
+      "pass": 1,
+      "total": 1
+    },
+    "blank-input": {
+      "pass": 1,
+      "total": 1
+    },
+    "malformed-input": {
+      "pass": 1,
+      "total": 1
+    }
+  }
+}
