@@ -83,7 +83,12 @@ def _excerpt(text: str, limit: int = _DOC_EXCERPT_MAX) -> str:
     return text[:limit].rstrip() + "…"
 
 
-def _reproduce_chat(router, note_store, question: str) -> Dict[str, Any]:
+def _reproduce_chat(
+    router,
+    note_store,
+    question: str,
+    context: Optional[List[str]] = None,
+) -> Dict[str, Any]:
     """Single source of truth for the chat decision (handler + tests share it).
 
     Mirrors the 4-stage router path; on GENERATION the notes store is
@@ -91,6 +96,11 @@ def _reproduce_chat(router, note_store, question: str) -> Dict[str, Any]:
     source "Study Notes". When the top hit is an ingested document chunk,
     the response also carries its provenance block and a short excerpt.
     No generative answering: a miss is the literal "I do not know".
+
+    ``context`` is the list of the user's most recent preceding questions
+    (oldest first). Follow-up questions are often fragments ("explain Prolog
+    grading") whose topical terms alone retrieve the wrong subject, so the
+    previous questions' topical terms are folded into retrieval (Mark 5.14.1).
     """
     route_type, answer = router.route(question)
     note_id = None
@@ -98,8 +108,8 @@ def _reproduce_chat(router, note_store, question: str) -> Dict[str, Any]:
     doc = None
     excerpt = None
 
-    if route_type == RouteType.GENERATION:
-        results = note_store.search(question)
+    if route_type.value == RouteType.GENERATION.value:
+        results = note_store.search(question, context=context)
         if results:
             best = results[0]
             answer = best["content"]
@@ -133,6 +143,22 @@ class NoteStore:
         "do", "does", "did", "can", "could", "should", "would", "may",
         "might", "must", "my", "your", "our", "their", "his", "her",
         "me", "him", "us", "them", "mine", "yours", "ours", "theirs"
+    })
+
+    # Question-verbs / boilerplate words that carry no topical signal (Mark
+    # 5.14.1). Excluded from TF-IDF scoring so that a question is matched on
+    # its subject ("peas", "bfs") rather than on how it is phrased
+    # ("explain", "example"). Without this, question-bank catalog pages that
+    # list every question verb outrank the real definition pages.
+    GENERIC = frozenset({
+        "explain", "describes", "describe", "definition", "define", "defined",
+        "difference", "differences", "differentiate", "distinguishes",
+        "between", "example", "examples", "exampled", "suitable", "using",
+        "structure", "structures", "representation", "represent",
+        "types", "type", "briefly", "discuss", "discussed", "outline",
+        "mention", "notes", "note", "following", "above", "below", "given",
+        "part", "parts", "list", "lists", "system", "systems", "questions",
+        "question", "answer", "answers", "vs", "meaning", "meaningful",
     })
 
     def __init__(self, notes_dir: Path):
@@ -249,19 +275,24 @@ class NoteStore:
     def list(self) -> List[Dict[str, Any]]:
         return self._index.copy()
 
-    def search(self, query: str) -> List[Dict[str, Any]]:
-        """Deterministic keyword overlap scoring (TF-IDF-lite)."""
+    def search(self, query: str, context: Optional[List[str]] = None) -> List[Dict[str, Any]]:
+        """Deterministic keyword overlap scoring (TF-IDF-lite).
+
+        ``context`` optionally lists the user's preceding questions (oldest
+        first); their topical terms are folded in at reduced weight so a
+        follow-up fragment retrieves the subject under discussion (Mark 5.14.1).
+        """
         if not query or not query.strip():
             return []
 
         query_terms = self._tokenize(query)
         if query_terms:
-            return self._search_tfidf(query_terms)
+            return self._search_tfidf(query_terms, context=context)
         # Fallback for stopword-only / single-char queries ("for", "a"):
         # case-insensitive substring match, stable by creation order.
         return self._search_substring(query)
 
-    def _search_tfidf(self, query_terms: List[str]) -> List[Dict[str, Any]]:
+    def _search_tfidf(self, query_terms: List[str], context: Optional[List[str]] = None) -> List[Dict[str, Any]]:
         # Load all notes
         notes = []
         for idx_entry in self._index:
@@ -272,15 +303,30 @@ class NoteStore:
         if not notes:
             return []
 
-        # Compute IDF for each query term
+        # Informative terms = query_terms minus GENERIC; these drive scoring.
+        informative = [t for t in query_terms if t not in self.GENERIC]
+        if not informative:
+            # Every query term is generic/stopword; nothing topical to rank on.
+            return []
+
+        # Compute IDF for informative terms only
         N = len(notes)
         idf = {}
-        for term in query_terms:
+        for term in informative:
             df = sum(1 for n in notes if term in self._tokenize(n["title"] + " " + n["content"] + " " + " ".join(n["tags"])))
             if df > 0:
                 idf[term] = (N / df) ** 0.5  # sqrt for dampening
             else:
                 idf[term] = 0.0
+
+        # Fold in preceding-context terms (Mark 5.14.1 follow-up fix).
+        # Context terms add weight <1.0 so they assist but do not dominate.
+        ctx_weights: Dict[str, float] = {}
+        if context:
+            ctx_terms = [t for t in self._tokenize(" ".join(context)) if t not in self.STOPWORDS and len(t) > 1]
+            for t in ctx_terms:
+                if t not in self.GENERIC:
+                    ctx_weights[t] = ctx_weights.get(t, 0.0) + 0.3  # reduced weight
 
         # Score each note
         results = []
@@ -288,14 +334,21 @@ class NoteStore:
             note_text = note["title"] + " " + note["content"] + " " + " ".join(note["tags"])
             note_terms = self._tokenize(note_text)
 
-            # TF for query terms
-            tf = {term: note_terms.count(term) for term in query_terms}
+            # TF for informative query terms
+            tf = {term: note_terms.count(term) for term in informative}
 
-            # TF-IDF score
-            score = sum(tf.get(t, 0) * idf.get(t, 0) for t in query_terms)
+            # TF-IDF base score from informative terms
+            score = sum(tf.get(t, 0) * idf.get(t, 0) for t in informative)
+
+            # Add context term contribution if any overlap
+            for ct, cw in ctx_weights.items():
+                if ct in note_terms:
+                    score += cw * idf.get(ct, 0.0)
 
             if score >= RETRIEVAL_THRESHOLD:
-                matched = [t for t in query_terms if tf.get(t, 0) > 0]
+                matched = [t for t in informative if tf.get(t, 0) > 0]
+                if not matched:
+                    continue
                 row = {
                     "id": note["id"],
                     "title": note["title"],

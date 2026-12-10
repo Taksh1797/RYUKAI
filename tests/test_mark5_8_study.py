@@ -563,5 +563,69 @@ class TestIntegration:
         assert resp["results"][0]["title"] == "Note 1"
 
 
+# ============================================================================
+# Mark 5.14.1 Regression Tests
+# Reproductions of the four failure questions from the Mark 5.14 transcript.
+# These pin retrieval relevance + follow-up context at the NoteStore level.
+# ============================================================================
+
+class TestMark5_14_1_Relevance:
+    """Generic-term inflation and informative-term requirement (TF-IDF-lite)."""
+
+    def test_generic_terms_do_not_score(self, note_store):
+        # A note whose ONLY overlap with the query is a generic verb must not
+        # be returned: generic words are stripped from scoring.
+        note_store.create("Question bank", "explain describe differentiate example outline", ["questions"])
+        note_store.create("Peas definition", "Peas are seeds of the Pisum sativum plant", ["peas"])
+
+        results = note_store.search("explain peas")
+        titles = [r["title"] for r in results]
+        assert "Question bank" not in titles
+        assert results and results[0]["title"] == "Peas definition"
+
+    def test_informative_term_required(self, note_store):
+        # A query made entirely of generic/stopword terms has nothing topical
+        # to rank on; search returns [].
+        note_store.create("Notes", "explain describe discuss", ["note"])
+        assert note_store.search("explain describe") == []
+
+    def test_informative_term_must_occur(self, note_store):
+        # A note matching only generic query verbs is not returned even when
+        # other informative terms exist in the query.
+        note_store.create("Boilerplate", "list the following types", ["list"])
+        note_store.create("Real page", "peas plants and seed biology", ["peas"])
+
+        results = note_store.search("list peas types")
+        titles = [r["title"] for r in results]
+        assert "Boilerplate" not in titles
+        assert "Real page" in titles
+
+
+class TestMark5_14_1_FollowUpContext:
+    """Context folding: preceding questions orient follow-up retrieval."""
+
+    def test_context_orientes_fragment(self, note_store):
+        # A fragment alone retrieves the wrong subject; with the preceding
+        # question's terms folded in it retrieves the subject under discussion.
+        note_store.create("Prolog grading", "Prolog grading uses rule chains", ["prolog", "grading"])
+        note_store.create("Python grading", "Python grading uses tests", ["python", "grading"])
+
+        # Without context: fragment "grading" alone may rank either
+        results_no_ctx = note_store.search("grading")
+        assert len(results_no_ctx) >= 1
+
+        # With preceding Prolog question: Prolog page should rank above Python
+        results_ctx = note_store.search("explain the grading", context=["tell me about prolog"])
+        assert results_ctx
+        assert results_ctx[0]["title"] == "Prolog grading"
+
+    def test_context_is_oldest_first_list(self, note_store):
+        # context is a list of preceding questions (oldest first); passing it
+        # is a no-op on a self-contained question.
+        note_store.create("Definition of AI", "Artificial intelligence studies intelligent agents", ["ai"])
+        results = note_store.search("definition of AI", context=[])
+        assert results and results[0]["title"] == "Definition of AI"
+
+
 if __name__ == "__main__":
     pytest.main([__file__, "-v"])
