@@ -4,10 +4,11 @@ import json
 import os
 import re
 import uuid
+import hashlib
 from datetime import datetime, timezone
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse, parse_qs, unquote
 from typing import Optional, Dict, List, Tuple, Any
 
 # Import existing router
@@ -22,6 +23,8 @@ BIND_ADDRESS = "127.0.0.1"  # Hardcoded - never configurable
 MAX_BODY_SIZE = 10 * 1024  # 10 KB
 NOTES_DIR_ENV = "RYUKAI_NOTES_DIR"
 DEFAULT_NOTES_DIR = Path.home() / ".ryukai" / "notes"
+DEFAULT_DOCSTORE_DIR = Path.home() / ".ryukai" / "docstore"
+DEFAULT_DOCS_ROOT = Path(__file__).parent.parent / "data" / "import"
 
 # Input limits
 MAX_QUESTION_LEN = 500
@@ -44,7 +47,18 @@ MIME_TYPES = {
     ".html": "text/html; charset=utf-8",
     ".js": "application/javascript; charset=utf-8",
     ".css": "text/css; charset=utf-8",
+    ".svg": "image/svg+xml",
+    ".png": "image/png",
+    ".ico": "image/x-icon",
+    ".json": "application/json; charset=utf-8",
+    ".woff2": "font/woff2",
+    ".map": "application/json; charset=utf-8",
+    ".txt": "text/plain; charset=utf-8",
 }
+
+# Mark 5.14: supported frontend navigation routes (React SPA). The server
+# returns the built entry point for these; unknown paths still 404.
+SPA_ROUTES = ("/study", "/documents", "/notes", "/about")
 
 # Source label mapping
 SOURCE_LABELS = {
@@ -56,6 +70,53 @@ SOURCE_LABELS = {
 # New internal route type for study notes
 STUDY_NOTES_ROUTE = "study_notes"
 SOURCE_LABELS_STUDY = "Study Notes"
+
+# Mark 5.11: provenance fields carried in the chat response when the answer
+# comes from an ingested document chunk. Excerpt capped for UI readability.
+_DOC_EXCERPT_MAX = 500
+
+
+def _excerpt(text: str, limit: int = _DOC_EXCERPT_MAX) -> str:
+    text = (text or "").strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rstrip() + "…"
+
+
+def _reproduce_chat(router, note_store, question: str) -> Dict[str, Any]:
+    """Single source of truth for the chat decision (handler + tests share it).
+
+    Mirrors the 4-stage router path; on GENERATION the notes store is
+    consulted (TF-IDF-lite) and the top hit becomes the answer with
+    source "Study Notes". When the top hit is an ingested document chunk,
+    the response also carries its provenance block and a short excerpt.
+    No generative answering: a miss is the literal "I do not know".
+    """
+    route_type, answer = router.route(question)
+    note_id = None
+    source = SOURCE_LABELS.get(route_type, "Unknown")
+    doc = None
+    excerpt = None
+
+    if route_type == RouteType.GENERATION:
+        results = note_store.search(question)
+        if results:
+            best = results[0]
+            answer = best["content"]
+            source = SOURCE_LABELS_STUDY
+            note_id = best["id"]
+            route_type = STUDY_NOTES_ROUTE
+            doc = best.get("doc")
+            excerpt = _excerpt(answer)
+
+    return {
+        "route": route_type.value if hasattr(route_type, "value") else str(route_type),
+        "answer": answer,
+        "source": source,
+        "note_id": note_id,
+        "doc": doc,
+        "excerpt": excerpt,
+    }
 
 # ============================================================================
 # Note Store
@@ -148,6 +209,34 @@ class NoteStore:
 
         return note
 
+    def upsert_note(self, note: Dict[str, Any]) -> Dict[str, Any]:
+        """Deterministic upsert by caller-provided id (document-import path).
+
+        Idempotent: re-ingesting the same chunk is a no-op. Used only by
+        the ingestion pipeline; user notes go through create() as before.
+        """
+        note_id = note["id"]
+        note.setdefault("created", "")
+        if self._note_path(note_id).exists():
+            if not any(e["id"] == note_id for e in self._index):
+                self._index.append({
+                    "id": note_id, "title": note.get("title", ""),
+                    "tags": note.get("tags", []),
+                    "created": note.get("created", "")
+                })
+                self._save_index()
+            return note
+
+        tmp = self._note_path(note_id).with_suffix(".tmp")
+        tmp.write_text(json.dumps(note, ensure_ascii=False), encoding="utf-8")
+        tmp.replace(self._note_path(note_id))
+        self._index.append({
+            "id": note_id, "title": note.get("title", ""),
+            "tags": note.get("tags", []), "created": note.get("created", "")
+        })
+        self._save_index()
+        return note
+
     def get(self, note_id: str) -> Optional[Dict[str, Any]]:
         path = self._note_path(note_id)
         if not path.exists():
@@ -207,7 +296,7 @@ class NoteStore:
 
             if score >= RETRIEVAL_THRESHOLD:
                 matched = [t for t in query_terms if tf.get(t, 0) > 0]
-                results.append({
+                row = {
                     "id": note["id"],
                     "title": note["title"],
                     "content": note["content"],
@@ -215,11 +304,27 @@ class NoteStore:
                     "created": note["created"],
                     "score": round(score, 4),
                     "matched_terms": matched
-                })
+                }
+                if "doc" in note:
+                    row["doc"] = note["doc"]
+                results.append(row)
 
-        # Sort by score desc, limit to top-K
+        # Sort by score desc, cap per-document, limit to top-K
         results.sort(key=lambda x: x["score"], reverse=True)
-        return results[:RETRIEVAL_TOP_K]
+        return self._cap_documents(results[:RETRIEVAL_TOP_K])
+
+    def _cap_documents(self, results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """Prevent >2 chunks of one document from occupying top-K."""
+        out, seen = [], {}
+        for r in results:
+            doc = r.get("doc")
+            key = doc.get("doc_id") if doc else None
+            if key is not None:
+                seen[key] = seen.get(key, 0) + 1
+                if seen[key] > 2:
+                    continue
+            out.append(r)
+        return out
 
     def _search_substring(self, query: str) -> List[Dict[str, Any]]:
         """Fallback for queries whose terms all tokenize to nothing (e.g. 'for').
@@ -243,7 +348,7 @@ class NoteStore:
             text = (note["title"] + " " + note["content"] + " " + " ".join(note["tags"])).lower()
             count = text.count(q)
             if count > 0:
-                results.append({
+                row = {
                     "id": note["id"],
                     "title": note["title"],
                     "content": note["content"],
@@ -251,10 +356,13 @@ class NoteStore:
                     "created": note["created"],
                     "score": count,
                     "matched_terms": [q]
-                })
+                }
+                if "doc" in note:
+                    row["doc"] = note["doc"]
+                results.append(row)
 
         results.sort(key=lambda x: x["score"], reverse=True)
-        return results[:RETRIEVAL_TOP_K]
+        return self._cap_documents(results[:RETRIEVAL_TOP_K])
 
     def _tokenize(self, text: str) -> List[str]:
         tokens = re.findall(r'\w+', text.lower())
@@ -285,6 +393,95 @@ class RateLimiter:
 
 
 # ============================================================================
+# Document Library (Mark 5.13 Phase 4)
+# ============================================================================
+
+_DOC_ID_RE = re.compile(r"^doc-[0-9a-f]{16}$")
+
+
+class DocumentLibrary:
+    """Reads the imported-doc store (docstore) and locates source PDFs.
+
+    A document row is only openable when its record's SHA-256 matches a PDF
+    file actually present under docs_root; the bytes are re-hashed before
+    serving so a stale record never leaks the wrong file. No endpoint ever
+    accepts a filesystem path — only content-derived doc ids.
+    """
+
+    def __init__(self, docstore_dir: Path, docs_root: Path):
+        self.docstore_dir = Path(docstore_dir)
+        self.docs_root = Path(docs_root)
+        self._records = None
+        self._sha_map = None
+
+    def _load_records(self) -> List[Dict[str, Any]]:
+        if self._records is None:
+            records = []
+            docs_dir = self.docstore_dir / "docs"
+            if docs_dir.is_dir():
+                for p in sorted(docs_dir.glob("*.json")):
+                    try:
+                        rec = json.loads(p.read_text(encoding="utf-8"))
+                    except (json.JSONDecodeError, OSError):
+                        continue
+                    if isinstance(rec, dict) and rec.get("doc_id"):
+                        records.append(rec)
+            records.sort(key=lambda r: (
+                r.get("subject_code") or "",
+                (r.get("filename") or "").lower(),
+                r.get("doc_id") or ""))
+            self._records = records
+        return self._records
+
+    def _sha_index(self) -> Dict[str, Path]:
+        if self._sha_map is None:
+            m: Dict[str, Path] = {}
+            if self.docs_root.is_dir():
+                for p in sorted(self.docs_root.rglob("*.pdf")):
+                    try:
+                        m[hashlib.sha256(p.read_bytes()).hexdigest()] = p
+                    except OSError:
+                        continue
+            self._sha_map = m
+        return self._sha_map
+
+    def list_documents(self) -> List[Dict[str, Any]]:
+        sha_map = self._sha_index()
+        out = []
+        for rec in self._load_records():
+            row = {k: rec.get(k) for k in (
+                "doc_id", "subject_code", "subject_name", "filename",
+                "sha256", "page_count")}
+            row["source"] = rec.get("subject_name")
+            path = sha_map.get(rec.get("sha256"))
+            row["pdf_present"] = path is not None
+            out.append(row)
+        return out
+
+    def resolve_pdf(self, doc_id: str):
+        """Return (record, pdf_path) for a known doc_id, or (None, None)."""
+        if not _DOC_ID_RE.match(doc_id or ""):
+            return None, None
+        record = None
+        try:
+            record = json.loads(
+                (self.docstore_dir / "docs" / f"{doc_id}.json").read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            return None, None
+        if not record or record.get("doc_id") != doc_id:
+            return None, None
+        path = self._sha_index().get(record.get("sha256") or "")
+        if path is None:
+            return None, None
+        try:
+            if hashlib.sha256(path.read_bytes()).hexdigest() != record["sha256"]:
+                return None, None  # file changed after import: refuse to guess
+        except OSError:
+            return None, None
+        return record, path
+
+
+# ============================================================================
 # HTTP Handler
 # ============================================================================
 
@@ -293,23 +490,33 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
     note_store: NoteStore = None
     rate_limiter: RateLimiter = None
     web_root: Path = None
+    legacy_root: Path = None
+    spa_routes: tuple = ()
+    doc_library: DocumentLibrary = None
 
     def do_GET(self):
         parsed = urlparse(self.path)
         path = parsed.path
 
-        if path == "/":
+        if path == "/" or path in self.spa_routes:
             self._serve_static("index.html")
         elif path.startswith("/web/"):
-            self._serve_static(path[5:])  # remove leading /web/
+            self._serve_legacy_static(path[5:])  # remove leading /web/
         elif path == "/api/notes":
-            self._handle_list_notes()
+            self._handle_list_notes(parsed)
         elif path == "/api/notes/search":
             self._handle_search_notes(parsed)
         elif path.startswith("/api/notes/"):
             self._handle_get_note(path[len("/api/notes/"):])
+        elif path == "/api/documents":
+            self._handle_documents()
+        elif path.startswith("/pdf/"):
+            self._handle_pdf(path[len("/pdf/"):])
         else:
-            self._send_error(404, "NOT_FOUND", "Not found")
+            # Mark 5.14: unknown non-API paths serve a static file from web_root
+            # (e.g. /assets/* hashed bundles); traversal-checked in _serve_static.
+            # Falls through to 404 when no such file exists.
+            self._serve_static(path.lstrip("/"))
 
     def do_POST(self):
         parsed = urlparse(self.path)
@@ -369,6 +576,26 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(requested.read_bytes())
 
+    def _serve_legacy_static(self, rel_path: str):
+        # Mark 5.14: /web/* always serves the legacy UI from web/ (never
+        # from dist/), so existing tests and old bookmarks keep working.
+        root = self.legacy_root
+        if root is None:
+            self._send_error(404, "NOT_FOUND", "Not found")
+            return
+        requested = (root / rel_path).resolve()
+        if not requested.is_relative_to(root.resolve()):
+            self._send_error(404, "NOT_FOUND", "Not found")
+            return
+        if not requested.exists() or not requested.is_file():
+            self._send_error(404, "NOT_FOUND", "Not found")
+            return
+        mime = MIME_TYPES.get(requested.suffix.lower(), "application/octet-stream")
+        self.send_response(200)
+        self.send_header("Content-Type", mime)
+        self.end_headers()
+        self.wfile.write(requested.read_bytes())
+
     def _handle_chat(self):
         # Rate limiting
         client_ip = self.client_address[0]
@@ -396,28 +623,8 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
             return
 
         # Route through existing router (Arithmetic -> Unknown -> Knowledge -> Generation)
-        route_type, answer = self.router.route(question)
-
-        # Check study notes if KB didn't match (after KB, before Generation)
-        note_id = None
-        source = SOURCE_LABELS.get(route_type, "Unknown")
-
-        if route_type == RouteType.GENERATION:
-            # Search study notes
-            results = self.note_store.search(question)
-            if results:
-                best = results[0]
-                answer = best["content"]
-                source = SOURCE_LABELS_STUDY
-                note_id = best["id"]
-                route_type = STUDY_NOTES_ROUTE  # internal marker
-
-        self._send_json(200, {
-            "route": route_type.value if hasattr(route_type, 'value') else str(route_type),
-            "answer": answer,
-            "source": source,
-            "note_id": note_id
-        })
+        out = _reproduce_chat(self.router, self.note_store, question)
+        self._send_json(200, out)
 
     def _handle_create_note(self):
         body = self._read_json_body()
@@ -439,8 +646,15 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
         except ValueError as e:
             self._send_error(400, "VALIDATION_ERROR", str(e))
 
-    def _handle_list_notes(self):
+    def _handle_list_notes(self, parsed=None):
         notes = self.note_store.list()
+        # Mark 5.13: optional ?source=user|documents filter. Index entries lack
+        # a source field; ingested document chunks carry the "ch-" id prefix.
+        source = parse_qs(parsed.query).get("source", [""])[0] if parsed else ""
+        if source in ("user", "documents"):
+            is_document = source == "documents"
+            notes = [n for n in notes
+                     if n["id"].startswith("ch-") == is_document]
         self._send_json(200, {"notes": notes, "total": len(notes)})
 
     def _handle_get_note(self, note_id: str):
@@ -466,6 +680,35 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
             "total": len(results)
         })
 
+    def _handle_documents(self):
+        rows = self.doc_library.list_documents()
+        subject_code = next((r["subject_code"] for r in rows if r.get("subject_code")), None)
+        subject_name = next((r["subject_name"] for r in rows if r.get("subject_name")), None)
+        self._send_json(200, {
+            "documents": rows,
+            "total": len(rows),
+            "subject_code": subject_code,
+            "subject_name": subject_name,
+        })
+
+    def _handle_pdf(self, raw_id: str):
+        doc_id = unquote(raw_id.strip())
+        if not _DOC_ID_RE.match(doc_id):
+            self._send_error(400, "VALIDATION_ERROR", "Invalid document id")
+            return
+        record, path = self.doc_library.resolve_pdf(doc_id)
+        if record is None or path is None:
+            self._send_error(404, "DOC_NOT_FOUND", "Document PDF not found")
+            return
+        body = path.read_bytes()
+        filename = record.get("filename") or path.name
+        self.send_response(200)
+        self.send_header("Content-Type", "application/pdf")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Content-Disposition", f'attachment; filename="{filename}"')
+        self.end_headers()
+        self.wfile.write(body)
+
     def log_message(self, format, *args):
         # Suppress default log noise
         pass
@@ -475,19 +718,31 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
 # Server Entry Point
 # ============================================================================
 
-def create_server(port: int = DEFAULT_PORT, notes_dir: Optional[Path] = None) -> ThreadingHTTPServer:
+def create_server(port: int = DEFAULT_PORT, notes_dir: Optional[Path] = None,
+                  docstore_dir: Optional[Path] = None,
+                  docs_root: Optional[Path] = None) -> ThreadingHTTPServer:
     if notes_dir is None:
         notes_dir = Path(os.environ.get(NOTES_DIR_ENV, DEFAULT_NOTES_DIR))
 
-    web_root = Path(__file__).parent.parent / "web"
-    if not web_root.exists():
-        raise RuntimeError(f"Web root not found: {web_root}")
+    legacy_root = Path(__file__).parent.parent / "web"
+    if not legacy_root.exists():
+        raise RuntimeError(f"Web root not found: {legacy_root}")
+    # Mark 5.14: serve the built React app from web/dist when present;
+    # legacy static files remain reachable under /web/* from web/.
+    dist_root = legacy_root / "dist"
+    web_root = dist_root if dist_root.exists() else legacy_root
 
     # Initialize shared components
     StudyAssistantHandler.router = Router(device="cpu")
     StudyAssistantHandler.note_store = NoteStore(notes_dir)
     StudyAssistantHandler.rate_limiter = RateLimiter(RATE_LIMIT_MAX_REQUESTS, RATE_LIMIT_WINDOW)
     StudyAssistantHandler.web_root = web_root
+    StudyAssistantHandler.legacy_root = legacy_root
+    StudyAssistantHandler.spa_routes = SPA_ROUTES
+    StudyAssistantHandler.doc_library = DocumentLibrary(
+        docstore_dir or Path(os.environ.get("RYUKAI_DOCSTORE_DIR", DEFAULT_DOCSTORE_DIR)),
+        docs_root or DEFAULT_DOCS_ROOT,
+    )
 
     server = ThreadingHTTPServer((BIND_ADDRESS, port), StudyAssistantHandler)
     return server
@@ -505,9 +760,17 @@ def main():
     print(f"Starting RYUKAI Mark 5.8 Study Assistant")
     print(f"  Bind: {BIND_ADDRESS}:{args.port}")
     print(f"  Notes: {notes_dir}")
-    print(f"  Web: http://{BIND_ADDRESS}:{args.port}/")
 
-    server = create_server(args.port, notes_dir)
+    try:
+        server = create_server(args.port, notes_dir)
+    except OSError as e:
+        print(f"\nCould not start the server: {e}")
+        if "address already in use" in str(e).lower():
+            print(f"Port {args.port} is already in use. Close the other instance or start with --port <other-port>.")
+        raise SystemExit(1)
+
+    print(f"  Web: http://{BIND_ADDRESS}:{args.port}/")
+    print("  Stop with Ctrl+C")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

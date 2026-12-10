@@ -1,0 +1,36 @@
+{
+  "name": "ryukai-frontend",
+  "private": true,
+  "version": "5.14.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vite/bin/vite.js",
+    "build": "tsc --noEmit && node --import ./scripts/rollup-wasm-hook.mjs node_modules/vite/bin/vite.js build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vitest/vitest.mjs run",
+    "test:watch": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vitest/vitest.mjs",
+    "browser:check": "node scripts/browser-check.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.454.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.0"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.70.2",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "playwright-core": "^1.49.0",
+    "typescript": "~5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.2.7"
+  }
+}

@@ -39,7 +39,7 @@ A local, **offline-first** study assistant: a vanilla-JS web UI over a stdlib-on
 - A web browser.
 
 ### Install / Start (Windows)
-No build step, no packaging. From the repo root:
+No build step, no packaging. Easiest start — double-click `start-ryukai.bat` in the repo root (it starts the server and keeps the window open; `Ctrl+C` stops it). Or from a terminal:
 
 ```powershell
 # activate your venv / interpreter that has torch, then:
@@ -63,16 +63,23 @@ To stop, `Ctrl+C` in the terminal.
 - Override with `--notes-dir` or the environment variable `RYUKAI_NOTES_DIR`.
 - Data persists across restarts; delete the directory to reset.
 
+### Documents
+- The web UI's Documents view lists documents from the import manifest at `~/.ryukai/docstore/` (override: `RYUKAI_DOCSTORE_DIR`).
+- Source PDFs are read-only under `data/import/`; the `/pdf/{doc_id}` endpoint only serves PDFs whose SHA-256 matches a known imported document, and downloads it as an attachment.
+- Import new material with `python -m src.document_ingest` (see `data/import/`).
+
 ### API endpoints
 | Method | Path | Purpose |
 |--------|------|---------|
 | GET | `/` | web UI (`index.html`) |
 | GET | `/web/*` | static assets (`app.js`, `style.css`), path-traversal guarded |
-| GET | `/api/notes` | list notes → `{notes, total}` |
+| GET | `/api/notes` | list notes → `{notes, total}` (`?source=user` or `?source=documents` filters the source) |
 | GET | `/api/notes/search?q=…` | TF-IDF-lite keyword search → `{results, query, total}` |
 | GET | `/api/notes/{id}` | exact note by UUID → `200` note / `404` |
 | POST | `/api/notes` | create note (title, content, tags) → `201` |
 | POST | `/api/chat` | `{question}` → `{route, answer, source, note_id}`; rate-limited |
+| GET | `/api/documents` | list imported documents → `{documents, total, subject_code, subject_name}` |
+| GET | `/pdf/{doc_id}` | download the matching source PDF (SHA-256 verified) → `200` attachment / `404` |
 
 ### Security boundaries
 - Binds to **`127.0.0.1` only** (hardcoded) — not reachable from the network.

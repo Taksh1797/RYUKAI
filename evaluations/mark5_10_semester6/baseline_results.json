@@ -1,0 +1,3022 @@
+{
+  "corpus": "corpus.json",
+  "notes": 74,
+  "n_queries": 122,
+  "top_k": 5,
+  "subjects": {
+    "ct601": "CT601-N Artificial Intelligence",
+    "ce602": "CE602-N Python Programming",
+    "ce603": "CE603-N Cryptography & Network Security",
+    "ct604": "CT604E-N Machine Learning",
+    "ct605a": "CT605A-N Soft Computing",
+    "ct606": "CT606-N Project I",
+    "ct607": "CT607-N Seminar"
+  },
+  "definitions": {
+    "p5_mean": "mean over queries of |top5 ∩ relevant| / 5",
+    "r5_mean": "mean over queries of |top5 ∩ relevant| / |relevant| (0 if none relevant)",
+    "hit5_mean": "fraction of answerable queries with ≥1 relevant in top5",
+    "mrr_mean": "mean over answerable queries of 1/rank of first relevant (0 if none)",
+    "unanswerable_fp_rate": "fraction of unanswerable queries returning ≥1 result",
+    "answerable_no_result_rate": "fraction of answerable queries returning 0 results",
+    "cross_subject_confusion_rate": "fraction of answerable queries with ≥1 result whose top-1 result's subject != query subject"
+  },
+  "reports": {
+    "by_subject": {
+      "ct601": {
+        "n_queries": 22,
+        "n_answerable": 17,
+        "n_unanswerable": 5,
+        "p5_mean": 0.1545,
+        "r5_mean": 0.7727,
+        "hit5_mean": 1.0,
+        "mrr_mean": 0.9706,
+        "unanswerable_fp_rate": 0.6,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "ce602": {
+        "n_queries": 20,
+        "n_answerable": 15,
+        "n_unanswerable": 5,
+        "p5_mean": 0.16,
+        "r5_mean": 0.75,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": 1.0,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "ce603": {
+        "n_queries": 21,
+        "n_answerable": 16,
+        "n_unanswerable": 5,
+        "p5_mean": 0.1619,
+        "r5_mean": 0.7619,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": 0.8,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "ct604": {
+        "n_queries": 19,
+        "n_answerable": 16,
+        "n_unanswerable": 3,
+        "p5_mean": 0.1895,
+        "r5_mean": 0.8421,
+        "hit5_mean": 1.0,
+        "mrr_mean": 0.9375,
+        "unanswerable_fp_rate": 1.0,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "ct605a": {
+        "n_queries": 18,
+        "n_answerable": 16,
+        "n_unanswerable": 2,
+        "p5_mean": 0.1778,
+        "r5_mean": 0.8889,
+        "hit5_mean": 1.0,
+        "mrr_mean": 0.9688,
+        "unanswerable_fp_rate": 1.0,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "ct606": {
+        "n_queries": 11,
+        "n_answerable": 9,
+        "n_unanswerable": 2,
+        "p5_mean": 0.1636,
+        "r5_mean": 0.8182,
+        "hit5_mean": 1.0,
+        "mrr_mean": 0.9444,
+        "unanswerable_fp_rate": 0.5,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "ct607": {
+        "n_queries": 11,
+        "n_answerable": 8,
+        "n_unanswerable": 3,
+        "p5_mean": 0.1636,
+        "r5_mean": 0.7273,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": 1.0,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      }
+    },
+    "by_style": {
+      "answer-absent": {
+        "n_queries": 20,
+        "n_answerable": 0,
+        "n_unanswerable": 20,
+        "p5_mean": 0.0,
+        "r5_mean": 0.0,
+        "hit5_mean": 0.0,
+        "mrr_mean": 0.0,
+        "unanswerable_fp_rate": 0.8,
+        "answerable_no_result_rate": null,
+        "cross_subject_confusion_rate": null
+      },
+      "comparison": {
+        "n_queries": 8,
+        "n_answerable": 8,
+        "n_unanswerable": 0,
+        "p5_mean": 0.275,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "definition": {
+        "n_queries": 11,
+        "n_answerable": 11,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "direct": {
+        "n_queries": 30,
+        "n_answerable": 30,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "insufficient-context": {
+        "n_queries": 5,
+        "n_answerable": 0,
+        "n_unanswerable": 5,
+        "p5_mean": 0.0,
+        "r5_mean": 0.0,
+        "hit5_mean": 0.0,
+        "mrr_mean": 0.0,
+        "unanswerable_fp_rate": 1.0,
+        "answerable_no_result_rate": null,
+        "cross_subject_confusion_rate": null
+      },
+      "long-descriptive": {
+        "n_queries": 3,
+        "n_answerable": 3,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 0.6667,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "paraphrase": {
+        "n_queries": 11,
+        "n_answerable": 11,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "practical": {
+        "n_queries": 2,
+        "n_answerable": 2,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "procedure": {
+        "n_queries": 13,
+        "n_answerable": 13,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "short-keyword": {
+        "n_queries": 4,
+        "n_answerable": 4,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 1.0,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      },
+      "similar-terminology-across-subjects": {
+        "n_queries": 15,
+        "n_answerable": 15,
+        "n_unanswerable": 0,
+        "p5_mean": 0.2267,
+        "r5_mean": 1.0,
+        "hit5_mean": 1.0,
+        "mrr_mean": 0.9,
+        "unanswerable_fp_rate": null,
+        "answerable_no_result_rate": 0.0,
+        "cross_subject_confusion_rate": 0.0
+      }
+    },
+    "five_theory_combined": {
+      "n_queries": 100,
+      "n_answerable": 80,
+      "n_unanswerable": 20,
+      "p5_mean": 0.168,
+      "r5_mean": 0.8,
+      "hit5_mean": 1.0,
+      "mrr_mean": 0.975,
+      "unanswerable_fp_rate": 0.85,
+      "answerable_no_result_rate": 0.0,
+      "cross_subject_confusion_rate": 0.0
+    },
+    "overall_micro": {
+      "n_queries": 122,
+      "n_answerable": 97,
+      "n_unanswerable": 25,
+      "p5_mean": 0.1672,
+      "r5_mean": 0.7951,
+      "hit5_mean": 1.0,
+      "mrr_mean": 0.9742,
+      "unanswerable_fp_rate": 0.84,
+      "answerable_no_result_rate": 0.0,
+      "cross_subject_confusion_rate": 0.0
+    },
+    "cross_subject_pairs": []
+  },
+  "queries": [
+    {
+      "id": "q-001",
+      "text": "Explain the A-star search algorithm",
+      "subject": "ct601",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct601-03"
+      ],
+      "retrieved_ids": [
+        "ct601-03",
+        "ct601-02",
+        "ct601-12",
+        "ct605a-07",
+        "ct605a-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-002",
+      "text": "Which method guides the search toward the goal using a cost estimate instead of expanding every option?",
+      "subject": "ct601",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct601-03"
+      ],
+      "retrieved_ids": [
+        "ct601-03",
+        "ct601-02",
+        "ct601-04",
+        "ct601-12",
+        "ct605a-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-003",
+      "text": "minimax",
+      "subject": "ct601",
+      "style": "short-keyword",
+      "answerable": true,
+      "expected": [
+        "ct601-06"
+      ],
+      "retrieved_ids": [
+        "ct601-06",
+        "ct601-07"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-004",
+      "text": "If I can estimate how far a state is from the goal with the Manhattan distance, which informed search algorithm should I use and why is that heuristic safe?",
+      "subject": "ct601",
+      "style": "long-descriptive",
+      "answerable": true,
+      "expected": [
+        "ct601-04"
+      ],
+      "retrieved_ids": [
+        "ct601-03",
+        "ct601-04",
+        "ct601-02",
+        "ct601-12",
+        "ce602-02"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 2,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 0.5
+    },
+    {
+      "id": "q-005",
+      "text": "Define an admissible heuristic",
+      "subject": "ct601",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct601-04"
+      ],
+      "retrieved_ids": [
+        "ct601-04",
+        "ct601-03",
+        "ct604-07",
+        "ct601-12"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-006",
+      "text": "What is the difference between depth-first and breadth-first search?",
+      "subject": "ct601",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ct601-02"
+      ],
+      "retrieved_ids": [
+        "ct601-02",
+        "ct601-08",
+        "ct601-03",
+        "ct606-07",
+        "ce602-02"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-007",
+      "text": "How do I place eight queens so that no two share a diagonal?",
+      "subject": "ct601",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct601-05"
+      ],
+      "retrieved_ids": [
+        "ct601-05",
+        "ce603-05",
+        "ct606-04",
+        "ce602-09",
+        "ct606-07"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-008",
+      "text": "Show how alpha-beta pruning cuts branches off the minimax tree",
+      "subject": "ct601",
+      "style": "practical",
+      "answerable": true,
+      "expected": [
+        "ct601-07"
+      ],
+      "retrieved_ids": [
+        "ct601-07",
+        "ct601-06",
+        "ct604-05",
+        "ct604-07",
+        "ct601-02"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-009",
+      "text": "Explain how the perceptron neuron model works",
+      "subject": "ct601",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct601-11"
+      ],
+      "retrieved_ids": [
+        "ct601-11",
+        "ce603-02",
+        "ct604-10",
+        "ct604-08",
+        "ce602-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-010",
+      "text": "The error is measured at the output and sent back through the layers to adjust each weight; what is that process called?",
+      "subject": "ct601",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct601-11"
+      ],
+      "retrieved_ids": [
+        "ct601-11",
+        "ce602-09",
+        "ct604-08",
+        "ct604-09",
+        "ct605a-03"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-011",
+      "text": "How does a genetic algorithm escape a frozen local optimum?",
+      "subject": "ct601",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct601-12"
+      ],
+      "retrieved_ids": [
+        "ct601-12",
+        "ct605a-08",
+        "ct605a-07",
+        "ct605a-12",
+        "ct601-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-012",
+      "text": "The search over candidate solutions that uses crossover and mutation",
+      "subject": "ct601",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct601-12"
+      ],
+      "retrieved_ids": [
+        "ct601-12",
+        "ct605a-07",
+        "ct601-02",
+        "ct605a-08",
+        "ct605a-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-013",
+      "text": "How does an expert system apply forward chaining?",
+      "subject": "ct601",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct601-09"
+      ],
+      "retrieved_ids": [
+        "ct601-09",
+        "ct601-10",
+        "ct604-08",
+        "ct604-09",
+        "ct606-02"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-014",
+      "text": "What does the Turing test judge?",
+      "subject": "ct601",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct601-01"
+      ],
+      "retrieved_ids": [
+        "ct601-01",
+        "ct604-11",
+        "ct604-01",
+        "ct606-03",
+        "ct606-04"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-015",
+      "text": "Explain how Bayes theorem updates a probability with new evidence",
+      "subject": "ct601",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct601-10"
+      ],
+      "retrieved_ids": [
+        "ct601-10",
+        "ct604-06",
+        "ct604-03",
+        "ct601-09",
+        "ce602-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-016",
+      "text": "How is uncertainty handled when the evidence is incomplete?",
+      "subject": "ct601",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct601-10"
+      ],
+      "retrieved_ids": [
+        "ct601-10",
+        "ct605a-10",
+        "ct605a-12"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-017",
+      "text": "Explain quantum error correction in artificial intelligence",
+      "subject": "ct601",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ce602-09",
+        "ct601-01",
+        "ct601-11",
+        "ce602-08"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-018",
+      "text": "What is the current world record in chess?",
+      "subject": "ct601",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-08",
+        "ct601-06",
+        "ct601-09"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-019",
+      "text": "Explain the Python dictionary data structure",
+      "subject": "ce602",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce602-07"
+      ],
+      "retrieved_ids": [
+        "ce602-07",
+        "ce602-01",
+        "ce603-07",
+        "ct604-01",
+        "ct605a-05"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-020",
+      "text": "How does a dict look up a value by its key in constant time?",
+      "subject": "ce602",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ce602-07"
+      ],
+      "retrieved_ids": [
+        "ce602-07",
+        "ce603-05",
+        "ce603-03",
+        "ce603-09",
+        "ce603-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-021",
+      "text": "def keyword python",
+      "subject": "ce602",
+      "style": "short-keyword",
+      "answerable": true,
+      "expected": [
+        "ce602-04"
+      ],
+      "retrieved_ids": [
+        "ce602-04",
+        "ce603-02",
+        "ce602-01",
+        "ce602-03",
+        "ce602-12"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-022",
+      "text": "I need a Python function that takes parameters with default values and hands back a value; how do I write the return?",
+      "subject": "ce602",
+      "style": "long-descriptive",
+      "answerable": true,
+      "expected": [
+        "ce602-04"
+      ],
+      "retrieved_ids": [
+        "ce602-04",
+        "ce602-08",
+        "ct605a-02",
+        "ct605a-01",
+        "ce603-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-023",
+      "text": "Define a variable in Python",
+      "subject": "ce602",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ce602-01"
+      ],
+      "retrieved_ids": [
+        "ce602-01",
+        "ce602-03",
+        "ct604-07",
+        "ct601-05",
+        "ce602-12"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-024",
+      "text": "What is the difference between a list and a tuple in Python?",
+      "subject": "ce602",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ce602-06"
+      ],
+      "retrieved_ids": [
+        "ce602-06",
+        "ce602-07",
+        "ct606-07",
+        "ce602-05",
+        "ce602-01"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-025",
+      "text": "How do I open, read and close a text file in Python safely?",
+      "subject": "ce602",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ce602-08"
+      ],
+      "retrieved_ids": [
+        "ce602-08",
+        "ce602-12",
+        "ct607-03",
+        "ct607-04",
+        "ct607-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-026",
+      "text": "How do I handle a division by zero error in Python with try and except?",
+      "subject": "ce602",
+      "style": "practical",
+      "answerable": true,
+      "expected": [
+        "ce602-09"
+      ],
+      "retrieved_ids": [
+        "ce602-09",
+        "ct601-06",
+        "ct601-11",
+        "ce602-01",
+        "ce602-03"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-027",
+      "text": "Explain Python class inheritance",
+      "subject": "ce602",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce602-10"
+      ],
+      "retrieved_ids": [
+        "ce602-10",
+        "ct604-06",
+        "ct604-03",
+        "ct601-08",
+        "ce602-01"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-028",
+      "text": "What are modules and packages in Python?",
+      "subject": "ce602",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce602-11"
+      ],
+      "retrieved_ids": [
+        "ce602-11",
+        "ce602-12",
+        "ce602-01",
+        "ce602-03",
+        "ct606-02"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-029",
+      "text": "What is a hash table?",
+      "subject": "ce602",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ce602-07"
+      ],
+      "retrieved_ids": [
+        "ce602-07",
+        "ce603-07",
+        "ce603-01",
+        "ce603-08"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-030",
+      "text": "How do a for loop and a while loop differ?",
+      "subject": "ce602",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ce602-03"
+      ],
+      "retrieved_ids": [
+        "ce602-03",
+        "ct601-06",
+        "ce602-07",
+        "ce602-08",
+        "ce603-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-031",
+      "text": "Which statement ends a function and hands its value back to the caller?",
+      "subject": "ce602",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ce602-04"
+      ],
+      "retrieved_ids": [
+        "ce602-04",
+        "ct605a-01",
+        "ce602-08",
+        "ct601-07",
+        "ct601-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-032",
+      "text": "Explain the difference between a standard library module and a third party module",
+      "subject": "ce602",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ce602-11",
+        "ce602-12"
+      ],
+      "retrieved_ids": [
+        "ce602-12",
+        "ce602-11",
+        "ct606-07",
+        "ct604-12",
+        "ce603-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.4,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-033",
+      "text": "How do I compile and run Rust code?",
+      "subject": "ce602",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ce602-09",
+        "ce602-11",
+        "ct606-04",
+        "ct606-06"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-034",
+      "text": "Can you tell me more about that?",
+      "subject": "ce602",
+      "style": "insufficient-context",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-01",
+        "ce603-07",
+        "ct601-12",
+        "ct605a-12"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-035",
+      "text": "Explain the Caesar cipher",
+      "subject": "ce603",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce603-01"
+      ],
+      "retrieved_ids": [
+        "ce603-01",
+        "ce603-02",
+        "ce603-04",
+        "ce603-03",
+        "ce603-12"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-036",
+      "text": "How does the Vigenere cipher beat a simple frequency count?",
+      "subject": "ce603",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ce603-02"
+      ],
+      "retrieved_ids": [
+        "ce603-02",
+        "ce603-01",
+        "ce603-04",
+        "ce602-05",
+        "ct604-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-037",
+      "text": "DES",
+      "subject": "ce603",
+      "style": "short-keyword",
+      "answerable": true,
+      "expected": [
+        "ce603-03"
+      ],
+      "retrieved_ids": [
+        "ce603-03"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-038",
+      "text": "AES",
+      "subject": "ce603",
+      "style": "short-keyword",
+      "answerable": true,
+      "expected": [
+        "ce603-04"
+      ],
+      "retrieved_ids": [
+        "ce603-04",
+        "ce603-03"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-039",
+      "text": "What is the difference between DES and AES?",
+      "subject": "ce603",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ce603-03",
+        "ce603-04"
+      ],
+      "retrieved_ids": [
+        "ce603-03",
+        "ce603-04",
+        "ct606-07",
+        "ct601-05",
+        "ct601-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.4,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-040",
+      "text": "Explain RSA and why it needs no secret channel",
+      "subject": "ce603",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce603-05"
+      ],
+      "retrieved_ids": [
+        "ce603-05",
+        "ce603-06",
+        "ct606-03",
+        "ce603-12",
+        "ce602-10"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-041",
+      "text": "How does Diffie-Hellman agree on a secret?",
+      "subject": "ce603",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ce603-06"
+      ],
+      "retrieved_ids": [
+        "ce603-06",
+        "ce603-05",
+        "ce603-04",
+        "ce603-08"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-042",
+      "text": "Explain a cryptographic hash function",
+      "subject": "ce603",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ce603-07"
+      ],
+      "retrieved_ids": [
+        "ce603-07",
+        "ce602-07",
+        "ce602-04",
+        "ce603-08",
+        "ct605a-01"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-043",
+      "text": "What is a message authentication code?",
+      "subject": "ce603",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ce603-08"
+      ],
+      "retrieved_ids": [
+        "ce603-08",
+        "ce602-09",
+        "ce602-11",
+        "ce603-07",
+        "ce603-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-044",
+      "text": "How does a digital signature verify a sender?",
+      "subject": "ce603",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce603-09"
+      ],
+      "retrieved_ids": [
+        "ce603-09",
+        "ce603-11"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-045",
+      "text": "Explain a stateful firewall",
+      "subject": "ce603",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce603-10"
+      ],
+      "retrieved_ids": [
+        "ce603-10"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-046",
+      "text": "What is anomaly detection in an intrusion detection system?",
+      "subject": "ce603",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ce603-11"
+      ],
+      "retrieved_ids": [
+        "ce603-11",
+        "ct601-09",
+        "ct601-10",
+        "ct606-02",
+        "ct601-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-047",
+      "text": "Explain the SSL handshake",
+      "subject": "ce603",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ce603-12"
+      ],
+      "retrieved_ids": [
+        "ce603-12"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-048",
+      "text": "Signature-based versus anomaly-based detection",
+      "subject": "ce603",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ce603-11"
+      ],
+      "retrieved_ids": [
+        "ce603-11",
+        "ce603-09",
+        "ct601-09"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-049",
+      "text": "How do I pick a lottery number that will win?",
+      "subject": "ce603",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct606-04",
+        "ce603-01",
+        "ce603-10",
+        "ct604-01",
+        "ct605a-03"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-050",
+      "text": "Explain a zero-knowledge proof in detail",
+      "subject": "ce603",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-08",
+        "ct601-06"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-051",
+      "text": "Explain supervised and unsupervised learning",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-01"
+      ],
+      "retrieved_ids": [
+        "ct604-01",
+        "ct604-09",
+        "ct605a-11",
+        "ct604-08"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-052",
+      "text": "What does linear regression minimize?",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-02"
+      ],
+      "retrieved_ids": [
+        "ct604-02",
+        "ct604-03",
+        "ct604-01",
+        "ct604-07",
+        "ct604-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-053",
+      "text": "Explain logistic regression",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-03"
+      ],
+      "retrieved_ids": [
+        "ct604-03",
+        "ct604-02",
+        "ct604-01"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-054",
+      "text": "How does K-means find its k clusters?",
+      "subject": "ct604",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct604-04"
+      ],
+      "retrieved_ids": [
+        "ct604-04",
+        "ce602-01",
+        "ct604-12"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-055",
+      "text": "Explain entropy and the Gini impurity in a decision tree",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-05"
+      ],
+      "retrieved_ids": [
+        "ct604-05",
+        "ct601-06",
+        "ct601-07",
+        "ct601-02",
+        "ct601-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-056",
+      "text": "What does Naive Bayes assume?",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-06"
+      ],
+      "retrieved_ids": [
+        "ct604-06",
+        "ct601-10"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-057",
+      "text": "Explain a support vector machine and its margin",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-07"
+      ],
+      "retrieved_ids": [
+        "ct604-07",
+        "ct604-12",
+        "ct601-01",
+        "ct604-08",
+        "ct605a-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-058",
+      "text": "How does a feed forward network learn a curve?",
+      "subject": "ct604",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct604-08"
+      ],
+      "retrieved_ids": [
+        "ct604-08",
+        "ct601-09",
+        "ct605a-05",
+        "ct605a-10",
+        "ct604-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-059",
+      "text": "Backpropagation for training a neural network",
+      "subject": "ct604",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct604-08",
+        "ct604-09"
+      ],
+      "retrieved_ids": [
+        "ct604-08",
+        "ct601-11",
+        "ct605a-05",
+        "ct605a-10",
+        "ct604-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.4,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-060",
+      "text": "What does regularization prevent?",
+      "subject": "ct604",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct604-10"
+      ],
+      "retrieved_ids": [
+        "ct604-10"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-061",
+      "text": "Explain k-fold cross-validation",
+      "subject": "ct604",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct604-11"
+      ],
+      "retrieved_ids": [
+        "ct604-11"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-062",
+      "text": "Why does feature scaling help K-means?",
+      "subject": "ct604",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct604-12"
+      ],
+      "retrieved_ids": [
+        "ct604-12",
+        "ct604-04",
+        "ct604-05",
+        "ce602-01"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-063",
+      "text": "Difference between linear regression and logistic regression",
+      "subject": "ct604",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ct604-02",
+        "ct604-03"
+      ],
+      "retrieved_ids": [
+        "ct604-03",
+        "ct604-02",
+        "ct604-01",
+        "ct606-07",
+        "ct604-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.4,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-064",
+      "text": "When a model memorizes the training examples and loses accuracy on new data, what is that called?",
+      "subject": "ct604",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct604-10"
+      ],
+      "retrieved_ids": [
+        "ct604-10",
+        "ct604-01",
+        "ct601-09",
+        "ce602-06",
+        "ct605a-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-065",
+      "text": "Clustering similar data into groups",
+      "subject": "ct604",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct604-04"
+      ],
+      "retrieved_ids": [
+        "ct604-01",
+        "ct604-04",
+        "ce603-03",
+        "ce602-11",
+        "ce602-01"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 2,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 0.5
+    },
+    {
+      "id": "q-066",
+      "text": "How do I tune a hyperparameter in a random forest?",
+      "subject": "ct604",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct604-11",
+        "ct605a-03",
+        "ct601-12",
+        "ce602-12",
+        "ct605a-07"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-067",
+      "text": "Explain reinforcement learning in depth",
+      "subject": "ct604",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-02",
+        "ct604-01",
+        "ct604-09",
+        "ct604-08",
+        "ct605a-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-068",
+      "text": "Explain fuzzy sets and membership values",
+      "subject": "ct605a",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct605a-01"
+      ],
+      "retrieved_ids": [
+        "ct605a-01",
+        "ct605a-11",
+        "ct605a-03",
+        "ct605a-02",
+        "ct605a-10"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-069",
+      "text": "What is a fuzzy logic AND operation?",
+      "subject": "ct605a",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct605a-02"
+      ],
+      "retrieved_ids": [
+        "ct605a-02",
+        "ct605a-06",
+        "ct605a-10",
+        "ct605a-03",
+        "ct605a-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-070",
+      "text": "Explain Mamdani and Sugeno fuzzy inference",
+      "subject": "ct605a",
+      "style": "comparison",
+      "answerable": true,
+      "expected": [
+        "ct605a-03"
+      ],
+      "retrieved_ids": [
+        "ct605a-03",
+        "ct605a-05",
+        "ct601-09",
+        "ct605a-02",
+        "ct605a-10"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-071",
+      "text": "What is defuzzification by the centroid?",
+      "subject": "ct605a",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct605a-04"
+      ],
+      "retrieved_ids": [
+        "ct605a-04",
+        "ct604-04"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-072",
+      "text": "Explain ANFIS",
+      "subject": "ct605a",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct605a-05"
+      ],
+      "retrieved_ids": [
+        "ct605a-05"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-073",
+      "text": "What is a fuzzy controller used for?",
+      "subject": "ct605a",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct605a-06"
+      ],
+      "retrieved_ids": [
+        "ct605a-06",
+        "ct605a-11",
+        "ct605a-02",
+        "ct605a-03",
+        "ct605a-10"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-074",
+      "text": "Simulated annealing for an optimization problem",
+      "subject": "ct605a",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct605a-08"
+      ],
+      "retrieved_ids": [
+        "ct605a-08",
+        "ct605a-09",
+        "ct601-02",
+        "ct601-04",
+        "ct601-05"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-075",
+      "text": "Particle swarm for a continuous optimization",
+      "subject": "ct605a",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct605a-09"
+      ],
+      "retrieved_ids": [
+        "ct605a-09",
+        "ct604-01"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-076",
+      "text": "The genetic algorithm that searches a noisy landscape",
+      "subject": "ct605a",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct605a-07"
+      ],
+      "retrieved_ids": [
+        "ct605a-07",
+        "ct601-12",
+        "ct605a-08",
+        "ct604-11",
+        "ct605a-12"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-077",
+      "text": "Explain the three pillars of soft computing",
+      "subject": "ct605a",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct605a-10"
+      ],
+      "retrieved_ids": [
+        "ct605a-10",
+        "ct605a-12",
+        "ct605a-08",
+        "ct605a-11",
+        "ct604-07"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-078",
+      "text": "Fuzzy classification of an object",
+      "subject": "ct605a",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct605a-11"
+      ],
+      "retrieved_ids": [
+        "ct605a-11",
+        "ct605a-02",
+        "ct605a-03",
+        "ct605a-10",
+        "ct604-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-079",
+      "text": "Neural networks as a pillar of soft computing",
+      "subject": "ct605a",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct605a-10"
+      ],
+      "retrieved_ids": [
+        "ct605a-10",
+        "ct605a-12",
+        "ct604-08",
+        "ct605a-08",
+        "ct601-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-080",
+      "text": "Explain the t-norm and t-conorm families",
+      "subject": "ct605a",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct605a-02"
+      ],
+      "retrieved_ids": [
+        "ct605a-02"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-081",
+      "text": "How does a fuzzy inference system turn a crisp input into a crisp output?",
+      "subject": "ct605a",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct605a-03"
+      ],
+      "retrieved_ids": [
+        "ct605a-03",
+        "ct605a-05",
+        "ct605a-04",
+        "ct605a-02",
+        "ct605a-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-082",
+      "text": "Explain soft computing integration of fuzzy, neural and evolutionary",
+      "subject": "ct605a",
+      "style": "long-descriptive",
+      "answerable": true,
+      "expected": [
+        "ct605a-12"
+      ],
+      "retrieved_ids": [
+        "ct605a-10",
+        "ct605a-12",
+        "ct605a-11",
+        "ct605a-05",
+        "ct604-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 2,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 0.5
+    },
+    {
+      "id": "q-083",
+      "text": "How do I implement a genetic algorithm in Java?",
+      "subject": "ct605a",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-12",
+        "ct605a-07",
+        "ct605a-08",
+        "ct605a-12",
+        "ct601-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-084",
+      "text": "Explain the Software Requirements Specification",
+      "subject": "ct606",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct606-01"
+      ],
+      "retrieved_ids": [
+        "ct606-01",
+        "ct606-03",
+        "ct606-06"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-085",
+      "text": "What is system architecture layering?",
+      "subject": "ct606",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct606-02"
+      ],
+      "retrieved_ids": [
+        "ct606-02",
+        "ct605a-12",
+        "ct601-09",
+        "ct601-10",
+        "ct601-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-086",
+      "text": "How do I gather requirements from the stakeholders?",
+      "subject": "ct606",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct606-03"
+      ],
+      "retrieved_ids": [
+        "ct606-03",
+        "ct606-01",
+        "ct606-06"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-087",
+      "text": "What does project documentation cover?",
+      "subject": "ct606",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct606-04"
+      ],
+      "retrieved_ids": [
+        "ct606-04",
+        "ct607-01",
+        "ct606-05",
+        "ce602-11",
+        "ct606-01"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-088",
+      "text": "Explain the critical path and the Gantt chart",
+      "subject": "ct606",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct606-05"
+      ],
+      "retrieved_ids": [
+        "ct606-05",
+        "ct601-02",
+        "ct601-03"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-089",
+      "text": "What is a prototype in project development?",
+      "subject": "ct606",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct606-06"
+      ],
+      "retrieved_ids": [
+        "ct606-06",
+        "ct606-04",
+        "ct606-05",
+        "ct606-03",
+        "ce602-11"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-090",
+      "text": "How does a team define its roles and responsibilities?",
+      "subject": "ct606",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct606-07"
+      ],
+      "retrieved_ids": [
+        "ct606-07",
+        "ct604-07",
+        "ct606-01",
+        "ct606-04",
+        "ct606-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-091",
+      "text": "A system design document for a project",
+      "subject": "ct606",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct606-02"
+      ],
+      "retrieved_ids": [
+        "ct606-02",
+        "ct606-04",
+        "ct606-01",
+        "ct606-07",
+        "ct601-08"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-092",
+      "text": "How do I deploy a project to the cloud?",
+      "subject": "ct606",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct606-04",
+        "ct606-05",
+        "ce602-11",
+        "ct606-01",
+        "ct606-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-093",
+      "text": "Explain agile scrum sprints in detail",
+      "subject": "ct606",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [],
+      "result_count": 0,
+      "retrieved_top1_subject": null,
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-094",
+      "text": "How do I prepare a semester seminar talk?",
+      "subject": "ct607",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct607-01"
+      ],
+      "retrieved_ids": [
+        "ct607-01",
+        "ct607-07",
+        "ct607-04",
+        "ct607-05",
+        "ct606-02"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-095",
+      "text": "What is a literature survey?",
+      "subject": "ct607",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct607-02"
+      ],
+      "retrieved_ids": [
+        "ct607-02",
+        "ct607-03"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-096",
+      "text": "What does a survey paper contain?",
+      "subject": "ct607",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct607-03"
+      ],
+      "retrieved_ids": [
+        "ct607-03",
+        "ct607-02",
+        "ct607-06"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-097",
+      "text": "How do I build good presentation slides?",
+      "subject": "ct607",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct607-04"
+      ],
+      "retrieved_ids": [
+        "ct607-04",
+        "ct606-02",
+        "ce602-02",
+        "ce602-06",
+        "ce603-07"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-098",
+      "text": "How do I choose a narrow seminar topic?",
+      "subject": "ct607",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct607-05"
+      ],
+      "retrieved_ids": [
+        "ct607-05",
+        "ct607-01",
+        "ct604-04",
+        "ct607-02",
+        "ct607-04"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-099",
+      "text": "How do I read a research paper in two passes?",
+      "subject": "ct607",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ct607-06"
+      ],
+      "retrieved_ids": [
+        "ct607-06",
+        "ct607-03",
+        "ct601-07",
+        "ce602-08",
+        "ct607-04"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-100",
+      "text": "What is a citation and a reference?",
+      "subject": "ct607",
+      "style": "definition",
+      "answerable": true,
+      "expected": [
+        "ct607-07"
+      ],
+      "retrieved_ids": [
+        "ct607-07"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-101",
+      "text": "A written literature review of existing work",
+      "subject": "ct607",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct607-02",
+        "ct607-03"
+      ],
+      "retrieved_ids": [
+        "ct607-02",
+        "ct607-07",
+        "ct607-03",
+        "ct607-05",
+        "ct607-01"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": 1,
+      "p5": 0.4,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-102",
+      "text": "How do I document the design of a project?",
+      "subject": "ct606",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct606-04"
+      ],
+      "retrieved_ids": [
+        "ct606-02",
+        "ct606-04",
+        "ct606-01",
+        "ct606-07",
+        "ct606-05"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": 2,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 0.5
+    },
+    {
+      "id": "q-103",
+      "text": "How do I win a seminar prize?",
+      "subject": "ct607",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct607-01",
+        "ct607-05",
+        "ct607-02",
+        "ct607-07"
+      ],
+      "result_count": 4,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-104",
+      "text": "Explain peer review of a journal paper",
+      "subject": "ct607",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct607-03",
+        "ct607-06",
+        "ct607-02",
+        "ct607-05",
+        "ct607-07"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct607",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-105",
+      "text": "What was the result again?",
+      "subject": "ct601",
+      "style": "insufficient-context",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct606-03",
+        "ct607-06",
+        "ct607-07"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct606",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-106",
+      "text": "Tell me more.",
+      "subject": "ce602",
+      "style": "insufficient-context",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-01",
+        "ct601-12",
+        "ct605a-12"
+      ],
+      "result_count": 3,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-107",
+      "text": "Is that right?",
+      "subject": "ce603",
+      "style": "insufficient-context",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-04",
+        "ct601-08"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-108",
+      "text": "What do you mean?",
+      "subject": "ct604",
+      "style": "insufficient-context",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct605a-04",
+        "ct604-12"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-109",
+      "text": "Explain quantum entanglement",
+      "subject": "ct601",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [],
+      "result_count": 0,
+      "retrieved_top1_subject": null,
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-110",
+      "text": "How do I prove that P equals NP?",
+      "subject": "ct601",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [],
+      "result_count": 0,
+      "retrieved_top1_subject": null,
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-111",
+      "text": "Explain Go language concurrency",
+      "subject": "ce602",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ce603-01",
+        "ce603-07"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-112",
+      "text": "How do I install a Windows kernel driver?",
+      "subject": "ce602",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct604-07"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-113",
+      "text": "How do I crack a Bitcoin wallet?",
+      "subject": "ce603",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [],
+      "result_count": 0,
+      "retrieved_top1_subject": null,
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-114",
+      "text": "Explain the ENIGMA rotor machine",
+      "subject": "ce603",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct601-01",
+        "ct604-07",
+        "ct604-08",
+        "ct604-12",
+        "ct605a-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-115",
+      "text": "How do I build an ant colony optimization algorithm?",
+      "subject": "ct605a",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ct605a-09",
+        "ct601-12",
+        "ct605a-07",
+        "ce602-02",
+        "ce602-06"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-116",
+      "text": "How do I write a grant proposal?",
+      "subject": "ct607",
+      "style": "answer-absent",
+      "answerable": false,
+      "expected": [],
+      "retrieved_ids": [
+        "ce602-08"
+      ],
+      "result_count": 1,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": null,
+      "p5": 0.0,
+      "r5": 0.0,
+      "hit5": 0,
+      "rr": 0.0
+    },
+    {
+      "id": "q-117",
+      "text": "Explain the backpropagation formula for a deep network",
+      "subject": "ct604",
+      "style": "similar-terminology-across-subjects",
+      "answerable": true,
+      "expected": [
+        "ct604-09"
+      ],
+      "retrieved_ids": [
+        "ct604-08",
+        "ct604-09",
+        "ct601-11",
+        "ct605a-05",
+        "ct605a-10"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct604",
+      "first_relevant_rank": 2,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 0.5
+    },
+    {
+      "id": "q-118",
+      "text": "What does a fuzzy classifier do at the class border?",
+      "subject": "ct605a",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ct605a-11"
+      ],
+      "retrieved_ids": [
+        "ct605a-11",
+        "ct604-06",
+        "ct604-03",
+        "ct605a-02",
+        "ct605a-03"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct605a",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-119",
+      "text": "Explain the forward chaining loop of an expert system",
+      "subject": "ct601",
+      "style": "direct",
+      "answerable": true,
+      "expected": [
+        "ct601-09"
+      ],
+      "retrieved_ids": [
+        "ct601-09",
+        "ce602-03",
+        "ct601-10",
+        "ct604-08",
+        "ct604-09"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ct601",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-120",
+      "text": "How is a digital certificate verified in the TLS handshake?",
+      "subject": "ce603",
+      "style": "paraphrase",
+      "answerable": true,
+      "expected": [
+        "ce603-12"
+      ],
+      "retrieved_ids": [
+        "ce603-12",
+        "ce603-09"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-121",
+      "text": "How do I install a third party package with pip and import it?",
+      "subject": "ce602",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ce602-11"
+      ],
+      "retrieved_ids": [
+        "ce602-11",
+        "ce603-06"
+      ],
+      "result_count": 2,
+      "retrieved_top1_subject": "ce602",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    },
+    {
+      "id": "q-122",
+      "text": "How does an HMAC bind a key to a message digest?",
+      "subject": "ce603",
+      "style": "procedure",
+      "answerable": true,
+      "expected": [
+        "ce603-08"
+      ],
+      "retrieved_ids": [
+        "ce603-08",
+        "ce603-09",
+        "ce603-07",
+        "ce603-05",
+        "ce603-03"
+      ],
+      "result_count": 5,
+      "retrieved_top1_subject": "ce603",
+      "first_relevant_rank": 1,
+      "p5": 0.2,
+      "r5": 1.0,
+      "hit5": 1,
+      "rr": 1.0
+    }
+  ]
+}

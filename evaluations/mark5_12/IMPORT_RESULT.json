@@ -1,0 +1,757 @@
+{
+  "import_calls": [
+    {
+      "dir": "corpus root",
+      "files": [
+        {
+          "filename": "AI project.pdf",
+          "status": "ok",
+          "sha256": "9a5da349b64a24e52fcd423b7ef92f660f764bbcd4b0c78bca32b4d10dd52686",
+          "doc_id": "doc-9a5da349b64a24e5",
+          "page_count": 4
+        },
+        {
+          "filename": "Artificial Intelligence Notes.pdf",
+          "status": "ok",
+          "sha256": "f7d42788977e29833e82fe39d89ba3956df030593b37001b00d9ce26b9f54b52",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_count": 218
+        },
+        {
+          "filename": "CT601-N Artificial Intelligence.pdf",
+          "status": "ok",
+          "sha256": "34db5d1f2eaf04ad3f8ef83ca0216e4df4b43a9ae42a79078298ef192e010aa0",
+          "doc_id": "doc-34db5d1f2eaf04ad",
+          "page_count": 4
+        }
+      ],
+      "changed": true
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "files": [
+        {
+          "filename": "164_ai.docx.pdf",
+          "status": "ok",
+          "sha256": "8daf20b90a681520579831396c6ac9eee6cff177a40379471ac061e55bae2e69",
+          "doc_id": "doc-8daf20b90a681520",
+          "page_count": 20
+        },
+        {
+          "filename": "AI CH 5.pdf",
+          "status": "ok",
+          "sha256": "949e9a6ffec58b54b68f32d3a07750c7c92bda5f6280d398c2a2880a01303d84",
+          "doc_id": "doc-949e9a6ffec58b54",
+          "page_count": 39
+        },
+        {
+          "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+          "status": "ok",
+          "sha256": "49e039ddad416b400e2bed2a8212dc240c2bb6b52d5e7815d55695a07c28beb6",
+          "doc_id": "doc-49e039ddad416b40",
+          "page_count": 63
+        },
+        {
+          "filename": "AI Unit-2.pdf",
+          "status": "ok",
+          "sha256": "db2335d9dfd4667f5068940c2941b2bae5bb7798dab69b50bd858be42e60bc9d",
+          "doc_id": "doc-db2335d9dfd4667f",
+          "page_count": 8
+        },
+        {
+          "filename": "AI(FAM)_Mid_Sem_Question_Bank.pdf",
+          "status": "ok",
+          "sha256": "4d5bc9885ba8e4d97785ef25224e19fa21a6267e5da9b372aaa7b0519c51424f",
+          "doc_id": "doc-4d5bc9885ba8e4d9",
+          "page_count": 2
+        },
+        {
+          "filename": "AI_darshan.pdf",
+          "status": "ok",
+          "sha256": "c3a7b897e325725b193d273a711e5b3ee75bbeb58e48bacb27f7c4bb9633edb0",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_count": 117
+        },
+        {
+          "filename": "AI_Extra Remaining Topics .pdf",
+          "status": "ok",
+          "sha256": "b464bf193c2468a4203945fb306315b9bb66527268ca4f5f59369f9e2e57072a",
+          "doc_id": "doc-b464bf193c2468a4",
+          "page_count": 52
+        },
+        {
+          "filename": "AI_MID papers-2018.pdf",
+          "status": "ok",
+          "sha256": "c3bf0c1b9141ffbbcb71467222ce4479b7f4c8fa03849bb9cb0e5106f1604ceb",
+          "doc_id": "doc-c3bf0c1b9141ffbb",
+          "page_count": 3
+        },
+        {
+          "filename": "All.pdf",
+          "status": "ok",
+          "sha256": "a4a74eda6f3e76a8fed8d56724221586c39e141c1192cb79199c5882af0f63c4",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_count": 112
+        },
+        {
+          "filename": "Artificial Intelligence Notes.pdf",
+          "status": "duplicate",
+          "sha256": "f7d42788977e29833e82fe39d89ba3956df030593b37001b00d9ce26b9f54b52",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_count": 218
+        },
+        {
+          "filename": "Artificial intelligence Unit 3.pdf",
+          "status": "ok",
+          "sha256": "cf03faf52ffe8b9d1e79c3ed89af9e9a8451375ea56d4a5987671ceb588a7b85",
+          "doc_id": "doc-cf03faf52ffe8b9d",
+          "page_count": 15
+        },
+        {
+          "filename": "chapter-1-what-is-ai.pdf",
+          "status": "ok",
+          "sha256": "618197ee30f1860b5034aaccea6bf1854e84a2d3785f5cddaecf392feb206ab9",
+          "doc_id": "doc-618197ee30f1860b",
+          "page_count": 17
+        },
+        {
+          "filename": "chapter8.pdf",
+          "status": "ok",
+          "sha256": "79fa84f36b09d406cbdd849487ed80f579726508354e9903a6272d6243adb79b",
+          "doc_id": "doc-79fa84f36b09d406",
+          "page_count": 28
+        },
+        {
+          "filename": "CT601-N Artificial Intelligence.pdf",
+          "status": "duplicate",
+          "sha256": "34db5d1f2eaf04ad3f8ef83ca0216e4df4b43a9ae42a79078298ef192e010aa0",
+          "doc_id": "doc-34db5d1f2eaf04ad",
+          "page_count": 4
+        },
+        {
+          "filename": "heuristicsearchtechniques-160509111230.pdf",
+          "status": "ok",
+          "sha256": "f56919665c12d976bab691a068f6820d45fa88b10cc39d6675cc443f214d74db",
+          "doc_id": "doc-f56919665c12d976",
+          "page_count": 22
+        },
+        {
+          "filename": "intelligent agent.pdf",
+          "status": "ok",
+          "sha256": "7f536c98f5cdcfaed74c62f7390aac14b75fde3f9140203582d300860e70e685",
+          "doc_id": "doc-7f536c98f5cdcfae",
+          "page_count": 40
+        },
+        {
+          "filename": "intro-prol.pdf",
+          "status": "ok",
+          "sha256": "16a069b714cc1dd8693aa150667e0d9d88b9da856bb386205753d9d81d16832a",
+          "doc_id": "doc-16a069b714cc1dd8",
+          "page_count": 22
+        },
+        {
+          "filename": "lecture-21problemreductionsearchaostarsearch-170201145134.pdf",
+          "status": "ok",
+          "sha256": "53e42e3a6b0e21157a6b04de87bdbfb7b4b4469c58a8de5d61f8f19319b9b158",
+          "doc_id": "doc-53e42e3a6b0e2115",
+          "page_count": 16
+        },
+        {
+          "filename": "lecture1423725949.pdf",
+          "status": "ok",
+          "sha256": "edcfced148cb164c16e3321be7a69250f5be257fc39a46bbaa5baaabcf1085ff",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_count": 159
+        },
+        {
+          "filename": "lecture1428643004.pdf",
+          "status": "ok",
+          "sha256": "c7543ae6fbea1f230433122d81e8f085757b1a6df3303bd97cd874287f1620a5",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_count": 213
+        },
+        {
+          "filename": "LPNchapter1.pdf",
+          "status": "ok",
+          "sha256": "ca69f325be0598d6857db47aed5c6d5b0879662e88193b441bd18f0640291261",
+          "doc_id": "doc-ca69f325be0598d6",
+          "page_count": 76
+        },
+        {
+          "filename": "LPNchapter10.pdf",
+          "status": "ok",
+          "sha256": "70d6ac9ff84b13156364043bb6076501fcd519141f1898650e9f6128f0d3625e",
+          "doc_id": "doc-70d6ac9ff84b1315",
+          "page_count": 61
+        },
+        {
+          "filename": "LPNchapter11.pdf",
+          "status": "ok",
+          "sha256": "06286ae0da0280a9a39235c72cc76faf5e38e21773831b58c585f9009955c7b1",
+          "doc_id": "doc-06286ae0da0280a9",
+          "page_count": 51
+        },
+        {
+          "filename": "LPNchapter12.pdf",
+          "status": "ok",
+          "sha256": "b88b96b318520f5ca4d01277c64fb9edf05bce65fedc10cd31b778cf0ff9e801",
+          "doc_id": "doc-b88b96b318520f5c",
+          "page_count": 38
+        },
+        {
+          "filename": "LPNchapter2.pdf",
+          "status": "ok",
+          "sha256": "f37e10683c41b215e5174e00c450f444888ebdca463ca9d1196927a13e034970",
+          "doc_id": "doc-f37e10683c41b215",
+          "page_count": 63
+        },
+        {
+          "filename": "LPNchapter3.pdf",
+          "status": "ok",
+          "sha256": "e145e053bc45f7189b3469cba4987257aeb20be52f3071e12cebb87f7149f5c1",
+          "doc_id": "doc-e145e053bc45f718",
+          "page_count": 45
+        },
+        {
+          "filename": "LPNchapter4.pdf",
+          "status": "ok",
+          "sha256": "65e86804a218336a1ce24dcd447a5a7957e2028185d7387f27b421569a8fb72a",
+          "doc_id": "doc-65e86804a218336a",
+          "page_count": 52
+        },
+        {
+          "filename": "LPNchapter5.pdf",
+          "status": "ok",
+          "sha256": "638ae3d482e9fe8988dc9461873eca99ff04d838347ea3d459c82992e59b2436",
+          "doc_id": "doc-638ae3d482e9fe89",
+          "page_count": 57
+        },
+        {
+          "filename": "LPNchapter6.pdf",
+          "status": "ok",
+          "sha256": "21997af2ec815781d3ef5653fe9e5035cfa5fb4893b5b176ddf5b6adb619a9ef",
+          "doc_id": "doc-21997af2ec815781",
+          "page_count": 43
+        },
+        {
+          "filename": "LPNchapter7.pdf",
+          "status": "ok",
+          "sha256": "c6e49150ec69eade6426262a41cb0c813997355ecc6a1607075711407fd22fc8",
+          "doc_id": "doc-c6e49150ec69eade",
+          "page_count": 44
+        },
+        {
+          "filename": "LPNchapter8.pdf",
+          "status": "ok",
+          "sha256": "2fcfaa668f176e4a6e37dea20641ac67bc1024446208bbd5cd3181afb0225eb8",
+          "doc_id": "doc-2fcfaa668f176e4a",
+          "page_count": 30
+        },
+        {
+          "filename": "LPNchapter9.pdf",
+          "status": "ok",
+          "sha256": "39eabe3c4bad03429d4f8b3301779e7c19e5147bc36965211946ce3af4c16a96",
+          "doc_id": "doc-39eabe3c4bad0342",
+          "page_count": 45
+        },
+        {
+          "filename": "min ma, alpha beta.pdf",
+          "status": "ok",
+          "sha256": "b0564ad511c6800d608aff10e0d9101a4d43fc0df1408213f3d4b601ee97827d",
+          "doc_id": "doc-b0564ad511c6800d",
+          "page_count": 6
+        },
+        {
+          "filename": "Ontology and RDF.pdf",
+          "status": "ok",
+          "sha256": "a0c83cb1270409f1b2e5bb87081600dbf82753fd988fc76c04afff48f53fcc8f",
+          "doc_id": "doc-a0c83cb1270409f1",
+          "page_count": 5
+        },
+        {
+          "filename": "pdf-110415085910-phpapp02.pdf",
+          "status": "ok",
+          "sha256": "634b7b87cfd479c2b7cfa94d004cd368f50d3149f87d1b036cda5840a17e091e",
+          "doc_id": "doc-634b7b87cfd479c2",
+          "page_count": 4
+        },
+        {
+          "filename": "Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf",
+          "status": "ok",
+          "sha256": "1c283bba01243c5b35892ff749d62b32305942d8390f594cb5791e9fdfb903e3",
+          "doc_id": "doc-1c283bba01243c5b",
+          "page_count": 19
+        },
+        {
+          "filename": "prolongtutorial-130429192152-phpapp01.pdf",
+          "status": "ok",
+          "sha256": "cfa70858bb14ccfc2290e56f00a33dc2092f812ff66dfc3f9d6b7a980a903091",
+          "doc_id": "doc-cfa70858bb14ccfc",
+          "page_count": 62
+        },
+        {
+          "filename": "swi.pdf",
+          "status": "ok",
+          "sha256": "8e3e2d6e602481f7cf4409d7b1497846d16b830a52da1f8f22986d4348430778",
+          "doc_id": "doc-8e3e2d6e602481f7",
+          "page_count": 7
+        },
+        {
+          "filename": "Unit 2.pdf",
+          "status": "ok",
+          "sha256": "807f07e84820363a6b17081c051e1fc9682b2036b3fb39f68708005e73855d93",
+          "doc_id": "doc-807f07e84820363a",
+          "page_count": 10
+        },
+        {
+          "filename": "Unit 3.pdf",
+          "status": "ok",
+          "sha256": "9601789d00cf60046ff1613035b9831ea9733c81957140bfab350e4ac68a890b",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_count": 39
+        },
+        {
+          "filename": "Unit 4.pdf",
+          "status": "ok",
+          "sha256": "5465758a7dcf9482283253ad61f4f6120b4eaa4f59c932ee4ab114ab681652d9",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_count": 21
+        },
+        {
+          "filename": "VISUAL PROLOG_BeginnersGuide.pdf",
+          "status": "ok",
+          "sha256": "6a4c7f17c5ebeee5195bc55c0b4cf6d2cf8ae6a5e98f2febed92bb1fb9a2120e",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_count": 275
+        }
+      ],
+      "changed": true
+    }
+  ],
+  "indexed_docs": [
+    {
+      "dir": "corpus root",
+      "doc_id": "doc-9a5da349b64a24e5",
+      "filename": "AI project.pdf",
+      "sha256": "9a5da349b64a24e5",
+      "status": "ok",
+      "page_count": 4,
+      "chunk_count": 14
+    },
+    {
+      "dir": "corpus root",
+      "doc_id": "doc-f7d42788977e2983",
+      "filename": "Artificial Intelligence Notes.pdf",
+      "sha256": "f7d42788977e2983",
+      "status": "ok",
+      "page_count": 218,
+      "chunk_count": 218
+    },
+    {
+      "dir": "corpus root",
+      "doc_id": "doc-34db5d1f2eaf04ad",
+      "filename": "CT601-N Artificial Intelligence.pdf",
+      "sha256": "34db5d1f2eaf04ad",
+      "status": "ok",
+      "page_count": 4,
+      "chunk_count": 22
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-8daf20b90a681520",
+      "filename": "164_ai.docx.pdf",
+      "sha256": "8daf20b90a681520",
+      "status": "ok",
+      "page_count": 20,
+      "chunk_count": 20
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-949e9a6ffec58b54",
+      "filename": "AI CH 5.pdf",
+      "sha256": "949e9a6ffec58b54",
+      "status": "ok",
+      "page_count": 39,
+      "chunk_count": 52
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-49e039ddad416b40",
+      "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+      "sha256": "49e039ddad416b40",
+      "status": "ok",
+      "page_count": 63,
+      "chunk_count": 171
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-db2335d9dfd4667f",
+      "filename": "AI Unit-2.pdf",
+      "sha256": "db2335d9dfd4667f",
+      "status": "ok",
+      "page_count": 8,
+      "chunk_count": 11
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-4d5bc9885ba8e4d9",
+      "filename": "AI(FAM)_Mid_Sem_Question_Bank.pdf",
+      "sha256": "4d5bc9885ba8e4d9",
+      "status": "ok",
+      "page_count": 2,
+      "chunk_count": 10
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-c3a7b897e325725b",
+      "filename": "AI_darshan.pdf",
+      "sha256": "c3a7b897e325725b",
+      "status": "ok",
+      "page_count": 117,
+      "chunk_count": 528
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-b464bf193c2468a4",
+      "filename": "AI_Extra Remaining Topics .pdf",
+      "sha256": "b464bf193c2468a4",
+      "status": "ok",
+      "page_count": 52,
+      "chunk_count": 63
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-c3bf0c1b9141ffbb",
+      "filename": "AI_MID papers-2018.pdf",
+      "sha256": "c3bf0c1b9141ffbb",
+      "status": "ok",
+      "page_count": 3,
+      "chunk_count": 3
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-a4a74eda6f3e76a8",
+      "filename": "All.pdf",
+      "sha256": "a4a74eda6f3e76a8",
+      "status": "ok",
+      "page_count": 112,
+      "chunk_count": 111
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-f7d42788977e2983",
+      "filename": "Artificial Intelligence Notes.pdf",
+      "sha256": "f7d42788977e2983",
+      "status": "duplicate",
+      "page_count": 218,
+      "chunk_count": 218
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-cf03faf52ffe8b9d",
+      "filename": "Artificial intelligence Unit 3.pdf",
+      "sha256": "cf03faf52ffe8b9d",
+      "status": "ok",
+      "page_count": 15,
+      "chunk_count": 40
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-618197ee30f1860b",
+      "filename": "chapter-1-what-is-ai.pdf",
+      "sha256": "618197ee30f1860b",
+      "status": "ok",
+      "page_count": 17,
+      "chunk_count": 16
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-79fa84f36b09d406",
+      "filename": "chapter8.pdf",
+      "sha256": "79fa84f36b09d406",
+      "status": "ok",
+      "page_count": 28,
+      "chunk_count": 28
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-34db5d1f2eaf04ad",
+      "filename": "CT601-N Artificial Intelligence.pdf",
+      "sha256": "34db5d1f2eaf04ad",
+      "status": "duplicate",
+      "page_count": 4,
+      "chunk_count": 22
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-f56919665c12d976",
+      "filename": "heuristicsearchtechniques-160509111230.pdf",
+      "sha256": "f56919665c12d976",
+      "status": "ok",
+      "page_count": 22,
+      "chunk_count": 22
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-7f536c98f5cdcfae",
+      "filename": "intelligent agent.pdf",
+      "sha256": "7f536c98f5cdcfae",
+      "status": "ok",
+      "page_count": 40,
+      "chunk_count": 40
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-16a069b714cc1dd8",
+      "filename": "intro-prol.pdf",
+      "sha256": "16a069b714cc1dd8",
+      "status": "ok",
+      "page_count": 22,
+      "chunk_count": 22
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-53e42e3a6b0e2115",
+      "filename": "lecture-21problemreductionsearchaostarsearch-170201145134.pdf",
+      "sha256": "53e42e3a6b0e2115",
+      "status": "ok",
+      "page_count": 16,
+      "chunk_count": 16
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-edcfced148cb164c",
+      "filename": "lecture1423725949.pdf",
+      "sha256": "edcfced148cb164c",
+      "status": "ok",
+      "page_count": 159,
+      "chunk_count": 298
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-c7543ae6fbea1f23",
+      "filename": "lecture1428643004.pdf",
+      "sha256": "c7543ae6fbea1f23",
+      "status": "ok",
+      "page_count": 213,
+      "chunk_count": 692
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-ca69f325be0598d6",
+      "filename": "LPNchapter1.pdf",
+      "sha256": "ca69f325be0598d6",
+      "status": "ok",
+      "page_count": 76,
+      "chunk_count": 114
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-70d6ac9ff84b1315",
+      "filename": "LPNchapter10.pdf",
+      "sha256": "70d6ac9ff84b1315",
+      "status": "ok",
+      "page_count": 61,
+      "chunk_count": 107
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-06286ae0da0280a9",
+      "filename": "LPNchapter11.pdf",
+      "sha256": "06286ae0da0280a9",
+      "status": "ok",
+      "page_count": 51,
+      "chunk_count": 117
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-b88b96b318520f5c",
+      "filename": "LPNchapter12.pdf",
+      "sha256": "b88b96b318520f5c",
+      "status": "ok",
+      "page_count": 38,
+      "chunk_count": 69
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-f37e10683c41b215",
+      "filename": "LPNchapter2.pdf",
+      "sha256": "f37e10683c41b215",
+      "status": "ok",
+      "page_count": 63,
+      "chunk_count": 113
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-e145e053bc45f718",
+      "filename": "LPNchapter3.pdf",
+      "sha256": "e145e053bc45f718",
+      "status": "ok",
+      "page_count": 45,
+      "chunk_count": 71
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-65e86804a218336a",
+      "filename": "LPNchapter4.pdf",
+      "sha256": "65e86804a218336a",
+      "status": "ok",
+      "page_count": 52,
+      "chunk_count": 72
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-638ae3d482e9fe89",
+      "filename": "LPNchapter5.pdf",
+      "sha256": "638ae3d482e9fe89",
+      "status": "ok",
+      "page_count": 57,
+      "chunk_count": 111
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-21997af2ec815781",
+      "filename": "LPNchapter6.pdf",
+      "sha256": "21997af2ec815781",
+      "status": "ok",
+      "page_count": 43,
+      "chunk_count": 55
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-c6e49150ec69eade",
+      "filename": "LPNchapter7.pdf",
+      "sha256": "c6e49150ec69eade",
+      "status": "ok",
+      "page_count": 44,
+      "chunk_count": 55
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-2fcfaa668f176e4a",
+      "filename": "LPNchapter8.pdf",
+      "sha256": "2fcfaa668f176e4a",
+      "status": "ok",
+      "page_count": 30,
+      "chunk_count": 64
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-39eabe3c4bad0342",
+      "filename": "LPNchapter9.pdf",
+      "sha256": "39eabe3c4bad0342",
+      "status": "ok",
+      "page_count": 45,
+      "chunk_count": 69
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-b0564ad511c6800d",
+      "filename": "min ma, alpha beta.pdf",
+      "sha256": "b0564ad511c6800d",
+      "status": "ok",
+      "page_count": 6,
+      "chunk_count": 7
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-a0c83cb1270409f1",
+      "filename": "Ontology and RDF.pdf",
+      "sha256": "a0c83cb1270409f1",
+      "status": "ok",
+      "page_count": 5,
+      "chunk_count": 5
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-634b7b87cfd479c2",
+      "filename": "pdf-110415085910-phpapp02.pdf",
+      "sha256": "634b7b87cfd479c2",
+      "status": "ok",
+      "page_count": 4,
+      "chunk_count": 15
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-1c283bba01243c5b",
+      "filename": "Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf",
+      "sha256": "1c283bba01243c5b",
+      "status": "ok",
+      "page_count": 19,
+      "chunk_count": 19
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-cfa70858bb14ccfc",
+      "filename": "prolongtutorial-130429192152-phpapp01.pdf",
+      "sha256": "cfa70858bb14ccfc",
+      "status": "ok",
+      "page_count": 62,
+      "chunk_count": 467
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-8e3e2d6e602481f7",
+      "filename": "swi.pdf",
+      "sha256": "8e3e2d6e602481f7",
+      "status": "ok",
+      "page_count": 7,
+      "chunk_count": 10
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-807f07e84820363a",
+      "filename": "Unit 2.pdf",
+      "sha256": "807f07e84820363a",
+      "status": "ok",
+      "page_count": 10,
+      "chunk_count": 87
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-9601789d00cf6004",
+      "filename": "Unit 3.pdf",
+      "sha256": "9601789d00cf6004",
+      "status": "ok",
+      "page_count": 39,
+      "chunk_count": 196
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-5465758a7dcf9482",
+      "filename": "Unit 4.pdf",
+      "sha256": "5465758a7dcf9482",
+      "status": "ok",
+      "page_count": 21,
+      "chunk_count": 88
+    },
+    {
+      "dir": "ARTIFICIAL INTELLIGENCE",
+      "doc_id": "doc-6a4c7f17c5ebeee5",
+      "filename": "VISUAL PROLOG_BeginnersGuide.pdf",
+      "sha256": "6a4c7f17c5ebeee5",
+      "status": "ok",
+      "page_count": 275,
+      "chunk_count": 369
+    }
+  ],
+  "n_unique_docs": 43,
+  "n_chunks_upserted": 4917,
+  "cross_level_duplicate_entries": 2,
+  "extraction_errors": [],
+  "rejected_files": [],
+  "user_notes": {
+    "baseline_count": 63,
+    "after_count": 63,
+    "ids_unchanged": true
+  },
+  "document_note_count": 4677,
+  "determinism": {
+    "reimport_all_duplicate": true,
+    "index_hash_before": "b056b0d918e43a64",
+    "index_hash_after": "b056b0d918e43a64",
+    "manifest_hash_before": "468bbf4975134941",
+    "manifest_hash_after": "468bbf4975134941",
+    "unchanged": true
+  }
+}

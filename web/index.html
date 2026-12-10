@@ -3,52 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RYUKAI Mark 5.8 Study Assistant</title>
+    <title>RYUKAI Study Desk</title>
     <link rel="stylesheet" href="/web/style.css">
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>RYUKAI Mark 5.8 Study Assistant</h1>
+            <h1>RYUKAI Study Desk</h1>
             <div class="status-bar">
                 <span id="status">Connecting...</span>
             </div>
         </header>
 
-        <main>
-            <section class="chat-section">
-                <div id="messages" class="messages" role="log" aria-live="polite"></div>
-            </section>
+        <div class="layout">
+            <nav class="sidebar" aria-label="Sections">
+                <button class="nav-btn" data-view="study" aria-current="page">AI Study</button>
+                <button class="nav-btn" data-view="documents">Documents</button>
+                <button class="nav-btn" data-view="notes">My Notes</button>
+                <button class="nav-btn" data-view="about">About</button>
+            </nav>
 
-            <section class="input-section">
-                <form id="chat-form" class="chat-form">
-                    <input
-                        type="text"
-                        id="question-input"
-                        class="question-input"
-                        placeholder="Ask a question..."
-                        maxlength="500"
-                        autocomplete="off"
-                        required
-                    >
-                    <button type="submit" id="send-btn" class="send-btn" disabled>Send</button>
-                </form>
-                <div class="input-hint">
-                    Press Enter to send • Max 500 characters
-                </div>
-            </section>
+            <main>
+                <section id="view-study" class="view">
+                    <div id="subject-info" class="subject-info" role="status">Loading subject...</div>
 
-            <section class="notes-section">
-                <details class="notes-panel">
-                    <summary>Study Notes</summary>
+                    <section class="chat-section">
+                        <div id="messages" class="messages" role="log" aria-live="polite"></div>
+                    </section>
+
+                    <section class="input-section">
+                        <form id="chat-form" class="chat-form">
+                            <input
+                                type="text"
+                                id="question-input"
+                                class="question-input"
+                                placeholder="Ask a question..."
+                                maxlength="500"
+                                autocomplete="off"
+                                required
+                            >
+                            <button type="submit" id="send-btn" class="send-btn" disabled>Send</button>
+                        </form>
+                        <div class="input-hint">
+                            Press Enter to send • Max 500 characters
+                        </div>
+                    </section>
+                </section>
+
+                <section id="view-documents" class="view" hidden>
+                    <h2>Documents</h2>
+                    <p id="documents-summary" class="view-summary">Loading documents...</p>
+                    <ul id="documents-list" class="documents-list"></ul>
+                    <p id="documents-empty" class="empty-state" hidden>No documents imported yet.</p>
+                </section>
+
+                <section id="view-notes" class="view" hidden>
+                    <h2>My Notes</h2>
                     <div class="notes-toolbar">
                         <button id="add-note-btn" class="btn btn-primary">Add Note</button>
                         <input type="text" id="notes-search" class="notes-search" placeholder="Search notes...">
                     </div>
                     <ul id="notes-list" class="notes-list"></ul>
-                </details>
-            </section>
-        </main>
+                </section>
+
+                <section id="view-about" class="view" hidden>
+                    <h2>About</h2>
+                    <div class="about-text">
+                        <p>RYUKAI is a local, offline study assistant. Ask a question and it
+                        searches your imported study material; answers show the source
+                        document and page. No cloud services are used.</p>
+                        <h3>Data locations</h3>
+                        <ul>
+                            <li>Personal notes: <code>~/.ryukai/notes/</code></li>
+                            <li>Imported documents: <code>~/.ryukai/docstore/</code></li>
+                            <li>Source PDFs: <code>data/import/</code> (read-only)</li>
+                        </ul>
+                        <h3>Starting and stopping</h3>
+                        <p>Start with <code>start-ryukai.bat</code> (or
+                        <code>python src/study_assistant.py</code>). Open
+                        <code>http://127.0.0.1:8765/</code>. Stop with Ctrl+C in the terminal.
+                        If the port is busy, start with <code>--port 8766</code> and open that
+                        address instead.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
     </div>
 
     <!-- Add Note Modal -->

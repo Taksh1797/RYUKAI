@@ -1,0 +1,42 @@
+{
+  "name": "mark5_11_ct601 retrieval eval",
+  "subject": "CT601-N Artificial Intelligence (Semester VI, 4 credits, 150 marks)",
+  "source_doc": "data/import/CT601-N/CT601-N Artificial Intelligence.pdf",
+  "verified_by": "manual read of all 4 extracted syllabus pages (run_eval prints none; pages were read via src.document_ingest in this session)",
+  "no_leakage": "query text contains no filenames, chunk IDs or doc IDs",
+  "categories": {
+    "definitions": "direct definition of a term from the syllabus",
+    "concept_explanations": "explain a syllabus concept",
+    "algorithm_steps": "procedures / listed techniques for a topic",
+    "algorithm_comparisons": "compare related techniques",
+    "short_technical": "short factual lookups (weightage, hours, names)",
+    "nl_paraphrases": "natural-language rephrasings",
+    "long_descriptive": "list / describe requests",
+    "similar_terminology": "terms that differ only in phrasing from the source",
+    "absent_answer": "topic genuinely not in the syllabus (expected: no result)"
+  },
+  "queries": [
+    {"id": "q01", "cat": "definitions", "q": "What is PEAS representation for an agent", "answerable": true, "expected_pages": [2]},
+    {"id": "q02", "cat": "definitions", "q": "Define rational agent", "answerable": true, "expected_pages": [2]},
+    {"id": "q03", "cat": "concept_explanations", "q": "What are agent environments in AI", "answerable": true, "expected_pages": [2]},
+    {"id": "q04", "cat": "concept_explanations", "q": "What are frames and ontology in knowledge engineering", "answerable": true, "expected_pages": [2]},
+    {"id": "q05", "cat": "concept_explanations", "q": "Which NPTEL course is recommended as an e-resource", "answerable": true, "expected_pages": [3]},
+    {"id": "q06", "cat": "algorithm_steps", "q": "List the search techniques covered in Problem Spaces and Search unit", "answerable": true, "expected_pages": [2]},
+    {"id": "q07", "cat": "algorithm_steps", "q": "What is the purpose of cut and fail predicates in the Prolog experiments", "answerable": true, "expected_pages": [4]},
+    {"id": "q08", "cat": "algorithm_comparisons", "q": "Compare uninformed and informed search techniques", "answerable": true, "expected_pages": [2]},
+    {"id": "q09", "cat": "short_technical", "q": "What is alpha-beta pruning", "answerable": true, "expected_pages": [2]},
+    {"id": "q10", "cat": "short_technical", "q": "What is the weightage of the Knowledge and Reasoning unit", "answerable": true, "expected_pages": [2]},
+    {"id": "q11", "cat": "short_technical", "q": "What are the total theory and lab hours for this course", "answerable": true, "expected_pages": [1]},
+    {"id": "q12", "cat": "nl_paraphrases", "q": "Tell me what students should be able to do after this course", "answerable": true, "expected_pages": [1, 3]},
+    {"id": "q13", "cat": "long_descriptive", "q": "List all the laboratory experiments included in this course", "answerable": true, "expected_pages": [4]},
+    {"id": "q14", "cat": "similar_terminology", "q": "Explain the difference between forward and backward chaining", "answerable": true, "expected_pages": [2]},
+    {"id": "q15", "cat": "similar_terminology", "q": "What is unification in first order logic", "answerable": true, "expected_pages": [2, 4]},
+    {"id": "u01", "cat": "absent_answer", "q": "What is quantum entanglement", "answerable": false, "expected_pages": []},
+    {"id": "u02", "cat": "absent_answer", "q": "How does backpropagation work in neural networks", "answerable": false, "expected_pages": []},
+    {"id": "u03", "cat": "absent_answer", "q": "What is a Markov decision process", "answerable": false, "expected_pages": []},
+    {"id": "u04", "cat": "absent_answer", "q": "Explain reinforcement learning", "answerable": false, "expected_pages": []},
+    {"id": "u05", "cat": "absent_answer", "q": "What is a SQL join operation", "answerable": false, "expected_pages": []},
+    {"id": "u06", "cat": "absent_answer", "q": "What are the rules of chess in Prolog", "answerable": false, "expected_pages": []},
+    {"id": "u07", "cat": "absent_answer", "q": "How do convolutional neural networks recognize images", "answerable": false, "expected_pages": []}
+  ]
+}

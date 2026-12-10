@@ -1,0 +1,1223 @@
+[
+ {
+  "rel_path": "901470_Chap1.ppt",
+  "size": 1912832,
+  "sha256": "c7039cb67c984a1b96bca7ff1ff7572d0b88c09a309c37beac36472015fef8ef",
+  "type": "ppt",
+  "hint": "unit1"
+ },
+ {
+  "rel_path": "AI project.pdf",
+  "size": 41038,
+  "sha256": "9a5da349b64a24e52fcd423b7ef92f660f764bbcd4b0c78bca32b4d10dd52686",
+  "type": "pdf",
+  "hint": "project",
+  "pdf": {
+   "status": "ok",
+   "page_count": 4,
+   "encrypted": false,
+   "extract_chars": 4318,
+   "first_page_chars": 1329,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/01bkb03p.ppt",
+  "size": 636416,
+  "sha256": "74706563af9138745a339c3f52ae0402fa1545cb63583258c7329d155021f7cf",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/164_ai.docx.pdf",
+  "size": 2076834,
+  "sha256": "8daf20b90a681520579831396c6ac9eee6cff177a40379471ac061e55bae2e69",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 20,
+   "encrypted": false,
+   "extract_chars": 12516,
+   "first_page_chars": 155,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/20BECE30164_AIPrac.docx",
+  "size": 204257,
+  "sha256": "bdbbdf542798e7cdaf3260ed31286c28a21eac79982294c2d7f083d710d4437e",
+  "type": "docx",
+  "hint": "lab"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/34-state-space.ppt",
+  "size": 360448,
+  "sha256": "879d1ce59e71e09b068691475dbef711891b72b2f751d234bd3a07bbf03c59cd",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/901470_Chap1.ppt",
+  "size": 1912832,
+  "sha256": "c7039cb67c984a1b96bca7ff1ff7572d0b88c09a309c37beac36472015fef8ef",
+  "type": "ppt",
+  "hint": "unit1"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/adversarialsearch-140110231437-phpapp02.pptx",
+  "size": 1571817,
+  "sha256": "d0e04be43b466cd5c35abb9abad7a89e56a909b41d5034b1e8ad5805afc9671a",
+  "type": "pptx",
+  "hint": "unit-notes, topic, unit140110231437"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/adversarialsearch-150314153957-conversion-gate01.pptx",
+  "size": 236347,
+  "sha256": "a502844773f1ae51c6084882362e6efb133b9056a0b437133b12af864626dfaf",
+  "type": "pptx",
+  "hint": "unit-notes, topic, unit150314153957"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI ch 5 doc.pdf",
+  "size": 3929362,
+  "sha256": "e870b846106f3c64534a5136e894f5c13e450f9e6f2e181d2dfaa626660e1083",
+  "type": "pdf",
+  "hint": "unit5",
+  "pdf": {
+   "status": "ok",
+   "page_count": 7,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI CH 5.docx",
+  "size": 906935,
+  "sha256": "19bd4a5ae5694ebf54ca9cf3bd193344cae503e955652a72ca2598ba03479f64",
+  "type": "docx",
+  "hint": "unit5"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI CH 5.pdf",
+  "size": 1031612,
+  "sha256": "949e9a6ffec58b54b68f32d3a07750c7c92bda5f6280d398c2a2880a01303d84",
+  "type": "pdf",
+  "hint": "unit5",
+  "pdf": {
+   "status": "ok",
+   "page_count": 39,
+   "encrypted": false,
+   "extract_chars": 44446,
+   "first_page_chars": 4,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+  "size": 6030704,
+  "sha256": "49e039ddad416b400e2bed2a8212dc240c2bb6b52d5e7815d55695a07c28beb6",
+  "type": "pdf",
+  "hint": "prolog",
+  "pdf": {
+   "status": "ok",
+   "page_count": 63,
+   "encrypted": false,
+   "extract_chars": 20421,
+   "first_page_chars": 75,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI KSV FINAL PAPER-APRIL 2019.doc",
+  "size": 892928,
+  "sha256": "440aca85e15b6e3fb8cd272fd20d119840960a84b103acc010be37c1dce96415",
+  "type": "doc",
+  "hint": "exam-paper"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI KSV FINAL PAPER-OCT 2019.doc",
+  "size": 893952,
+  "sha256": "d4949af5c32bd25293f38a17e194b0dd964c0da510705c6154aa7fc9268e6ec5",
+  "type": "doc",
+  "hint": "exam-paper"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI KSV MID-REM PAPER-APRIL 2019.doc",
+  "size": 89600,
+  "sha256": "8ff73587d26cb56d37de3d36653a1426628f88796929189404fe04f5778eb297",
+  "type": "doc",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI KSV MID-SEM PAPER-MAR 2019.doc",
+  "size": 87040,
+  "sha256": "e69313f0569227e47be07d7997ee743c6b0161278b5c08e139935dc5b16b9057",
+  "type": "doc",
+  "hint": "exam-paper"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI QUESTION BANK.docx",
+  "size": 23788,
+  "sha256": "5411d3c78498784157defc9940c984a094bb3f565f3049f6a68a0f91f438334f",
+  "type": "docx",
+  "hint": "question-bank"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI Unit 1.pptx",
+  "size": 4257698,
+  "sha256": "c4f7a66bb188565e0e0baa13115b615671937156103594edb918efab19a582de",
+  "type": "pptx",
+  "hint": "unit-notes, unit1"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI Unit-2.pdf",
+  "size": 226335,
+  "sha256": "db2335d9dfd4667f5068940c2941b2bae5bb7798dab69b50bd858be42e60bc9d",
+  "type": "pdf",
+  "hint": "unit-notes, unit2",
+  "pdf": {
+   "status": "ok",
+   "page_count": 8,
+   "encrypted": false,
+   "extract_chars": 9214,
+   "first_page_chars": 1094,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI(FAM)_Mid_Sem_Question_Bank.pdf",
+  "size": 317619,
+  "sha256": "4d5bc9885ba8e4d97785ef25224e19fa21a6267e5da9b372aaa7b0519c51424f",
+  "type": "pdf",
+  "hint": "question-bank",
+  "pdf": {
+   "status": "ok",
+   "page_count": 2,
+   "encrypted": false,
+   "extract_chars": 3131,
+   "first_page_chars": 2106,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI.5to8.pdf",
+  "size": 3466987,
+  "sha256": "432c618bc2a45aaffea6d21d482dcaaf508d9872bcf5446a86bd9eb159de066e",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 10,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_darshan.pdf",
+  "size": 2293551,
+  "sha256": "c3a7b897e325725b193d273a711e5b3ee75bbeb58e48bacb27f7c4bb9633edb0",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 117,
+   "encrypted": true,
+   "extract_chars": 221080,
+   "first_page_chars": 2352,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_Extra Remaining Topics .pdf",
+  "size": 3087547,
+  "sha256": "b464bf193c2468a4203945fb306315b9bb66527268ca4f5f59369f9e2e57072a",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 52,
+   "encrypted": false,
+   "extract_chars": 33494,
+   "first_page_chars": 1224,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_Final.pdf",
+  "size": 6123912,
+  "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 13,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_MID papers-2018.pdf",
+  "size": 1161504,
+  "sha256": "c3bf0c1b9141ffbbcb71467222ce4479b7f4c8fa03849bb9cb0e5106f1604ceb",
+  "type": "pdf",
+  "hint": "exam-paper",
+  "pdf": {
+   "status": "ok",
+   "page_count": 3,
+   "encrypted": false,
+   "extract_chars": 66,
+   "first_page_chars": 22,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_Mid.pdf",
+  "size": 432421,
+  "sha256": "fd9bdd1401a77d9400fe67dcb86f272ae403f201162d60c5f223a5519daa441a",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 1,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_midsyllabus.doc",
+  "size": 24064,
+  "sha256": "4751b0c7e26e5770a33f9001fa0a8bf3d951c08b961eda5a522733f17b4ce536",
+  "type": "doc",
+  "hint": "syllabus, lab"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_UNIT 4 Adversarial search and Game playing .pdf",
+  "size": 31370457,
+  "sha256": "e85c5591938ffe65a5c0013221e843bda5170b2610bf20d99c2a92af5e5aa4fc",
+  "type": "pdf",
+  "hint": "unit-notes, topic, unit4",
+  "pdf": {
+   "status": "ok",
+   "page_count": 21,
+   "encrypted": false,
+   "extract_chars": 11,
+   "first_page_chars": 1,
+   "sampled": true
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/AI_Unit 7 Introduction to Prolog .pdf",
+  "size": 76547503,
+  "sha256": "2c3a1d7473f5bd8162edb3ae9b162277f1c01a55944b8fb0cb9fe56de255c12e",
+  "type": "pdf",
+  "hint": "prolog, unit-notes, unit7",
+  "pdf": {
+   "status": "ok",
+   "page_count": 53,
+   "encrypted": false,
+   "extract_chars": 11,
+   "first_page_chars": 1,
+   "sampled": true
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/All.pdf",
+  "size": 10141365,
+  "sha256": "a4a74eda6f3e76a8fed8d56724221586c39e141c1192cb79199c5882af0f63c4",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 112,
+   "encrypted": false,
+   "extract_chars": 148794,
+   "first_page_chars": 1718,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Artificial Intelligence Notes.pdf",
+  "size": 3256301,
+  "sha256": "f7d42788977e29833e82fe39d89ba3956df030593b37001b00d9ce26b9f54b52",
+  "type": "pdf",
+  "hint": "unit-notes",
+  "pdf": {
+   "status": "ok",
+   "page_count": 218,
+   "encrypted": false,
+   "extract_chars": 58413,
+   "first_page_chars": 42,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Artificial intelligence Unit 3.pdf",
+  "size": 438436,
+  "sha256": "cf03faf52ffe8b9d1e79c3ed89af9e9a8451375ea56d4a5987671ceb588a7b85",
+  "type": "pdf",
+  "hint": "unit-notes, unit3",
+  "pdf": {
+   "status": "ok",
+   "page_count": 15,
+   "encrypted": false,
+   "extract_chars": 14437,
+   "first_page_chars": 921,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/artificial-intelligence-by-rich-and-knight.pdf",
+  "size": 13284511,
+  "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824",
+  "type": "pdf",
+  "hint": "book, unit-notes",
+  "pdf": {
+   "status": "ok",
+   "page_count": 123,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Astar.ppt",
+  "size": 136192,
+  "sha256": "258d3f367c59ef001a8e9bd99c599be28c7b2d82c9fd4cacd52e82bbfda02ce4",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/CE602 - Artificial Intelligence.pdf",
+  "size": 17605,
+  "sha256": "26736dc46215a4cac443abf8e81bc359e9ab697e417de3a0be265ad5bcf78251",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 3,
+   "encrypted": false,
+   "extract_chars": 4992,
+   "first_page_chars": 1477,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/CH(8)(AI)(20BECE30135).pdf",
+  "size": 5580539,
+  "sha256": "fc8d0b729559c5a049f149a4c0777e5f18f9fe28a3f10776f9cd63259e268e81",
+  "type": "pdf",
+  "hint": "unit-notes",
+  "pdf": {
+   "status": "ok",
+   "page_count": 10,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/ch3.ppt",
+  "size": 570368,
+  "sha256": "df56a3de7b44b2ef3f4eebc385e8726b7fa6c2917dbc1da1f59717ea817e4c37",
+  "type": "ppt",
+  "hint": "unit3"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/ChainingExamples.ppt",
+  "size": 124416,
+  "sha256": "f91e1723f22bbdde4c6d9d83fcd05f0a24bf4bc1ac91f8bbcf439f174fcc5558",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/chap 6.pdf",
+  "size": 3929362,
+  "sha256": "e870b846106f3c64534a5136e894f5c13e450f9e6f2e181d2dfaa626660e1083",
+  "type": "pdf",
+  "hint": "unit6",
+  "pdf": {
+   "status": "ok",
+   "page_count": 7,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/chapter-1-what-is-ai.pdf",
+  "size": 888301,
+  "sha256": "618197ee30f1860b5034aaccea6bf1854e84a2d3785f5cddaecf392feb206ab9",
+  "type": "pdf",
+  "hint": "unit-notes, unit1",
+  "pdf": {
+   "status": "ok",
+   "page_count": 17,
+   "encrypted": false,
+   "extract_chars": 7107,
+   "first_page_chars": 24,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/chapter03.ppt",
+  "size": 1101312,
+  "sha256": "ee17369cd1bb36d1e9db147f29a205cb36745b0bb3d1ec6bf1ea123942b4038b",
+  "type": "ppt",
+  "hint": "unit-notes, unit03"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/chapter04.ppt",
+  "size": 513536,
+  "sha256": "08f4e3e97b6b014f80d308bd55282d2eb9984b7b2b9d84a3dab7d577f02c9941",
+  "type": "ppt",
+  "hint": "unit-notes, unit04"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/chapter2.ppt",
+  "size": 347136,
+  "sha256": "f1724987a55c2bbc0c04890bd4d792b1ff82dc34de95b245fd999efb7c1b32d2",
+  "type": "ppt",
+  "hint": "unit-notes, unit2"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/chapter8.pdf",
+  "size": 96668,
+  "sha256": "79fa84f36b09d406cbdd849487ed80f579726508354e9903a6272d6243adb79b",
+  "type": "pdf",
+  "hint": "unit-notes, unit8",
+  "pdf": {
+   "status": "ok",
+   "page_count": 28,
+   "encrypted": false,
+   "extract_chars": 4897,
+   "first_page_chars": 49,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/cs344-lect1-intro-3jan08.ppt",
+  "size": 418816,
+  "sha256": "705a8f68575f8c977ca1468be30db18abf154d5b4ac3f28ee1f70b95350a4892",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/CT601-N Artificial Intelligence.pdf",
+  "size": 152125,
+  "sha256": "34db5d1f2eaf04ad3f8ef83ca0216e4df4b43a9ae42a79078298ef192e010aa0",
+  "type": "pdf",
+  "hint": "syllabus",
+  "pdf": {
+   "status": "ok",
+   "page_count": 4,
+   "encrypted": false,
+   "extract_chars": 7104,
+   "first_page_chars": 1748,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/CT601N Aprill 2022 exam paper.pdf",
+  "size": 263364,
+  "sha256": "a1ad598f66c898d0bea1e3de11b321ff2a7edb5fdfcfe3f7db3f92abd2034484",
+  "type": "pdf",
+  "hint": "syllabus",
+  "pdf": {
+   "status": "ok",
+   "page_count": 2,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/dklybwwmsgiiuknentlj-signature-1031a77d72df3ed7d6430add0af2758b605e646f84cd0a7f30af631620d6f668-poli-160513061232.pptx",
+  "size": 323673,
+  "sha256": "71a274137769687157a73fdaa4b2e01ba547ebe55d81361857ae01f0a0785cf5",
+  "type": "pptx",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/final submission assignment.docx",
+  "size": 714264,
+  "sha256": "fea071c0022620750695894b1341cf42efb63a0f797cf8f084bf58c135205f75",
+  "type": "docx",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/gameplayinginatrifiialintelligence-090406023741-phpapp02.ppt",
+  "size": 2313216,
+  "sha256": "0ac61b7aed4689623436d65298914e77ca1c6d29f310832522b31efbcdca359a",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/heuristicsearchtechniques-160509111230.pdf",
+  "size": 217424,
+  "sha256": "f56919665c12d976bab691a068f6820d45fa88b10cc39d6675cc443f214d74db",
+  "type": "pdf",
+  "hint": "topic",
+  "pdf": {
+   "status": "ok",
+   "page_count": 22,
+   "encrypted": false,
+   "extract_chars": 9975,
+   "first_page_chars": 27,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Hill Climbing Algorithm in Artificial Intelligence.docx",
+  "size": 701576,
+  "sha256": "4436dbee1b4b047ed5b3ba3bc362511b43df32a525d82d474be750411f79b02a",
+  "type": "docx",
+  "hint": "topic"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Hill_Climbing.pptx",
+  "size": 792736,
+  "sha256": "07f7941e7102d2320edc456cd8932b8fa31a73e79652c5a9738b3c48f94251c5",
+  "type": "pptx",
+  "hint": "topic"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/intelligent agent.pdf",
+  "size": 801365,
+  "sha256": "7f536c98f5cdcfaed74c62f7390aac14b75fde3f9140203582d300860e70e685",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 40,
+   "encrypted": false,
+   "extract_chars": 10918,
+   "first_page_chars": 30,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Intro-1-fall08.ppt",
+  "size": 677376,
+  "sha256": "3d6c925a4693cfa76308955b38ba21bfb7c78ada27f8fba24408b6027cf7edb6",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/intro-prol.pdf",
+  "size": 166556,
+  "sha256": "16a069b714cc1dd8693aa150667e0d9d88b9da856bb386205753d9d81d16832a",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 22,
+   "encrypted": false,
+   "extract_chars": 51133,
+   "first_page_chars": 2237,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/introductiontoprologfinal-131007230123-phpapp02.pptx",
+  "size": 310960,
+  "sha256": "5cdf1cad4f9be51858ffd20af1e3b3edf085267aaaa35e7b6caf62773397c837",
+  "type": "pptx",
+  "hint": "prolog"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/lec1.ppt",
+  "size": 117760,
+  "sha256": "c4a67d9c67bf96266e7de1f3c01afb0ad154900f707d5c5556c6b004da4cbd13",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/lecture-21problemreductionsearchaostarsearch-170201145134.pdf",
+  "size": 543788,
+  "sha256": "53e42e3a6b0e21157a6b04de87bdbfb7b4b4469c58a8de5d61f8f19319b9b158",
+  "type": "pdf",
+  "hint": "unit-notes, lecture, unit170201145134",
+  "pdf": {
+   "status": "ok",
+   "page_count": 16,
+   "encrypted": false,
+   "extract_chars": 3287,
+   "first_page_chars": 81,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/lecture1423725949.pdf",
+  "size": 3016421,
+  "sha256": "edcfced148cb164c16e3321be7a69250f5be257fc39a46bbaa5baaabcf1085ff",
+  "type": "pdf",
+  "hint": "lecture",
+  "pdf": {
+   "status": "ok",
+   "page_count": 159,
+   "encrypted": false,
+   "extract_chars": 267799,
+   "first_page_chars": 191,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/lecture1428643004.pdf",
+  "size": 2673533,
+  "sha256": "c7543ae6fbea1f230433122d81e8f085757b1a6df3303bd97cd874287f1620a5",
+  "type": "pdf",
+  "hint": "lecture",
+  "pdf": {
+   "status": "ok",
+   "page_count": 213,
+   "encrypted": false,
+   "extract_chars": 327747,
+   "first_page_chars": 456,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter1.pdf",
+  "size": 2067147,
+  "sha256": "ca69f325be0598d6857db47aed5c6d5b0879662e88193b441bd18f0640291261",
+  "type": "pdf",
+  "hint": "unit-notes, unit1",
+  "pdf": {
+   "status": "ok",
+   "page_count": 76,
+   "encrypted": false,
+   "extract_chars": 14467,
+   "first_page_chars": 19,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter10.pdf",
+  "size": 309088,
+  "sha256": "70d6ac9ff84b13156364043bb6076501fcd519141f1898650e9f6128f0d3625e",
+  "type": "pdf",
+  "hint": "unit-notes, unit10",
+  "pdf": {
+   "status": "ok",
+   "page_count": 61,
+   "encrypted": false,
+   "extract_chars": 17852,
+   "first_page_chars": 314,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter11.pdf",
+  "size": 433301,
+  "sha256": "06286ae0da0280a9a39235c72cc76faf5e38e21773831b58c585f9009955c7b1",
+  "type": "pdf",
+  "hint": "unit-notes, unit11",
+  "pdf": {
+   "status": "ok",
+   "page_count": 51,
+   "encrypted": false,
+   "extract_chars": 13546,
+   "first_page_chars": 215,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter12.pdf",
+  "size": 143896,
+  "sha256": "b88b96b318520f5ca4d01277c64fb9edf05bce65fedc10cd31b778cf0ff9e801",
+  "type": "pdf",
+  "hint": "unit-notes, unit12",
+  "pdf": {
+   "status": "ok",
+   "page_count": 38,
+   "encrypted": false,
+   "extract_chars": 11034,
+   "first_page_chars": 371,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter2.pdf",
+  "size": 296211,
+  "sha256": "f37e10683c41b215e5174e00c450f444888ebdca463ca9d1196927a13e034970",
+  "type": "pdf",
+  "hint": "unit-notes, unit2",
+  "pdf": {
+   "status": "ok",
+   "page_count": 63,
+   "encrypted": false,
+   "extract_chars": 15319,
+   "first_page_chars": 193,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter3.pdf",
+  "size": 615273,
+  "sha256": "e145e053bc45f7189b3469cba4987257aeb20be52f3071e12cebb87f7149f5c1",
+  "type": "pdf",
+  "hint": "unit-notes, unit3",
+  "pdf": {
+   "status": "ok",
+   "page_count": 45,
+   "encrypted": false,
+   "extract_chars": 8997,
+   "first_page_chars": 329,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter4.pdf",
+  "size": 651003,
+  "sha256": "65e86804a218336a1ce24dcd447a5a7957e2028185d7387f27b421569a8fb72a",
+  "type": "pdf",
+  "hint": "unit-notes, unit4",
+  "pdf": {
+   "status": "ok",
+   "page_count": 52,
+   "encrypted": false,
+   "extract_chars": 9742,
+   "first_page_chars": 253,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter5.pdf",
+  "size": 182363,
+  "sha256": "638ae3d482e9fe8988dc9461873eca99ff04d838347ea3d459c82992e59b2436",
+  "type": "pdf",
+  "hint": "unit-notes, unit5",
+  "pdf": {
+   "status": "ok",
+   "page_count": 57,
+   "encrypted": false,
+   "extract_chars": 16442,
+   "first_page_chars": 418,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter6.pdf",
+  "size": 186359,
+  "sha256": "21997af2ec815781d3ef5653fe9e5035cfa5fb4893b5b176ddf5b6adb619a9ef",
+  "type": "pdf",
+  "hint": "unit-notes, unit6",
+  "pdf": {
+   "status": "ok",
+   "page_count": 43,
+   "encrypted": false,
+   "extract_chars": 15692,
+   "first_page_chars": 257,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter7.pdf",
+  "size": 163882,
+  "sha256": "c6e49150ec69eade6426262a41cb0c813997355ecc6a1607075711407fd22fc8",
+  "type": "pdf",
+  "hint": "unit-notes, unit7",
+  "pdf": {
+   "status": "ok",
+   "page_count": 44,
+   "encrypted": false,
+   "extract_chars": 14358,
+   "first_page_chars": 348,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter8.pdf",
+  "size": 153248,
+  "sha256": "2fcfaa668f176e4a6e37dea20641ac67bc1024446208bbd5cd3181afb0225eb8",
+  "type": "pdf",
+  "hint": "unit-notes, unit8",
+  "pdf": {
+   "status": "ok",
+   "page_count": 30,
+   "encrypted": false,
+   "extract_chars": 12104,
+   "first_page_chars": 296,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/LPNchapter9.pdf",
+  "size": 197149,
+  "sha256": "39eabe3c4bad03429d4f8b3301779e7c19e5147bc36965211946ce3af4c16a96",
+  "type": "pdf",
+  "hint": "unit-notes, unit9",
+  "pdf": {
+   "status": "ok",
+   "page_count": 45,
+   "encrypted": false,
+   "extract_chars": 11871,
+   "first_page_chars": 305,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Mid semester assignment.docx ( AI).docx",
+  "size": 713953,
+  "sha256": "24922cbc8fe0c5ee5e489b5aee371b44c5f153145447a1427344611370d8ab8e",
+  "type": "docx",
+  "hint": "exam-paper"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/min ma, alpha beta.pdf",
+  "size": 416982,
+  "sha256": "b0564ad511c6800d608aff10e0d9101a4d43fc0df1408213f3d4b601ee97827d",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 6,
+   "encrypted": false,
+   "extract_chars": 4223,
+   "first_page_chars": 1332,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Ontology and RDF.pdf",
+  "size": 109822,
+  "sha256": "a0c83cb1270409f1b2e5bb87081600dbf82753fd988fc76c04afff48f53fcc8f",
+  "type": "pdf",
+  "hint": "reference",
+  "pdf": {
+   "status": "ok",
+   "page_count": 5,
+   "encrypted": false,
+   "extract_chars": 10001,
+   "first_page_chars": 2806,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/pdf-110415085910-phpapp02.pdf",
+  "size": 232270,
+  "sha256": "634b7b87cfd479c2b7cfa94d004cd368f50d3149f87d1b036cda5840a17e091e",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 4,
+   "encrypted": false,
+   "extract_chars": 1808,
+   "first_page_chars": 519,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/practical list.docx",
+  "size": 20165,
+  "sha256": "3f6a355469b96b23d38211e0038d763f33cc70f52453a8dad0c2124264553cbf",
+  "type": "docx",
+  "hint": "lab"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/PROF. Deepali Jain [AI] Unit 5 Knowledge and Reasoning.pdf",
+  "size": 64036529,
+  "sha256": "8993e3b09d9c67c9200d7827a4c7ff52ee9733d5105454f354954ec3e74c81b0",
+  "type": "pdf",
+  "hint": "unit-notes, unit5",
+  "pdf": {
+   "status": "ok",
+   "page_count": 40,
+   "encrypted": false,
+   "extract_chars": 11,
+   "first_page_chars": 1,
+   "sampled": true
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/PROF.Deepali Jain  [AI] (UNIT-1).pdf",
+  "size": 13694042,
+  "sha256": "e3624595709db597fe196607b503dda156749981d97da8f7bd9dbf18e528710e",
+  "type": "pdf",
+  "hint": "unit-notes, unit1",
+  "pdf": {
+   "status": "ok",
+   "page_count": 10,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/PROF.Deepali Jain [AI] (UNIT - 2).pdf",
+  "size": 20249776,
+  "sha256": "d17ddd294330d4d4151c6664210d27d71da758daeedc119eb49f01968f62ffa2",
+  "type": "pdf",
+  "hint": "unit-notes, unit2",
+  "pdf": {
+   "status": "ok",
+   "page_count": 15,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": true
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/PROF.Deepali Jain [AI] (UNIT - 3).pdf",
+  "size": 77086520,
+  "sha256": "54263831d597f9dafdd0b346e27af13dab1cb959b2d927488fcef97cc2e10fd3",
+  "type": "pdf",
+  "hint": "unit-notes, unit3",
+  "pdf": {
+   "status": "ok",
+   "page_count": 60,
+   "encrypted": false,
+   "extract_chars": 0,
+   "first_page_chars": 0,
+   "sampled": true
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf",
+  "size": 8507005,
+  "sha256": "1c283bba01243c5b35892ff749d62b32305942d8390f594cb5791e9fdfb903e3",
+  "type": "pdf",
+  "hint": "unit-notes, unit6",
+  "pdf": {
+   "status": "ok",
+   "page_count": 19,
+   "encrypted": false,
+   "extract_chars": 11794,
+   "first_page_chars": 841,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/prolog-150203043841-conversion-gate02.pptx",
+  "size": 789680,
+  "sha256": "db16f5330a8bbbe2042727fa7e3848fd032f74bed67008f7b21965ee54c31514",
+  "type": "pptx",
+  "hint": "prolog"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/prologbasics-131218073401-phpapp02.ppt",
+  "size": 2698752,
+  "sha256": "f36fa0d51fa31f5aacd86bd416f17905f6750e353d56e9d0e1c1203ccf935fbd",
+  "type": "ppt",
+  "hint": "prolog"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/prolongtutorial-130429192152-phpapp01.pdf",
+  "size": 848000,
+  "sha256": "cfa70858bb14ccfc2290e56f00a33dc2092f812ff66dfc3f9d6b7a980a903091",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 62,
+   "encrypted": false,
+   "extract_chars": 103446,
+   "first_page_chars": 55,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Question Bank.docx( AI).docx",
+  "size": 10308,
+  "sha256": "ec5413e44d3b396215b2bc1aca51b2984a1e2a3d6b0e5f72b6c5d98400b38ed7",
+  "type": "docx",
+  "hint": "question-bank"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/simple-prolog-examples.html",
+  "size": 5374,
+  "sha256": "92d24c5bf6f901573509c4d799d3c98c9d9221617d11856f4e0056853f377d4b",
+  "type": "html",
+  "hint": "prolog"
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/swi.pdf",
+  "size": 51579,
+  "sha256": "8e3e2d6e602481f7cf4409d7b1497846d16b830a52da1f8f22986d4348430778",
+  "type": "pdf",
+  "hint": "",
+  "pdf": {
+   "status": "ok",
+   "page_count": 7,
+   "encrypted": false,
+   "extract_chars": 12010,
+   "first_page_chars": 1607,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/swipl-w32-723.exe",
+  "size": 11849467,
+  "sha256": "cd97f58255277d739e6e0a7b9035ef83fcf9c12e2a040c3d996c879108208852",
+  "type": "executable",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/topic0_introduction.ppt",
+  "size": 2987520,
+  "sha256": "0557da103507e1330ba226f518816e925bcb9adad032b9fc4b60247b52db8ffe",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/topic5_constraint_satisfaction.ppt",
+  "size": 2626048,
+  "sha256": "9bf28f7a60939e0d65e279629fe8dbced578ebd8c02165e458ac847a4cc71e69",
+  "type": "ppt",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Unit 2.pdf",
+  "size": 2382311,
+  "sha256": "807f07e84820363a6b17081c051e1fc9682b2036b3fb39f68708005e73855d93",
+  "type": "pdf",
+  "hint": "unit-notes, unit2",
+  "pdf": {
+   "status": "ok",
+   "page_count": 10,
+   "encrypted": false,
+   "extract_chars": 22264,
+   "first_page_chars": 2843,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Unit 3.pdf",
+  "size": 3368902,
+  "sha256": "9601789d00cf60046ff1613035b9831ea9733c81957140bfab350e4ac68a890b",
+  "type": "pdf",
+  "hint": "unit-notes, unit3",
+  "pdf": {
+   "status": "ok",
+   "page_count": 39,
+   "encrypted": false,
+   "extract_chars": 65299,
+   "first_page_chars": 1660,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/Unit 4.pdf",
+  "size": 2167997,
+  "sha256": "5465758a7dcf9482283253ad61f4f6120b4eaa4f59c932ee4ab114ab681652d9",
+  "type": "pdf",
+  "hint": "unit-notes, unit4",
+  "pdf": {
+   "status": "ok",
+   "page_count": 21,
+   "encrypted": false,
+   "extract_chars": 41107,
+   "first_page_chars": 2459,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/VISUAL PROLOG_BeginnersGuide.pdf",
+  "size": 4237711,
+  "sha256": "6a4c7f17c5ebeee5195bc55c0b4cf6d2cf8ae6a5e98f2febed92bb1fb9a2120e",
+  "type": "pdf",
+  "hint": "prolog",
+  "pdf": {
+   "status": "ok",
+   "page_count": 275,
+   "encrypted": false,
+   "extract_chars": 650989,
+   "first_page_chars": 90,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/WhatsApp Image 2022-02-17 at 11.23.06 AM.jpeg",
+  "size": 113983,
+  "sha256": "b4ae3e3f0ef8eb0a6574d3df781df7ab9ad3ec156bc3abaf628bf19027a6db0b",
+  "type": "image",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/WhatsApp Image 2022-02-17 at 11.32.19 AM.jpeg",
+  "size": 123622,
+  "sha256": "01711557b59b87b28733506d024968da99aaf761007425c5d9718f36e6d6e2b3",
+  "type": "image",
+  "hint": ""
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/~$34-state-space.ppt",
+  "size": 165,
+  "sha256": "8f923b1017d83a18f5e99589bda77717be2c36dbde58ff31884536c3ff9d9b4c",
+  "type": "ppt",
+  "hint": "",
+  "flags": [
+   "office-lock-file"
+  ]
+ },
+ {
+  "rel_path": "ARTIFICIAL INTELLIGENCE/~$chapter2.ppt",
+  "size": 165,
+  "sha256": "8f923b1017d83a18f5e99589bda77717be2c36dbde58ff31884536c3ff9d9b4c",
+  "type": "ppt",
+  "hint": "unit-notes, unit2",
+  "flags": [
+   "office-lock-file"
+  ]
+ },
+ {
+  "rel_path": "Artificial Intelligence Notes.pdf",
+  "size": 3256301,
+  "sha256": "f7d42788977e29833e82fe39d89ba3956df030593b37001b00d9ce26b9f54b52",
+  "type": "pdf",
+  "hint": "unit-notes",
+  "pdf": {
+   "status": "ok",
+   "page_count": 218,
+   "encrypted": false,
+   "extract_chars": 58413,
+   "first_page_chars": 42,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "CT601-N Artificial Intelligence.pdf",
+  "size": 152125,
+  "sha256": "34db5d1f2eaf04ad3f8ef83ca0216e4df4b43a9ae42a79078298ef192e010aa0",
+  "type": "pdf",
+  "hint": "syllabus",
+  "pdf": {
+   "status": "ok",
+   "page_count": 4,
+   "encrypted": false,
+   "extract_chars": 7104,
+   "first_page_chars": 1748,
+   "sampled": false
+  }
+ },
+ {
+  "rel_path": "drive-download-20220224T060202Z-001.zip",
+  "size": 7106946,
+  "sha256": "3ac0fa1807376829648e5cd827de1e2971b2669bd3c056993bd1f83b64a0d9b2",
+  "type": "archive",
+  "hint": ""
+ },
+ {
+  "rel_path": "TIC TAC TOE.ipynb",
+  "size": 7876,
+  "sha256": "49fb6c5cb1665ef7391b6a4283a298ddcf6567932780820968dc9beb69d6458c",
+  "type": "notebook",
+  "hint": "project"
+ }
+]

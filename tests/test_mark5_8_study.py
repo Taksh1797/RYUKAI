@@ -1,7 +1,6 @@
 """Mark 5.8 Study Assistant — Unit and integration tests."""
 
 import json
-import os
 import tempfile
 import threading
 import time
@@ -20,7 +19,6 @@ from src.study_assistant import (
     RETRIEVAL_TOP_K,
     SOURCE_LABELS_STUDY,
     STUDY_NOTES_ROUTE,
-    DEFAULT_NOTES_DIR,
     MAX_QUESTION_LEN,
     MAX_NOTE_TITLE_LEN,
     MAX_NOTE_CONTENT_LEN,
@@ -197,9 +195,11 @@ class TestRouterPriority:
         assert resp["source"] == "Calculator"
         assert resp["answer"] == "4"
 
-    def test_unknown_beats_notes(self, running_server):
+    def test_unknown_beats_notes(self, running_server, temp_notes_dir):
+        # Write to the SAME isolated dir the running server reads (never the
+        # real user store; the server's NoteStore caches the index in memory).
         _, base_url = running_server
-        note_store = NoteStore(Path(os.environ.get("RYUKAI_NOTES_DIR", DEFAULT_NOTES_DIR)))
+        note_store = NoteStore(temp_notes_dir)
         note_store.create("Future", "The answer is 42", ["future"])
 
         data = json.dumps({"question": "What will happen tomorrow?"}).encode()
@@ -208,9 +208,9 @@ class TestRouterPriority:
         assert resp["route"] == "unknown"
         assert resp["source"] == "Unknown"
 
-    def test_kb_beats_notes(self, running_server):
+    def test_kb_beats_notes(self, running_server, temp_notes_dir):
         _, base_url = running_server
-        note_store = NoteStore(Path(os.environ.get("RYUKAI_NOTES_DIR", DEFAULT_NOTES_DIR)))
+        note_store = NoteStore(temp_notes_dir)
         note_store.create("France", "Capital is Lyon", ["france"])
 
         data = json.dumps({"question": "What is the capital of France?"}).encode()

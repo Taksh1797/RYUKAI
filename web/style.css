@@ -150,6 +150,30 @@ main {
     white-space: pre-wrap;
 }
 
+/* Mark 5.11: document provenance shown above the answer */
+.doc-ref {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+    font-size: 0.72rem;
+    color: var(--fg-muted);
+}
+
+.doc-file { font-weight: 600; }
+.doc-pages { white-space: nowrap; }
+.doc-section { font-style: italic; }
+
+.doc-excerpt {
+    max-width: 85%;
+    margin-bottom: 4px;
+    padding: 6px 10px;
+    border-left: 2px solid var(--accent, #1f6feb);
+    font-size: 0.8rem;
+    color: var(--fg-muted);
+    white-space: pre-wrap;
+}
+
 .message.user .message-content {
     background: var(--accent);
     color: #fff;
@@ -232,6 +256,172 @@ main {
 /* Notes Panel */
 .notes-section {
     flex-shrink: 0;
+}
+
+/* Mark 5.13: sidebar layout — sidebar beside a single active view */
+.layout {
+    flex: 1;
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+}
+
+.sidebar {
+    flex: 0 0 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nav-btn {
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    font-family: inherit;
+    background: var(--bg-secondary);
+    color: var(--fg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.nav-btn:hover {
+    border-color: var(--accent);
+}
+
+.nav-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.layout main {
+    flex: 1;
+    min-width: 0;
+}
+
+.view {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+#view-study {
+    min-height: 100%;
+}
+
+.subject-info {
+    padding: 10px 14px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.view-summary {
+    font-size: 0.875rem;
+    color: var(--fg-muted);
+}
+
+.empty-state {
+    color: var(--fg-muted);
+    font-size: 0.875rem;
+}
+
+.documents-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.document-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.document-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.document-file {
+    font-weight: 500;
+    font-size: 0.875rem;
+    word-break: break-word;
+}
+
+.document-meta {
+    font-size: 0.75rem;
+    color: var(--fg-muted);
+}
+
+.document-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.doc-status {
+    font-size: 0.75rem;
+    color: var(--fg-muted);
+}
+
+.doc-status.ok {
+    color: #3fb950;
+}
+
+.doc-status.missing {
+    color: #f85149;
+}
+
+.doc-open {
+    color: var(--accent);
+    font-size: 0.8rem;
+    text-decoration: underline;
+}
+
+.doc-open:hover {
+    color: var(--accent-hover);
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.875rem;
+    max-width: 560px;
+}
+
+.about-text h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.about-text code {
+    font-family: var(--font-mono);
+    font-size: 0.8em;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+}
+
+.about-text ul {
+    padding-left: 20px;
 }
 
 .notes-panel {
