@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.router import Router  # noqa: E402
-from src.study_assistant import NoteStore, STUDY_NOTES_ROUTE, SOURCE_LABELS_STUDY  # noqa: E402
+from src.study_assistant import NoteStore, STUDY_NOTES_ROUTE, SOURCE_LABELS_STUDY, S_LANE_DOC_IDS  # noqa: E402
 from src.chunking import chunk_document  # noqa: E402
 from src.document_ingest import import_documents  # noqa: E402
 from src.study_assistant import StudyAssistantHandler, _reproduce_chat  # noqa: E402
@@ -26,6 +26,10 @@ SYLLABUS = ROOT / "data" / "import" / IMP / "CT601-N Artificial Intelligence.pdf
 
 
 def _store_with_chunks(tmp_path):
+    """Create a NoteStore with document chunks using a frozen S-lane doc_id."""
+    # Use one of the frozen S-lane doc_ids (from 3.6.4 verified-clean CT601-N sources)
+    s_doc_id = next(iter(S_LANE_DOC_IDS))
+
     imp = tmp_path / "imp"
     imp.mkdir()
     (imp / "sy.pdf").write_bytes(SYLLABUS.read_bytes())
@@ -42,7 +46,8 @@ def _store_with_chunks(tmp_path):
             "content": c["text"],
             "tags": [c["subject_code"]],
             "source": "document",
-            "doc": {"doc_id": c["doc_id"], "filename": c["source_filename"],
+            # Use a frozen S-lane doc_id so the chunk is classified as S-lane
+            "doc": {"doc_id": s_doc_id, "filename": c["source_filename"],
                     "subject_code": c["subject_code"],
                     "page_start": c["page_start"], "page_end": c["page_end"],
                     "section": c["section"], "sha256": c["sha256"]},
@@ -53,7 +58,8 @@ def _store_with_chunks(tmp_path):
 def test_handler_carries_document_provenance(tmp_path):
     store = _store_with_chunks(tmp_path)
     router = Router(device="cpu")
-    out = _reproduce_chat(router, store, "what are the learning outcomes")
+    # Subject mode: pass subject so S-lane becomes primary evidence lane
+    out = _reproduce_chat(router, store, "what are the learning outcomes", subject="CT601-N")
     assert out["source"] == SOURCE_LABELS_STUDY
     assert out["route"] == STUDY_NOTES_ROUTE
     assert out["note_id"] is not None

@@ -38,6 +38,23 @@ MAX_SEARCH_QUERY_LEN = 100
 RETRIEVAL_TOP_K = 5
 RETRIEVAL_THRESHOLD = 0.1
 
+# Mark 5.15 Phase 3.6.6: deterministic query-side alias expansion (T1, chosen
+# in 3.6.5 with 0 new false positives on the frozen 34-question baseline).
+# Appends known synonym terms to a query's token list — no fuzzy matching.
+QUERY_ALIASES = {
+    "javascript": ("js",),
+    "cross-site scripting": ("xss",),
+}
+
+# Frozen 3.6.4 S-lane document set: the 4 verified-clean CT601-N source files
+# (046/047/052/057). Lane S/W boundary is doc-level, not subject-code-level.
+S_LANE_DOC_IDS = frozenset({
+    "doc-9de2dba4242da78e",
+    "doc-fd9bdd1401a77d94",
+    "doc-a1ad598f66c898d0",
+    "doc-e141686cdf4e9fe7",
+})
+
 # Rate limiting (per IP, chat endpoint only)
 RATE_LIMIT_WINDOW = 60  # seconds
 RATE_LIMIT_MAX_REQUESTS = 30
@@ -83,11 +100,25 @@ def _excerpt(text: str, limit: int = _DOC_EXCERPT_MAX) -> str:
     return text[:limit].rstrip() + "…"
 
 
+def _lane_of(row: Dict[str, Any]) -> str:
+    """Mark 5.15 3.6.6: classify a retrieval row by source lane.
+
+    P = user note (no doc object); S = chunk of a frozen clean-subject doc;
+    W = chunk of any other (wider) doc. Pure post-processing on existing
+    rows — no new index or schema.
+    """
+    doc = row.get("doc")
+    if not doc:
+        return "P"
+    return "S" if doc.get("doc_id") in S_LANE_DOC_IDS else "W"
+
+
 def _reproduce_chat(
     router,
     note_store,
     question: str,
     context: Optional[List[str]] = None,
+    subject: Optional[str] = None,
 ) -> Dict[str, Any]:
     """Single source of truth for the chat decision (handler + tests share it).
 
@@ -101,23 +132,71 @@ def _reproduce_chat(
     (oldest first). Follow-up questions are often fragments ("explain Prolog
     grading") whose topical terms alone retrieve the wrong subject, so the
     previous questions' topical terms are folded into retrieval (Mark 5.14.1).
+
+    Mark 5.15 Phase 3.6.6 — scope-aware routing:
+    * ``subject`` given: lane S (the selected subject's verified-clean
+      docs) is the primary evidence lane, P (user notes) is a separate
+      visible group, and W (wider corpus) is discovery-only — it is never
+      authoritative and carries no citations. The answer comes from S,
+      else P; there is no silent broadening into W.
+    * ``subject`` absent: the answer comes from P rows only; S and W rows
+      are surfaced discovery-only, and with no matching personal note the
+      route abstains ("I do not know"). No subject is assumed.
+    Personal notes are always reported with their original title/content
+    verbatim (a misleading note is surfaced as the user's record, never
+    corrected or replaced). Citation/provenance fields are attached only to
+    rows that actually carry a source doc object — nothing is invented.
+    All pre-3.6.6 response keys are unchanged; new fields are additive.
     """
     route_type, answer = router.route(question)
     note_id = None
     source = SOURCE_LABELS.get(route_type, "Unknown")
     doc = None
     excerpt = None
+    groups = None
 
     if route_type.value == RouteType.GENERATION.value:
-        results = note_store.search(question, context=context)
-        if results:
-            best = results[0]
+        rows = note_store.search(question, context=context)
+        lanes = {
+            "P": [r for r in rows if _lane_of(r) == "P"],
+            "S": [r for r in rows if _lane_of(r) == "S"],
+            "W": [r for r in rows if _lane_of(r) == "W"],
+        }
+        groups = {
+            "P": {
+                "label": "Personal notes",
+                "rows": lanes["P"],
+                "citation_eligible": False,
+                "discovery_only": False,
+            },
+            "S": {
+                "label": "Selected subject (primary evidence)",
+                "rows": lanes["S"],
+                "citation_eligible": subject is not None,
+                "discovery_only": subject is None,
+            },
+            "W": {
+                "label": "Wider corpus (discovery only)",
+                "rows": lanes["W"],
+                "citation_eligible": False,
+                "discovery_only": True,
+                "w_citations_allowed": False,
+            },
+        }
+        if subject:
+            # Subject mode: S primary, else P. W never answers.
+            best = lanes["S"][0] if lanes["S"] else (lanes["P"][0] if lanes["P"] else None)
+        else:
+            # No-subject mode: never assume a subject; P-only answer.
+            best = lanes["P"][0] if lanes["P"] else None
+        if best:
             answer = best["content"]
             source = SOURCE_LABELS_STUDY
             note_id = best["id"]
             route_type = STUDY_NOTES_ROUTE
             doc = best.get("doc")
             excerpt = _excerpt(answer)
+        # else: clean abstention — keep the router's "I do not know".
 
     return {
         "route": route_type.value if hasattr(route_type, "value") else str(route_type),
@@ -126,6 +205,7 @@ def _reproduce_chat(
         "note_id": note_id,
         "doc": doc,
         "excerpt": excerpt,
+        "groups": groups,
     }
 
 # ============================================================================
@@ -159,6 +239,13 @@ class NoteStore:
         "mention", "notes", "note", "following", "above", "below", "given",
         "part", "parts", "list", "lists", "system", "systems", "questions",
         "question", "answer", "answers", "vs", "meaning", "meaningful",
+        # Academic question boilerplate (Mark 5.15 3.6.7): these appear in
+        # almost every textbook-style question and have no topical signal.
+        "which", "what", "how", "why", "when", "where", "who",
+        "book", "show", "shows", "showing", "shown",
+        "some", "problems", "problem", "figure", "figures", "fig",
+        "chapter", "chapters", "section", "sections",
+        "page", "pages", "reference", "references",
     })
 
     def __init__(self, notes_dir: Path):
@@ -166,6 +253,7 @@ class NoteStore:
         self.notes_dir.mkdir(parents=True, exist_ok=True)
         self.index_path = self.notes_dir / "index.json"
         self._index: List[Dict[str, Any]] = []
+        self._notes_cache: Dict[str, Dict[str, Any]] = {}
         self._load_index()
 
     def _load_index(self):
@@ -176,6 +264,7 @@ class NoteStore:
                 self._index = []
         else:
             self._index = []
+        self._notes_cache.clear()
 
     def _save_index(self):
         # Atomic write: temp file + rename
@@ -264,11 +353,15 @@ class NoteStore:
         return note
 
     def get(self, note_id: str) -> Optional[Dict[str, Any]]:
+        if note_id in self._notes_cache:
+            return self._notes_cache[note_id]
         path = self._note_path(note_id)
         if not path.exists():
             return None
         try:
-            return json.loads(path.read_text(encoding="utf-8"))
+            note = json.loads(path.read_text(encoding="utf-8"))
+            self._notes_cache[note_id] = note
+            return note
         except (json.JSONDecodeError, OSError):
             return None
 
@@ -286,6 +379,12 @@ class NoteStore:
             return []
 
         query_terms = self._tokenize(query)
+        # Mark 5.15 3.6.6 (T1): deterministic alias expansion for known
+        # tokenizer-miss phrases; no-op on queries without them.
+        low = query.lower()
+        for phrase, terms in QUERY_ALIASES.items():
+            if phrase in low:
+                query_terms.extend(t for t in terms if t not in query_terms)
         if query_terms:
             return self._search_tfidf(query_terms, context=context)
         # Fallback for stopword-only / single-char queries ("for", "a"):
@@ -334,8 +433,8 @@ class NoteStore:
             note_text = note["title"] + " " + note["content"] + " " + " ".join(note["tags"])
             note_terms = self._tokenize(note_text)
 
-            # TF for informative query terms
-            tf = {term: note_terms.count(term) for term in informative}
+            # TF for informative query terms (binary presence = 1, not raw count)
+            tf = {term: 1 if term in note_terms else 0 for term in informative}
 
             # TF-IDF base score from informative terms
             score = sum(tf.get(t, 0) * idf.get(t, 0) for t in informative)
@@ -362,8 +461,17 @@ class NoteStore:
                     row["doc"] = note["doc"]
                 results.append(row)
 
-        # Sort by score desc, cap per-document, limit to top-K
-        results.sort(key=lambda x: x["score"], reverse=True)
+        # Sort by score desc, with lane priority tiebreaker (S > P > W), cap per-document, limit to top-K
+        # Lane priority: S=3, P=2, W=1
+        def lane_priority(r):
+            if not r.get("doc"):
+                return 2  # P
+            doc_id = r["doc"].get("doc_id", "")
+            if doc_id in S_LANE_DOC_IDS:
+                return 3  # S
+            return 1  # W
+
+        results.sort(key=lambda x: (x["score"], lane_priority(x)), reverse=True)
         return self._cap_documents(results[:RETRIEVAL_TOP_K])
 
     def _cap_documents(self, results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -675,8 +783,16 @@ class StudyAssistantHandler(BaseHTTPRequestHandler):
             self._send_error(400, "VALIDATION_ERROR", f"Question too long (max {MAX_QUESTION_LEN} chars)")
             return
 
+        # Mark 5.15 3.6.6: optional subject selection. String-or-null; empty
+        # or whitespace means no subject. An invalid type is a 400, not a guess.
+        raw_subject = body.get("subject", None)
+        if raw_subject is not None and not isinstance(raw_subject, str):
+            self._send_error(400, "VALIDATION_ERROR", "Subject must be a string or null")
+            return
+        subject = raw_subject.strip() if isinstance(raw_subject, str) and raw_subject.strip() else None
+
         # Route through existing router (Arithmetic -> Unknown -> Knowledge -> Generation)
-        out = _reproduce_chat(self.router, self.note_store, question)
+        out = _reproduce_chat(self.router, self.note_store, question, subject=subject)
         self._send_json(200, out)
 
     def _handle_create_note(self):
