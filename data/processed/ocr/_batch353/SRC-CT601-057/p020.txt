@@ -1,0 +1,55 @@
+What is Artificial Intelligence? 11
+
+Program 3
+
+Data Structures
+
+BoardPosition A structure containing a nine-element vector representing the board, a list of board positions
+that could result from the next move, and a number representing an estimate of how
+likely the board position is to lead to an ultimate win for the player to move.
+
+The Algorithm
+
+To decide on the next move, look ahead at the board positions that result from each possible move. Decide
+which position is best (as described below), make the move that leads to that position, and assign the rating of
+that best move to the current position.
+
+To decide which of a set of board positions is best, do the following for each of them:
+
+I. See if it is a win. If so, call it the best by giving it the highest possible rating.
+
+2. Otherwise, consider all the moves the opponent could make next. See which of them 1s worst for us (by
+recursively calling this procedure). Assume the opponent will make that move. Whatever rating that
+move has, assign it to the node we are considering.
+
+3. The best node is then the one with the highest rating.
+
+This algorithm will look ahead at various sequences of moves in order to find a sequence that leads to a
+win. It attempts to maximize the likelihood of winning, while assuming that the opponent will try to minimize
+that likelihood. This algorithm is called the minimax procedure, and it is discussed in detail in Chapter 12.
+
+Comments
+
+This program will require much more time than either of the others since it must search a tree representing all
+possible move sequences before making each move. But it is superior to the other programs in one very big
+way: It could be extended to handle games more complicated than tic-tac-toe, for which the exhaustive
+enumeration approach of the other programs would completely fall apart. [t can also be augmented by a
+variety of specific kinds of knowledge about games and how to play them. For example, instead of considering
+all possible next moves, it might consider only a subset of them that are determined, by some simple algorithm,
+to be reasonable. And, instead of following each series of moves until one player wins, it could search for a
+limited time and evaluate the merit of each resulting board position using some static function.
+
+Program 3 is an example of the use of an Al technique. For very small problems, it is less efficient than a
+vaniety of more direct methods. However, it can be used in sttuations where those methods would fail.
+
+1.3.2 Question Answering
+
+In this section we look at a series of programs that read in English text and then answer questions, also stated
+in English, about that text. This task differs from the last one in that it is more difficult now to state formally
+and precisely what our problem is and what constitutes correct solutions to it. For example, suppose that the
+input text were just the single sentence
+
+Russia massed troops on the Crech border.
+
+Then either of the following question-answering dialogues might occur (and in fact did occur with the
+POLITICS program [Carbonell, 19801):

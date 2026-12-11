@@ -1,0 +1,56 @@
+BO Artificial Intelligence
+
+aT | Tee LE POP RD Pe. os ee a
+
+® The symbel level, at which representations of objects at the knowledge level are defined in terms of
+symbols that can be manipulated by programs.
+
+See Newell [1982| for a detailed exposition of this view
+in the context of agents and their goals and behaviors. In the
+rest of our discussion here, we will follow a model more like
+the one shown in Fig. 4.1. Rather than thinking of one level
+on top of another, we will focus on facts, on representations,
+
+and on the two-way mappings that must exist between them.
+We will call these links representation mappings. The forward Representation
+representation mapping maps from facts to representations,
+The backward representation mapping goes the other way,
+from representations to facts.
+
+One representation of facts is so common that it deserves special mention: natural language (particularly
+English) sentences. Regardless of the representation for facts that we use in a program, we may also need to
+be concerned with an English representation of those facts in order to facilitate getting information into and
+out of the system. In this case, we must also have mapping functions from English sentences to the representation
+we are actually soing lo use and from it back to sentences, Figure 4,1 shows how these three kinds of objects
+relate to each other.
+
+Let's look at a simple example using mathematical logic as the representational formalism. Consider the
+English sentence:
+
+Fig. 4.1) Mappings between Facts and
+Representations
+
+Spot is a dog.
+
+The fact represented by that English sentence can also be represented in logic as:
+dog( Spot)
+
+Suppose that we also have a logical representation of the fact that all dogs have tails:
+
+Far dogic) > hastaifx)
+
+Then, using the deductive mechanisms of logic, we may generate the new representation object:
+
+hestail( Spot
+
+Using an appropriate backward mapping function, we could then generate the English sentence:
+Spot has a tail.
+
+Or we could make use of this representation of a new fact to cause us to take some appropriate action or to
+derive representations of additional facts.
+
+[tis important to keep in mind that usually the available mapping functions are not one-to-one. In fact, they
+are often not even functions but rather many-to-many relations. (In other words, each object in the domain
+may map to several elements in the range, and several elements in the domain may map to the same element
+of the range.) This is particularly true of the mappings involving English representations of facts. For example,
+the two sentences “All dogs have tails” and “Every dog has a tail” could both represent the same fact, namely,

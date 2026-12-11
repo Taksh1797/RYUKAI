@@ -1,0 +1,1538 @@
+{
+  "batch": "phase3_5_3_printed_ocr",
+  "started_utc": "2026-12-10T14:04:48.252013+00:00",
+  "engine": "Tesseract 5.4.0.20240606",
+  "config": {
+    "lang": "eng",
+    "psm": 1,
+    "dpi": 300
+  },
+  "short_page_threshold": 50,
+  "documents": [
+    {
+      "source_id": "SRC-CT601-045",
+      "filename": "AI.5to8.pdf",
+      "sha256": "432c618bc2a45aaffea6d21d482dcaaf508d9872bcf5446a86bd9eb159de066e",
+      "page_count": 10,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "mean_conf": null,
+          "status": "empty"
+        },
+        {
+          "page": 2,
+          "chars": 342,
+          "mean_conf": 47.28,
+          "status": "ok"
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "mean_conf": null,
+          "status": "empty"
+        },
+        {
+          "page": 4,
+          "chars": 115,
+          "mean_conf": 39.39,
+          "status": "ok"
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "mean_conf": null,
+          "status": "empty"
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "mean_conf": null,
+          "status": "empty"
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "mean_conf": 95.0,
+          "status": "empty"
+        },
+        {
+          "page": 8,
+          "chars": 17,
+          "mean_conf": 40.25,
+          "status": "short"
+        },
+        {
+          "page": 9,
+          "chars": 184,
+          "mean_conf": 37.26,
+          "status": "ok"
+        },
+        {
+          "page": 10,
+          "chars": 0,
+          "mean_conf": 95.0,
+          "status": "empty"
+        }
+      ],
+      "errors": [],
+      "short_pages": [
+        8
+      ],
+      "empty_pages": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "doc_time_s": 67.22
+    },
+    {
+      "source_id": "SRC-CT601-046",
+      "filename": "AI_Final.pdf",
+      "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf",
+      "page_count": 13,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1648,
+          "mean_conf": 84.9,
+          "status": "ok"
+        },
+        {
+          "page": 2,
+          "chars": 890,
+          "mean_conf": 86.4,
+          "status": "ok"
+        },
+        {
+          "page": 3,
+          "chars": 1046,
+          "mean_conf": 90.52,
+          "status": "ok"
+        },
+        {
+          "page": 4,
+          "chars": 1406,
+          "mean_conf": 89.61,
+          "status": "ok"
+        },
+        {
+          "page": 5,
+          "chars": 1396,
+          "mean_conf": 89.89,
+          "status": "ok"
+        },
+        {
+          "page": 6,
+          "chars": 1320,
+          "mean_conf": 93.58,
+          "status": "ok"
+        },
+        {
+          "page": 7,
+          "chars": 1167,
+          "mean_conf": 94.64,
+          "status": "ok"
+        },
+        {
+          "page": 8,
+          "chars": 1506,
+          "mean_conf": 92.17,
+          "status": "ok"
+        },
+        {
+          "page": 9,
+          "chars": 1388,
+          "mean_conf": 92.12,
+          "status": "ok"
+        },
+        {
+          "page": 10,
+          "chars": 1393,
+          "mean_conf": 87.44,
+          "status": "ok"
+        },
+        {
+          "page": 11,
+          "chars": 1500,
+          "mean_conf": 87.15,
+          "status": "ok"
+        },
+        {
+          "page": 12,
+          "chars": 1562,
+          "mean_conf": 89.8,
+          "status": "ok"
+        },
+        {
+          "page": 13,
+          "chars": 1498,
+          "mean_conf": 90.37,
+          "status": "ok"
+        }
+      ],
+      "errors": [],
+      "short_pages": [],
+      "empty_pages": [],
+      "doc_time_s": 176.65
+    },
+    {
+      "source_id": "SRC-CT601-047",
+      "filename": "AI_Mid.pdf",
+      "sha256": "fd9bdd1401a77d9400fe67dcb86f272ae403f201162d60c5f223a5519daa441a",
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1508,
+          "mean_conf": 94.2,
+          "status": "ok"
+        }
+      ],
+      "errors": [],
+      "short_pages": [],
+      "empty_pages": [],
+      "doc_time_s": 10.69
+    },
+    {
+      "source_id": "SRC-CT601-048",
+      "filename": "AI_UNIT 4 Adversarial search and Game playing .pdf",
+      "sha256": "e85c5591938ffe65a5c0013221e843bda5170b2610bf20d99c2a92af5e5aa4fc",
+      "page_count": 21,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 141,
+          "mean_conf": 53.81,
+          "status": "ok"
+        },
+        {
+          "page": 2,
+          "chars": 75,
+          "mean_conf": 61.28,
+          "status": "ok"
+        },
+        {
+          "page": 3,
+          "chars": 185,
+          "mean_conf": 38.06,
+          "status": "ok"
+        },
+        {
+          "page": 4,
+          "chars": 165,
+          "mean_conf": 39.17,
+          "status": "ok"
+        },
+        {
+          "page": 5,
+          "chars": 320,
+          "mean_conf": 40.16,
+          "status": "ok"
+        },
+        {
+          "page": 6,
+          "chars": 572,
+          "mean_conf": 41.55,
+          "status": "ok"
+        },
+        {
+          "page": 7,
+          "chars": 280,
+          "mean_conf": 54.1,
+          "status": "ok"
+        },
+        {
+          "page": 8,
+          "chars": 199,
+          "mean_conf": 50.67,
+          "status": "ok"
+        },
+        {
+          "page": 9,
+          "chars": 438,
+          "mean_conf": 38.65,
+          "status": "ok"
+        },
+        {
+          "page": 10,
+          "chars": 286,
+          "mean_conf": 35.9,
+          "status": "ok"
+        },
+        {
+          "page": 11,
+          "chars": 46,
+          "mean_conf": 71.81,
+          "status": "short"
+        },
+        {
+          "page": 12,
+          "chars": 44,
+          "mean_conf": 63.04,
+          "status": "short"
+        },
+        {
+          "page": 13,
+          "chars": 63,
+          "mean_conf": 46.37,
+          "status": "ok"
+        },
+        {
+          "page": 14,
+          "chars": 387,
+          "mean_conf": 37.47,
+          "status": "ok"
+        },
+        {
+          "page": 15,
+          "chars": 134,
+          "mean_conf": 51.75,
+          "status": "ok"
+        },
+        {
+          "page": 16,
+          "chars": 51,
+          "mean_conf": 43.53,
+          "status": "ok"
+        },
+        {
+          "page": 17,
+          "chars": 580,
+          "mean_conf": 42.04,
+          "status": "ok"
+        },
+        {
+          "page": 18,
+          "chars": 204,
+          "mean_conf": 38.91,
+          "status": "ok"
+        },
+        {
+          "page": 19,
+          "chars": 115,
+          "mean_conf": 41.27,
+          "status": "ok"
+        },
+        {
+          "page": 20,
+          "chars": 210,
+          "mean_conf": 44.06,
+          "status": "ok"
+        },
+        {
+          "page": 21,
+          "chars": 95,
+          "mean_conf": 53.81,
+          "status": "ok"
+        }
+      ],
+      "errors": [],
+      "short_pages": [
+        11,
+        12
+      ],
+      "empty_pages": [],
+      "doc_time_s": 290.49
+    },
+    {
+      "source_id": "SRC-CT601-049",
+      "filename": "AI_Unit 7 Introduction to Prolog .pdf",
+      "sha256": "2c3a1d7473f5bd8162edb3ae9b162277f1c01a55944b8fb0cb9fe56de255c12e",
+      "page_count": 53,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 869,
+          "mean_conf": 41.6,
+          "status": "ok"
+        },
+        {
+          "page": 2,
+          "chars": 400,
+          "mean_conf": 49.14,
+          "status": "ok"
+        },
+        {
+          "page": 3,
+          "chars": 270,
+          "mean_conf": 51.7,
+          "status": "ok"
+        },
+        {
+          "page": 4,
+          "chars": 72,
+          "mean_conf": 62.67,
+          "status": "ok"
+        },
+        {
+          "page": 5,
+          "chars": 450,
+          "mean_conf": 53.22,
+          "status": "ok"
+        },
+        {
+          "page": 6,
+          "chars": 13,
+          "mean_conf": 44.0,
+          "status": "short"
+        },
+        {
+          "page": 7,
+          "chars": 401,
+          "mean_conf": 38.78,
+          "status": "ok"
+        },
+        {
+          "page": 8,
+          "chars": 176,
+          "mean_conf": 59.82,
+          "status": "ok"
+        },
+        {
+          "page": 9,
+          "chars": 68,
+          "mean_conf": 44.59,
+          "status": "ok"
+        },
+        {
+          "page": 10,
+          "chars": 55,
+          "mean_conf": 34.13,
+          "status": "ok"
+        },
+        {
+          "page": 11,
+          "chars": 812,
+          "mean_conf": 41.86,
+          "status": "ok"
+        },
+        {
+          "page": 12,
+          "chars": 453,
+          "mean_conf": 35.01,
+          "status": "ok"
+        },
+        {
+          "page": 13,
+          "chars": 59,
+          "mean_conf": 68.96,
+          "status": "ok"
+        },
+        {
+          "page": 14,
+          "chars": 206,
+          "mean_conf": 52.78,
+          "status": "ok"
+        },
+        {
+          "page": 15,
+          "chars": 620,
+          "mean_conf": 44.24,
+          "status": "ok"
+        },
+        {
+          "page": 16,
+          "chars": 309,
+          "mean_conf": 49.66,
+          "status": "ok"
+        },
+        {
+          "page": 17,
+          "chars": 420,
+          "mean_conf": 39.11,
+          "status": "ok"
+        },
+        {
+          "page": 18,
+          "chars": 194,
+          "mean_conf": 56.74,
+          "status": "ok"
+        },
+        {
+          "page": 19,
+          "chars": 123,
+          "mean_conf": 56.31,
+          "status": "ok"
+        },
+        {
+          "page": 20,
+          "chars": 322,
+          "mean_conf": 35.79,
+          "status": "ok"
+        },
+        {
+          "page": 21,
+          "chars": 179,
+          "mean_conf": 69.62,
+          "status": "ok"
+        },
+        {
+          "page": 22,
+          "chars": 160,
+          "mean_conf": 50.3,
+          "status": "ok"
+        },
+        {
+          "page": 23,
+          "chars": 541,
+          "mean_conf": 48.79,
+          "status": "ok"
+        },
+        {
+          "page": 24,
+          "chars": 36,
+          "mean_conf": 50.89,
+          "status": "short"
+        },
+        {
+          "page": 25,
+          "chars": 191,
+          "mean_conf": 61.27,
+          "status": "ok"
+        },
+        {
+          "page": 26,
+          "chars": 332,
+          "mean_conf": 44.0,
+          "status": "ok"
+        },
+        {
+          "page": 27,
+          "chars": 570,
+          "mean_conf": 41.67,
+          "status": "ok"
+        },
+        {
+          "page": 28,
+          "chars": 138,
+          "mean_conf": 57.42,
+          "status": "ok"
+        },
+        {
+          "page": 29,
+          "chars": 254,
+          "mean_conf": 52.06,
+          "status": "ok"
+        },
+        {
+          "page": 30,
+          "chars": 177,
+          "mean_conf": 32.72,
+          "status": "ok"
+        },
+        {
+          "page": 31,
+          "chars": 216,
+          "mean_conf": 43.02,
+          "status": "ok"
+        },
+        {
+          "page": 32,
+          "chars": 77,
+          "mean_conf": 47.23,
+          "status": "ok"
+        },
+        {
+          "page": 33,
+          "chars": 655,
+          "mean_conf": 40.18,
+          "status": "ok"
+        },
+        {
+          "page": 34,
+          "chars": 146,
+          "mean_conf": 38.59,
+          "status": "ok"
+        },
+        {
+          "page": 35,
+          "chars": 514,
+          "mean_conf": 39.06,
+          "status": "ok"
+        },
+        {
+          "page": 36,
+          "chars": 181,
+          "mean_conf": 51.29,
+          "status": "ok"
+        },
+        {
+          "page": 37,
+          "chars": 482,
+          "mean_conf": 34.5,
+          "status": "ok"
+        },
+        {
+          "page": 38,
+          "chars": 101,
+          "mean_conf": 47.93,
+          "status": "ok"
+        },
+        {
+          "page": 39,
+          "chars": 211,
+          "mean_conf": 54.9,
+          "status": "ok"
+        },
+        {
+          "page": 40,
+          "chars": 84,
+          "mean_conf": 59.25,
+          "status": "ok"
+        },
+        {
+          "page": 41,
+          "chars": 591,
+          "mean_conf": 36.9,
+          "status": "ok"
+        },
+        {
+          "page": 42,
+          "chars": 246,
+          "mean_conf": 56.97,
+          "status": "ok"
+        },
+        {
+          "page": 43,
+          "chars": 62,
+          "mean_conf": 53.08,
+          "status": "ok"
+        },
+        {
+          "page": 44,
+          "chars": 106,
+          "mean_conf": 66.7,
+          "status": "ok"
+        },
+        {
+          "page": 45,
+          "chars": 11,
+          "mean_conf": 33.67,
+          "status": "short"
+        },
+        {
+          "page": 46,
+          "chars": 174,
+          "mean_conf": 53.76,
+          "status": "ok"
+        },
+        {
+          "page": 47,
+          "chars": 218,
+          "mean_conf": 39.97,
+          "status": "ok"
+        },
+        {
+          "page": 48,
+          "chars": 94,
+          "mean_conf": 50.59,
+          "status": "ok"
+        },
+        {
+          "page": 49,
+          "chars": 170,
+          "mean_conf": 44.59,
+          "status": "ok"
+        },
+        {
+          "page": 50,
+          "chars": 201,
+          "mean_conf": 49.97,
+          "status": "ok"
+        },
+        {
+          "page": 51,
+          "chars": 0,
+          "mean_conf": null,
+          "status": "empty"
+        },
+        {
+          "page": 52,
+          "chars": 273,
+          "mean_conf": 53.16,
+          "status": "ok"
+        },
+        {
+          "page": 53,
+          "chars": 574,
+          "mean_conf": 40.16,
+          "status": "ok"
+        }
+      ],
+      "errors": [],
+      "short_pages": [
+        6,
+        24,
+        45
+      ],
+      "empty_pages": [
+        51
+      ],
+      "doc_time_s": 479.4
+    },
+    {
+      "source_id": "SRC-CT601-051",
+      "filename": "CH(8)(AI)(20BECE30135).pdf",
+      "sha256": "fc8d0b729559c5a049f149a4c0777e5f18f9fe28a3f10776f9cd63259e268e81",
+      "page_count": 10,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 392,
+          "mean_conf": 45.72,
+          "status": "ok"
+        },
+        {
+          "page": 2,
+          "chars": 36,
+          "mean_conf": 30.0,
+          "status": "short"
+        },
+        {
+          "page": 3,
+          "chars": 178,
+          "mean_conf": 45.07,
+          "status": "ok"
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "mean_conf": 95.0,
+          "status": "empty"
+        },
+        {
+          "page": 5,
+          "chars": 239,
+          "mean_conf": 36.45,
+          "status": "ok"
+        },
+        {
+          "page": 6,
+          "chars": 255,
+          "mean_conf": 37.61,
+          "status": "ok"
+        },
+        {
+          "page": 7,
+          "chars": 331,
+          "mean_conf": 33.27,
+          "status": "ok"
+        },
+        {
+          "page": 8,
+          "chars": 47,
+          "mean_conf": 41.85,
+          "status": "short"
+        },
+        {
+          "page": 9,
+          "chars": 313,
+          "mean_conf": 47.24,
+          "status": "ok"
+        },
+        {
+          "page": 10,
+          "chars": 0,
+          "mean_conf": 95.0,
+          "status": "empty"
+        }
+      ],
+      "errors": [],
+      "short_pages": [
+        2,
+        8
+      ],
+      "empty_pages": [
+        4,
+        10
+      ],
+      "doc_time_s": 38.99
+    },
+    {
+      "source_id": "SRC-CT601-052",
+      "filename": "CT601N Aprill 2022 exam paper.pdf",
+      "sha256": "a1ad598f66c898d0bea1e3de11b321ff2a7edb5fdfcfe3f7db3f92abd2034484",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1375,
+          "mean_conf": 90.05,
+          "status": "ok"
+        },
+        {
+          "page": 2,
+          "chars": 1241,
+          "mean_conf": 91.94,
+          "status": "ok"
+        }
+      ],
+      "errors": [],
+      "short_pages": [],
+      "empty_pages": [],
+      "doc_time_s": 9.67
+    },
+    {
+      "source_id": "SRC-CT601-057",
+      "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+      "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824",
+      "page_count": 123,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 86,
+          "mean_conf": 93.56,
+          "status": "ok"
+        },
+        {
+          "page": 2,
+          "chars": 2053,
+          "mean_conf": 91.23,
+          "status": "ok"
+        },
+        {
+          "page": 3,
+          "chars": 866,
+          "mean_conf": 77.99,
+          "status": "ok"
+        },
+        {
+          "page": 4,
+          "chars": 1180,
+          "mean_conf": 70.66,
+          "status": "ok"
+        },
+        {
+          "page": 5,
+          "chars": 1195,
+          "mean_conf": 78.18,
+          "status": "ok"
+        },
+        {
+          "page": 6,
+          "chars": 1170,
+          "mean_conf": 82.06,
+          "status": "ok"
+        },
+        {
+          "page": 7,
+          "chars": 2009,
+          "mean_conf": 92.55,
+          "status": "ok"
+        },
+        {
+          "page": 8,
+          "chars": 3688,
+          "mean_conf": 92.68,
+          "status": "ok"
+        },
+        {
+          "page": 9,
+          "chars": 3655,
+          "mean_conf": 93.37,
+          "status": "ok"
+        },
+        {
+          "page": 10,
+          "chars": 27,
+          "mean_conf": 95.33,
+          "status": "short"
+        },
+        {
+          "page": 11,
+          "chars": 104,
+          "mean_conf": 40.5,
+          "status": "ok"
+        },
+        {
+          "page": 12,
+          "chars": 2703,
+          "mean_conf": 93.49,
+          "status": "ok"
+        },
+        {
+          "page": 13,
+          "chars": 4446,
+          "mean_conf": 93.83,
+          "status": "ok"
+        },
+        {
+          "page": 14,
+          "chars": 2006,
+          "mean_conf": 91.38,
+          "status": "ok"
+        },
+        {
+          "page": 15,
+          "chars": 3748,
+          "mean_conf": 90.73,
+          "status": "ok"
+        },
+        {
+          "page": 16,
+          "chars": 4003,
+          "mean_conf": 92.23,
+          "status": "ok"
+        },
+        {
+          "page": 17,
+          "chars": 2427,
+          "mean_conf": 91.14,
+          "status": "ok"
+        },
+        {
+          "page": 18,
+          "chars": 2809,
+          "mean_conf": 87.49,
+          "status": "ok"
+        },
+        {
+          "page": 19,
+          "chars": 3289,
+          "mean_conf": 91.67,
+          "status": "ok"
+        },
+        {
+          "page": 20,
+          "chars": 3094,
+          "mean_conf": 92.99,
+          "status": "ok"
+        },
+        {
+          "page": 21,
+          "chars": 2713,
+          "mean_conf": 93.42,
+          "status": "ok"
+        },
+        {
+          "page": 22,
+          "chars": 3569,
+          "mean_conf": 92.81,
+          "status": "ok"
+        },
+        {
+          "page": 23,
+          "chars": 2936,
+          "mean_conf": 91.33,
+          "status": "ok"
+        },
+        {
+          "page": 24,
+          "chars": 3666,
+          "mean_conf": 92.82,
+          "status": "ok"
+        },
+        {
+          "page": 25,
+          "chars": 1952,
+          "mean_conf": 90.48,
+          "status": "ok"
+        },
+        {
+          "page": 26,
+          "chars": 3422,
+          "mean_conf": 92.47,
+          "status": "ok"
+        },
+        {
+          "page": 27,
+          "chars": 4554,
+          "mean_conf": 93.59,
+          "status": "ok"
+        },
+        {
+          "page": 28,
+          "chars": 4118,
+          "mean_conf": 92.44,
+          "status": "ok"
+        },
+        {
+          "page": 29,
+          "chars": 4121,
+          "mean_conf": 92.51,
+          "status": "ok"
+        },
+        {
+          "page": 30,
+          "chars": 3967,
+          "mean_conf": 93.09,
+          "status": "ok"
+        },
+        {
+          "page": 31,
+          "chars": 4697,
+          "mean_conf": 92.32,
+          "status": "ok"
+        },
+        {
+          "page": 32,
+          "chars": 3052,
+          "mean_conf": 92.4,
+          "status": "ok"
+        },
+        {
+          "page": 33,
+          "chars": 2540,
+          "mean_conf": 93.4,
+          "status": "ok"
+        },
+        {
+          "page": 34,
+          "chars": 2381,
+          "mean_conf": 93.59,
+          "status": "ok"
+        },
+        {
+          "page": 35,
+          "chars": 4608,
+          "mean_conf": 93.14,
+          "status": "ok"
+        },
+        {
+          "page": 36,
+          "chars": 3744,
+          "mean_conf": 91.42,
+          "status": "ok"
+        },
+        {
+          "page": 37,
+          "chars": 3404,
+          "mean_conf": 92.79,
+          "status": "ok"
+        },
+        {
+          "page": 38,
+          "chars": 3370,
+          "mean_conf": 92.74,
+          "status": "ok"
+        },
+        {
+          "page": 39,
+          "chars": 3189,
+          "mean_conf": 86.53,
+          "status": "ok"
+        },
+        {
+          "page": 40,
+          "chars": 4309,
+          "mean_conf": 92.12,
+          "status": "ok"
+        },
+        {
+          "page": 41,
+          "chars": 3770,
+          "mean_conf": 92.56,
+          "status": "ok"
+        },
+        {
+          "page": 42,
+          "chars": 2729,
+          "mean_conf": 91.18,
+          "status": "ok"
+        },
+        {
+          "page": 43,
+          "chars": 2674,
+          "mean_conf": 92.82,
+          "status": "ok"
+        },
+        {
+          "page": 44,
+          "chars": 3871,
+          "mean_conf": 93.68,
+          "status": "ok"
+        },
+        {
+          "page": 45,
+          "chars": 3878,
+          "mean_conf": 94.17,
+          "status": "ok"
+        },
+        {
+          "page": 46,
+          "chars": 3813,
+          "mean_conf": 93.81,
+          "status": "ok"
+        },
+        {
+          "page": 47,
+          "chars": 3993,
+          "mean_conf": 93.73,
+          "status": "ok"
+        },
+        {
+          "page": 48,
+          "chars": 3796,
+          "mean_conf": 94.36,
+          "status": "ok"
+        },
+        {
+          "page": 49,
+          "chars": 2340,
+          "mean_conf": 88.92,
+          "status": "ok"
+        },
+        {
+          "page": 50,
+          "chars": 734,
+          "mean_conf": 93.58,
+          "status": "ok"
+        },
+        {
+          "page": 51,
+          "chars": 2056,
+          "mean_conf": 91.75,
+          "status": "ok"
+        },
+        {
+          "page": 52,
+          "chars": 4465,
+          "mean_conf": 93.01,
+          "status": "ok"
+        },
+        {
+          "page": 53,
+          "chars": 4135,
+          "mean_conf": 93.84,
+          "status": "ok"
+        },
+        {
+          "page": 54,
+          "chars": 4341,
+          "mean_conf": 92.41,
+          "status": "ok"
+        },
+        {
+          "page": 55,
+          "chars": 3855,
+          "mean_conf": 92.44,
+          "status": "ok"
+        },
+        {
+          "page": 56,
+          "chars": 4390,
+          "mean_conf": 93.22,
+          "status": "ok"
+        },
+        {
+          "page": 57,
+          "chars": 4302,
+          "mean_conf": 93.78,
+          "status": "ok"
+        },
+        {
+          "page": 58,
+          "chars": 2566,
+          "mean_conf": 92.16,
+          "status": "ok"
+        },
+        {
+          "page": 59,
+          "chars": 3891,
+          "mean_conf": 92.47,
+          "status": "ok"
+        },
+        {
+          "page": 60,
+          "chars": 4244,
+          "mean_conf": 92.15,
+          "status": "ok"
+        },
+        {
+          "page": 61,
+          "chars": 3892,
+          "mean_conf": 90.36,
+          "status": "ok"
+        },
+        {
+          "page": 62,
+          "chars": 4519,
+          "mean_conf": 93.11,
+          "status": "ok"
+        },
+        {
+          "page": 63,
+          "chars": 2805,
+          "mean_conf": 91.37,
+          "status": "ok"
+        },
+        {
+          "page": 64,
+          "chars": 4337,
+          "mean_conf": 92.49,
+          "status": "ok"
+        },
+        {
+          "page": 65,
+          "chars": 1683,
+          "mean_conf": 92.91,
+          "status": "ok"
+        },
+        {
+          "page": 66,
+          "chars": 3646,
+          "mean_conf": 91.28,
+          "status": "ok"
+        },
+        {
+          "page": 67,
+          "chars": 3609,
+          "mean_conf": 92.3,
+          "status": "ok"
+        },
+        {
+          "page": 68,
+          "chars": 4183,
+          "mean_conf": 92.41,
+          "status": "ok"
+        },
+        {
+          "page": 69,
+          "chars": 3289,
+          "mean_conf": 90.36,
+          "status": "ok"
+        },
+        {
+          "page": 70,
+          "chars": 2134,
+          "mean_conf": 81.6,
+          "status": "ok"
+        },
+        {
+          "page": 71,
+          "chars": 2835,
+          "mean_conf": 91.9,
+          "status": "ok"
+        },
+        {
+          "page": 72,
+          "chars": 2839,
+          "mean_conf": 90.54,
+          "status": "ok"
+        },
+        {
+          "page": 73,
+          "chars": 3129,
+          "mean_conf": 92.98,
+          "status": "ok"
+        },
+        {
+          "page": 74,
+          "chars": 33,
+          "mean_conf": 93.8,
+          "status": "short"
+        },
+        {
+          "page": 75,
+          "chars": 2240,
+          "mean_conf": 91.88,
+          "status": "ok"
+        },
+        {
+          "page": 76,
+          "chars": 2693,
+          "mean_conf": 88.92,
+          "status": "ok"
+        },
+        {
+          "page": 77,
+          "chars": 3734,
+          "mean_conf": 93.81,
+          "status": "ok"
+        },
+        {
+          "page": 78,
+          "chars": 2918,
+          "mean_conf": 88.8,
+          "status": "ok"
+        },
+        {
+          "page": 79,
+          "chars": 3049,
+          "mean_conf": 89.37,
+          "status": "ok"
+        },
+        {
+          "page": 80,
+          "chars": 3359,
+          "mean_conf": 89.64,
+          "status": "ok"
+        },
+        {
+          "page": 81,
+          "chars": 1840,
+          "mean_conf": 88.28,
+          "status": "ok"
+        },
+        {
+          "page": 82,
+          "chars": 2698,
+          "mean_conf": 90.22,
+          "status": "ok"
+        },
+        {
+          "page": 83,
+          "chars": 4456,
+          "mean_conf": 93.64,
+          "status": "ok"
+        },
+        {
+          "page": 84,
+          "chars": 2690,
+          "mean_conf": 84.09,
+          "status": "ok"
+        },
+        {
+          "page": 85,
+          "chars": 3302,
+          "mean_conf": 89.41,
+          "status": "ok"
+        },
+        {
+          "page": 86,
+          "chars": 3670,
+          "mean_conf": 91.98,
+          "status": "ok"
+        },
+        {
+          "page": 87,
+          "chars": 3783,
+          "mean_conf": 91.27,
+          "status": "ok"
+        },
+        {
+          "page": 88,
+          "chars": 3687,
+          "mean_conf": 91.15,
+          "status": "ok"
+        },
+        {
+          "page": 89,
+          "chars": 3857,
+          "mean_conf": 91.76,
+          "status": "ok"
+        },
+        {
+          "page": 90,
+          "chars": 4458,
+          "mean_conf": 93.85,
+          "status": "ok"
+        },
+        {
+          "page": 91,
+          "chars": 3980,
+          "mean_conf": 90.15,
+          "status": "ok"
+        },
+        {
+          "page": 92,
+          "chars": 4154,
+          "mean_conf": 91.4,
+          "status": "ok"
+        },
+        {
+          "page": 93,
+          "chars": 4156,
+          "mean_conf": 92.54,
+          "status": "ok"
+        },
+        {
+          "page": 94,
+          "chars": 3792,
+          "mean_conf": 87.91,
+          "status": "ok"
+        },
+        {
+          "page": 95,
+          "chars": 3209,
+          "mean_conf": 85.71,
+          "status": "ok"
+        },
+        {
+          "page": 96,
+          "chars": 3082,
+          "mean_conf": 81.31,
+          "status": "ok"
+        },
+        {
+          "page": 97,
+          "chars": 3420,
+          "mean_conf": 87.99,
+          "status": "ok"
+        },
+        {
+          "page": 98,
+          "chars": 3481,
+          "mean_conf": 89.8,
+          "status": "ok"
+        },
+        {
+          "page": 99,
+          "chars": 3136,
+          "mean_conf": 83.15,
+          "status": "ok"
+        },
+        {
+          "page": 100,
+          "chars": 4285,
+          "mean_conf": 93.29,
+          "status": "ok"
+        },
+        {
+          "page": 101,
+          "chars": 2237,
+          "mean_conf": 86.65,
+          "status": "ok"
+        },
+        {
+          "page": 102,
+          "chars": 2548,
+          "mean_conf": 88.38,
+          "status": "ok"
+        },
+        {
+          "page": 103,
+          "chars": 4412,
+          "mean_conf": 93.25,
+          "status": "ok"
+        },
+        {
+          "page": 104,
+          "chars": 2973,
+          "mean_conf": 90.42,
+          "status": "ok"
+        },
+        {
+          "page": 105,
+          "chars": 2522,
+          "mean_conf": 90.31,
+          "status": "ok"
+        },
+        {
+          "page": 106,
+          "chars": 4117,
+          "mean_conf": 93.68,
+          "status": "ok"
+        },
+        {
+          "page": 107,
+          "chars": 2080,
+          "mean_conf": 93.21,
+          "status": "ok"
+        },
+        {
+          "page": 108,
+          "chars": 3540,
+          "mean_conf": 92.23,
+          "status": "ok"
+        },
+        {
+          "page": 109,
+          "chars": 3885,
+          "mean_conf": 92.95,
+          "status": "ok"
+        },
+        {
+          "page": 110,
+          "chars": 3086,
+          "mean_conf": 91.22,
+          "status": "ok"
+        },
+        {
+          "page": 111,
+          "chars": 2320,
+          "mean_conf": 90.61,
+          "status": "ok"
+        },
+        {
+          "page": 112,
+          "chars": 2326,
+          "mean_conf": 88.93,
+          "status": "ok"
+        },
+        {
+          "page": 113,
+          "chars": 2672,
+          "mean_conf": 89.95,
+          "status": "ok"
+        },
+        {
+          "page": 114,
+          "chars": 343,
+          "mean_conf": 76.16,
+          "status": "ok"
+        },
+        {
+          "page": 115,
+          "chars": 2296,
+          "mean_conf": 93.89,
+          "status": "ok"
+        },
+        {
+          "page": 116,
+          "chars": 627,
+          "mean_conf": 73.13,
+          "status": "ok"
+        },
+        {
+          "page": 117,
+          "chars": 3511,
+          "mean_conf": 91.18,
+          "status": "ok"
+        },
+        {
+          "page": 118,
+          "chars": 2974,
+          "mean_conf": 90.17,
+          "status": "ok"
+        },
+        {
+          "page": 119,
+          "chars": 2934,
+          "mean_conf": 89.53,
+          "status": "ok"
+        },
+        {
+          "page": 120,
+          "chars": 4193,
+          "mean_conf": 92.93,
+          "status": "ok"
+        },
+        {
+          "page": 121,
+          "chars": 3671,
+          "mean_conf": 93.17,
+          "status": "ok"
+        },
+        {
+          "page": 122,
+          "chars": 3772,
+          "mean_conf": 91.45,
+          "status": "ok"
+        },
+        {
+          "page": 123,
+          "chars": 795,
+          "mean_conf": 88.21,
+          "status": "ok"
+        }
+      ],
+      "errors": [],
+      "short_pages": [
+        10,
+        74
+      ],
+      "empty_pages": [],
+      "doc_time_s": 774.59
+    }
+  ],
+  "total_pages_processed": 233,
+  "total_errors": 0,
+  "total_runtime_s": 1847.92,
+  "completed_utc": "2026-12-10T14:35:36.176947+00:00"
+}

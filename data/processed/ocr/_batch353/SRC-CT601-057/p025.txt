@@ -1,0 +1,50 @@
+16
+
+Artificial Intelligence
+
+program to find an answer to question 3, Thus we see that although extracting a structured representation of
+the meaning of the input text is an improvement over the meaning-free approach of Program 1, it is by no
+means sufficient in general. So we need to look at an even more sophisticated (1.e,, knowledge-nch) approach,
+which is what we do next.
+
+This program converts the input text into a structured form that contains the meanings of the sentences in the
+text, and then it combines that form with other structured forms that descnbe prior knowledge about the
+objects and situations involved in the text. It answers questions using this augmented knowledge structure.
+
+Data Structures
+WorldModel
+
+Englishknow
+InputText
+
+A. structured representation of background world knowledge. This structure contains
+knowledge about objects, actions and situations that are described in the input text. This
+structure is used to construct IntegratedText from the input text. For example, Figure 1.3
+shows an cxample of a structure that represents the system's knowledge about shopping.
+This kind of stored knowledge about stereotypical events is called a script and is discussed
+in more detail in Section 10.2. The notation used here differs from the one normally used
+in the literature for the sake of simplicity. The prime notation describes an object of the
+same type as the unprimed symbol that may or may not refer to the identical object, In the
+case of our text, for example, M is a coat and M’ is a red coat, Branches in the figure
+describe alternative paths through the script.
+
+1.C enters L
+
+2. © begins looking around
+
+3. C looks fora specie M 4. C looks for any interesting M
+5, C asks § for help |
+6.
+7. © finds M’ 8. C fails to find MM
+T
+
+9. C leaves L 10. GC buys M’ 11. C leaves L 12. goto step 2
+
+13. € leaves L
+
+14. C lakes MM’
+
+Fig. 1.3 A Shopping Script
+
+Same as in Program 2.
+The input text in character form.

@@ -1,0 +1,12 @@
+UNSUITABLE FOR INGESTION — Phase 3.5.4
+
+Source : SRC-CT601-045 (AI.5to8.pdf)
+Verdict: Handwritten lecture slides, NOT printed.
+OCR    : REJECTED by Phase 3.5.4 correction.
+
+Phase 3.5.3 rendered this source's pages and found handwriting, not a
+printed text layer. Tesseract output below (mean_conf ~48.9 group avg,
+median 199 chars/page) is therefore garbled and unusable.
+
+Do NOT ingest these .txt files into docstore or any index.
+Preserved here for audit only. Original PDF is untouched in the corpus.

@@ -1,0 +1,43 @@
+58 Artificial Intelligence
+
+Step 1 Step 2
+
+{Al A
+
+B}(3) [C}(S) (DIC)
+
+Step 4
+
+Fig. 3.3 A Best-First Search
+
+promising.” Further, the best available state is selected in best-first search, even if that state has a value that is
+lower than the value of the state that was just explored. This contrasts with hill climbing, which will stop if
+there are no successor states with better values than the current state. ,
+
+Although the example shown above illustrates a best-first search of a tree, it is sometimes important to
+search a graph instead so that duplicate paths will not be pursued. An algorithm to do this will operate by
+searching a directed graph in which each node represents a point in the problem space. Each node will contain,
+in addition to a description of the problem state it represents, an indication of how promising itis, a parent link
+that points back to the best node from which it came, and a list of the nodes that were generated from it. The
+parent link will make it possible to recover the path to the goal once the goal 1s found. The list of successors
+will make it possible, if a better path is found to an already existing node, to propagate the improvement down
+fo its successors. We will call a graph of this sort an OR graph, since each of its branches represents an
+alternative problem-solving path.
+
+To implement such a graph-search procedure, we will need to use two lists of nodes:
+
+* OPEN — nodes that have been generated and have had the heunstic function applied to them but which
+have not yet been examined (e., had their successors generated). OPEN is actually a priority queue in
+which the elements with the highest pnority are those with the most promising value of the heuristic
+function. Standard techniques for manipulating priority queues can be used to manipulate the list.
+
+« CLOSED — nodes that have already been examined. We need to keep these nodes in memory if we
+want to search a graph rather than a tree, since whenever a new node is generated, we need to check
+whether it has been generated before.
+
+We will also need a heuristic function that estimates the merits of each node we generate. This will enable the
+algorithm to search more promising paths first. Call this function /"(to indicate that it is an approximation to a
+
+*Tn a variation of best-first search, called beam search, only the n most promising states are kept for future consideration.
+This procedure is more efficient with respect to memory but introduces the possibility of missing a solution altogether by
+pruning the search tree too early.

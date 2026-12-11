@@ -1,0 +1,59 @@
+What is Artificial Intelligence? 13
+
+patterns are used to try to find appropriate answers in the text. For example, if the template
+“Who did. v" matches an input question, then the text pattern “x y 2” is matched against
+the input text and the value of z is given as the answer to the question.
+
+Text The input text stored simply as a long character string.
+Question The current question also stored as a character string.
+The Algorithm
+
+Te answer a question, do the following:
+
+|. Compare each clement of QuestionPatterns against the Question and use all those that match successfully
+to generate a set of text patterns.
+
+2. Pass each of these patterns through a substitution process that generates alternative forms of verbs so
+that, for example, “go” ina question might match “went” in the text. This step generates a new, expanded
+set of text patterns.
+
+3. Apply each of these text patterns to Text, and collect all the resulting answers.
+
+4. Reply with the set of answers just collected.
+
+Examples
+
+Qi: The template “What did x v” matches this question and generates the text pattern “Mary go shopping
+for z.” After the pattern-substitution step, this pattern is expanded to a set of patterns including
+“Mary goes shopping for z,” and “Mary went shopping for z.” The latter pattern matches the input
+text; the program, using a convention that variables match the longest possible string up to a sentence
+delimiter (such as a period), assigns z the value, “a new coat,” which is given as the answer.
+
+Q2: Unless the template set is very large, allowing for the insertion of the object of “find” between it and
+the modifying phrase “that she liked,” the insertion of the word “really” in the text, and the substitution
+of “she” for “Mary,” this question is hot answerable. If all of these variations are accounted for and
+the question can be answered, then the response is “a red one.”
+
+Q3: Since no answer to this question is contained in the text, no answer will be found,
+
+Comments
+
+This approach is clearly inadequate to answer the kinds of questions people could answer after reading a
+simple text. Even its ability to answer the most direct questions is delicately dependent on the exact form in
+which questions are stated and on the variations that were anticipated in the design of the templates and the
+pattern substitutions that the system uses. In fact, the sheer inadequacy of this program to perform the task
+may make you wonder how such an approach could even be proposed. This program is substantially farther
+away from being useful than was the initial program we looked at for tic-tac-toe. Is this just a strawman
+designed to make some other technique look good in comparison? Ina way, yes, but it is worth mentioning
+that the approach that this program uses, namely matching patterns, performing simple text substitutions, and
+then forming answers using-straightforward combinations of canned text and sentence fragments located by
+the matcher, is the same approach that is used in one of the most famous “AI” programs ever written—
+ELIZA, which we discuss in Section 6.4.3. But, as you read the rest of this sequence of programs, it should
+become clear that what we mean by the term “artificial intelligence” does not include programs such as this
+except by a substantial stretching of definitions.
+
+(Fepams)
+
+This program first converts the inpul text into a structured intemal form that attempts to capture the meaning
+of the sentences. It also converts questions into that form. It finds answers by matching structured forms
+against each other.

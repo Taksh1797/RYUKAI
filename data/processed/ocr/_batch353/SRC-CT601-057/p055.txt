@@ -1,0 +1,62 @@
+54 Artificial Intelligence
+
+Even with these first-aid measures, hill climbing is not always very effective. It is particularly unsuited to
+problems where the value of the heuristic function drops off suddenly as you move away from a solution, This
+is often the case whenever any sort of threshold effect is present. Hill climbing is a local method, by which we
+mean that it decides what to do next by looking only at the “immediate” consequences of its choice rather than
+by exhaustively exploring all the consequences. It shares with other local methods,
+such as the nearest neighbor heuristic described in Section 2.2.2, the advantage
+of being less combinatorially explosive than comparable global methods. But it
+also shares with other local methods a lack of a guarantee that it will be effective,
+Although it is true that the hill-climbing procedure itself looks only one move
+ahead and not any farther, that examination may in fact exploit an arbitrary amount
+of global information if that information is encoded in the heuristic function.
+Consider the blocks world problem shown in Fig. 3.1. Assume the same operators
+(i.e., pick up one block and put it on the table; pick up one block and put it on
+another one) that were used in Section 2.3.1. Suppose we use the following Fig. 3.1 4 Hill-Climbing
+heuristic function: Problem
+
+=|>|
+
+alojoim| nia
+
+intitial state goal state
+
+Local: Add one point for every block that is resting on the thing it is supposed to be resting on. Subtract one point
+for every block that is sitting on the wrong thing.
+
+Using this function, the goal state has a score of 8. The initial state has a score of 4 (since it gets one point
+added for blocks C, D, E, F, G, and H and one point subtracted for blocks A and B). There is only one move
+from the initial state, namely to move block A to the table. That produces a state with a score of 6 (since now
+A's position causes a point to be added rather than subtracted). The hill-climbing procedure will accept that
+move. From the new state, there are three possible moves, leading
+to the three states shown in Fig. 3.2. These states have the scores:
+(a) 4, (b) 4, and (c) 4. Hill climbing will halt because all these
+states have lower scores than the current state. The process has
+reached a local maximum that is not the global maximum. The
+problem is that by purely local examination of support structures,
+the current state appears to be better than any of its successors ENG)
+because more blocks rest on the correct objects. To solve this
+problem, it 1s necessary to disassemble a good local structure (the (a) (b) (c)
+stack B through H) because it is in the wrong global context. Fig. 3.2 Three Possible Moves
+
+We could blame hill climbing itself for this failure to look far enough ahead to find a solution. But we could
+also blame the heuristic function and try to modify it. Suppose we try the following heuristic function in place
+of the first one:
+
+@ololm|aja}=|
+EES
+
+2 jo|o|m)n}a)
+
+a \olo[m|n]o|
+
+Global: For each block that has the correct support structure (i.c., the complete structure underneath it is exactly as
+it should be), add one point for every block in the support structure. For each block that has an incorrect support
+structure, subtract one point for every block in the existing suppor structure.
+
+Using this function, the goal state has the score 28 (1 for B, 2 for C, etc.), The initial state has the score —
+28. Moving A to the table yields a state with a score of —21 since A no longer has seven wrong blocks under
+it. The three states that can be produced next now have the following scores: (a) -28, (6) —L6, and (c) —15.
+This time, steepest-ascent hill climbing will choose move (c), which ts the correct one, This new heuristic
+function captures the two key aspects of this problem: incorrect structures are bad and should be taken apart;

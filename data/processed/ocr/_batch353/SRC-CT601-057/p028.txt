@@ -1,0 +1,55 @@
+20 Artificial Intelligence
+
+highly parallel devices, most current computing systems are essentially serial engines. A highly successful
+parallel technique may be computationally intractable on a serial computer. But recently, partly because of the
+existence of the new family of parallel cognitive models, as well as because of the general promise of parhllel
+computing, there is now substantial interest in the design of massively parallel machines to support Al programs.
+
+Human cognitive theories have also influenced Al to look for higher-level (1.e., far above the neuron level)
+theones that do not require massive parallelism for their implementation. An early example of this approach
+can be seen in GPS, which are discussed in more detail in Section 3.6, This same approach can also be seen in
+much current work in natural language understanding. The failure of straightforward syntactic parsing
+mechanisms to make much of a dent in the problem of interpreting English sentences has led many people
+who are interested in natural language understanding by machine to look seriously for inspiration at what
+little we know about how people interpret language. And when people who are trying to build programs to
+analyze pictures discover that a filter function they have developed is very similar to what we think people
+use, they take heart that perhaps they are on the nght track.
+
+As you can sec, this last motivation pervades a great many areas of Al-research. In fact, it, in conjunction.with
+the other motivations we mentioned, tends to make the distinction between the goal of simulating human
+performance and the goal of building an intelligent program any way we can seem much less different than
+they at first appeared. In either case, what we really need is a good model of the processes involved in
+intelligent reasoning. The field of cognitive science, in which psychologists, linguists, and computer scienusts
+all work together, has as its goal the discovery of such a model. For a good survey of the variety of approaches
+contained within the field, see Norman [1981], Anderson [1985], and Gardner [1985].
+
+1.5 CRITERIA FOR SUCCESS
+
+One of the most important questions to answer in any scientific or engineering research project is “How will
+we know if we have succeeded?” Artificial intelligence is no exception. How will we know if we have
+constructed a machine that is intelligent? That question is al least as hard as the unanswerable question “What
+is intelligence’”’ But can we do anything to measure our progress?
+
+In 1950, Alan Turing proposed the following method for determining whether a machine can think. His
+method has since become known as the Turing Test. To conduct this test, we need two people and the machine
+to be evaluated, One person plays the role of the interrogator, who is in a separate room from the computer
+and the other person. The interrogator can ask questions of cither the person or the computer by typing
+questions and receiving typed responses. However, the interrogator knows them only as A and B and aims to
+determine which is the person and which ts the machine. The goal of the machine 1s to fool the interrogator
+into believing that it is the person. If the machine succeeds at this, then we will conclude that the machine can
+think. The machine is allowed to do whatever it can to fool the interrogator. So, for example, if asked the
+question “How much is 12,324 times 73,9817" it could wait several minutes and then respond with the wrong
+answer [Turing, 1963).
+
+The more serious issue, though, is the amount of knowledge that a machine would need to pass the Turing
+test. Turing gives the following example of the sort of dialogue a machine would have to be capable of:
+
+Interrogator: =‘ In the first line of your sonnet which reads “Shall I compare thee to a summer's day,”
+would not “a spring day” do as well or better’?
+
+A: Tt wouldn't scan.
+Interrogator: How about “a winter's day.” That would scan all right.
+A: Yes, but nobody wants to be compared to a winter's day.
+
+Interrogator: Would you say Mr. Pickwick reminded you of Christmas?
+A: Ina way.

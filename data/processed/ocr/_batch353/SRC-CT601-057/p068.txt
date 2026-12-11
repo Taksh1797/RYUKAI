@@ -1,0 +1,53 @@
+Heuristic Search Techniques 69
+
+Constraint satisfaction is a search procedure that operates in a space of constraint sets. The initial state
+contains the constraints that are originally given in the problem description. A Goal State is any state that has
+been constrained “enough,” where “enough” must be defined for each problem. For example, for
+cryplarithmetic, enough means that each letter has been assigned a unique numeric value.
+
+Constraint satisfaction is a two-step process. First, constraints are discovered and propagated as far as
+possible throughout the system, Then, if there is still not a solution, search begins. A guess about something
+is made and added as a new constraint. Propagation can then occur with this new constraint, and so forth.
+
+The first step, propagation, arises from the fact that there are usually dependencies among the constraints.
+These dependencies occur because many constraints involve more than one object and many objects participate
+in more than one constraint. So, for example, assume we start with one constraint, N = E + 1. Then, if we
+added the constraint NW = 3, we could propagate that to gel a stronger constraint on E. namely that E = 2.
+Constraint propagation also arises from the presence of inference rules that allow additional constraints to be
+inferred from the ones that are given. Constraint propagation terminates for one of two reasons. First, a
+contradiction may be detected. If this happens, then there is no solution consistent with all the known constraints.
+If the contradiction involves only those constraints that were given as part of the problem specification (as
+opposed to ones that were euessed during problem solving), then no solution exists. The second possible
+reason for termination ts that the propagation has run out of steam and there are no turther changes that can be
+made on the basis of current knowledge. If this happens and a solution has not yet been adequately specified,
+then search is necessary to gel the process moving again.
+
+At this point, the second step begins. Some hypothesis about a way to strengthen the constraints must be
+made, In the case of the cryptarithmetic problem, for cxample, this usually means guessing a particular value
+for some letter. Once this has been done, constraint propagation can begin again from this new state. If a
+solution is found, it can be reported. If still more guesses are required, they can be made. If a contradiction is
+detected, then backtracking can be used to try a different cuess and proceed with it, We can slate this procedure
+more precisely as follows:
+
+Algorithm: Constraint Satisfaction
+1, Propagate available constraints. To do this, first set OPEN to the set of all objects that must have values
+assigned to them in a complete solution. Then do until an inconsistency is detected or until OPEN is.
+empty:
+(a) Select an object OF from OPEN, Strengthen as much as possible the set of constraints that apply
+to OR.
+(b) Lf this set is different from the set that was assigned the last time O# was examined or if this is the
+first time OB has been examined, then add to OPEN all objects that share any constraints with OB.
+ic) Remove OF from OPEN.
+If the union of the constraints discovered above defines a solution, then quit and report the solution.
+If the union of the constraints discovered above defines a contradiction, then return failure.
+If neither of the above occurs, then itis necessary to make a guess at something in order to proceed. To
+do this, loop until a solution is found or all possible solutions have been eliminated:
+(a) Select an object whose value is not yet determined and select a way of strengthening the constraints
+on that object.
+(b) Recursively invoke constraint satisfaction with the current set of constramts augmented by the
+strengthening constraint just selected.
+This algorithm has been stated as generally as possible. To apply it ina particular problem domain requires
+the use of two kinds of rules: rules that define the way constraints may validly be propagated and rules that
+suggest guesses when guesses are necessary. It is worth noting, though, that in some problem domains guessing
+
+— ta Po

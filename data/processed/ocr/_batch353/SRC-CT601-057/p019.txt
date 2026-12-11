@@ -1,0 +1,54 @@
+10 Artificial Intelligence
+
+Turn=6 if Posswin(Q) is not 0 then Go (Posswin(Q)), else if Posswin(X) is not 0, then
+GolPosswin(X}), else GolfMake2).
+
+Turm=7 If PosswintX) is not 0 then Go(Posswin(X)), else if Posswin(O) is not 0, then
+Go(Posswin(Q)), else go anywhere that is blank.
+
+Turmn=8 If PosswinfQ) is not 0 then Go(Posswin(Q)), else if Posswin(X) is mot 0, then
+Go(Posswin(X», else go anywhere that ts blank.
+
+Tum=9 Same as Turn=7.
+
+Comments
+
+This program is not quite as efficient in terms of time as the first one since it has to check several conditions
+before making each move. But it is a lot more efficient in terms of space, It is also a lot easter to understand the
+program’s strategy or to change the strategy if desired. But the total strategy has still been figured out in
+advance by the programmer. Any bugs in the programmer’s tic-lac-toe playing skill will show up in the
+program's play. And we still cannot generalize any of the program’s knowledge to a different domain, such as
+three-dimensional tic-tac-toe.
+
+Program 2’
+
+This program is identical to Program 2 except for one change in the representation of the board. We again
+represent the board as a nine-element vector, but this time we assign board positions to vector elements as
+follows:
+
+§ 3 4
+| 5 9
+6 7 2
+
+Notice that this numbering of the board produces a magic square: all the rows, columns, and diagonals sum
+up to 15. This means that we can simplify the process of checking for a possible win. In addition to marking
+the board as moves are made, we keep a list, for each player, of the squares in which he or she has played. To
+check for a possible win for one player, we consider cach pair of squares owned by that player and compute
+the difference between 15 and the sum of the two squares. If this difference is not positive or if it is greater
+than 9, then the original two squares were not collinear and so can be ignored. Otherwise, if the square
+representing the difference is blank, a move there will produce a win. Since no player can have more than four
+squares ata time, there will be many fewer squares examined using this scheme than there were using the
+more straightforward approach of Program 2. This shows how the choice of representation can have a major
+Impact on the efficiency of a problem-solving program.
+
+Comments
+
+This comparison raises an interesting question about the relationship between the way people solve problems
+and the way computers do, Why do people find the row-scan approach easier while the number-counting
+approach is more efficient for a computer? We do not know enough about how people work to answer that
+question completely. One part of the answer is that people are parallel processors and can look at several parts
+of the board at once, whereas the conventional computer must look at the squares one at a time. Sometimes an
+investigation of how people solve problems sheds great light on how computers should do so, At other times,
+the differences tn the hardware of the two seem so great that different strategies seem best. As we learn more
+about problem solving both by people and by machines, we may know better whether the same representations
+and algorithms are best for both people and machines, We will discuss this question further in Section 1.4.

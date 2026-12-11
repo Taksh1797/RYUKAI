@@ -1,0 +1,66 @@
+4 (A)
+‘(B)
+(C)
+
+(C)
+
+Q-5 (A)
+
+(B)
+(A)
+
+6)
+
+Q-6 (A)
+(B)
+
+(A)
+(B)
+
+SECTION — If
+
+Explain the approaches of knowledge representation.
+Explain the algorithm of predicate logic resolution.
+Explain — network with example.
+OR |
+Construct the partite semantic net representation for the following
+..@ Every batter hit a ball
+e All the batter like the pitcher
+
+Consider the following sentence.
+
+Teninis is a game. Chess is a game.
+
+John and Steve are students.
+
+John plays Tennis.
+
+Steve plays everything that John plays.
+Students who play Tennis, do not play Chess.
+
+(i) Translate the above sentences-into formulas in Predicate logic
+(ii) Prove using resolution that “Steve does not play Chess”
+Define Logical agents. Explain Wumpus world problem
+OR
+Consider the following sentence
+1. Rama likes all kinds of vegetarian food.
+2. Oranges are food.
+3. Mutton is food.
+4. Anything anyone eats and is not killed by is sas
+5.-Like x eats peanuts. and is still alive. af
+6. Love.x eats everything Like x eats.
+(a) Translate these ‘sentences into formulas in Predicate Logic.
+(b) Prove that Rama likes peanuts using Backward Chaining.
+Explain the forward and backward reasoning.
+
+Explain semantic net and frames with proper example
+Write a prolog program to reverse the given list.
+OR
+Explain ontology and RDF in detail
+Write a prolog program to find factorial of a given number.
+
+ALL THE BEST
+
+“Page 2 of 2
+
+wn

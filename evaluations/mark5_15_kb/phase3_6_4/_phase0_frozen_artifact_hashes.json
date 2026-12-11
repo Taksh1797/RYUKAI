@@ -1,0 +1,62 @@
+[
+  {
+    "path": "PHASE3_6_2_RETRIEVAL_VALIDATION_REPORT.md",
+    "sha256": "a1d475898ed96242dc021b2d0226e09d379d5196c29236d6bd6ab4feda67b8d7",
+    "bytes": 12119
+  },
+  {
+    "path": "phase3_6_2/QUESTION_SET.json",
+    "sha256": "962e2d9f63556afaf0de58d32e050536389a2fb15feb9eae1a18c88ee125baba",
+    "bytes": 26469
+  },
+  {
+    "path": "phase3_6_2/PHASE3_6_2_RETRIEVAL_RESULTS.json",
+    "sha256": "662d54e1a0f0daed8e34877e39786771aa1bed5410034bb51c1793671c3370b9",
+    "bytes": 128761
+  },
+  {
+    "path": "phase3_6_2/PHASE3_6_2_RESULTS.json",
+    "sha256": "4d50759999073948190a1f711f292b1062de0ec3c68f8e559b03512d4dbe7540",
+    "bytes": 60643
+  },
+  {
+    "path": "phase3_6_2/phase2_retrieval.py",
+    "sha256": "a32681bec00bcb63616ceea5d7c75ad82de8a6d0ea468775c3b1690a120cdf34",
+    "bytes": 5455
+  },
+  {
+    "path": "phase3_6_2/phase3_4_judgment.py",
+    "sha256": "efe6b379b2a3eae2cc1348e77ea2811dcae81dbeedf3554e7a32f5b84bba4969",
+    "bytes": 16003
+  },
+  {
+    "path": "phase3_6_3/RAW_MODE_RESULTS.json",
+    "sha256": "d3ba5c83c96f28a8609480413c87ec8c44da51da05d6525c63e9b1538266cebe",
+    "bytes": 370913
+  },
+  {
+    "path": "phase3_6_3/EXPERIMENT_RESULTS.json",
+    "sha256": "3d941f90ceda77440861cc964f467720eb3c8ff410a5f0ab7519d0f4e5f7539e",
+    "bytes": 85591
+  },
+  {
+    "path": "phase3_6_3/run_experiment.py",
+    "sha256": "88a765a70f1efa994f0e7cdfa9ab8a678085eda032e4c587669ce1c51bfbf374",
+    "bytes": 11509
+  },
+  {
+    "path": "phase3_6_3/judge_modes.py",
+    "sha256": "a81b2b8764f996b635b7377b4c83ee17fdfd50f7ba96fe03d33b2150d128098d",
+    "bytes": 10744
+  },
+  {
+    "path": "phase3_6_3/COMPARISON_REPORT.md",
+    "sha256": "6da2f53be7995d6aa93c52c178e49301ab0327bcd86ed9872e935463c9c134fd",
+    "bytes": 13896
+  },
+  {
+    "path": "PHASE3_6_3_SCOPE_EXPERIMENT_REPORT.md",
+    "sha256": "6b23f0a88d33b8ef25bfb817516e71aa22f3d1dffe343a4efb1d0ebe75b582fc",
+    "bytes": 6804
+  }
+]

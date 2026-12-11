@@ -1,0 +1,56 @@
+Heuristic Search Techniques 55
+
+PP A a
+
+and correct structures are good and should be built up. As a result, the same hill climbing procedure that failed
+with the earlier heuristic function now works perfectly.
+
+Unfortunately, itis not always possible to construct such a perfect heuristic function. For example, consider
+again the problem of driving downtown. The perfect heuristic function would need to have knowledge about
+one-way and dead-end streets, which, in the case of a strange city, is not always available. And even if perfect
+knowledge is, in principle, available, it may not be computationally tractable to use. As an extreme example,
+imagine a heuristic function that computes a value for a state by invoking its own problem-solving procedure
+to look ahead from the state it is given to find a solution. It then knows the exact cost of finding that solution
+and can return that cost as its value. A heuristic function that does this converts the local hill-climbing procedure
+into a global method by embedding a global method within it. But now the computational advantages of a
+local method have been Jost. Thus it is still true that hill climbing can be very inefficient in a large, rough
+problem space. But it is often useful when combined with other methods that get it started in the nght general
+neighborhood.
+
+3.2.3 Simulated Annealing
+
+Simulated annealing is a variation of hill climbing in which, at the beginning of the process, some downhill
+moves may be made, The idea is to do enough exploration of the whole space early on so that the final
+solution is relatively insensitive to the starting state. This should lower the chances of getting caught at a local
+maximum, a plateau, or a ridge.
+
+In order to be compatible with standard usage in discussions of simulated annealing, we make two notational
+changes for the duration of this section. We use the term objective function in place of the term Aeuristic function.
+
+And we attempt to minimize rather than maximize the value of the objective function. Thus we actually
+describe a process of valley descending rather than hill climbing.
+
+Simulated annealing | Kirkpatrick ef af, 1983] as a computational process is patterned after the physical
+process of annealing, in which physical substances such as metals are melted (i.c., raised to high energy
+levels) and then gradually cooled until some solid state is reached. The goal of this process is to produce a
+minimal-energy final state. Thus this process is one of valley descending in which the objective function is
+the energy level. Physical substances usually move from higher energy configurations to lower ones, so the
+valley descending occurs naturally. But there is some probability that a transition to a higher energy state will
+occur. This probability is given by the function
+p= ¢ Siar
+where A £ is the positive change in the energy level 7'is the temperature, and k 1s Boltzmann's constant. Thus,
+in the physical valley descending that occurs during annealing, the probability of a large uphill move is lower
+than the probability of a small one. Also, the probability that an uphill move will be made decreases as the
+temperature decreases. Thus such moves are more likely during the beginning of the process when the
+temperature is high, and they become less likely at the end as the temperature becomes lower. One way to
+characterize this process is that downhill moves are allowed anytime. Large upward moves may occur early
+on, but as the process progresses, only relatively small upward moves are allowed until finally the process
+converges to a local minimum configuration,
+
+The rate at which the system is cooled 1s called the annealing schedule. Physical annealing processes are
+very sensitive to the annealing schedule. [f cooling occurs too rapidly, stable regions of high energy will form.
+In other words, a local but not global minimum is reached. If, however, a slower schedule 15 used, a uniform
+crystalline structure, which corresponds to a global minimum, is more likely to develop. But, if the schedule
+is too slow, time is wasted. At high temperatures, where essentially random motion is allowed, nothing useful
+happens. At low temperatures a lot of time may be wasted after the final structure has already been formed.
+The optimal annealing schedule for each particular annealing problem must usually be discovered empirically.

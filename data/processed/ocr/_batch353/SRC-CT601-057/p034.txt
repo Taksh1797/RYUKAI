@@ -1,0 +1,43 @@
+26 Artificial Intelligence
+
+describes the change to be made to the board position to reflect the move. There are several ways in which
+these rules can be written. For example, we could write a rule such as that shown tn Fig. 2.1.
+
+Fig. 2.1 One Legal Chess Move
+
+However, if we write rules like the one above, we have to write a very large number of them since there has
+to be a.separate rule for each of the roughly 10'*" possible board positions. Using so many rules poses two
+serious practical difficulties:
+
+® No person could ever supply a complete set of such rules. lt would take too long and could certainly
+not be done without mistakes.
+
+® No program could easily handle all those rules. Although a hashing scheme could be used to find the
+relevant rules for each move fairly quickly, just storing that many rules poses serious difficulties.
+
+In order to minimize such problems, we should look for a way to write the rules describing the legal moves
+in as general a way as possible. To do this, it is useful to introduce some convenient notation for describing
+patterns and substitutions. For example, the rule described in Fig. 2.1, as well as many like it, could be written
+as shown in Fig. 2.2.' In general, the more succinctly we can describe the rules we need, the less work we will
+have to do to provide them and the more efficient the program that uses them can be.
+
+White pawn al
+Square(file e, rank 2)
+
+AND move pawn from
+Square(file ¢, rank 3) — Square(file ¢, rank 2)
+is empty to Square(file e, rank 4)
+AND
+Square(file e, rank 4)
+is empty
+
+Fig.2.2 Another Way to Describe Chess Moves
+
+We have just defined the problem of playing chess as a problem of moving around in a slate space, where
+each state corresponds to a legal position of the board, We can then play chess by starting at an initial state,
+using a set of rules to move from one state to another, and attempting to end up in one of a set of final states.
+This state space representation seems natural for chess because the set of states, which corresponds to the set
+of board positions, is artificial and well-organized. This same kind of representation is also useful for naturally
+occurring, less well-structured problems, although it may be necessary to use more complex structures than a
+
+'To be completely accurate, this rule should include a check for pinned pieces, which have been ignored here.

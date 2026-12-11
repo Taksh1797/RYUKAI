@@ -1,0 +1,32 @@
+66 Artificial Intelligence
+
+Before stap 7 Before step 2
+
+[A] (6)
+
+Before stop 3
+
+(4) (4) (5) (7) (4) (4)
+Fig. 3.8 The Operation of Problem Reduction
+
+from one node to another was always the one with the lowest cost, But this is not always the case when
+searching an AND-OR graph.
+
+Consider the example shown in Fig. 3.9(a). The nodes were generated in alphabetical order. Now suppose
+that node J is expanded at the next step and that one of its successors is node E, producing the graph shown in
+Fig. 3.9(b). This new path to E is longer than the previous path to E going through C. But since the path
+through C will only lead to a solution if there is also a solution to D, which we know there is not, the path
+through J is better.
+
+Fig.3.9 A Longer Path May Be Better
+
+There is one important limitation of the algorithm we have just described. It fails to take into account any
+interaction between subgoals. A simple example of this failure is shown in Fig. 3.10. Assuming that both
+node C and node E ultimately lead to a solution, our algorithm will report a complete
+solution that includes both of them. The AND-OR graph states that for A to be solved,
+both C and D must be solved. But then the algorithm considers the solution of D as a
+completely separate process from the solution of C. Looking just at the alternatives.
+from D, E is the best path, But it turns out that C is necessary anyway, so it would be
+better also to use it to satisfy D, But since our algorithm does not consider such (5) (2)
+interactions, it will find a nonoptimal path, In Chapter 13, problem-solving methods Fig. 3.10 Interacting
+that can consider interactions among subgoals are presented. Subgoals

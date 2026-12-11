@@ -1,0 +1,53 @@
+298 Artificial Intelligence
+
+ee ee eee ae)
+
+15.2.3 Unification Grammars
+
+ATN grammars have substantial procedural components, The grammar desenbes the order in which constituents
+must be built. Variables are explicitly given values, and they must already have been assigned a value before
+they can be referenced. This procedurality limits the effectiveness of ATN grammars in some cases, for
+example: in speech processing where some later parts of the sentence may have been recognized clearly while
+earlier parts are still unknown (for example, suppose we had heard, “The long * * * file printed.”), or in
+systems that want to use the same grammar to support both understanding and generation (e.g.. Appelt [1987],
+Shieber [1988], and Barmett er af. [1990]). Although there is no clear distinction between declarative and
+procedural representations (as we saw in Section 6.1), there is a. spectrum and it often turns out that more
+declarative representations are more flexible than more procedural ones are. So in this section we describe a
+declarative approach to representing grammars.
+
+When a parser applies grammar rules to a sentence, it performs two major kinds of operations:
+
+® Matching (of sentence constituents to grammar rules)
+® Building structure (corresponding to the result of combining constituents)
+
+Now think back to the unification operation that we described in Section 5.4.4 2s part of our theorem-
+proving discussion. Matching and structure building are operations that unification performs naturally. So an
+obvious candidate for representing grammiars 16 some structure on which we can define a vuification operator,
+Directed acyche graphs (DAGs) can do exactly that.
+
+Each DAG represents a set of attribute-value pairs. For example, the graphs corresponding to the words
+“the” and “file” are:
+
+[CAT: DET (CAT: N
+LEX: the) LEX: file
+NUMBER: SING]
+
+Both words have a lexical category (CAT) and a lexical entry. In addition, the word “file” has a value
+(SING) tor the NUMBER attnbute. The result of combining these two words to form a simple NP can also be
+described as a graph:
+
+(NP: [DET: the
+HEAD: file
+NUMBER: SING]]
+
+The rule that forms this new constituent can also be represented as a graph, but to do so we need to
+introduce a new notation. Until now, all our graphs have actually been trees. To describe graphs that are not
+trees, we need a way to label a piece of a graph and then point to that piece elsewhere in the graph. So let [n)}
+for any value of n be a label, which 1s to be interpreted as a label for the next constituent following it in the
+graph. Sometimes, the constituent is empty (Le., there is not yet any structure that is known to fill that piece of
+the graph). In that case, the label functions very much like a variable and will be treated like one by the
+unification operation. It is this degenerate kind of a label that we need in order to deseribe the NP rule:
+
+NP — DET N
+
+We can write this rule as the following graph:

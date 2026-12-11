@@ -1,0 +1,71 @@
+76
+
++
+
+. The backward cost propagation step 2(c) of
+
+10.
+
+Il.
+
+12.
+
+Artificial Intelligence
+
+recording node E as a successor of node F, if such was the case. But what would happen in the situation
+shown in the second graph below if the path from node G to node F were not recorded and, at the next
+step, it were discovered that node G is a successor of node C?
+
+Formalize the Graceful Decay of Admissibility Corollary and prove that it is true of the A® algorithm.
+In step 2{a) of the AO* algorithm, a random state at the end of the current best path is chosen for
+expansion. But there are heuristics that can be used to influence this choice. For example, it may make
+sense to choose the state whose current cost estimate is the lowest. The argument for this is that for
+such nodes, only a few steps are required before either a solution is found or a revised cost estimate is
+produced. With nodes whose current cost estimate is large, on the other hand, many steps may be
+required before any new information is obtained. How would the algorithm have to be changed to
+implement this state-selection heuristic? (28)
+
+the AQ* algorithm must be guaranteed to
+terminate even on graphs containing cycles.
+How can we guarantee that it does? To help
+answer this question, consider what happens
+for the following two graphs, assuming in each case that node F is expanded
+next and that its only successor is A:
+
+(11) (15)
+
+Also consider what happens in the following graph if the cost of node C is
+changed to 3:
+
+The AQ* algorithm, in step 2(c)i, requires that a node with no descendants in § be A
+selected from S, if possible. How should the manipulation of 5 be implemented so that [)
+
+such a node can be chosen efficiently? Make sure that your technique works correctly
+
+on the following graph, if the cost of node E is changed:
+
+Consider again the AO* algorithm, Under what circumstances wall it happen that there are nodes in 5
+but there are no nodes in § that have no descendants also in S?
+Trace the constraint satisfaction procedure solving the following cryptarithmetic problem:
+CROSS
++ ROADS
+
+DANGER
+
+. The constraint satisfaction procedure we have described performs depth-first search whenever some
+
+kind of search is necessary. But depth-first is not the only way to conduct such a search (although it is
+perhaps the simplest).
+
+(a) Rewrite the constraint satisfaction procedure to use breadth-first search.
+
+(b) Rewrite the constraint satisfaction procedure to use best-first search.
+
+Show how means-ends analysis could be used to solve the problem of getting from one place to another.
+Assume that the available operators are walk, drive, take the bus, take a cab, and fly.
+
+Imagine a robot trying to move from one place in a city to another. [t has complete knowledge of the
+connecting roads in the city. As tt moves the road condition keep changing. [f the robot is to reach its
+destination within a prescribed time, suggest an algorithm for the same. (Hint: Split the road map into
+a set of connected nodes and imagine that the costs of moving from one node to the other change based
+on some lime-dependent conditions).

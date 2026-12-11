@@ -1,0 +1,69 @@
+Q:1
+
+Q:2
+
+Q:3
+
+KAD! SARVA VISHWAVIDYALAYA
+B.E SEMESTER VI EXAMINATION (Apri!-2022)
+
+SUBJECT CODE: CT 601-N SUBJECT NAME: Artificial Intelligence
+
+DATE: 09/04/2022 | TIME: 12:30 pm to 3:30 pm TOTAL MARKS: 70
+
+ee
+Instructions:
+
+1. Answer each section in separate Answer sheet.
+2. Use of scientific Calculator is permitted.
+3. Al Indicate clearly, the options you attempted along with its respective question number
+
+SECTION 4
+
+(A) What is artificial intelligence? Define the different task domains of artificial intelligence.
+
+(B) Comparison between informed and uninformed search techniques.
+
+(C) For the Water Jug problem, describe state space representation, actions, start and end state.
+OR
+
+_(C) Describe the production system.
+
+(A); Solve the following Crypt arithmetic Problem.
+
+SEND
++MORE
+
+MONEY
+
+(B) Discuss and Analyze Tower of Hanoi problem with respect to the seven problem characteristics
+OR
+(A) Describe Depth First Search algorithm with an example.
+
+(B) What is heuristic function? Discuss with an example.
+
+(A) Describe Best First Search algorithm with anexample.
+
+(B) Explain alpha-beta cut off search with an example. State a case when to do alpha pruning.
+OR |
+
+(A) Explain Fuzzy logic. Also describe set operations on fuzzy.
+
+(B) What is Hill Climbing? Explain Simple Hill Climbing and Steepest-Ascent Hill Climbing.
+
+4 42
+
+05
+05
+05
+
+05
+05
+
+05
+
+05
+05
+
+05
+05

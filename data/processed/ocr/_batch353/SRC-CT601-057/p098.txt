@@ -1,0 +1,57 @@
+Statistical Reasoning 175
+
+MYCIN uses these rules to reason backward to the clinical data available from its goal of finding significant
+disease-causing organisms. Once it finds the identities of such organisms, it then allempts to select a therapy
+by which the disease (s) may be treated. In order to understand how MYCIN exploits uncertain information,
+we need answers to two questions: “What do certainty factors mean?” and “How does MYCIN conibine the
+estimates of certainty in cach of its rules to produce o final estimate of the certainty of its conclusions?” A
+further question that we need to answer, given our observations about the intractability of pure Bayesian
+reasoning, is, “What compromises does the MYCIN technique make and what risks are associated with those
+compromises?” In the rest of this section we answer all these questions.
+
+Let's start first with a simple answer to the first question (to which we return with a more detailed answer
+later). A certainty factor (CF [h, e]) is defined in terms of two components:
+
+e MA[A, ¢]—a measure (between 0 and 1) of belief in hypothesis /A given the evidence e¢. ATA measures
+the extent to which the evidence supports the hypothesis. [tis zero if the evidence fails to support the
+hypothesis.
+
+e MD|h,¢)—a measure (between 0 and |) of disbelief in hypothesis 4 given the evidence ¢, MG measures
+the extent to which the evidence supports the negation of the hypothesis. It is zero if the evidence
+supports the hypothesis.
+
+From these two measures, we can define the certainty factor as
+CFli, ¢] = MAA, ¢] = MDA, el
+
+Since any particular piece of evidence either supports or dentes a hypothesis (but not both), and since each
+MYCIN rule corresponds to one piece of evidence (althqugh it may be a compound piece of evidence), a
+single number suffices for cach rule to define both the M8 and MD and thus the CF
+
+The CF's of MYCIN’s rules are provided by the experts who write the (A)
+rules. They reflect the experts’ assessments of the strength of the evidence in)
+support of the hypothesis. As MYCIN reasons, however, these CF's need to (A)A (B)
+be combined to reflect the operation of multiple pieces of evidence and multiple (B)
+rules applied to a problem. Figure 8.1 illustrates three combination scenarios @
+that we need to consider. In Fig. $.1(a), several rules all provide evidence that (a) (b) (c)
+relates to a single hypothesis. In Fig. 8.1(b), we need to consider our belief in
+a collection of several propositions taken together. In Fig. 8.1(c), the output
+of one rule provides the input to another.
+
+What formulas should be used to perform these combinations? Before we answer that question, we need
+first to describe some properties that we would like the combining functions to satisfy:
+
+« Since the order in which evidence is collected is arbitrary, the combining functions should be
+commutative and associative.
+
+* Until certainty is reached, additional confirming evidence should increase MB (and similarly for
+disconfirming evidence and MD).
+
+« If uncertain inferences are chained together, then the result should be less certain than either of the
+inferences alone.
+
+Having accepted the desirability of these properties, let's first consider the scenario in Fig. 8.1 (a), in which
+several pieces of evidence are combined to determine the CF of one hypothesis. The measures of belief and
+disbelief of a hypothesis given two observations 5, and s, are computed from:
+
+Fig.8.1 Combining
+Uncertain Rules

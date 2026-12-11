@@ -1,0 +1,59 @@
+Planning 257
+
+This kind of heuristic information could be contained in the precondition list itself by stating the predicates
+in the order in which they should be achieved.
+
+Next we check to see if CLEAR(A) is true. It is not. The only operator that could make it true is UNSTACK
+(B, A). So we will attempt to apply it. This produces the goal stack
+
+ON(B, A)
+
+CLEAR(B)
+
+ARMEMPTY
+
+ON(B, A)’ CLEAR(B) s ARMEMPTY
+UNSTACK(B, A)
+
+HOLDING(C)
+
+CLEAR(A) “. HOLDING(C)
+STACK(C, A)
+
+ON(B, D)
+
+ON(C, A)“ ON(B, D)  OTAD
+
+This time, when we compare the top element of the goal stack, ON(B, A), to the world model, we see that
+it is satisfied. So we pop it off and consider the next goal, CLEAR(B). It, too, is already true in the world
+model, although it was not stated explicitly as one of the initial predicates. But from the initial predicates and
+the blocks world axiom that says that any block with no blocks on it is clear, a theorem prover could derive
+CLEAR(B). So that goal, too, can be popped from the stack. The third precondition for UNSTACK(B, A)
+remains, [tis ARMEMPT'Y, and it 1s also true in the current world model, so it can be popped off the stack.
+The next element on the stack is the combined goal representing all of the preconditions for UNSTACK(B,
+A). We check to make sure it 1s satisfied in the world model. It will be unless we undid one of its components
+in attempting to satisfy another. In this case, there is no problem and the combined goal can be popped from
+the stack.
+
+Now the top element of the stack is the operator UNSTACK(B, A). We are now guaranteed that its
+preconditions are satisfied, so it can be applied to produce a new world model from which the rest of the
+problem-solving process can continue. This is done using the ADD and DELETE lists specified for UNSTACK.
+Meanwhile we record that UNSTACK(B, A) is the first operator of the proposed solution sequence. At this
+point, the database corresponding to the world model is
+
+ONTABLE(A) “. ONTABLE(C) “ ONTABLE(D)
+HOLDING(B) “. CLEAR(A)
+
+The goal stack now is
+
+HOLDING(C)
+
+CLEAR(A) A HOLDING(C)
+STACKIC, A)
+
+ON(B, D)
+
+ON(C, A) A ON(B, D) A OTAD
+
+We now attempt to satisfy the goal HOLDING(C). There are two operators that might make HOLDING(C)
+true: PICKUP(C) and UNSTACKIC, x), where x could be any block from which C could be unstacked.

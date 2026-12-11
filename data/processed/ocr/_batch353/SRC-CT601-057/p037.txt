@@ -1,0 +1,46 @@
+Problems, Problem Spaces, and Search 31
+
+All of these systems provide the overall architecture of a production system and allow the programmer to write
+rules that define particular problems to be solved. We discuss production system issues further in Chapter 6.
+
+We have now seen that in order to solve a problem, we must first reduce it to one for which a precise
+statement can be given. This can be done by defining the problem’s state-space (including the start and goal
+states) and a sel of operators for moving in that space. The problem can then be solved by searching for a path
+through the space from an initial state to a goal state. The process of solving the problem can usefully be
+modeled as a production system. In the rest of this section, we look at the problem of choosing the appropriate
+contral structure for the production system so that the search can be as efficient as possible.
+
+2.2.1 Control Strategies
+
+So far, we have completely ignored the question of how to decide which rule to apply next during the process
+of searching for a solution to a problem. This question arises since often more than one rule (and sometimes
+fewer than one rule) will have its left side match the current state. Even without a great deal of thought, it is
+clear that how such decisions are madé will have a crucial impact on how quickly, and even whether, a
+problem is finally solved.
+
+® The first requirement of a good control strategy ts that it causes motion. Consider again the water jug
+problem of the last section. Suppose we implemented the simple control strategy of starting each time
+at the top of the list of rules and choosing the first applicable one. If we did that, we would never solve
+the problem. We would continue indefinitely filling the 4-gallon jug with water Control strategies that
+do not cause motion will never lead to a solution.
+
+The second requirement of a good control strategy is that it be systematic. Here is another simple
+control strategy for the water jug problem: On each cycle, choose at random from among the applicable
+rules. This strategy is better than the first. It causes motion. It will lead to a solution eventually, But we
+are likely to arrive at the same state several times during the process and to'use many more steps than
+are necessary. Because the control stratery is not systematic, we may explore a particular useless
+sequence of operators several times before we finally find a solution. The requirement that a control
+strategy be systematic corresponds to the need for global motion (over the course of several steps) as
+well as for local motion (over the course of a single step). One systematic control strategy for the water
+jug problem is the following. Construct a tree with the initial state as its root. Generate all the offspring
+of the root by applying each of the applicable rules to the initial state, Fig. 2.5 shows how the tree looks
+at this point. Now for each leaf node, generate all its successors by applying al! the rules that are
+appropriate. The tree at this point is shown in Fig. 2.6.4 Continue this process until some nile produces
+a goal state. This process, called breadth-first search, can be described precisely as follows,
+
+rao] = [Oa]
+
+Fig. 2.5 One Level of a Breadth- Fig. 2.6 Two Levels of a Breadth-
+First Search Tree First Search Tree
+
+“Rule 3, 4, 11, and 12 have been ignored in constructing the search tree.

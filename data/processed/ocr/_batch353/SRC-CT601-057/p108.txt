@@ -1,0 +1,54 @@
+244 Artificial Intelligence
+
+Algorithm: Depth-First Iterative Deepening
+
+I. Set SEARCH-DEPTH = 1.
+2. Conduct a depth-first search to a depth of SEARCH-DEPTH, Ifa solution path is found, then return it.
+3. Otherwise, increment SEARCH-DEPTH by | and go to step 2.
+
+Clearly, DFID will find the shortest solution path to the goal state. Moreover, the maximum amount of
+memory used by DFID is proportional to the number of nodes in that solution path. The only disturbing fact
+18 that all iterations but the final one are essentially wasted. However, this 1s not a4 serious problem. The reason
+1s that most of the activity during any given iteration occurs at the leaf-node level. Assuming a complete tree,
+we see thal there are as many leaf nodes at level nas there are total nodes in levels 1 through n. Thus, the work
+expended during the rth iteration is roughly equal to the work expended during all previous iterations. This
+means that DFID is only slower than depth-first search by a constant factor. The problem with depth-first
+search is that there is no way to know in advance how deep the solution lies in the search space. DFID avoids
+the problem of choosing cutoffs without sacrificing efficiency, and, in fact, DFID is the optimal algorithm (in
+terms of space and time) for uninformed search.
+
+But what about informed, heuristic search? Iterative deepening can also be used to improve the performance
+of the A* search algorithm (Kort, 1985a). Since the major practical difficulty with A* is the large amount of
+memory It requires to maintain the search node lists, iterative deepening can be of considerable service.
+
+Algorithm: Iterative-Deepening-A*
+1. Set THRESHOLD = the heuristic evaluation of the start state.
+2. Conduct a depth-first search, pruning any branch when its total cost function (g + 4°) exceeds
+THRESHOLD. If a solution path is found during the search, return it.
+3. Otherwise, increment THRESHOLD by the minimum amount it was exceeded during the previous
+step, and then go to Sicp 2,
+
+Like A*, [terative-Deepening-A* (IDA*) is guaranteed to find an optimal solution, provided that /r’ is an
+admissible heuristic. Because of its depth-first search technique, IDA* is very efficient with respect to space.
+IDA*® was the first heuristic search algorithm to find optimal solution paths for the 15-purzle (a 4x4 version
+of the 8-puzzle) within reasonable time and space constraints.
+
+12.6 REFERENCES ON SPECIFIC GAMES
+
+In this chapter we have discussec search-based techniques for game playing. We discussed the basic minimax
+algorithm and then introduced a senes of refinements to it. But even with these refinements, it is still difficult
+to build good programs to play difficult games. Every game, like every Al task, requires a careful combination
+of search and knowledge.
+
+Chess
+
+Research on computer chess actually predates the field we call artificial intelligence, Shannon [1950] was the
+first to propose a method for automating the game, and two early chess programs were written by Greenblatt
+et al. [1967] and Newell and Simon [1972].
+
+Chess provides a well-defined laboratory for studying the trade-off between knowledge and search. The
+more knowledge a program has, the less searching it needs to do, On the other hand, the deeper the search, the
+less knowledge is required. Human chess players use a creat deal of knowledge and very little search—they
+
+4 Recal g stands for the cost so far in reaching the current node, and A” stands for the heuristic estimate of the distance from
+the node to the goal.

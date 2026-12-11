@@ -1,0 +1,47 @@
+64 Artificial Intelligence
+
+AR PL ge fa a
+
+justifications to the agenda. As Al programs become more complex and their knowledge bases grow, this
+becomes a particularly significant advantage.
+
+3.4 PROBLEM REDUCTION
+
+So far, we have considered search strategies for OR graphs through which we want to find a single, path to a
+goal. Such structures represent the fact that we will know how to get from a node to a goal state if we can
+discover how to get from that node to a goal state along any one of the branches leaving it.
+
+3.4.1 AND-OR Graphs
+
+Another kind of structure, the AND-OR graph (or tree), is useful for representing the solution of problems
+that can be solved by decomposing them into a set of smaller problems, all of which must then be solved. This
+decomposition, or reduction, generates arcs that we call AND ares. One AND are may point to any number of
+successor nodes, all of which must be solved in order for the arc to point to a solution. Just as in an OR graph,
+several arcs may emerge from a single node, indicating a variety of ways in which the briginal problem might
+be solved. This is why the structure ts called not simply an AND graph but rather an AND-OR graph. An
+example of an AND-OR graph (which also happens to be an AND-OR tree) is given in Fig. 3.6. AND ares are
+indicated with a line connecting all the components.
+
+Goal: Steal TY set Goal: Earn some money
+
+Fig. 3.6 A Simple AND-OR Graph
+
+In order to find solutions in an AND-OR praph, we need an algorithm similar to best-first search but with
+the ability to handle the AND ares appropriately. This algorithm should find a path from the starting node of
+the graph to a set of nodes representing solution states. Notice that it may be necessary to get to more than one
+solution state since each arm of an AND arc must lead to its own solution node.
+
+To see why our best-first search algorithm is not adequate for searching AND-OR graphs, consider
+Fig. 3.7{a). The top node, A, has been expanded, producing two ares, one leading to B and one leading to C and
+D. The numbers at each node represent the value off" at that node. We assume, for simplicity, that every operation
+has a uniform cost, so each arc with a single successor has a cost of | and cach AND are with multiple successors
+has a cost of | for each of its components. [f we look just at the nodes and choose for expansion the one with the
+lowest f’ value, we must select C. But using the information now available, it would be better to explore the path
+going through B since to use C we must also use D, for a total cost of 9 (C + D +2) compared to the cost of 6 that
+we get by going through B. The problem is that the choice of which node to expand next must depend not only on
+
+(5) {3) (4)
+
+(5) (10) (3) (4) (15) = (10)
+(ia) (b)
+Fig. 3.7 AND-OR Graphs

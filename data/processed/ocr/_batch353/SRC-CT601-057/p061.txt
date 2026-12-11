@@ -1,0 +1,54 @@
+Heuristic Search Techniques 61
+
+cost of going from one node to another to reflect those costs. Thus the A* algorithm can be used whether we are
+interested in finding a minimal-cost overall path or simply any path as quickly as possible,
+
+The second observation involves /’, the estimator of /, the distance of a node to the goal. If h’ is a perfect
+estimator of /, then A* will converge immediately to the goal with no search. The better Ai is, the closer we
+will get to that direct approach, If, on the other hand, the value of #° is always 0, the search will be controlled
+by g. Ifthe value of g is also 0, the search strategy will be random. If the value of g is always 1, the search will
+be breadth first. All nodes on one level will have lower ¢ values, and thus lower’ values than will all nodes
+on the next level. What if, on the other hand, #° is neither perfect nor 0? Can we say anything interesting about
+the behavior of the search? The answer is yes if we can guarantee that 4’ never overestimates /. In that case,
+the A* algorithm is guaranteed to find an optimal (as determined by g) path to a goal, if one exists. This can
+easily be seen from a few examples.”
+
+Consider the situation shown in Fig. 3.4. Assume that the cost of all
+arcs 18 1. Inittally, all nodes except A are on OPEN (although the Fig.
+shows the situation two steps later, after B and E have been expanded).
+For each node, f" is indicated as the sum of h’ and g. In this example,
+node B has the lowest /’, 4, so it is expanded first, Suppose it has only
+one successor E, which also appears to be three moves away from a goal.
+Now (’(E) is 5, the same asf"(C). Suppose we resalve this in favor of the
+path we are currently following. Then we will expand E next. Suppose it
+too has a single successor F, also judged to be three moves from a goal. Fig. 3.4 h’ Underestimates h
+We are clearly using up moves and making no progress. But f'(F) = 6,
+which is greater than f(C). So we will expand C next. Thus we see that by underestimating f'(B) we have
+wasted some effort. But eventually we discover that B was farther away than we thought and we go back and
+try another path.
+
+Now consider the situation shown in Fig. 3.5. Again we expand B
+on the first step. On the second step we again expand E. At the next
+step we expand F, and finally we generate G, for a solution path of
+length 4. Bul suppose there ts a direct path from D to a solution, giving
+a path of length 2. We will never find it. By overestimating #’(D) we
+make D look so bad that we may find some other, worse solution without
+ever expanding D. In general, if A’ might overestimate h, we cannot be
+guaranteed of finding the cheapest path solution unless we expand the
+entire graph until all paths are longer than the best solution. An (O+4)
+interesting question is, “Of what practical significance 1s the theorem
+that if #1! never overestimates / then A®* is admissible?” The answer is, Fig. 3.5 h’ Overestimates h
+“almost none,” because, for most real problems, the only way lo guarantee thal Ai never overestimates h is to
+set it to zero. But then we are back to breadth-first search, which is admissible but not efficient. But there is a
+corollary to this theorem that is very useful. We can state it loosely as follows:
+
+(1+3)
+
+Graceful Decay of Admissibility: If i’ rarely overestimates f by more than 6, then the A* algorithm will rarely
+find a solution whose cost is more than é greater than the cost of the optimal solution.
+
+The formalization and proof of this corollary will be left as an exercise.
+The third observation we can make about the A* algorithm has to do with the relationship between trees
+and graphs. The algorithm was stated in its most general form as it applies to graphs. It can, of course, be
+
+3 A search algorithm that is guaranteed to find an optimal path to a coal, if one exists, is called admissible (Nilsson, 1980).

@@ -1,0 +1,52 @@
+44 Artificial Intelligence
+
+The significance of these categories of production systems lies in the relationship between the categories
+and appropriate implementation strategies. But before discussing that relationship, it may be helpful to make
+the meanings of the definitions clearer by showing how they relate to specific problems.
+
+Thus we arrive at the second question above, which asked whether there is an interesting relationship
+between classes of production systems and classes of problems. For any solvable problem, there exist an
+infinite number of production systems that describe ways to find solutions. Some will be more natural or
+efficient than others. Any problem that can be solved by any production system can be solved by a commutative
+one (our most restricted class), but the commutative one may be so unwieldy as to be practically useless. It
+may use individual states to represent entire sequences of applications of rules of a simpler, noncommutative
+system. So in a formal sense, there is no relationship between kinds of problems and kinds of production
+systems since all problems can be solved by all kinds of systems. But in a practical sense, there definitely is
+such a relationship between kinds of problems and the kinds of systems that lend themselves naturally to
+describing those problems. To see this, let us look at a few examples. Fig. 2.17 shows the four categories of
+production systems produced by the two dichotomies, monotonic versus nonmonotonic and partially
+commutative. Versus
+
+Partially Theorem proving Robot navigation
+commutative
+
+Not partially | Chemical synthesis! Bridge
+commutative
+
+Fig. 2.17 The Four Categories of Production Systems
+
+nonpartially commutative, along with some problems that can naturally be solved by cach type of system.
+The upper left comer represents commutative systems.
+
+Partially commutative, monotonic production systems are useful for solving ignorable problems. This is
+not surprising since the definitions of the two are essentially the same. But recall that ignorable problems are
+those for which a natural formulation leads to solution steps that can be ignored. Such a natural formulation
+will then be a partially commutative, monotonic system. Problems that involve creating new things rather
+than changing old ones are penerally ignorable. Theorem proving, as we have described it, is one example of
+such a creative process. Making deductions from some known facts is a similar creative process. Both of
+those processes can easily be implemented with a partially commutative, monotonic system.
+
+Partially commutative, monotonic production systems are important from an implementation standpoint
+hecause they can be implemented without the ability to backtrack to previous states when it is discovered that
+an incorrect path has been followed. Although it is often useful to implement such systems with backtracking
+in order to guarantee a systematic search, the actual database representing the problem state need not be
+restored. This often results in a considerable increase in efficiency, particularly because, since the database
+will never have to be restored, it is not necessary to keep track of where in the search process every change
+was made.
+
+We have now discussed partially commutative production systems thal are also monotonic. They are good
+for problems where things do not change; new things get created, Nonmonotonic, partially commutative
+systems, on the other hand, are useful for problems in which changes occur but can be reversed and in which
+order of operations is not critical. This is usually the case in physical manipulation problems, such as robot
+navigation on a flat plane. Suppose that a robot has the following operators: go north (N), go east (E), go south
+(S), and go west (W). To reach its goal, it does not matter whether the robot executes N-N-E or N-E-N.

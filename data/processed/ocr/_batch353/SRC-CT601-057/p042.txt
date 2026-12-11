@@ -1,0 +1,56 @@
+40 Artificial Intelligence
+
+Suppose we ask the question “Is Marcus alive?” By representing cach of these facts in a formal language, such
+as predicate logic, and then using formal inference methods we can fairly easily derive an answer to the
+question.’ In fact, either of two reasoning paths will lead to the answer, as shown in Fig. 2.13. Since all we are
+interested in is the answer to the question, it does not matter which path we follow. If we do follow one path
+suocessfully to the answer, there ts no reason to go back and see if some other path might also lead to a solution.
+
+Justification
+
+l. Marcus was a man. axiom |
+4, All men are mortal. axiom 4
+8. Marcus is mortal. I,4
+
+3, Marcus was born in 40 A.D. axiom 3
+T, Itis now 199] A.D. axiom 7
+9. Marcus’ age is 1951 years. 4,7
+
+6. No mortal lives longer than 150 years. axiom 6
+10. Marcus 1s dead. 8.6.9
+
+OR
+
+7. Itis now 1991 A.D. axiom 7
+5. All Pompeians died in 79 A.D. axiom 5
+11. All Pompeians are dead now. 7,4
+
+2. Marcus was a Pompeian. axiom 2
+12, Marcus is dead. It,2
+
+Fig. 2.13 Two Ways of Deciding That Marcus Is Dead
+
+But now consider again the traveling salesman problem. Our goal is to find the shortest route that visits each
+city exactly once. Suppose the cities to be visited and the distances between them are as shown in Fig. 2.14.
+
+[Boson New vrs] Miani_[ Dallas [SE
+5
+
+Fig. 2.14 An Instance of the Traveling Salesman Problem
+
+One place the salesman could start is Boston. In that case, one path that might be followed is the one shown
+in Fig. 2.15, which is 8850 miles long. But is this the solution to the problem? The answer is that we cannot
+be sure unless we also try all other paths to make sure that none of them is shorter. In this case, as can be seen
+from Fig. 2.16, the first path is definitely not the solution to the salesman's problem.
+
+These two examples illustrate the difference between any-path problems and best- path problems. Best-
+path problems are, in general, computationally harder than any-path problems. Any-path problems can often
+be solved in a reasonable amount of time by using heuristics that suggest good paths to explore. (See the
+discussion of best-first search in Chapter 3 for one way of doing this.) If the heuristics are not. perfect, the
+search for a solution may not be as direct as possible, but that does not matter. For true best-path problems,
+however, no heuristic that could possibly miss the best solution can be used. So a much more exhaustive
+
+search will be performed.
+
+' 1 Of course, representing these statements so that a mechanical procedure could exploit them to answer the question also
+requires the explicit mention of other facts, such as “dead implies not alive.” We do this in Chapter 5.

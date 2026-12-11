@@ -1,0 +1,59 @@
+Heuristic Search Techniques 63
+
+bee eee Pe
+
+One important question that arises in agenda-driven systems is how to find the most promising task on
+each cycle, One way to do this is simple. Maintain the agenda sorted by rating. When a new task is created,
+insert it into the agenda in its proper place. When a task has its justifications changed, recompute its rating and
+move it to the correct place in the list. But this method causes a great deal of time to be spent keeping the
+agenda in pertect order. Much of this time is wasted since we do not need perfect order, We only need to know
+the proper first element. The following modified strategy may occasionally cause a task other than the best to
+be executed, but it is significantly cheaper than the perfect method. When a task is proposed, or a new
+justification is added to an existing task, compute the new rating and compare it against the top few (e.g., five
+or ten) elements on the agenda. If it is better, insert the node into its proper position at the top of the list,
+Otherwise, leave it where it is or simply insert it at the end of the agenda. At the beginning of each cycle,
+choose the first task on the agenda. [n addition, once in a while, go through the agenda and reorder it properly.
+
+An agenda-driven control structure is also useful if some tasks (or nodes) provide negative evidence about
+the merits of other tasks (or nodes). This can be represented by justifications with negative weightings. If
+these negative weightings are used, it may be important to check not only for the possibility of moving a task
+to the head of the agenda but also of moving a top task to the bottom if new, negative justifications appear, But
+this is casy to do.
+
+As you can see, the agenda mechanism provides a good way of focusing the attention of a complex system
+in the areas suggested by the greatest number of positive indicators. But the overhead for each task executed
+may be fairly high. This raises the question of the proper gram size for the division of the entire problem-
+solving process into individual tasks. Suppose each task is very small. Then we will never do even a very
+small thing unless it really is the best thing to do. But we will spend a large percentage of our total effort on
+figuring out what to do next. Lf, on the other hand, the size of an individual task is very large, then some effort
+may be spent finishing one task when there are more promising ones that could be done, But a smaller
+percentage of the total time will be spent on the overhead of figuring out what to do. The exact choice of task
+size for a particular system depends on the extent to which doing one small thing really means that a set of
+other small things is likely to be very good to do too. It often requires some experimentation to get right.
+
+There are some problem domains for which an agenda mechanism is inappropriate, The agenda mechanism
+assumes that if there is good reason to do something now, then there will also be the same good reason to do
+something later unless something better comes along in the interim. But this is not always the case, particularly
+for systems that are interacting with people. The following dialogue would not be acceptable to most people:
+
+Person: i don’t want to read any more about China. Give me something else.
+Computer: OK. What else are you interested in?
+
+Person: How about [taly? [ think I'd find Italy fascinating.
+
+Computer: What things about Itzly are you interested in reading about?
+
+Person: [think I'd like to start with its history.
+
+Computer: Why don’t you want to read any more about China?
+
+It would have been fine to have tried to find out why the person was no longer interested in China right
+after he or she mentioned it. The computer chose instead to try to find a new area of positive interest, also a
+very reasonable thing to do. But in conversations, the fact that something is reasonable now does not mean
+that it will continue to be so after the conversation has proceeded for a while. So it is not a good idea simply
+to pul possible statements on an agenda, wait until a later lull, and then pop out with them. More precisely,
+agendas are a good way to implement monotonic production systems (in the sense of Section 2.4) and a poor
+way to implement nonmonotonic ones.
+
+Despite these difficulties, agenda-driven control structures are very useful, They provide an excellent way
+of integrating information from a variety of sources into one program since each source simply adds tasks and

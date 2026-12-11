@@ -1,0 +1,62 @@
+Heuristic Search Techniques 67
+
+3.4.2 The AO* Algorithm
+
+The problem reduction algorithm we just described is a simplification of an algorithm described in Martelli
+and Montanari [1973], Martelli and Montanari [1978], and Nilsson (1980). Nilsson calls it the AO* algorithm,
+the name we assume.
+
+Rather than the two lists, OPEN and CLOSED, that were used in the A* algorithm, the AO* algorithm will
+use a single structure GRAPH, representing the part of the search graph that has been explicitly generated so
+far. Each node in the graph will point both down. to its immediate successors and up to its immediate
+predecessors. Each node in the graph will also have associated with it an A" value, an estimate of the cost of a
+path from itself to a set of solution nodes. We. will not store g¢ (the cost of getting from the start node to the
+current node) as we did in the A* algorithm. It is not possible to compute a single such value since there may
+be many paths to the same state. And such a value is not necessary because of the top-down traversing of the
+best-known path, which guarantees that only nodes that are on the best path will ever be considered for
+expansion. So /’ will serve as the estimate of goodness of a node.
+
+Algorithm: AO*
+1. Let GRAPH consist only of the node representing the initial state. (Call this node [N/T_) Compute
+
+h'( INIT )
+
+2. Until NIT is labeled SOLVED or until JNIT’s f’ value becomes greater than FUTILITY, repeat the
+following procedure:
+
+(a) Trace the labeled arcs from /M/T and select for expansion one of the as yet unexpanded nodes that
+occurs on this path, Call the selected node NODE.
+
+(b) Generate the successors of NODE. If there are none, then assign FUTILITY as the A’ value of
+NODE. This is equivalent to saying that NODE ts not solvable. If there are successors, then for
+each one (called SUCCESSOR) that is not also an ancestor of NODE do the following:
+
+(i) Add SUCCESSOR to GRAPH.
+(ii) Tf SUCCESSOR is a terminal node, label it SOLVED and assign it an f° value of 0.
+(iii) If SUCCESSOR is not a terminal node, compute its fi’ value.
+
+ic) Propagate the newly discovered information up the graph by doing the following: Let 5 be a set of
+nodes that have been labeled SOLVED or whose 4’ values have been changed and so need to have
+values propagated back to their parents. Initialize 5 to NODE. Until Sis empty, repeat the, following
+procedure:
+
+(i) If possible, select from $a node none of whose descendants in GRAPH occurs in S. If there is
+no such node, select any node from 3. Call this node CURRENT, and remove it from 5.
+
+(ii) Compute the cost of each of the arcs emerging from CURRENT. The cost of each arc is equal
+to the sum of the A’ values of each of the nodes at the end of the arc plus whatever the cost of
+the arc itself is. Assign as CURRENT'S new fh’ value the minimum of the costs just computed
+for the arcs emerging from it.
+
+(i) Mark the best path out of CURRENT by marking the arc that had the minimum cost as computed
+in the previous step.
+
+(iv) Mark CURRENT SOLVED if all of the nodes connected to it through the new labeled arc have
+been labeled SOLVED.
+
+(v) If CURRENT has been labeled SOLVED or if the cost of CURRENT was just changed, then its
+new status must be propagated back up the graph. So add ail of the ancestors of CURRENT to 5S.
+
+It is worth noticing a couple of points about the operation of this algorithm. In step 2(c)v, the ancestors of
+anode whose cost was altered are added to the set of nodes whose costs must also be revised. As stated, the
+algorithm will insert all the node's ancestors’ into the set, which may result in the propagation of the cost

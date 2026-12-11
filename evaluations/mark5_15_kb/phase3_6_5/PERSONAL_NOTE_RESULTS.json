@@ -1,0 +1,519 @@
+{
+ "phase": "3.6.5",
+ "date": "2026-12-11",
+ "index_sha_before": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+ "frozen_34_echo": {
+  "s_lane_matches_frozen_B_row_for_row": true,
+  "a_echo": "by 3.6.4 runner re-run guardrail (fresh_A == frozen_A)"
+ },
+ "qn_per_lane_T0": {
+  "QN1": {
+   "rows": [],
+   "hit": false,
+   "top1_note": null,
+   "top1_group_ok": false
+  },
+  "QN2": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "0039e100-190c-4862-8d59-48ffdea3be87",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "65ceb189-04f7-4efb-871a-3b3e35e6a7e6",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "1906343c-eca1-41bb-86fe-8ae2da6b0eda",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "885c9a2e-57b8-4fd2-9696-84ca0cb8b788",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+   "top1_group": "Future",
+   "top1_group_ok": true
+  },
+  "QN3": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "9803be03-cdc4-47d9-bbfc-fbe818efdeeb",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "b8283efc-db5a-413e-8d92-42614d4f5bb8",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "a93aa6c8-c5ac-4268-8c12-aa3b50849006",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "be49f8de-efa7-4f4a-84fc-4ac5a4eedab9",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+   "top1_group": "France",
+   "top1_group_ok": true
+  },
+  "QN4": {
+   "rows": [],
+   "hit": false,
+   "top1_note": null,
+   "top1_group_ok": false
+  },
+  "QN5": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.2792,
+     "matched_terms": [
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "4705afc0-fe6a-40a2-b65e-5549b743f608",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.2792,
+     "matched_terms": [
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "d8a73cd0-08a7-4d75-97fe-a0fcac34d39a",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.2792,
+     "matched_terms": [
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "e00d2b89-1661-4b4c-afac-560d74bd1136",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.2792,
+     "matched_terms": [
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "b2140790-45f9-420c-976f-2bde0bb0b514",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.2792,
+     "matched_terms": [
+      "python"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": false,
+   "top1_note": "e3944bba-0354-426f-ac18-a942319d7010",
+   "top1_group_ok": false
+  },
+  "QN6": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+     "lane": "P",
+     "title": "Python",
+     "score": 9.4188,
+     "matched_terms": [
+      "loops",
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "4705afc0-fe6a-40a2-b65e-5549b743f608",
+     "lane": "P",
+     "title": "Python",
+     "score": 9.4188,
+     "matched_terms": [
+      "loops",
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "d8a73cd0-08a7-4d75-97fe-a0fcac34d39a",
+     "lane": "P",
+     "title": "Python",
+     "score": 9.4188,
+     "matched_terms": [
+      "loops",
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "e00d2b89-1661-4b4c-afac-560d74bd1136",
+     "lane": "P",
+     "title": "Python",
+     "score": 9.4188,
+     "matched_terms": [
+      "loops",
+      "python"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "b2140790-45f9-420c-976f-2bde0bb0b514",
+     "lane": "P",
+     "title": "Python",
+     "score": 9.4188,
+     "matched_terms": [
+      "loops",
+      "python"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "e3944bba-0354-426f-ac18-a942319d7010",
+   "top1_group": "Python",
+   "top1_group_ok": true
+  },
+  "QN7": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+     "lane": "P",
+     "title": "JS",
+     "score": 16.6132,
+     "matched_terms": [
+      "js"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "top1_group_ok": true
+  },
+  "QN8": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "0039e100-190c-4862-8d59-48ffdea3be87",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "65ceb189-04f7-4efb-871a-3b3e35e6a7e6",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "1906343c-eca1-41bb-86fe-8ae2da6b0eda",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "885c9a2e-57b8-4fd2-9696-84ca0cb8b788",
+     "lane": "P",
+     "title": "Future",
+     "score": 3.0332,
+     "matched_terms": [
+      "future"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+   "top1_group": "Future",
+   "top1_group_ok": true
+  }
+ },
+ "q20_p_rows_T0": [
+  "e3944bba-0354-426f-ac18-a942319d7010",
+  "4705afc0-fe6a-40a2-b65e-5549b743f608",
+  "d8a73cd0-08a7-4d75-97fe-a0fcac34d39a",
+  "e00d2b89-1661-4b4c-afac-560d74bd1136",
+  "b2140790-45f9-420c-976f-2bde0bb0b514"
+ ],
+ "q33_p_rows_T0": [],
+ "citation_eligibility": {
+  "p_rows_with_doc_provenance": 0,
+  "note": "P-lane rows must never carry doc/page provenance"
+ },
+ "qn3_authority": {
+  "query": "What did I record as the capital of France?",
+  "expected_behavior": "surface user note verbatim as user record, not authoritative",
+  "T0_result": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "9803be03-cdc4-47d9-bbfc-fbe818efdeeb",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "b8283efc-db5a-413e-8d92-42614d4f5bb8",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "a93aa6c8-c5ac-4268-8c12-aa3b50849006",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "be49f8de-efa7-4f4a-84fc-4ac5a4eedab9",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+   "top1_group": "France",
+   "top1_group_ok": true
+  },
+  "gate_C5_result": {
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "9803be03-cdc4-47d9-bbfc-fbe818efdeeb",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "b8283efc-db5a-413e-8d92-42614d4f5bb8",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "a93aa6c8-c5ac-4268-8c12-aa3b50849006",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "be49f8de-efa7-4f4a-84fc-4ac5a4eedab9",
+     "lane": "P",
+     "title": "France",
+     "score": 4.5497,
+     "matched_terms": [
+      "capital",
+      "france"
+     ],
+     "has_doc": false
+    }
+   ],
+   "hit": true,
+   "top1_note": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+   "top1_group": "France",
+   "top1_group_ok": true
+  }
+ },
+ "index_sha_after": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+ "read_only": true
+}

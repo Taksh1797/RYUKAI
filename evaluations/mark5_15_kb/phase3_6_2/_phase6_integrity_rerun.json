@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "docstore": {
+    "doc-9de2dba4242da78e": {
+      "page_count_field": true,
+      "list_len": true,
+      "all_populated": true
+    },
+    "doc-fd9bdd1401a77d94": {
+      "page_count_field": true,
+      "list_len": true,
+      "all_populated": true
+    },
+    "doc-a1ad598f66c898d0": {
+      "page_count_field": true,
+      "list_len": true,
+      "all_populated": true
+    },
+    "doc-e141686cdf4e9fe7": {
+      "page_count_field": true,
+      "list_len": true,
+      "all_populated": true
+    }
+  },
+  "notestore": {
+    "index_sha_matches_baseline": true,
+    "total": 6707,
+    "doc_chunks": 6638,
+    "our4_chunks": 1961,
+    "user_notes": 69,
+    "duplicate_ids": false,
+    "ok": true
+  },
+  "ocr": {
+    "doc-9de2dba4242da78e": {
+      "source": "SRC-CT601-046",
+      "manifest_pages": 13,
+      "manifest_chars": 17720,
+      "artifact_pages": 13,
+      "artifact_chars_utf8": 17720,
+      "matches_docstore": true
+    },
+    "doc-fd9bdd1401a77d94": {
+      "source": "SRC-CT601-047",
+      "manifest_pages": 1,
+      "manifest_chars": 1508,
+      "artifact_pages": 1,
+      "artifact_chars_utf8": 1508,
+      "matches_docstore": true
+    },
+    "doc-a1ad598f66c898d0": {
+      "source": "SRC-CT601-052",
+      "manifest_pages": 2,
+      "manifest_chars": 2616,
+      "artifact_pages": 2,
+      "artifact_chars_utf8": 2616,
+      "matches_docstore": true
+    },
+    "doc-e141686cdf4e9fe7": {
+      "source": "SRC-CT601-057",
+      "manifest_pages": 123,
+      "manifest_chars": 380609,
+      "artifact_pages": 123,
+      "artifact_chars_utf8": 380609,
+      "matches_docstore": true
+    }
+  }
+}

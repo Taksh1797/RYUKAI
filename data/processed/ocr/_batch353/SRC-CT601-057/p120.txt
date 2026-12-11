@@ -1,0 +1,56 @@
+300 Artificial Intelligence
+
+nS a
+
+2. Otherwise, do:
+(a) Set variable NEW to empty.
+(b) For each attribute A that is present (al the top level) in either Gl or G2 do
+(i) If A is not present at the top level in the other input, then add A and its value lo NEW
+(ii) If itis, then call Graph-Unity with the two values for A. [f that fails, then fail. Otherwise, take
+the new value of A to be the result of that unification and add A with its value to VEW
+{e) Df there are any labels attached to G1 or G2, then bind them to VEW and return NEW
+
+A simple parser can use this algorithm to apply a grammar rule by unifying CONSTITUENT | with a
+proposed first constituent. If that succeeds, then CONSTITUENT2 is unified with a proposed second constituent.
+If that also succeeds, then a new constituent corresponding to the value of BUILD is produced. If there are
+vanables in the value of BUILD that were bound during the matching of the constituents, then those bindings
+will be used to build the new constituent.
+
+There are many possible vanations on the notation we have described here. There are also a variety of
+ways of using it to represent dictionary entries and grammar rules, See Stieber (1986) and Knight [ 1989] for
+discussions of some of them.
+
+Although we have presented unification here as a technique for doing syntactic analysis, it has also been
+used as a basis for semantic interpretation. In fact, there are arguments for using it as a uniform representation
+for all phases of natural language understanding. There are also arguments against doing so, primarily involving
+system modularity, the noncompositionality of language in some respects (see Section 15.3.4), and the need
+lo invoke substantial domain reasoning. We will not say any more about this here, but to see how this idea
+could work, see Allen [1989].
+
+15.3 SEMANTIC ANALYSIS
+
+Producing a syntactic parse of a sentence 1s only the first step toward understanding it. We must still produce
+a representation of the meaning of the sentence. Because understanding is a mapping process, we must first
+define the language into which we are trying to map. There is no single, definitive language in which all
+sentence meanings can be described. All of the knowledge representation systems that were described in Part
+Ul are candidates, and having selected one or more of them, we still need to define the vocabulary (i.c., the
+predicates, frames, or whatever) that will be used on top of the structure, In the rest of this chapter, we call the
+final meaning representation language, including both the representational framework and the specific meaning
+vocabulary, the target language. The choice of a target language for any particular natural language
+understanding program must depend on what is to be done with the meanings once they are constructed.
+There are two broad families of target languages that are used in NL systems, depending on the role that the
+natural language system is playing in a larger system (if any).
+
+When natural language is being considered as a phenomenon on its own, as, for example, when one builds
+a program whose goal is to read text and then answer questions about it, a target language can be designed
+specifically to support language processing. In this case, one typically looks for primitives that correspond to
+distinctions that are usually made in language. Of course, selecting the right set of primitives is not casy. We
+discussed this issue briefly in Section 4.3.3, and in Chapter 10 we looked at two proposals for a set of primitives,
+conceptual dependency and CYC.
+
+When natural language is being used as an interface language to another program (such as a database
+query system or an expert system), then the target language must be a legal input to that other program. Thus
+the design of the target language is driven by the backend program. This was the case in the simple example
+we discussed in Section 15.1.1. But even in this case, it is useful, as we showed in that example, to use an
+intermediate knowledge-based representation to guide the overall process. So, in the rest of this section, we
+assume that the target language we are building is a knowledge-based one.

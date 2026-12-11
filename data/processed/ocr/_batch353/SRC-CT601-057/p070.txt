@@ -1,0 +1,63 @@
+Heuristic Search Techniques
+
+Operator Preconditions Results
+PUSH(obj, loc) at(robot, obj)” at(obj, loc)*
+large(obj)* al(robot, loc)
+clear(obj)*
+armempty
+CARRY (obj, loc) at(robot, obj)” atfobj, loc)"
+small(obj) at(robot, loc)
+WALK (loc) none at(robot, lo)
+PICKUP(obj) at(robot, obj) holding(ob)
+PUTDOWN(obj) holding(obj) —holding(obj)
+PLACE(objl, obj2) at(robot, obj2)* on(obj!, obj2)
+holding(obj1)
+
+Fig. 3.15 The Robot’s Operators
+
+ast] Cary [wai [Pickup Patdownl Place
+r>T*r | [| [|
+‘Moverobor | | |» |] |
+Grea obj | | |_| = ||
+[Get object note | || | | | >
+‘Geamenpy ||| || = | =
+Be holding obese [| t=] |
+
+Fig. 3.16 <A Difference Table
+
+Start
+
+Method
+
+A B C E D
+
+| Push tax up iPudownl Pak uplPudowal aan —
+Sla |
+
+Fig. 3.18 More Progress of the Means-Ends Method
+
+73
+
+SAW-APART), So this path leads to a dead-end, Following the other branch, we attempt to apply PUSH.
+Figure 3.17 shows the problem solver’s progress at this point. It has found a way of doing something useful.
+But it is not yet in a position to do that thing. And the thing does not get, B
+it quite to the goal state. So now the differences between A and B and
+between C and D must be reduced. | | Push | |
+PUSH has four preconditions, two of which produce differences
+between the start and the goal states: the robot must be at the desk, and
+the desk must be clear. Since the desk is already large, and the robot's
+arm is empty, those two preconditions can be ignored. The robot can be
+brought to the correct location by using WALK. And the surface of the desk can be cleared by two uses of
+PICKUP. But after one PICKUP, an attempt to do the second results in another difference—the arm must be
+empty. PUTDOWWN can be used to reduce that difference.
+Once PUSH is performed, the problem state is close to the goal state, but not quite. The objects must be
+Placed back on the desk. PLACE will put them there. Butit cannot be applied immediately. Another difference
+must be eliminated, since the robot must be holding the objects. The progress of the problem solver at this
+point is shown in Fig. 3.18.
+
+Cc D
+
+Gaal
+
+Fig. 3.17 The Progress of the
+Means-Ends Analysis

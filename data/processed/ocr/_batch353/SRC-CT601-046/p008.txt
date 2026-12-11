@@ -1,0 +1,55 @@
+KADI SARVA VISHWAVIDYALAYA
+B.E. SEMESTER - VI EXAMINATION — October — 2016
+
+Subject Code:-CE — IT - 602 Subject Name:- Artificial Intelligence
+Date: - 21/10/2016 Time:- 02:00 pm — 05:00 pm Total Marks:- 70
+
+Instructions:
+
+Answer each section in separate Answer sheet.
+
+Use of scientific calculator is permitted.
+
+All questions are Compulsory.
+
+Indicate clearly, the options you attempt along with its respective question number.
+Use the last page of main supplementary of rough work.
+
+eee a a
+
+Section — I
+Q-1 (All compulsory)
+(A) Define in your own words: AI, agents, state, state space & search tree [5]
+
+(B) Explain DFS and BFS with suitable examples. Why is ‘depth limited search’ [5]
+necessary in DFS
+
+(C) Solve Travelling Salesman Problem using any AI technique [5]
+
+Q-2 Answer the following questions.
+
+(A) Explain AND-OR Graphs. [5]
+(B) Explain alpha-beta pruning/Explain alpha-beta cutoffs procedure in Game Playing. [5]
+OR
+(A) What do you mean by constraint satisfaction problems? Solve the following [5]
+Crypt Arithmetic problem.
+DONALD
++ GERALD
+ROBERT
+(B) Explain Simulated Annealing algorithm. [5]
+Q-3 Answer the following questions.
+(A) ‘Minimax is not good for game playing when the opponent is not playing [5]
+optimally’ Justify using suitable example.
+(B) _ Translate these sentences into prolog clauses. [5]
+
+a) Joe is married to Sally.
+
+b) Sue eats everything Bill eats
+
+c) Apples are food.
+
+d) John likes all kinds of food
+
+e) Anything anyone eats and isn’t killed-by is food.
+
+1 | Page

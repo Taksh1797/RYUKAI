@@ -1,0 +1,58 @@
+6 Artificial Intelligence
+
+eee ed ie ee
+
+Before embarking on a study of specific Al problems and solution techniques, it is Important at least to
+discuss, if not to answer, the following four questions:
+
+1. What are our underlying assumptions about intelligence?
+
+2. What kinds of techniques will be useful for solving Al problems?
+
+3. At what level of detail, if at all, are we trying to model human intelligence?
+
+4. How will we know when we have succeeded in building an intelligent program?
+
+The next four sections of this chapter address these questions. Following that 1s a survey of some Al books
+that may be of interest and a summary of the chapter.
+
+1.2 THE UNDERLYING ASSUMPTION
+
+At the heart of research in artificial intelligence lies what Newell and Simon [1976] call the physical symbol
+system hypothesis. They define a physical symbol system as follows:
+
+A physical symbol system consists of a set of entities, called symbols, which are physical pattems that can occur as
+components of another type of entity called an expression (or symbol structure), Thus, a ¢ymbol siructure is composed
+of a number of instances (or tokens) of symbols related in some physical way (such as one token being neal to
+another). At any instant of time the system will contain a collection of these symbol structures. Besides these
+structures, the system also contains a collection of processes (hal operate on capressions to prxluce other expressions:
+processes of crewion, modification, reproduction and destruction. A physical symbol system is a machine that
+produces through time an evolving collection of symbol structures. Such a system exists in a world of objects wider
+than just these symbolic expressions themselves.
+
+They then state the hypothesis as
+
+The Physical Symbol System Hypothesis, A physical symbol system tas the mecessary and sufficient means for
+general intelligent action.
+
+This hypothesis is only a hypothesis. There appears to be no way to prove or disprove it on logical grounds.
+So it must be subjected to empirical validation. We may find that it is false. We may find that the bulk of the
+evidence says that itis true. But the only way to determine its truth is by experimentation,
+
+Computers provide the perfect medium for this experimentation since they can be programmed to simulate
+any physical symbol system we like. This ability of computers to serve as arbitrary symbol manipulators was
+noticed very carly in the history of computing. Lady Lovelace made the following observation about Babbage's
+proposed Analytical Engine in 1842.
+
+The operating mechamsm can even be thrown into action independently of any object to operate upon (although of
+course no result could then be developed). Again, it might act upon other things besides numbers, were objects
+found whose mutual fundamental relations could be expressed by those of the abstract science of operations, and
+which should be also susceptible of adaptations to the action of the operating notation and mechanism of the
+engine, Supposing. for instance, that the fundamental relations of pitched sounds in the science of harmony and of
+musical composition were susceptible of such expression ard adaptations, the engine might compose claborate and
+scientific pieces of music of any degree of complexity or extent. [Lovelace, [961]
+
+As ithas become increasingly casy to build computing machines, so it has become increasingly possible to
+conduct empirical investigations of the physical symbol system hypothesis. In cach such investigation, a
+particular task that might be regarded as requiring intelligence is selected, A program to perform the task is
+proposed and then tested. Although we have not been completely successful at creating programs that perform

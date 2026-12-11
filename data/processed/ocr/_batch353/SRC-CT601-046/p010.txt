@@ -1,0 +1,81 @@
+Subject Code :- CE/IT 602
+
+92
+
+KADI SARVA VISHWAVIDHYALAYA
+B.E. Semester-VI
+
+Use the: last page of main supplementary of rough work.
+
+Section-I
+
+(All compulsory)
+
+- Subject name:-ARTIFICIAL INTELLIGENCE
+
+Date:- 2 Ws |S Time:- (e,38 t© (130 Total Marks:-70
+~ Instruction:
+1, Answer each section in separate Answer sheet.
+2. Use of Scientific Calculator is permitted.
+3. All questions are Compulsory.
+4. |ndicate Clearly, the options you attempt along with its respective question number.
+
+(A) Define AI. List out chatacteristics of Al problem & explain any one of them [5]
+
+(B)
+
+(C) .
+
+(C)
+
+in detail.
+Explain the production system with control strategies in detail.
+What is Hill Climbing? Explain Simple Hill Climbing.
+OR
+Solve water-Jug Problem using Production Rule System
+
+Answer the following Questions.
+Explain depth first search (DFS) and breadth first search (BFS) with suitable — [5]
+
+(A)
+(B)
+
+(A)
+(B)
+
+examples. Why is ‘depth limited search’ necessary in DFS?
+Explain AO* algorithm in detail
+
+OR
+Explain simulated annealing algorithm
+
+Explain A* algorithm in detail.
+
+Answer the following Questions.
+
+(A) What is local maximum, Plateau and Bilge and how to deal with this [5]
+
+(B)
+
+(A)
+(B)
+
+problem? |
+
+Solve The following Crypt arithmetic problem:
+CROSS.
+
++ROADS
+
+DANGER
+OR
+Explain generate and test algorithm.
+Solve. The following Crypt arithmetic problem:
+SEND
++MORE
+
+IS]
+
+IS]
+
+[S|

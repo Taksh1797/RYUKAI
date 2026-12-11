@@ -1,0 +1,53 @@
+150 Artificial intelligence
+
+eee FA Tifa i =r Ba
+
+previously discovered proofs to be become invalid, how can those proofs, and all the conclusions that
+depend on them be found? The usual solution to this problem is to keep track of proofs, which are often
+called justifications. This makes it possible to find all the justifications that depended on the absence of
+the new fact, and those proofs can be marked as invalid. Interestingly. such a recording mechanism
+also makes it possible to support conventional, monotonic reasoning in the case where axioms must
+occasionally be retracted to reflect changes in the world that is being modeled, For example, it may be
+the case that Abbott is in town this week and so is available to testify, but if we wait until next week, he
+may be out of town. As a result, when we discuss techniques for maintaining valid sets of justifications,
+we talk both about nonmonotonic reasoning and about monotonic reasoning in a changing world.
+
+3. Hew can knowledge be used to help resolve conflicts when there are several in consistent nonmonotonic
+inferences that could be drawn? Tt turns out that when inferences can be based on the lack of knowledge
+as well as on its presence, contradictions are much more likely to occur than they were in conventional
+logical systems in which the only possible contradictions were those that depended on facts that were
+explicitly asserted to be true. In particular, in nonmonotonic systems, there are often portions of the
+knowledge base that are locally consistent but mutually (globally) inconsistent. As we show below,
+many techniques for reasoning nonmonotonically are able to define the alternatives that could be
+believed, but most of them provide no way to choose among the options when not all of them can be
+believed at once.
+
+To do this, we require additional methods for resolving such conflicts in ways that are most appropriate for
+the particular problem that is bemg solved. Por example, as soon as we conclude that Abbott, Babbitt, and
+Cabot all claim that they didn't commit a crime, yet we conclude that one of them must have since there's no
+one else who is believed to have had a motive, we have a contradiction, which we want to resolve in some
+particular way based on other knowledge that we have. In this case, for example, we choose to resolve the
+conflict by finding the person with the weakest alibi and believing that he committed the crime (which involves
+believing other things, such as that the chosen suspect lied).
+
+The rest of this chapter is divided into five parts. In the first, we present several logical formalisms that
+provide mechanisms for performing nonmonotonic reasoning. In the last four, we discuss approaches to the
+implementation of such reasoning in problem-solving programs. For more detailed descriptions of many of
+these systems, see the papers in Ginsberg [1987].
+
+7.2 LOGICS FOR NONMONOTONIC REASONING
+
+Because monotonicity is fundamental to the definition of first-order predicate logic, we are forced to find some
+altemative 0 support nonmonotonic reasoning. In this section, we look at several formal approaches to doing
+this. We examine several because no single formalism with all the desired properties has yet emerged (although
+there are some attempts, e.g., Shoham [1987] and Konolige [1987], to present a unifying framework for these
+several theones). In particular, we would like to find a formalism that does all of the following things:
+
+* Defines the set of possible worlds that could exist given the facts that we do have. More precisely, we
+will define an interpretation of a set of wif’s to be a domain {a set of objects) 2, together with a
+function that assigns: to each predicate, a relation (of corresponding arity); to each n-ary function, an
+operater that maps from 2" into 9): and to each constant, an element of D. A mede! of a set of wif's is
+an interpretation that satisfies them, Now we can be more precise about this requirement. We require a
+mechanism for defining the set of models of any set of wff"s we are given.
+
+« Provides a way to say that we prefer to believe in some models rather than others.

@@ -1,7 +1,7 @@
 # RYUKAI Mark 5.15 — D4 Final Fix Report
 
 **Date:** 2026-12-11  
-**Commit:** (to be filled after commit)  
+**Commit:** `cf8f429`  
 **Baseline:** Phase 3.6.4 frozen (index SHA: `048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f`)
 
 ---
@@ -112,7 +112,7 @@ git add src/study_assistant.py tests/test_mark5_15_scope_routing.py tests/test_m
 git commit -m "fix: mark no-subject scope results as discovery-only"
 ```
 
-**Commit hash:** (to be filled after commit)
+**Commit hash:** `cf8f429`
 
 ---
 

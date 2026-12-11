@@ -1,0 +1,50 @@
+8 Artificial Intelligence
+
+® It can easily be modified to correct errors and to reflect changes in the world and in our world view.
+
+¢ It can be used in a great many situations even if it is not totally accurate or complete.
+
+e It can be used to help overcome its own sheer bulk by helping to narrow the range of possibilities that
+must usually be considered.
+
+Although Al techniques must be designed in keeping with these constraints imposed by Al problems, there
+is some degree of independence between problems and problem-solving techniques. It is possible to solve Al
+problems without using Al techniques (although, as we suggested above, those solutions are not likely to be
+very good), And it is possible to apply Al techniques to the solution of non-Al problems. This is likely to be
+a good thing to do for problems that possess many of the same characteristics as do Al problems. In order to
+try to characterize Al techniques in as problem-independent a way as possible, let's look at two very different
+problems and a series of approaches for solving each of them.
+
+1.3.1 Tic-Tac-Toe
+
+In this section, we present a series of three programs to play tic-tac-toe. The programs in this series increase in:
+« Their complexity
+* Their use of generalizations
+
+® The clarity of their knowledge
+*® The extensibility of their approach. Thus, they move toward being representations of what we call Al
+
+techniques.
+Data Structures
+Board A nine-element vector representing the board, where the elements of the vector correspond
+to the board positions as follows:
+l 2 3
+4 5 f
+7 5 4
+
+An element contains the value 0 if the corresponding square is blank, 1 if it is filled with
+an A, or 2 if itis filled with an O.
+
+Movetable A large vector of 19,683 elements (3"), each element of which is a nine-element vector.
+The contents of this vector are chosen specifically to allow the algorithm to work.
+
+The Algorithm
+To make a move, do the following:
+I. View the vector Board as a ternary (base three) number. Convert it to a decimal number.
+2. Use the number computed in step | as an index into Movetable and access the vector stored there.
+3. The vector selected in step 2 represents the way the board will look after the move that should be made.
+So set Board equal to that vector.
+Comments
+
+This program 1s very efficient in terms of ume. And, in theory, rt could play an optimal game of tic-tac-toe.
+But it has several disadvantages:

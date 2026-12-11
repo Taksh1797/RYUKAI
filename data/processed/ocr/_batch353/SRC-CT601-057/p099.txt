@@ -1,0 +1,53 @@
+176 Artificial Intelligence
+
+* {) if MD[A, x, \s5] = 1
+MBLs, /\ sy] = :
+MB[A, s;| + MB[A, 55) - il — MBL, s)]) otherwise
+
+0 if MB[A, x, oss] = 1
+MDA, 5, /\ 5) = i MBUR, 5) 82) =
+MD{h, s,] + MD[A, 55] > (1- MD[A, s))) otherwise
+
+One way to state these formulas in English is that the measure of belief in A ts O if / is dishelieved with
+certainty, Otherwise, the measure of belief in 4 given two observations is the measure of belief given only one
+observation plus some increment for the second observation. This increment is computed by first taking the
+difference between | (certainty) and the belief given only the first observation. This difference 1s the most that
+can be added by the second observation. The difference is then scaled by the belief in 4 given only the second
+observation, A corresponding explanation can be given, then, for the formula for computing disbelief, From
+MB and MD, CF can be computed. Notice that if several sources of corroborating evidence are pooled, the
+absolute value of CF will increase. If conflicting evidence is introduced, the absolute value of CF will decrease.
+
+Asimple example shows how these functions operate. Suppose we make an initial observation that confirms
+our belief in A with MB = 0.3. Then MD[h,s,] = 0 and CF[h, s,| = 0.3. Now we make a second observation,
+which also confirms #, with MB[h,s.] = 0.2. Now:
+
+Malt. A, $3) = 0.3 + 0.2 -0.7
+=0.44
+
+MD hs, ra §;) = 0.0
+
+CFIA, A s;] =O.44
+
+You can see from this example how slight confirmatory evidence can accumulate to produce increasingly
+larger certainty factors.
+
+Next let's consider the scenario of Fig. 8.1(b), in which we need to compute the certainty factor of a
+combination of hypotheses. In particular, this is necessary when we need to know the certainty factor of a rule
+antecedent that contains several clauses (as, for example, in the staphylococcus rule given above). The
+combination certainty factor can be computed from tts MB and MD. The formulas MYCIN uses for the MB of
+the conjunction and the disjunction of two hypotheses are:
+
+MB[hy hs, ¢)] = min(MB[h,, ¢] MBlhy, ¢])
+MBL, Ooh, 2] = maxi MA[h,.e). MB[he])
+
+MD can be computed analogously.
+
+Finally, we need to consider the scenario in Fig. 8.1(c), in which rules are chained together with the result
+that the uncertain outcome of one rule must provide the input to another. Our solution to this problem will also
+handle the case in which we must assign a measure of uncertainty to initial inputs. This could easily happen in
+situations Where the evidence is the outcome of an experiment or a laboratory test whose results are not
+completely accurate. In such a case, the certainty factor of the hypothesis must take into account both the
+strength with which the evidence suggests the hypothesis and the level of confidence in the evidence. MYCIN
+provides a chaining rule that is defined as follows. Let MB'[h, 5] be the measure of belief in 4 given that we are
+absolutely sure of the validity of s. Let e be the evidence that led us to believe in s (for example, the actual
+readings of the laboratory instruments or the results of applying other rules). Then:

@@ -1,0 +1,98 @@
+[
+  {
+    "doc_key": "printed",
+    "source_id": "SRC-CT601-057",
+    "page": 1,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-057_p001.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 86,
+    "seconds": 1.2
+  },
+  {
+    "doc_key": "printed",
+    "source_id": "SRC-CT601-057",
+    "page": 2,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-057_p002.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 2053,
+    "seconds": 2.03
+  },
+  {
+    "doc_key": "printed",
+    "source_id": "SRC-CT601-057",
+    "page": 3,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-057_p003.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 866,
+    "seconds": 1.59
+  },
+  {
+    "doc_key": "printed",
+    "source_id": "SRC-CT601-057",
+    "page": 4,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-057_p004.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 1180,
+    "seconds": 1.69
+  },
+  {
+    "doc_key": "printed",
+    "source_id": "SRC-CT601-057",
+    "page": 5,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-057_p005.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 1195,
+    "seconds": 1.78
+  },
+  {
+    "doc_key": "handwritten",
+    "source_id": "SRC-CT601-054",
+    "page": 1,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-054_p001.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 218,
+    "seconds": 2.07
+  },
+  {
+    "doc_key": "handwritten",
+    "source_id": "SRC-CT601-054",
+    "page": 2,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-054_p002.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 537,
+    "seconds": 2.43
+  },
+  {
+    "doc_key": "handwritten",
+    "source_id": "SRC-CT601-054",
+    "page": 3,
+    "png": "data\\processed\\ocr\\_eval352\\renders\\SRC-CT601-054_p003.png",
+    "engine": "tesseract",
+    "version": "5.4.0",
+    "config": "--psm 1 -l eng",
+    "render_dpi": 300,
+    "chars": 57,
+    "seconds": 1.73
+  }
+]

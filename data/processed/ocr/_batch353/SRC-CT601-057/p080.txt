@@ -1,0 +1,60 @@
+84 Artificial Intelligence
+
+oe Pa i a 22 0b.R oo ios
+
+Baseball-Plaver
+
+iver: Adult-Male
+
+eats: (EQUAL handed)
+fetal: 6-]
+batfing-average: oe.
+
+Fig.4.6 Viewing a Node asa Frame
+
+Do not be put off by the confusion in terminology here. There is so much flexibility in the way that this
+(and the other structures described in this section) can be used to solve particular representation problems that
+it is difficult to reserve precise words for particular representations. Usually the use of the term frame svstemt
+implies somewhat more structure on the attributes and the inference mechanisms that are available to apply to
+them than does the term semantic network,
+
+in Chapter 9 we discuss structures such as these in substantial detail. But to get an idea of how these
+structures support inference using the knowledge they contain, we discuss them briefly here. All of the objects
+and most of the attributes shown in this example have been chosen to comespond to the baseball domain, and
+they have no general significance. The two exceptions to this are the attribute isa, which is being used to show
+class inclusion, and the attribute instance, which is being used to show class membership. These two specific
+(and generally useful) attributes provide the basis for property inhentance as an inference technique. Using
+this technique, the knowledge base can support retrieval both of facts that have been explicitly stored and of
+facts that can be derived from those that are explicitly stored.
+
+An idealized form of the property inheritance algorithm can be stated as follows:
+
+Algorithm: Property Inheritance
+To retrieve a value V for attribute A of an instance object 0:
+Find @ in the knowledge base.
+If there ts a value there for the attribute A, report that value.
+Otherwise, see if there is a value for the attribute instance, If not, then fail.
+Otherwise, move to the node corresponding to that value and look for a value for the attribute A, [f one
+1s found, report it.
+5. Otherwise, do until there is no value for the isa attribute or until an answer is found:
+(a) Get the value of the isa attribute and move to that node,
+(6b) See if there is a value for the attribute A. If there is, report it.
+
+ie bo
+
+This procedure is simplistic. It does not say what we should do if there is more than one value of the
+instance or isa attribute, But it does describe the basic mechanism of inheritance. We can apply this procedure
+to our example knowledge base to derive answers to the following queries:
+
+* ream(Pee-Wee-Reese) = Brooklyn-Dodgers. This attnbute had a value stored explicitly in the knowledge
+base.
+
+* batting-average(Three-Finger Brown) = 106. Since there is no value for batting average stored explicitly
+for Three Finger Brown, we follow the instance attribute to Pitcher and extract the value stored there.
+Now we observe one of the critical characteristics of property inhentance, namely that it may produce
+default values that are not guaranteed to be correct but that represent “best guesses” in the face of a lack
+of more precise information. In fact, in [%)6, Brown's batting average was 204,
+
+« height(Pee-Wee-Reese) = 6-1. This represents another default inference. Notice here that because we
+get to it first, the more specific fact about the height of baseball players overrides a more general fact
+about the height of adult males.

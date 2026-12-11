@@ -1,0 +1,53 @@
+Problems, Problem Spaces, and Search 47
+
+generated to see if tt has been generated before. Whether this effort is justified depends on the particular
+problem. If it is very likely that the same node will be generated in several different ways, then it is more
+worthwhile to use a graph procedure than if such duplication will happen only rarely.
+
+Graph search procedures are especially useful for dealing with partially commutative production systems
+in which a given set of operations will produce the same result regardless of the order in which the operations
+are applied. A systematic search procedure will try many of the permutations of these operators and so will
+generate the same node many times. This is exactly what happened in the water jug example shown above.
+
+2.6 ADDITIONAL PROBLEMS
+
+Several specific problems have been discussed throughout this chapter. Other problems have not yet been
+mentioned, but are common throughout the Al literature. Some have become such classics that no AI book
+could be complete without them, so we present them in this section. A useful exercise, at this point, would be
+to evaluate each of them in light of the seven problem characteristics we have just discussed.
+
+A brief justification is perhaps required before this parade of toy problems is presented. Artificial intelligence
+is not merely a science of toy problems and microworlds (such as the blocks world). Many of the techniques
+that have been developed for these problems have become the core of systems that solve very nontoy problems.
+50 think about these problems not as defining the scope of Al but rather as providing a core from which much
+more has developed.
+
+The Missionaries and Cannibals Problem
+
+Three missionaries and three cannibals find themselves on one side of a river. They have agreed that they
+would all like to get to the other side. But the missionaries are not sure what else the cannibals have agreed to.
+So the missionaries want to manage the trip across the river in such a way that the number of missionanes on
+either side of the river is never less than the number of cannibals who are on the same side. The only boat
+available holds only two people at a time. How can everyone get across the nver without the missionaries
+risking being eaten’?
+
+The Tower of Hanoi
+
+Somewhere near Hanoi there is a monastery whose monks devote their lives to a very important task. In their
+courtyard are three tall posts. On these posts is a set of sixty-four disks, each with a hole in the center and each
+of a different radius. When the monastery was established, all of the disks were on one of the posts, each disk
+resting on the one just larger than it. The monks’ task is to move all of the disks to one of the other pegs. Only
+one disk may be moved at a time, and all the other disks must be on one of the pegs. In addition, at no time
+during the process may a disk be placed on top of a smaller disk. The third peg can, of course, be used as a
+temporary resting place for the disks. What is the quickest way for the monks to accomplish their mission?
+
+Even the best solution to this problem will take the monks a very long time. This is fortunate, since legend
+has it that the world will end when they have finished.
+
+The Monkey and Bananas Problem
+
+A hungry monkey finds himself in a room in which a bunch of bananas is hanging from the ceiling. The
+monkey, unfortunately, cannot reach the bananas. However, in the room there are also a chair and a stick. The
+ceiling is just the right height so that a monkey standing on a chair could knock the bananas down with the
+stick. The monkey knows how to move around, carry other things around, reach for the bananas, and wave a
+stick in the air. What is the best sequence of actions for the monkey to take to acquire lunch?

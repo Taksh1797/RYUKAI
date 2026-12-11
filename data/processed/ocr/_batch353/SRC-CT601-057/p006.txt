@@ -1,0 +1,64 @@
+x Contents
+
+15.3 Semantic Analysis 300
+15.4 Discourse and Pragmatic Processing 3/3
+15.5 Statistical Natural Language Processing 32!
+15.6 Spell Checking 325
+
+Summary 329
+
+Exercises 33]
+
+16. Parallel and Distributed AI , 333
+
+16.1 Psychological Modeling 333
+16.2 Parallelism in Reasoning Systems 334
+16.3 Distributed Reasoning Systems 3.76
+Summary 346
+Exercises 346
+
+17. Learning 347
+
+17.1 Whatis Learning? 347
+
+17.2 Rote Learning 348
+
+17.3 Learning by Taking Advice 349
+
+17.4 Learning in Problem-solving 35/
+
+17.5 Learning from Examples: Induction 355
+
+17.6 Explanation-based Learning 364
+
+17.7 Discovery 367
+
+17.8 Analogy 37!
+
+17.9 Formal Learning Theory 372
+
+17.10 Neural Net Leaming and Genetic Leaming 373
+Summary 374
+Exercises 375
+
+18. Connectionist Models a76
+
+18.1 Introduction: Hopfield Networks 377
+
+18.2 Learning in Neural Networks 2379
+
+18.3. Applications of Neural Networks 396
+
+18.4 Recurrent Networks 39¢
+
+18.5 Distributed Representations 400
+
+18.6 Connectionist Al and Symbolic Al 403
+Exercises 405
+
+19, Common Sense 408
+19.1 Qualitative Physics 400
+19.2 Common Sense Ontologies 4//
+19.39 Memory Organization 4/7
+19.4 Case-based Reasoning 4/9
+Exercises 42]

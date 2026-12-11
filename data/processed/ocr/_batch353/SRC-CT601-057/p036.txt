@@ -1,0 +1,62 @@
+30 Artificial Intelligence
+
+ee eee ee ee
+
+2. Specify one or more states within that space that describe possible situations from which the problem-
+solving process may start. These states are called the tnitial states.
+
+3. Specify one or more states that would be acceptable as solutions to the problem. These states are called
+goal states.
+
+4. Specify a set of mules that describe the actions (operators) available. Doing this will require giving
+thought to the following issues:
+* What unstated assumptions are present in the informal problem description?
+* How general should the mules be’?
+« How much of the work required to solve the problem should be precomputed and represented in the
+
+rules?
+
+The problem can then be solved by using the rules, in combination with an appropriate control strategy, to
+move through the problem space until a path from an initial state to a goal state is found. Thus the process of
+search is fundamental to the problem-solving process. The fact that search provides the basis for the process
+of problem-solving does not, however, mean that other, more direct approaches cannot also be exploited.
+Whenever possible, they can be included as steps in the search by encoding them into the rules, For example,
+in the water jug problem, we use the standard arithmetic operations as single steps in the rules. We do not use
+search to find a number with the property that it is equal to y — (4 — x). Of course, for complex problems,
+more sophisticated computations will be needed. Search is a general mechanism that can be used when no
+more direct method is known. At the same time, it provides the framework into which more direct methods for
+solving subparts of a problem can be embedded.
+
+2.2 PRODUCTION SYSTEMS
+
+Since search forms the core of many intelligent processes, it 15 useful to structure Al programs in a way that
+facilitates describing and performing the search process. Production systems provide such structures. A
+definition of a production system is given below. Do not be confused by other uses of the word production,
+such as to describe what is done in factornes. A production system consists of:
+
+*® Aset of rules, each consisting of a left side (a pattern) that determines the applicability of the rule and
+a right side that describes the operation to be performed if the rule is applied.*
+
+* One or more knowledge/databases that contain whatever information ts appropri- ate for the particular
+task. Some parts of the database may be permanent, while other parts of it may pertain only to the solution
+of the current problem. The information in these databases may be structured in any appropriate way,
+
+*e A control strategy that specifies the order in which the rules will be compared to the database and a
+way of resolving the conflicts that arise when several rules match at once.
+
+® A rule applier.
+
+So far, our definition of a production system has been very general. Tt encompasses a greal many systems,
+including our descriptions of both a chess player and a water jug problem solver. [t also encompasses a family
+of general production system interpreters, including:
+
+* Basic production system languages, such as OPSS [Brownston ef af., 1985] and ACT* (Anderson, 1983].
+
+* More complex, often hybrid systems called expert system shells, which provide complete (relatively
+speaking) environments for the construction of knowledge- based expert systems.
+
+* General problem-solving architectures like SOAR [Laird ef al, 1987), a system based on a specific set
+of cognitively motivated hypotheses about the nature of problem-solving.
+
+‘This convention for the use of left and right sides is natural for forward rules. As we will see later, many backward mule
+systems reverse the sides.

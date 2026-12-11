@@ -1,0 +1,65 @@
+Heuristic Search Techniques 75
+
+How, at each stage of the search process, a state is selected for expansion.
+
+How operators to be. applied to that node are selected.
+
+Whether an optimal solution can be guaranteed.
+
+Whether a given state may end up being considered more than once.
+
+How many state descriptions must be maintained throughout the Search process.
+Under what circumstances should a particular search path be abandoned.
+
+In the chapters that follow, we talk about ways that knowledge about task domains can be encoded in
+problem-solving programs and we discuss techniques for combining problem-solving techniques with
+knowledge to solve several important classes of problems.
+
+EXERCISES
+
+I.
+2.
+
+When would best-first search be worse than simple breadth-first search?
+
+Suppose we have a problem that we intend to solve using a heuristic best-first search procedure. We
+need to decide whether to implement it.as a tree search or as a graph search. Suppose that we know that,
+on the average, cach distinct node will be generated N times during the search process. We also know
+that if we use a graph, it will take. on the average, the same amount of lime to check a node to sec if it
+has already been generated as it takes to process M nodes if no checking is done. How can we decide
+whether to use a tree or a graph? In addition to the parameters N and M, what other assumptions must
+be made? Start
+
+oal
+. Consider trying to solve the $-puzzle using hill climbing. Can you find a [4[273] BRE
+
+heuristic function that makes this work? Make sure it works on the following [8 5/6| 1415/6)
+example: 4l7) Hos
+
+. Describe the behavior of a revised version of the steepest ascent hill climbing algorithm in which step
+
+2(c) is replaced by “set current state to best successor.”
+
+and the value of ¢ 1s b):
+The second and third steps then result in the following sequence of situations:
+
+on aba
+(442) (242) (442)
+
+(a) What node will be expanded at the next step?
+(b) Can we guarantee that the best solution will be found?
+
+. Suppose that the first step of the operation of the best-first search algorithm
+results in the following situation (@ + 6 means that the value of 4’ at a node is a au
+(4+1) {a+i7)
+
+» Why must the A* algorithm work properly on graphs containing cycles? Cycles could be prevented if
+
+when a new path is generated to an existing node, that path were
+simply thrown away if it is no better than the existing recorded one.
+If g¢ is nonnegative, a cyclic path can never be better than the same
+path with the cycle omitted. For example, consider the first graph
+shown below, in which the nodes were generated in alphabetical
+order. The fact that node D is a successor of node F could simply not
+be recorded since the path through node F is longer than the one
+through node B. This same reasoning would also prevent us from

@@ -1,0 +1,67 @@
+(B)
+
+(B)
+
+Q.5 (A)
+
+(B)
+
+Q.5 (A)
+
+(B)
+Q.6 (A)
+
+(B)
+
+Q.6 {A)
+
+(B)
+
+Discuss following:
+
+i. Turing Test
+ii. State space of a problem
+
+OR
+Explain AO* algorithm with an example.
+
+Solve the following Crypt arithmetic Problem.
+
+MATH
++ MYTH
+
+HARD
+
+Use a suitable example to depict the property of “Inheritance” in both Semantic Networks
+and Frames.
+
+OR
+Compare Forward versus Backward Reasoning. Explain how Prolog uses backward
+reasoning to reach a solution.
+
+Explain the Alpha Beta Procedure with example.
+Explain Bayesian Network in detail.
+Write a Prolog program to find the factorial of a number.
+
+OR
+Consider the following axioms:
+
+. Anyone whom Mary loves is a football star.
+
+. Any student who does not pass does not play.
+
+_ John is a student.
+
+. Any student who does not study does not pass.
+. Anyone who does not play is not a football star.
+
+tn ft Us to
+
+Prove using Resolution - “If John doesn't study, Mary doesn't love John.”
+
+What are the limitations of Propositional Logic? Explain how they can be overcome using
+Predicate logic.
+
+[5]
+
+5}

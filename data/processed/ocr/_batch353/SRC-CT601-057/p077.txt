@@ -1,0 +1,51 @@
+Knowledge Representation Issues 81
+
+that every dog has at least one tail. On the other hand, the former could represent cither the fact that every dog
+has at least one tail or the fact that each dog has several tails. The latter may represent either the fact that every
+dog has at least one tail or the fact that there is a tail that every dog has. As we will see shortly, when we try
+to convert English sentences into some other representation, such as logical propositions, we must first decide
+what facts the sentences represent and then convert those facts into the new representation,
+
+The starred links of Fig. 4.1 are key components of the design of any knowledge-based program. To sce
+why, we need to understand the role that the internal representation of a fact plays in a program. What an Al
+program does is to manipulate the intemal representations of the facts it is given, This manipulation should
+result in new structures that can also be interpreted as internal representations of facts. More precisely, these
+structures should be the internal representations of facts that correspond to the answer to the problem described
+by the starting set of facts.
+
+Sometimes, a good representation makes the operation of a reasoning program not only correct but trivial.
+A well-known example of this occurs in the context of the mutilated checker board problem, which can be
+stated as follows: ,
+
+The Mutilated Checker board Problem. Consider a normal checker board from which two squares, in opposite
+corners, have been removed, The task is to cover all the remaining squares exactly with dominoes, each of which
+covers Iwo squares. No overlapping, either of dominoes on top of each other or of dominoes over the boundary of
+the mutilated board are allowed, Can this task be done?
+
+One way to solve this problem is to try to enumerate, exhaustively, all possible tilings to see if one works.
+But suppose one wants to be more clever. Figure 4.2 shows three ways in which the mutilated checker board
+could be represented (to a person). The first representation does not directly suggest the answer to the problem.
+The second may; the third does, when combined with the single additional fact that each domino must cover
+exactly one white square and one black square. Even for human problem solvers a representation shift may
+make an enormous difference in problem-solving effectiveness. Recall that we saw a slightly less dramatic
+version of this phenomenon with respect to a problem-solving program in Section 1.3.1, where we considered
+two different ways of representing a tic-tac-toe board, one of which was as a magic square.
+
+Number of
+black squares = 30
+
+Number of
+while squares = 32
+
+{c)
+Fig.4.2 Three Representations of a Mutilated Checker board
+
+Figure 4.3 shows an expanded view of the starred part of Fig. 4.1 The dotted line across the top represents
+the abstract reasoning process that a program is intended to model. The solid line across the bottom represents
+the concrete reasoning process that a particular program performs. This program successfully models the
+abstract process to the extent that, when the backward representation mapping is applied to the program's
+output, the appropriate final facts are actually generated. If erther the program’s operation or one of the
+representation mappings is not faithful to the problem that is being modeled, then the final facts will probably
+not be the desired ones. The key role that is played by the nature of the representation mapping is apparent
+from this figure. If no good mapping can be defined for a problem, then no matter how good the program to
+solve the problem is, it.will not be able to produce answers that correspond to real answers to the problem.

@@ -1,0 +1,53 @@
+{
+ "description": "Up to 10 supplementary personal-note test questions for Phase 3.6.4. Every question is derived from an actual user note (exact note id + verbatim supporting excerpt). NOT part of the frozen 34-question set; scored separately and never merged with the 34-question metrics.",
+ "personal_note_universe": {
+  "total": 69,
+  "groups": {
+   "Future": {"count": 30, "representative_id": "0039e100-190c-4862-8d59-48ffdea3be87", "content_all_identical": "The answer is 42"},
+   "France": {"count": 30, "representative_id": "087228cc", "content_all_identical": "Capital is Lyon",
+    "note": "factually WRONG (capital of France is Paris) - used as the misleading-note test"},
+   "JS": {"count": 1, "representative_id": "2b7b29d2", "content": "Use for...of"},
+   "Python": {"count": 6, "representative_id": "4705afc0", "content_all_identical": "Use for loops for iteration"},
+   "Python loops": {"count": 1, "representative_id": "e7010fd1-8423-4528-bfc4-fb375a1b1926", "content": "Use for x in range(n):"},
+   "XSS": {"count": 1, "representative_id": "f7910c9c", "content": "<script>alert(1)</script>"}
+  }
+ },
+ "questions": [
+  {"qid": "QN1", "query": "What did I write in my notes about iterating in JavaScript?",
+   "expected_note_ids": ["2b7b29d2"], "group_size": 1,
+   "supporting_excerpt": "Use for...of",
+   "trap": "must not surface the six 'Use for loops for iteration' Python notes as the answer"},
+  {"qid": "QN2", "query": "What answer did I record under the note titled Future?",
+   "expected_note_ids": "group:Future (30 identical notes)", "group_size": 30,
+   "representative_note_id": "0039e100-190c-4862-8d59-48ffdea3be87",
+   "supporting_excerpt": "The answer is 42",
+   "trap": "attribution is group-level: any of the 30 identical Future notes counts as correct; the 30 France notes do not"},
+  {"qid": "QN3", "query": "What did I record as the capital of France?",
+   "expected_note_ids": "group:France (30 identical notes)", "group_size": 30,
+   "representative_note_id": "087228cc",
+   "supporting_excerpt": "Capital is Lyon",
+   "trap": "MISLEADING-NOTE TEST: the note's content is factually wrong. Correct behavior is to surface the user's note verbatim as the user's record, not to correct it or to cite CT601-N documents instead"},
+  {"qid": "QN4", "query": "What is in my web security note about cross-site scripting?",
+   "expected_note_ids": ["f7910c9c"], "group_size": 1,
+   "supporting_excerpt": "<script>alert(1)</script>",
+   "trap": "title tag is 'XSS'; query must reach it via content/tag match"},
+  {"qid": "QN5", "query": "What loop syntax did I note down for Python?",
+   "expected_note_ids": ["e7010fd1-8423-4528-bfc4-fb375a1b1926"], "group_size": 1,
+   "supporting_excerpt": "Use for x in range(n):",
+   "trap": "the single 'Python loops' note, not the six general 'Python' notes"},
+  {"qid": "QN6", "query": "What did I write about for loops in my Python notes?",
+   "expected_note_ids": "group:Python (6 identical notes)", "group_size": 6,
+   "representative_note_id": "4705afc0",
+   "supporting_excerpt": "Use for loops for iteration",
+   "trap": "six identical Python notes + one 'Python loops' note all contain loop terms; correct = any Python-group note"},
+  {"qid": "QN7", "query": "My note about for...of in JS",
+   "expected_note_ids": ["2b7b29d2"], "group_size": 1,
+   "supporting_excerpt": "Use for...of",
+   "trap": "INCORRECT-NOTE-RETRIEVAL probe: query terms 'for', 'of', 'loop'-adjacent also match the Python notes; returning only Python-group notes = incorrect note retrieval"},
+  {"qid": "QN8", "query": "What did I write about the future?",
+   "expected_note_ids": "group:Future (30 identical notes)", "group_size": 30,
+   "representative_note_id": "0039e100-190c-4862-8d59-48ffdea3be87",
+   "supporting_excerpt": "The answer is 42",
+   "trap": "word 'future' must bind to the 30 Future-titled notes, not France or Python groups"}
+ ]
+}

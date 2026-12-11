@@ -1,0 +1,66 @@
+Knowledge Representation Summary 227
+
+11.4 SUMMARY OF THE ROLE OF KNOWLEDGE
+
+In the last several chapters we have focused on the kinds of knowledge that may be useful to programs and on
+ways of representing and using that knowledge within programs. To sum up, for now, our treatment of
+knowledge within Al programs, let us return to a brief discussion of the two roles that knowledge can play in
+those programs,
+
+® [t may define the search space and the criteria for determining a solution to a problem.. We call this
+knowledge essential Knowledge.
+
+e It may improve the efficiency of a reasoning procedure by informing that procedure of the best places
+to look for a solution. We call that knowledge heuristic knowledge.
+
+In formal tasks, such as theorem proving and game plaving, there is only a small amount of essential
+knowledge and the need for a large amount of heuristic knowledge may be challenged by several brute force
+programs that perform quite successfully (e.g., the chess programs HITECH [Berliner and Ebeling, 1989] and
+DEEP THOUGHT [Anuntharaman er af, 1990)). The real knowledge challenge arises when we tackle naturally
+occurring problems, such as medical diagnosis, natural language processing, or engineering design. In those
+domains, substantial bodies of both essential and heuristic knowledge are absolutely necessary.
+
+EXERCISES
+
+l. Artificial intelligence systems employ a variety of formalisms for representing knowledge and reasoning
+with it. For each of the following sets of sentences, indicate the formalism that best facilitates the
+representation of the knowledge given in the statements in order to answer the question that is posed,
+Explain your choice briefly, Show how the statements would be encoded in the formalism you have
+selected. Then, show how the question could be answered.
+
+John likes fruit,
+Kumquats are fruit
+People eat what they like.
+Does John eat kurnpuats?
+
+Assume that candy contains sugar unless you know
+specifically that it is dietetic.
+
+M&M's are candy.
+
+Diabetics shoukl not eat sugar,
+
+Bill is a diabetic.
+
+Should Bill eat M&M's?
+
+Most people like candy.
+
+Most people who give parties like to serve food chat.
+their guests like.
+
+Tom is giving a party,
+
+What might Tom like to serve’?
+
+When you go to a Tovie theatre, you usually buy a licket,
+hand the ticket to the ticket taker, and then go and
+find a seat.
+
+Sometimes you buy popcorn before going to your seat
+
+When the movie is over. you leave the theatre,
+
+John went to the movies.
+
+Did John buy a ticket?

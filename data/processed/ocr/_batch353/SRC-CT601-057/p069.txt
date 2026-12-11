@@ -1,0 +1,60 @@
+70 Artificial intelligence
+
+a. Se ee,
+
+SF. Se ee
+
+may not be required. For example, the Waltz algorithm for propagating line labels in a picture, which is
+described in Chapter 14, is a version\of this constraint satisfaction algorithm with the guessing step eliminated,
+In general, the more powerful the rules for propagating constraints, the less need there is for guessing.
+
+To see how this algorithm works, consider the cryptarithmetic problem shown in Fig. 3.13. The goal state
+is a problem state in which all letters have been assigned a digit in such a way that all the initial constraints are
+
+satisfied.
+Problem:
+SEND
++ MORE
+MONEY
+Initial State:
+
+No two letters have the same value.
+The sums of the digits must be as shown in
+the problem.
+
+Fig. 3.13 A Cryptarithmetic Problem
+
+The solution process proceeds in cycles. Ateach cycle, two significant things are done (corresponding to
+steps | and 4 of this algorithm):
+
+1. Constraints are propagated by using rules that correspond to the properties of arithmetic.
+2. A value is guessed for some letter whose value is not yet determined,
+
+In the first step, it does not usually matter a great deal what order the propagation 1s done in, since all
+available propagations will be performed before the step ends, In the second step, though, the order in which
+guesses are tried may have a substantial impact on the degree of search that is necessary. A few useful heuristics
+can help to select the best guess to try first. For example, if there is a letter that has only two possible values
+and another with six possible values, there ts a better chance of guessing nght on the first than on the second,
+Another useful heuristic is that if there is a letter that participates in many constraints then it 1s a good idea to
+prefer it to a letter that participates in a few. A guess on such a highly constrained letter will usually lead
+quickly either to a contradiction (if it is wrong) or to the generation of many additional constraints (if it is
+right), A guess on a less constrained letter, on the other hand, provides less information. The result.of the first
+few cycles of processing this example is shown in Fig. 3.14. Since constraints never disappear at lower levels,
+only the ones being added are shown for each level. [t will not be much harder for the problem solver to access
+the constraints as a set of lists than as one long list, and this approach ts efficient both in terms of storage space
+and the ease of backtracking. Another reasonable approach for this problem would be to store all the constraints
+in one central database and also to record at each node the changes that must be undone during backtracking.
+Cl, C2, C3, and C4 indicate the carry bits out of the columns, numbering from the right.
+
+Initially, rules for propagating constraints generate the following additional constraints:
+
+« M = 1, since two single-digit numbers plus a carry cannot total more than 19.
+
+* §=8or9, since $+ M+ C3 >9 (to generate the carry) and M=1,5+1+4+C3>9,s05+C3 >8 and
+C3 is at most I.
+
+« O=(, since § + M(I)+C3 (<= 1) must be at least 10 to generate a carry and it can be at most 11. But
+M is already 1, so O must be 0).
+
+« N=EorE+ 1, depending on the value of C2. But N cannot have the same value as E. So N = E + 1 and
+C2 is L.

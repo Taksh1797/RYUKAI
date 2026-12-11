@@ -1,0 +1,57 @@
+What is Artificial Intelligence? 23
+er
+
+bore ba cc Pg
+
+Fora vanety of reasons, LISP has historically been the most commonly used language for Al programming.
+We say little explicitly about LISP in this book, although we occasionally rely on it as a notation, There used
+to be several competing dialects of LISP, but Common Lisp is now accepted as a standard, If you are unfamiliar
+with LISP, consult any of the following sources: LISP [Winston and Horm, 1989], Common Lisp [Hennessey,
+1989], Common LISPcraft (Wilensky, 1986), and Common Lisp: A Gentle Introduction to Symbolic
+Computation [Touretzky, 1989a]. Fora complete description of Common Lisp, see Common Lisp: The Reference
+[Steele, 1990).
+
+Another language that is often used for Al programming is PROLOG, which is described in Chapter 25
+And increasingly, as Al makes its way into the conventional programming world, AI systems are being
+Written in general purpose programming languages such as C. One reason for this ts that Al programs are
+ceasing to be standalone systems; instead, they are becoming components of larger systems, which may
+include conventional programs and databases of various forms. Real code does not form a big part of this
+book precisely because it is possible to implement the techniques we discuss in any of several languages and
+itis important not to confuse the ideas with their specific implementations. But you should keep in mind as
+you read the rest of this book that both the knowledge structures and the problem-solving strategies we
+discuss must ultimately be coded and integrated into a working program. This process will definitely throw
+more light into real world problems faced in the implementation of Al techniques. It is for this reason we have
+introduced Prolog to ensure that you do not end up just reading and believing.
+
+Al is still a young discipline possibly in the sense that littl has been achieved as compared to what was
+expected. However one must admit a lot more has been learnt about it. We have learnt many things, some of
+which are presented in this book. But it is still hard to know exactly the perspective from which those things
+should be viewed. We cannot resist quoting an observation made by Lady Lovelace more than 100 years ago:
+
+In considering any new subject, there is frequently a tendency, first, to everrate what we find to be already
+interesting or remarkable; and, secondly, by a sort of natural reaction, to wadervalue the true state of the case,
+when we do discover that our notions have surpassed those that were really tenable. (Lovelace, 1961]
+
+She was talking.about Babbage’s Analytical Engine. But she could have been describing artificial
+intelligence.
+
+While defining AT in terms of symbol processing it would only be right for us to inspect the problem of
+Symbol Grounding [Stevan Hamad, 1990, The Symbol Grounding Problem, Physica, D42, 335-346) and not
+forget about it while grasping any of the concepts discussed in this book. Harnad defines the symbol grounding
+problem citing the example of the Chinese Room (Searle, 1980]. The basic assumption of symbolic Al is that
+if a symbol system is able to exhibit behaviors which are indistinguishable from those made by a human
+being, then it has a mind. Imagine such a system subjected to the Turing test in Chinese. If the system can
+respond to all Chinese symbol string inputs in just the manner as a native Chinese speaker, then it means
+(seems) that the system is able to comprehend the meaning of the Chinese symbols just the way we all
+comprehend our native languages. Searle argues that this cannot be and poses the question — If he (who
+knows none of Chinese) is given the same strings and does exactly what the computer did (maybe execute the
+program manually!) would he be understanding Chinese? The rhetoric only leads to one unambiguous inference
+— The computer does nor understand a thing. tis thus important to note that the symbols by themselves do
+not have any intrinsic meaning (like the symbols in a book). They derive their meanings only when we read
+and the brain comprehends it. It goes to say that if the meaning of the symbols used in a symbol system are
+extrinsic, unlike the meanings in our heads, then the model itself has no meaning. As the symbols themselves
+have no meaning and depend on other symbols whose meanings are also extrinsic, we seem to be reasoning
+around meaningless entities which itself is a meaningless affair! This ts the symbol grounding problem.
+
+In the context of the meaninglessness of the use of symbols, Harnad provides a classic example of learning
+Chinese. Assume you do not know Chinese and had to lear it using a Chinese ro Chinese dictionary. You

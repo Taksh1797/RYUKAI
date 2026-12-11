@@ -1,0 +1,57 @@
+Representing Knowledge Using Rules 139
+
+White pawn at
+Square(file e, rank 2)
+AND move pawn from
+
+Square/file e, rank 3) ~ Square(fda e, rank 2)
+is empty to Squareifile e, rank 4)
+AND
+
+Square(file e, rank 4)
+is empty
+Fig.6.5 Another Way to Describe Chess Moves
+
+All of this does not mean that indexing cannot be helpful even when the preconditions of rules are stated as
+fairly high-level predicates. In PROLOG and many theorem-proving systems, for example, rules are indexed by
+the predicates they contain, so all the rules that could be applicable to proving a particular fact can be accessed
+fairly quickly. In the chess example, ruics can be indexed by pieces and their positions. Despite some limitations
+of this approach, indexing in some form is very important in the efficient operation of rule-based systems.
+
+64.2 Matching with Variables
+
+The problem of selecting applicable rules is made more difficult when preconditions are not stated as exact
+descriptions of particular situations but rather describe properties (of varying complexity) thal the situations
+must have. It often turns out that discovering whether there is a match between a particular situation and the
+preconditions of a given rule must itself involve a significant search process.
+
+If we want to match a single condition against a single element in a state description, then the unification
+procedure of Section 5.4.4 will suffice. However, in many rule-based systems, we need to compute the whole set
+of rules that match the current state description. Backward-chaining systems usually use depth-first backtracking
+to select individual rules, but forward-chaining systems generally employ sophisticated conflict resolution
+strategies to choose among the applicable rules.’ While it is possible to apply .unification repeatedly over the
+cross product of preconditions and state description elements, it is more efficient to consider the mary-many
+match problem, in which many rules are matched against many elements in the state description simultaneously.
+
+One efficient many-many match algorithm is RETE, which gains efficiency from three major sources:
+
+« The temporal nature of data. Rules usually do not alter the state description radically. Instead, a rule
+will typically add one or two elements, or perhaps delete one or two, but most of the state description
+remains the same. (Recall our discussion of this as part of our treatment of the frame problem in
+Section 4.4.) Ifa mile did not match in the previous cycle, it will most likely fail to apply in the current
+cycle. RETE maintains a network of rule conditions, and it uses changes in the state description to
+determine which new rules might apply (and which rules might no longer apply). Full matching 1s only
+pursued for candidates that could be affected by incoming or outgoing data.
+
+® Structural similarity in rules. Different rules may share a large number of pre-conditions. For example,
+consider rules for identifying wild animals. One rule concludes jaguar(x) if mammal(x), feline(x},
+carnivorous(x), and das-spets(x). Another rule concludes tiger{x) and is identical to the first rule except
+that it replaces Aas-spors wilh fas-stripes. Lf we match the two rules independently, we will repeat a lot
+of work unnecessarily, RETE stores the rules so that they share structures in memory; sets of conditions
+that appear in several rules are matched (at most) once per cycle.
+
+# Persistence of variable binding consistency. While all the individual preconditions of a rule might be
+met, there may be variable binding conflicts that prevent the rule from firing. For example, suppose we
+know the facts son{Mary, Joe) and son( Bill, Bob), The individual preconditions of the rule
+
+4 Conflict resolution is discussed in the next section.

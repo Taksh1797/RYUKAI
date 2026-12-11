@@ -1,0 +1,51 @@
+242 Artificial Intelligence
+
+depends critically on the correctness of that node's value, then the node is expanded one extra ply. This
+technique allows the search program to concentrate on tactical, forcing combinations. It employs a purely
+synlactic criterion, choosing interesting lines of play without recourse to any additional domain knowledge.
+The DEEP THOUGHT chess computer [Anantharaman ef al., 1990] has used singular extensions to great
+advantage, finding midgame mating combinations as long as thirty-seven moves, an impossible feat for fixed-
+depth minimax.
+
+12.4.3 Using Book Moves
+
+For complicated games taken as wholes, it is, of course, not feasible to select a move by simply looking up the
+current game configuration in a catalogue and extracting the correct move. The catalogue would be immense
+and no one knows how to construct it. But for some segments of some games, this approach ts reasonable. In
+chess, for example, both opening sequences and endgame sequences are highly stylized. In these situations,
+the performance of a program can often be considerably enhanced if it 1s provided with a list of moves (called
+book moves) that should be made, The use of book moves in the opening sequences and endgames, combined
+with the use of the minimax search procedure for the midgame, provides a good example of the way that
+knowledge and search can be combined in a single program to produce more effective results than could
+elther technique on tts own.
+
+12.4.4 Alternatives to Minimax
+
+Even with the refinements above, minimax still has some problematic aspects. For instance, it relies heavily
+on the assumption that the opponent will always choose the optimal move. This assumption is acceptable in
+winning situations where a move that is guaranteed to be good for us can be found. But, as suggested in
+Berliner [1977], in a losing situation it might be better to take the risk that the opponent will make a mistake.
+Suppose we must choose between two moves, both of which, if the opponent plays perfectly, lead to situations
+that are very bad for us, but one is slightly less bad than the other. But further suppose that the less promising
+move could lead to a very good situation for us if the opponent makes a single mistake. Although the minimax
+procedure would choose the guaranteed bad move, we ought instead to choose the other one, which is probably
+slightly worse but possibly a lot better. A similar situation arises when one move appears to be only slightly
+more advantageous than another, assuming that the opponent plays perfectly. It might be better to choose the
+less advantageous move if it could lead to a significantly superior situation if the opponent makes a mistake.
+To make these decisions well, we must have access to a model of the individual opponent's playing style so
+that the likelihood of various mistakes can be estimated, But this is very hard to provide,
+
+As a mechanism for propagating estimates of position strengths up the game tree, minimax stands on
+shaky theoretical grounds. Nau. | 1980) and Pearl [1983] have demonstrated that for certain classes of game
+trees, ¢.g., uniform trees with random terminal values, the deeper the search, the poorer the result obtained by
+minimaxing. This “pathological” behavior of amplifying/error-prone heuristic estimates has not been observed
+in actual game-playing programs, however. [t seems thal game trees containing won positions and nonrandom
+distributions of heuristic estimates provide environments thal are conducive to minimaxing.
+
+12.5 ITERATIVE DEEPENING
+
+A number of ideas for searching two-player game trees have led to new algorithms for single-agent heuristic
+search, of the type described in Chapter 3. One such idea is iterative deepening, originally used in a program
+called CHESS 4.5 [Slate and Atkin, 1977). Rather than searching to a fixed depth in the game tree, CHESS
+4.5 first searched only a single ply, applying its static evaluation function to the result of each of its possible
+moves. It then initiated a new minimax search, this time to a depth of two ply. This was followed by a three-

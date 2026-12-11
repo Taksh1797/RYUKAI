@@ -1,0 +1,44 @@
+24 Artificial Intelligence
+
+would compare character by character of a given word and find the corresponding word in the dictionary only
+to find many more (meanings) written in the same language alongside, for which you would repeat the same
+task. The process would put you on an endless merry-go-round. It would be only by translating it to a language
+that you understand that your brain can finally perceive what it means. The Chinese symbols in the present
+ease are not grounded to its meaning. The moral of the example is simple — Fou cannot ground the meaning
+of a symbol with other meaningless symbols. Harnad also cites that cryptologists are able to comprehend
+ancient languages and symbols because their efforts are grounded in their real world domain knowledge as
+also on some previous language that forms its basis.
+
+Robots form the ultimate test-bed for Al. While Al researchers have brought forth a reasonably large
+repository of techniques and programs that are based on the symbol system, implementing them on robots
+have posed several problems. Though this may be beyond the scope of this book we must exercise caution
+while implementing symbolic Al. For instance on board a robot a symbol “red” has to be actually grounded to
+some Values reported by the camera or a colour sensor.
+
+Finally one should not forget that research in Al is multidisciplinary. People have been using Al techniques
+to reap benefits in a gamut of applications. There are still a lot more untrodden paths to be discovered. In the
+quest to find better techniques, the reader is advised to give imagination a free run so that the marginal and the
+peripheral are accommodated without losing the grounding of each symbol,
+
+EXERCISES
+1. Pick a specific topie within the scope of Al and use the sources desenbed in this chapter to do a
+preliminary literature search to determine what the current state of understanding of that topic is. If you
+cannot think of a more novel topic, try one of the following: expert systems for some specific domain
+(¢.g., cancer therapy, computer design, financial planning), recognizing motion in images, using natural
+(1.2, humanlike)} methods for proving mathematical theorems, resolving pronominal references in natural
+language texts, representing sequences of events in time, or designing a memory organization scheme
+for knowledge in a computer system based on our knowledge of human memory organization.
+
+2. Explore the spectrum from static to Al-based techniques for a problem other than the two discussed in
+this chapter. Think of your own problem or use one of the following:
+
+« Translating an English sentence into Japanese
+
+* Teaching a child to subtract integers
+
+« Discovering patterns in empirical data taken from scientific experiments, and suggesting further
+experiments to find more patterns
+
+3, Imagine that you had been to an aquarium and seen a shark and an octopus, Describe these to a child
+who has never seen one. What resources and mechantsms does the child use to comprehend the nature
+of these marine animals?

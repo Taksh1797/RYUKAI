@@ -1,0 +1,54 @@
+92 Artificial intelligence
+
+As these examples have shown, the problem of choosing the correct granularity of epresentation for a
+particular body of knowledge ts not easy. Clearly, the lower the level we choose, the less inference required to
+reason with it in some cases, but the more conference required to create the representation from English and the
+more room it takes to store, since many inferences will be represented many times. The answer for any particular
+task domain must come to a large extent from the domain itself—to what use is the knowledge to be put?
+
+One way of looking at the question of whether there exists a good set of low-level primitives is that it is a
+question of the existence of a unique representation. Does there exist a single, canonical way in which large
+bodies of knowledge can be represented independently of how they were onginally stated’? Another, closely
+related, uniqueness question asks whether individual objects can be represented uniquely and independently of
+how they are described. This issue is raised in the following quotation from Quine [1961] and discussed in
+Woods 11975):
+
+The phrase Evening Star names a certain large physical object of spherical form, which is hurling through space
+some scores of millions of miles from here, The phrase Morning Star names the same thing, as was probably first
+established by some observant Babylonian. But the two phrases cannot be regarded as having the same meaning;
+olherwise that Babylonian could have dispensed with his observations and contented himself with reflecting on the
+meaning of his words, The meanings, then, being different from one another, must be other than the named object,
+which is one and the same in both cases,
+
+In order for a program to be able to reason as did the Babylonian, it must be able to handle several distinct
+representations that turn out to stand for the same object.
+
+We discuss the question of the correct granulanty of representation, as well as issues involving redundant
+storage of information, throughout the next several chapters, particularly in the section on conceptual
+dependency, since that theory explicitly proposes that a small set of low-level primitives should be used for
+representing actions.
+
+4.3.4 Representing Sets of Objects
+
+It is important to be able to represent sets of objects for several reasons, One is that there are some properties
+that are true of sets that are not true of the individual members of a set. As examples, consider the assertions
+that are being made in the sentences “There are more sheep than people in Australia” and “English speakers
+can be found all over the world.” The only way to represent the facts described in these sentences is to attach
+assertions to the sets representing people, sheep, and English speakers, since, for example, no single English
+speaker can be found all over the world. The other reason that it is important to be able to represent sets of
+objects is that if a property is true of all (or even most) elements of a set, then it is more efficient to associate
+it once with the set rather than to associate ttexplicitly with every clement of the set. We have already looked
+at ways of doing that, both in logical representations through the use of the universal quantifier and in slot-
+and-filler structures, where we used nodes to represent sets and inheritance to propagate set-level assertions
+down to individuals. As we consider ways to represent sets, we will want to consider both of these uses of set-
+level representations. We will also need to remember that the two uses must be kept distinct. Thus if we assert
+something like /argef Elephant), it must be clear whether we are asserting some property of the set itself (i.e.,
+that the set of elephants is large) or some property that holds for individual elements of the set (i-¢., that
+anything that is an elephant 1s large).
+
+There are three obvious ways in which sets may be represented. The simplest is just by a name. This is
+essentially what we did in Section 4.2 when we used the node named Baseball-Player in our semantic net and
+when we used predicates such as Sal! and Barter in our logical representation, This simple representation
+does make it possible to associate predicates with sets. But it does nol, by itself, provide any information
+about the set it represents. It does not, for example, tell how to determine whether a particular object is a
+member of the set or not.

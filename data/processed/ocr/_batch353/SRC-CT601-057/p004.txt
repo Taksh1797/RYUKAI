@@ -1,0 +1,57 @@
+vili Contents
+
+4.3 Issues in Knowledge Representation 6
+
+4.40 The Frame Problem
+Summary 97
+5. Using Predicate Logic 93
+
+5.1 Representing Simple Facts in Logic 99
+5.2 Representing Instance and /SA Relationships /03
+
+5.3. Computable Functions and Predicates /05
+5.4 Resolution /08
+
+Summary 125
+
+Exercises 126
+
+6. Representing Knowledge Using Rules 129
+
+6.1 Procedural Versus Declarative Knowledge /29
+6.2 Logic Programming _/3/
+63 Forward Versus Backward Reasoning /34
+64 Matching /38
+65 Control Knowledge /42
+Summary  f45
+
+Exercises {45
+7.__Symbolic Reasoning Under Uncertainty 147
+
+7.1 Introduction to Nonmonotonic Reasoning [47
+
+7.2 Logics for Nonmonotonic Reasoning /50
+
+7.3 Implementation Issues _/57
+
+74 Augmenting a Problem-solver /58
+
+7.5 Implementation: Depth-first Search _/60
+
+7.6 Implementation: Breadth-first Search /66
+Summary 169
+
+Exercises 170
+8%. Statistical Reasoning 172
+
+8.1 Probability and Bayes’ Theorem /72
+4.2 Certainty Factors and Rule-based Systems _/74
+8.3 Bayesian Networks /79
+8.4 Dempster-Shafer Theory /&/
+8.5 Fuzzy Logic /&4
+Summary J&3
+Exercises 186 ‘sey 186
+9, Weak Slot-and-Filler Structures 188
+9.1 Semantic Nets Jas
+0.2 Frames  /97
+Exercises 205

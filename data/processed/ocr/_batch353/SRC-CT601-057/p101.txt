@@ -1,0 +1,59 @@
+194 Artificial Intelligence
+
+could be thought of as a set of players. In fact, notice that the value of the slot players is a set. Suppose,
+instead, that we want to represent the Dodgers as a class instead of an instance. Then its instances would be
+the individual players. It cannot stay where it is in the fsa hierarchy; it cannot be a subclass of ML-Baseball-
+Team, because if it were, then its elements, namely the players, would also, by the transitivity of subclass, be
+elements of ML-Baseball-Team, which is not what we want to say, We have to put it somewhere else in the isa
+hierarchy, For example, we could make it a subclass of major league baseball players, Then its elements, the
+players, are also elements of ML-Baseball-Player, Adult-Male, and Person. That is acceptable. But if we do
+that, we lose the ability to inherit properties of the Dodgers from general information about baseball teams.
+We can still inherit attributes for the elements of the team, but we cannot inherit properties of the team as a
+whole, i.¢., of the set of players. For example, we might like to know what the default size of the team is,
+
+Parson
+isa: Manwnat
+cardinality : 6,000,000,000
+* handed : Flight
+Adult-Male
+isa: Person
+cardinality : 2,000,000,000
+* neignit : 5-10
+ML-Saseball-Player
+isa: Aduit-Male
+cardinality : bed.
+“henge : 6-1
+* bats : equal to handed
+* batling-average: .252
+* uniorn-calor :
+Fieider
+isa: ML-Baseball-Player
+cardinality : 376
+
+“balting-average: .262
+Pee- Woe Aeese
+
+insiance : Fielder
+height : 5-10
+Dals : Aight
+batting-averaga: 309
+feam : Brooklyn-Dodgers
+Linform-oolor : Blue
+ML-Basebal-feam
+iga: Team
+cardinality : 26
+* feam-size : a4
+* manager :
+Brooklyn-Dodgers
+instance : ML-Baseball-Team
+fearn-size : 24
+manager : Leo-Durocher
+players : | Pee-Wee-Aease,...}
+
+Fig.9.5 A Simplified Frame System
+
+that it has a manager, and so on. The easiest way to allow for this is to go back to the idea of the Dodgers as
+an instance of ML-Baseball-Team, with the set of players given as a slot value.
+
+Bul what we have encountered here is an example of a more general problem. A class is a set, and we want
+to be able to talk about properties that tts elements possess. We want to use inheritance to infer those properties

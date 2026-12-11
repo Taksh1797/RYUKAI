@@ -1,0 +1,994 @@
+{
+ "phase": "3.6.6",
+ "date": "2026-12-11",
+ "production_code": "shipped T1 in NoteStore.search + lane split in _reproduce_chat",
+ "index_sha_before": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+ "index_sha_after": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+ "index_sha_matches_frozen_3_6_4": true,
+ "read_only": true,
+ "s_lane_guardrail": {
+  "mismatches": [],
+  "q01": "ok",
+  "q02": "ok",
+  "q03": "ok",
+  "q04": "ok",
+  "q05": "ok",
+  "q06": "ok",
+  "q07": "ok",
+  "q08": "ok",
+  "q09": "ok",
+  "q10": "ok",
+  "q11": "ok",
+  "q12": "ok",
+  "q13": "ok",
+  "q14": "ok",
+  "q15": "ok",
+  "q16": "ok",
+  "q17": "ok",
+  "q18": "ok",
+  "q19": "ok",
+  "q20": "ok",
+  "q21": "ok",
+  "q22": "ok",
+  "q23": "ok",
+  "q24": "ok",
+  "q25": "ok",
+  "q26": "ok",
+  "q27": "ok",
+  "q28": "ok",
+  "q29": "ok",
+  "q30": "ok",
+  "q31": "ok",
+  "q32": "ok",
+  "q33": "ok",
+  "q34": "ok",
+  "q34_row_for_row_match": true
+ },
+ "p_lane_t0_vs_t1": {
+  "new_p_hits_T1_vs_T0_on_34": {},
+  "n_new": 0
+ },
+ "qn_T0": {
+  "QN1": {
+   "rows": 0,
+   "hit": false,
+   "top1_note": null,
+   "top1_group_ok": false
+  },
+  "QN2": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+   "top1_group_ok": true
+  },
+  "QN3": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+   "top1_group_ok": true
+  },
+  "QN4": {
+   "rows": 0,
+   "hit": false,
+   "top1_note": null,
+   "top1_group_ok": false
+  },
+  "QN5": {
+   "rows": 5,
+   "hit": false,
+   "top1_note": "e3944bba-0354-426f-ac18-a942319d7010",
+   "top1_group_ok": false
+  },
+  "QN6": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "e3944bba-0354-426f-ac18-a942319d7010",
+   "top1_group_ok": true
+  },
+  "QN7": {
+   "rows": 1,
+   "hit": true,
+   "top1_note": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "top1_group_ok": true
+  },
+  "QN8": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+   "top1_group_ok": true
+  }
+ },
+ "qn_T1": {
+  "QN1": {
+   "rows": 1,
+   "hit": true,
+   "top1_note": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "top1_group_ok": true
+  },
+  "QN2": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+   "top1_group_ok": true
+  },
+  "QN3": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "150fdc8b-d3c5-4f25-8e17-0dbd5424bc43",
+   "top1_group_ok": true
+  },
+  "QN4": {
+   "rows": 1,
+   "hit": true,
+   "top1_note": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+   "top1_group_ok": true
+  },
+  "QN5": {
+   "rows": 5,
+   "hit": false,
+   "top1_note": "e3944bba-0354-426f-ac18-a942319d7010",
+   "top1_group_ok": false
+  },
+  "QN6": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "e3944bba-0354-426f-ac18-a942319d7010",
+   "top1_group_ok": true
+  },
+  "QN7": {
+   "rows": 1,
+   "hit": true,
+   "top1_note": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "top1_group_ok": true
+  },
+  "QN8": {
+   "rows": 5,
+   "hit": true,
+   "top1_note": "41f57e17-24f0-4867-9d78-ee719c5cbd61",
+   "top1_group_ok": true
+  }
+ },
+ "qn5_known_limitation": {
+  "target": "e7010fd1-8423-4528-bfc4-fb375a1b1926",
+  "T1_top1": "e3944bba-0354-426f-ac18-a942319d7010",
+  "T1_target_in_top5": false,
+  "note": "same-family tie at 6.2792; top-1 not guaranteed; limitation pinned, not fixed"
+ },
+ "no_subject_d_set": {
+  "D1": {
+   "type": "answerable_from_personal_note",
+   "expected": {
+    "p_hit_group": "XSS",
+    "doc_lane_role": "discovery_only",
+    "citation_eligible": false
+   },
+   "p_rows": [
+    {
+     "rank": 1,
+     "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+     "lane": "P",
+     "title": "XSS",
+     "score": 16.6132,
+     "matched_terms": [
+      "xss"
+     ],
+     "has_doc": false
+    }
+   ],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p29-06",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p29",
+     "score": 44.2832,
+     "matched_terms": [
+      "save"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9de2dba4242da78e-p01-03",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p1",
+     "score": 14.7611,
+     "matched_terms": [
+      "code"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p06-02",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p6",
+     "score": 14.7611,
+     "matched_terms": [
+      "code"
+     ],
+     "has_doc": true
+    }
+   ],
+   "w_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-6a4c7f17c5ebeee5-p21-01",
+     "lane": "W",
+     "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p21",
+     "score": 125.5669,
+     "matched_terms": [
+      "code",
+      "snippet"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-6a4c7f17c5ebeee5-p48-01",
+     "lane": "W",
+     "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p48",
+     "score": 109.5918,
+     "matched_terms": [
+      "code"
+     ],
+     "has_doc": true
+    }
+   ],
+   "p_group_titles": [
+    "XSS"
+   ],
+   "verdict_actual": {
+    "p_rows": 1,
+    "s_rows": 3,
+    "w_discovery_present": true
+   }
+  },
+  "D2": {
+   "type": "no_matching_note",
+   "expected": {
+    "p_rows": 0,
+    "doc_lane_role": "discovery_only_or_absent",
+    "abstention": "no_note_match"
+   },
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p36-11",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p36",
+     "score": 62.6259,
+     "matched_terms": [
+      "databases"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p106-07",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p106",
+     "score": 40.0556,
+     "matched_terms": [
+      "trees"
+     ],
+     "has_doc": true
+    }
+   ],
+   "w_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-6a4c7f17c5ebeee5-p215-01",
+     "lane": "W",
+     "title": "[CT601-N] Chapter 12 More data structures: Stacks, Queues and Trees18 p215",
+     "score": 49.8975,
+     "matched_terms": [
+      "trees",
+      "databases"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-c6e49150ec69eade-p10-01",
+     "lane": "W",
+     "title": "[CT601-N] LPNchapter7.pdf p10",
+     "score": 49.6262,
+     "matched_terms": [
+      "about",
+      "trees"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-6a4c7f17c5ebeee5-p134-01",
+     "lane": "W",
+     "title": "[CT601-N] Chapter 9 Declarations in Visual Prolog10 p134",
+     "score": 46.1249,
+     "matched_terms": [
+      "about"
+     ],
+     "has_doc": true
+    }
+   ],
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 2,
+    "w_discovery_present": true
+   }
+  },
+  "D3": {
+   "type": "multiple_note_group_match",
+   "expected": {
+    "p_groups": [
+     "Python",
+     "Python loops"
+    ],
+    "group_identity_preserved": true,
+    "citation_eligible": false
+   },
+   "p_rows": [
+    {
+     "rank": 1,
+     "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "4705afc0-fe6a-40a2-b65e-5549b743f608",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "d8a73cd0-08a7-4d75-97fe-a0fcac34d39a",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "e00d2b89-1661-4b4c-afac-560d74bd1136",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "b2140790-45f9-420c-976f-2bde0bb0b514",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    }
+   ],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p35-04",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p35",
+     "score": 13.8505,
+     "matched_terms": [
+      "use"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p26-05",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p26",
+     "score": 12.0981,
+     "matched_terms": [
+      "which",
+      "use"
+     ],
+     "has_doc": true
+    }
+   ],
+   "w_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-807f07e84820363a-p07-06",
+     "lane": "W",
+     "title": "[CT601-N] Unit 2.pdf p7",
+     "score": 52.7835,
+     "matched_terms": [
+      "which",
+      "loops"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-807f07e84820363a-p07-07",
+     "lane": "W",
+     "title": "[CT601-N] Unit 2.pdf p7",
+     "score": 45.5924,
+     "matched_terms": [
+      "loops"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-edcfced148cb164c-p42-01",
+     "lane": "W",
+     "title": "[CT601-N] lecture1423725949.pdf p42",
+     "score": 36.263,
+     "matched_terms": [
+      "which",
+      "use",
+      "loops"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-c7543ae6fbea1f23-p48-01",
+     "lane": "W",
+     "title": "[CT601-N] lecture1428643004.pdf p48",
+     "score": 29.1562,
+     "matched_terms": [
+      "which",
+      "use"
+     ],
+     "has_doc": true
+    }
+   ],
+   "p_group_titles": [
+    "Python"
+   ],
+   "verdict_actual": {
+    "p_rows": 5,
+    "s_rows": 2,
+    "w_discovery_present": true
+   }
+  },
+  "D4": {
+   "type": "wider_corpus_only",
+   "expected": {
+    "p_rows": 0,
+    "s_rows": 0,
+    "w_discovery_present": true,
+    "citation_eligible": false,
+    "verdict": "wider_only_not_verified"
+   },
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p90-11",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p90",
+     "score": 44.2832,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p27-10",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p27",
+     "score": 31.3129,
+     "matched_terms": [
+      "intelligent"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p05-15",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p5",
+     "score": 22.1416,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-9de2dba4242da78e-p08-09",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p8",
+     "score": 22.1416,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    }
+   ],
+   "w_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-edcfced148cb164c-p131-01",
+     "lane": "W",
+     "title": "[CT601-N] lecture1423725949.pdf p131",
+     "score": 153.1338,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-807f07e84820363a-p01-13",
+     "lane": "W",
+     "title": "[CT601-N] Unit 2.pdf p1",
+     "score": 86.0169,
+     "matched_terms": [
+      "peas",
+      "intelligent",
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-807f07e84820363a-p07-05",
+     "lane": "W",
+     "title": "[CT601-N] Unit 2.pdf p7",
+     "score": 72.5371,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-34db5d1f2eaf04ad-p02-04",
+     "lane": "W",
+     "title": "[CT601-N] CT601-N Artificial Intelligence.pdf p2",
+     "score": 57.3373,
+     "matched_terms": [
+      "peas",
+      "intelligent",
+      "agents"
+     ],
+     "has_doc": true
+    }
+   ],
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 4,
+    "w_discovery_present": true
+   }
+  },
+  "D5": {
+   "type": "should_abstain",
+   "expected": {
+    "p_rows": 0,
+    "s_rows": 0,
+    "w_discovery_present": false,
+    "verdict": "clean_abstention"
+   },
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9de2dba4242da78e-p01-03",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p1",
+     "score": 44.091,
+     "matched_terms": [
+      "point",
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p37-07",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p37",
+     "score": 31.5347,
+     "matched_terms": [
+      "point",
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-fd9bdd1401a77d94-p01-06",
+     "lane": "S",
+     "title": "[CT601-N] AI_Mid.pdf p1",
+     "score": 28.3236,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-e141686cdf4e9fe7-p35-05",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p35",
+     "score": 28.3236,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    }
+   ],
+   "w_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-c3a7b897e325725b-p07-04",
+     "lane": "W",
+     "title": "[CT601-N] AI_darshan.pdf p7",
+     "score": 166.669,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-6a4c7f17c5ebeee5-p67-01",
+     "lane": "W",
+     "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p67",
+     "score": 73.8317,
+     "matched_terms": [
+      "point"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-6a4c7f17c5ebeee5-p65-01",
+     "lane": "W",
+     "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p65",
+     "score": 62.473,
+     "matched_terms": [
+      "point"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-f7d42788977e2983-p82-01",
+     "lane": "W",
+     "title": "[CT601-N] Artificial Intelligence Notes.pdf p82",
+     "score": 59.5246,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-9601789d00cf6004-p07-07",
+     "lane": "W",
+     "title": "[CT601-N] Unit 3.pdf p7",
+     "score": 59.5246,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    }
+   ],
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 4,
+    "w_discovery_present": true
+   }
+  },
+  "D6": {
+   "type": "accidentally_unrelated_subject",
+   "expected": {
+    "p_rows": 0,
+    "s_rows": "weak_or_absent",
+    "w_discovery_present": true,
+    "citation_eligible": false,
+    "note": "W material from other CT601-N-subject docs; wider discovery only"
+   },
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p75-06",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p75",
+     "score": 29.4201,
+     "matched_terms": [
+      "knowledge"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p100-07",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p100",
+     "score": 24.5639,
+     "matched_terms": [
+      "frames"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p11-03",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p11",
+     "score": 15.9595,
+     "matched_terms": [
+      "frames",
+      "knowledge"
+     ],
+     "has_doc": true
+    }
+   ],
+   "w_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-a4a74eda6f3e76a8-p14-01",
+     "lane": "W",
+     "title": "[CT601-N] All.pdf p14",
+     "score": 241.6264,
+     "matched_terms": [
+      "frames",
+      "facets",
+      "knowledge"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-edcfced148cb164c-p72-02",
+     "lane": "W",
+     "title": "[CT601-N] lecture1423725949.pdf p72",
+     "score": 138.8514,
+     "matched_terms": [
+      "frames",
+      "facets"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-edcfced148cb164c-p63-01",
+     "lane": "W",
+     "title": "[CT601-N] lecture1423725949.pdf p63",
+     "score": 91.8664,
+     "matched_terms": [
+      "knowledge"
+     ],
+     "has_doc": true
+    }
+   ],
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 3,
+    "w_discovery_present": true
+   }
+  }
+ },
+ "routing_responses": {
+  "D1": {
+   "no_subject": {
+    "route": "study_notes",
+    "answer": "<script>alert(1)</script>",
+    "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+    "doc": false,
+    "p": 1,
+    "s": 0,
+    "w": 2,
+    "s_discovery_only": true,
+    "w_citations_allowed": false
+   },
+   "subject": {
+    "route": "study_notes",
+    "answer": "<script>alert(1)</script>",
+    "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+    "doc": false,
+    "p": 1,
+    "s": 0,
+    "w": 2
+   }
+  },
+  "D2": {
+   "no_subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 3,
+    "s_discovery_only": true,
+    "w_citations_allowed": false
+   },
+   "subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 3
+   }
+  },
+  "D3": {
+   "no_subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 4,
+    "s_discovery_only": true,
+    "w_citations_allowed": false
+   },
+   "subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 4
+   }
+  },
+  "D4": {
+   "no_subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 4,
+    "s_discovery_only": true,
+    "w_citations_allowed": false
+   },
+   "subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 4
+   }
+  },
+  "D5": {
+   "no_subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 5,
+    "s_discovery_only": true,
+    "w_citations_allowed": false
+   },
+   "subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 5
+   }
+  },
+  "D6": {
+   "no_subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 3,
+    "s_discovery_only": true,
+    "w_citations_allowed": false
+   },
+   "subject": {
+    "route": "generation",
+    "answer": "I do not know",
+    "note_id": null,
+    "doc": false,
+    "p": 0,
+    "s": 0,
+    "w": 3
+   }
+  }
+ },
+ "qn_routing_no_subject": {
+  "QN1": {
+   "route": "study_notes",
+   "answer": "Use for...of",
+   "note_id": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "p": 1
+  },
+  "QN2": {
+   "route": "generation",
+   "answer": "I do not know",
+   "note_id": null,
+   "p": 0
+  },
+  "QN3": {
+   "route": "generation",
+   "answer": "I do not know",
+   "note_id": null,
+   "p": 0
+  },
+  "QN4": {
+   "route": "study_notes",
+   "answer": "<script>alert(1)</script>",
+   "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+   "p": 1
+  },
+  "QN5": {
+   "route": "study_notes",
+   "answer": "Use for loops for iteration",
+   "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+   "p": 4
+  },
+  "QN6": {
+   "route": "study_notes",
+   "answer": "Use for loops for iteration",
+   "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+   "p": 3
+  },
+  "QN7": {
+   "route": "study_notes",
+   "answer": "Use for...of",
+   "note_id": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "p": 1
+  },
+  "QN8": {
+   "route": "generation",
+   "answer": "I do not know",
+   "note_id": null,
+   "p": 0
+  }
+ },
+ "citation_eligibility": {
+  "p_rows_with_doc_provenance": 0,
+  "violations": [],
+  "note": "P-lane rows must never carry doc/page provenance"
+ }
+}

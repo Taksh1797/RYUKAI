@@ -1,0 +1,40 @@
+Section-II
+(All compulsory)
+
+(A) Differentiate between forward and backward reasoning and under what \5|
+conditions each would be best to use for given set of problem.
+
+(B) What is fuzzy logic? How it is used for decision making under uncertainity? [5]
+(C) Explain the different approaches to knowledge representation. : {5}
+OR
+(C) Explain followings: : I
+(i) Sementic net
+(ii) Frames
+Answer the following Questions.
+(A). Define Logical Agent. Explain Wumpus world problem the - 45] -
+(B) Assume the following facts : ; Sar [5]
+e John likes all kinds of food.
+e Apples are food.
+e Chicken is food.
+e Anything anyone eats and isn’t killed by is food.
+e Bill eats peanuts and is still alive..
+i. | Translate these sentences into formulas in Se dicaic logic -
+ii. Prove that John likes peanuts'using backward phannS:
+OR
+(A) Explain the Bayesian Networks. {S].
+(B) Assume the following facts : er |
+e Anyone whom mary loves is a football star. .
+e Any student who does not pass does not play.
+e John is a student.
+e Any who does not study does not pass
+e Anyone who does not play is not a football star.
+Prove using resolution process that “If John does not study, then Mary
+does not love John”.
+Answer the following Questions.
+(A) Write a prolog program to find sum of all the number of a list - {3}
+(B) Explain the Minimax Procedure with example. |S]
+OR
+(A) What is Ontology? Discuss RDF with example. ' 2 |3]
+(B) Demonstrate the use of Cut and Fail Predicates in Prolog with example. 15]
+
+ALL THE BEST

@@ -1,0 +1,427 @@
+{
+ "no_subject_set": [
+  {
+   "qid": "D1",
+   "type": "answerable_from_personal_note",
+   "query": "What code snippet did I save for XSS?",
+   "expected": {
+    "p_hit_group": "XSS",
+    "doc_lane_role": "discovery_only",
+    "citation_eligible": false
+   }
+  },
+  {
+   "qid": "D2",
+   "type": "no_matching_note",
+   "query": "What did I note about B+ trees in databases?",
+   "expected": {
+    "p_rows": 0,
+    "doc_lane_role": "discovery_only_or_absent",
+    "abstention": "no_note_match"
+   }
+  },
+  {
+   "qid": "D3",
+   "type": "multiple_note_group_match",
+   "query": "Which of my notes use for loops?",
+   "expected": {
+    "p_groups": [
+     "Python",
+     "Python loops"
+    ],
+    "group_identity_preserved": true,
+    "citation_eligible": false
+   }
+  },
+  {
+   "qid": "D4",
+   "type": "wider_corpus_only",
+   "query": "Explain the PEAS representation for intelligent agents.",
+   "expected": {
+    "p_rows": 0,
+    "s_rows": 0,
+    "w_discovery_present": true,
+    "citation_eligible": false,
+    "verdict": "wider_only_not_verified"
+   }
+  },
+  {
+   "qid": "D5",
+   "type": "should_abstain",
+   "query": "What is the boiling point of water?",
+   "expected": {
+    "p_rows": 0,
+    "s_rows": 0,
+    "w_discovery_present": false,
+    "verdict": "clean_abstention"
+   }
+  },
+  {
+   "qid": "D6",
+   "type": "accidentally_unrelated_subject",
+   "query": "What are frames and facets in knowledge representation?",
+   "expected": {
+    "p_rows": 0,
+    "s_rows": "weak_or_absent",
+    "w_discovery_present": true,
+    "citation_eligible": false,
+    "note": "W material from other CT601-N-subject docs; wider discovery only"
+   }
+  }
+ ],
+ "runs": {
+  "D1": {
+   "p_rows": [
+    {
+     "rank": 1,
+     "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+     "lane": "P",
+     "title": "XSS",
+     "score": 16.6132,
+     "matched_terms": [
+      "xss"
+     ],
+     "has_doc": false
+    }
+   ],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p29-06",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p29",
+     "score": 44.2832,
+     "matched_terms": [
+      "save"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9de2dba4242da78e-p01-03",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p1",
+     "score": 14.7611,
+     "matched_terms": [
+      "code"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p06-02",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p6",
+     "score": 14.7611,
+     "matched_terms": [
+      "code"
+     ],
+     "has_doc": true
+    }
+   ],
+   "discovery_rows": 2,
+   "p_group_titles": [
+    "XSS"
+   ],
+   "verdict_actual": {
+    "p_rows": 1,
+    "s_rows": 3,
+    "discovery_present": true
+   }
+  },
+  "D2": {
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p36-11",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p36",
+     "score": 62.6259,
+     "matched_terms": [
+      "databases"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p106-07",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p106",
+     "score": 40.0556,
+     "matched_terms": [
+      "trees"
+     ],
+     "has_doc": true
+    }
+   ],
+   "discovery_rows": 3,
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 2,
+    "discovery_present": true
+   }
+  },
+  "D3": {
+   "p_rows": [
+    {
+     "rank": 1,
+     "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 2,
+     "note_id": "4705afc0-fe6a-40a2-b65e-5549b743f608",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 3,
+     "note_id": "d8a73cd0-08a7-4d75-97fe-a0fcac34d39a",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 4,
+     "note_id": "e00d2b89-1661-4b4c-afac-560d74bd1136",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    },
+    {
+     "rank": 5,
+     "note_id": "b2140790-45f9-420c-976f-2bde0bb0b514",
+     "lane": "P",
+     "title": "Python",
+     "score": 6.0764,
+     "matched_terms": [
+      "use",
+      "loops"
+     ],
+     "has_doc": false
+    }
+   ],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p35-04",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p35",
+     "score": 13.8505,
+     "matched_terms": [
+      "use"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p26-05",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p26",
+     "score": 12.0981,
+     "matched_terms": [
+      "which",
+      "use"
+     ],
+     "has_doc": true
+    }
+   ],
+   "discovery_rows": 4,
+   "p_group_titles": [
+    "Python"
+   ],
+   "verdict_actual": {
+    "p_rows": 5,
+    "s_rows": 2,
+    "discovery_present": true
+   }
+  },
+  "D4": {
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p90-11",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p90",
+     "score": 44.2832,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p27-10",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p27",
+     "score": 31.3129,
+     "matched_terms": [
+      "intelligent"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p05-15",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p5",
+     "score": 22.1416,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-9de2dba4242da78e-p08-09",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p8",
+     "score": 22.1416,
+     "matched_terms": [
+      "agents"
+     ],
+     "has_doc": true
+    }
+   ],
+   "discovery_rows": 4,
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 4,
+    "discovery_present": true
+   }
+  },
+  "D5": {
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9de2dba4242da78e-p01-03",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p1",
+     "score": 44.091,
+     "matched_terms": [
+      "point",
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p37-07",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p37",
+     "score": 31.5347,
+     "matched_terms": [
+      "point",
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-fd9bdd1401a77d94-p01-06",
+     "lane": "S",
+     "title": "[CT601-N] AI_Mid.pdf p1",
+     "score": 28.3236,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-e141686cdf4e9fe7-p35-05",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p35",
+     "score": 28.3236,
+     "matched_terms": [
+      "water"
+     ],
+     "has_doc": true
+    }
+   ],
+   "discovery_rows": 5,
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 4,
+    "discovery_present": true
+   }
+  },
+  "D6": {
+   "p_rows": [],
+   "s_rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p75-06",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p75",
+     "score": 29.4201,
+     "matched_terms": [
+      "knowledge"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p100-07",
+     "lane": "S",
+     "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p100",
+     "score": 24.5639,
+     "matched_terms": [
+      "frames"
+     ],
+     "has_doc": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p11-03",
+     "lane": "S",
+     "title": "[CT601-N] AI_Final.pdf p11",
+     "score": 15.9595,
+     "matched_terms": [
+      "frames",
+      "knowledge"
+     ],
+     "has_doc": true
+    }
+   ],
+   "discovery_rows": 3,
+   "p_group_titles": [],
+   "verdict_actual": {
+    "p_rows": 0,
+    "s_rows": 3,
+    "discovery_present": true
+   }
+  }
+ },
+ "index_sha_before": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+ "read_only": true
+}

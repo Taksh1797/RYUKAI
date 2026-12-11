@@ -1,0 +1,57 @@
+52 Artificial Intelligence
+
+3.2 HILL CLIMBING
+
+Hill climbing ts a variant of generate-and-test in which feedback from the test procedure is used to help the
+generator decide which direction to move in the search space. In a pure penerate-and-test procedure, the test
+function responds with only a yes or no. But if the test function is augmented with a heuristic function* that
+provides an estimate of how close a given state is to a goal state, the generate procedure can exploit it as
+shown in the procedure below. This is particularly nice because often the computation of the heuristic function
+can be done at almost no cost at the same ume that the test for a solution 1s being performed. Hill climbing 1s
+often used when a good heuristic function is available for evaluating states but when no other useful knowledge
+is available. For example, suppose you are in an unfamiliar city without a map and you want to get downtown.
+You simply aim for the tall buildings. The heuristic function is just distance between the current location and
+the location of the tall buildings and the desirable states are those in which this distance ts minimized.
+
+Recall from Section 2.3.4 that one way to characterize problems is according to their answer to the question,
+“Is a good solution absolute or relative?” Absolute solutions exist whenever it is possible to recognize a goal
+state just by examining it. Getting downtown is an example of such a problem. For these problems, hill
+climbing can terminate whenever a goal state 1s reached. Only relative solutions exist, however, for maximization
+(or minimization) problems, such as the traveling salesman problem. In these problems, there is no @ priori
+goal state. For problems of this sort, it makes sense to terminate hill climibing when there is no reasonable
+alternative state to move to.
+
+3.2.1 Simple Hill Climbing
+The simplest way to implement hill climbing 1s as follows.
+
+Algorithm: Simple Hill Climbing
+
+1. Evaluate the initial state. If it is also a goal state, then return it and quit. Otherwise, continue with the
+initial state as the current state,
+
+2. Loop until a solution is found or until there are no new operators left to be applied in the current state:
+(a) Select an operator that has not yet been applied to the current state and apply it to produce a new state.
+(b) Evaluate the new state.
+
+(i) Lf it is a goal state, then return it and quit.
+(ii) Lf itis not a goal state but it is better than the current state, then make it the current state.
+(iii) If it is not better than the current state, then continue in the loop.
+
+The key difference between this algorithm and the one we gave for generate-and-test is the use of an
+evaluation function as a way to inject task-specific knowledge into the control process. It is the use of such
+knowledge that makes this and the other methods discussed in the rest of this chapter Heuristic search methods,
+and it is that same knowledge that gives these methods their power to solve some otherwise intractable problems.
+
+Notice that in this algorithm, we have asked the relatively vague question, “Is one state better than another?"
+For the algorithm to work, a precise definition of better must be provided. In some cases, it means.a higher
+value of the heuristic function. In others, it means a lower value. It does not matter which, as long as a
+particular hill-climbing program is consistent in its interpretation. ,
+
+To see how hill climbing works, let's return to the puzzle of the four colored blocks, To solve the problem,
+we first need to define a heuristic function that describes how close a particular configuration is to being a
+solution, One such function is simply the sum of the number of different colors on each of the four sides. A
+solution to the puzzle will have a value of 16, Next we need to define a set of rules that describe ways of
+transforming one configuration into another. Actually, one rule will suffice. It says simply pick a block and
+
++ What we are calling the heuristic function is sometimes also called the objective function, particularly in the literature of
+mathematical optimization.

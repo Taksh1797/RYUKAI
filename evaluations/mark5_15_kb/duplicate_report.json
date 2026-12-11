@@ -1,0 +1,15 @@
+{
+  "total_pdfs_scanned": 57,
+  "unique_content_hashes": 56,
+  "duplicate_groups": 1,
+  "details": [
+    {
+      "sha256": "e870b846106f3c64534a5136e894f5c13e450f9e6f2e181d2dfaa626660e1083",
+      "filenames": [
+        "AI ch 5 doc.pdf",
+        "chap 6.pdf"
+      ],
+      "action": "keep_one"
+    }
+  ]
+}

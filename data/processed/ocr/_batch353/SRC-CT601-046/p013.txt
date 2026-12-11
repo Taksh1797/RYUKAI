@@ -1,0 +1,78 @@
+Q-4
+
+Q-5
+
+Q-6
+
+UPAR
++LOWER
+
+‘ Section-II
+(All compulsory)
+
+(A) Differentiate between forward and backward reasoning and under what
+conditions each would be best to use for given set of problem.
+(B) Explain following Prolog Terminology:-
+Predicates, Clauses, Atoms, Character, Arity
+(C) Explain the different approaches to knowledge representation.
+OR
+(C) Explain the algorithm of predicate logic resolution.
+
+Answer the following Questions.
+(A) Explain the Minimax Procedure with example.
+
+(B) Assume the following facts :
+e Steve only likes easy courses.
+e Science courses are hard.
+e All the courses in the basket weaving department are easy.
+e BK301 is a basket weaving course.
+
+Use Resolution to ariswer the question, “WhatCourse would Steve like?”-. ---
+
+OR
+(A) Explain the Bayesian Networks.
+
+(B) Assume the following facts :
+
+e John likes all kinds of food.
+
+Apples are food.
+
+Chicken is food.
+
+Anything anyone eats and isn’t killed by is food.
+
+Bill eats peanuts and is still alive.
+
+Sue eats everything Bill eats.
+
+i. Translate these sentences into formulas in Predicate logic
+ii. Prove that John likes.peanuts using backward chaining.
+
+Answer the following Questions.
+(A) ~Write a prolog program to find sum of al! the number of a list
+(B) Define Logical Agent. Explain Wumpus world problem fee
+OR
+(A) What is Ontology? Discuss RDF with example.
+(B) Demonstrate the use of Cut and Fail Predicates in Prolog with secant:
+ALL THE BEST
+
+[5]
+
+[5]
+
+[5]
+[5]
+
+[5]
+[5]
+
+[5]
+
+[5]
+
+[5]
+[5]
+
+[5]
+[5]

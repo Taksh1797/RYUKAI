@@ -1,0 +1,34 @@
+CHAPTER
+
+14.
+
+UNDERSTANDING
+
+All truths are easy to understand once they are discovered; the point ts to discover them.
+
+—Galileo Galileo
+(1564-1642), Italian physicist, mathematician, astronomer and philosopher
+
+14.1 WHAT IS UNDERSTANDING?
+
+To understand something is to transform it from one representation into another, where this second representation
+has been chosen to correspond to a set of available actions that could be performed and where the mapping
+has been designed so that for each event, an appropriate action will be performed. There is very little absolute
+in the notion of understanding. If you say to an airline database system “I need to go to New York as soon as
+possible,” the system will have “understood” if it finds the first available plane to New York. If you say the
+same thing to your best friend, who knows that your family lives in New York, she will have “understood” if
+she realizes that there may be a problem in your family and you may need some emotional support. As we talk
+about understanding, it is important to keep in mind that the success or failure of an “understanding” program
+can rarely be measured in an absolute sense but must instead be measured with respect to a particular task to
+be performed. This is true both of language-understanding programs and also of understanders in other domains,
+such as vision,
+
+For people, understanding applies to inputs from all the senses. Computer understanding has so far been
+applied primarily to images, speech, and typed language. In this chapter we discuss issues thal cut across all
+of these modalities. In Chapter 15, we explore the problem of typed natural language in more detail, and in
+Chapter 21, we look at speech and vision problems. Although we have defined understanding above as the
+process of mapping into appropriate actions, we are not precluding a view of understanding in which inputs
+are simply interpreted and stored for later. In such a system, the appropriate action is to store the proper
+representation. This view of understanding describes what occurs in most image understanding
+programs and some language understanding programs. Taking direct action describes what happens in systems
+in which language, either typed or spoken, is used in the interface between user and computer.

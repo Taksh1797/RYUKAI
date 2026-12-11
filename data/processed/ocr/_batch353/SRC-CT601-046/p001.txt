@@ -1,0 +1,38 @@
+——L i i i i!
+
+KADI SARVA VISHWAVIDYALAYA
+
+\ , GANDHINAGAR
+B.E. CET KSV EXAMINATION APRIL 2019
+(Date : 15/04/2019 [Branch : CEAT |
+| | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602 I Semester : 6 :
+“Time : 10:30TO1:30 ! a “Max. Marks : 70
+Instructions: 1) All questions are compulsory.
+2) Vigures to the right indicate full marks.
+3) 4/se of scientific calculator is permitted.
+4) Indicate clearly. the options you attempt along with its respective question number
+8} (se the last page of main supplementary for rough work.
+Q.1 (A) Solve Travelling Salesman Problem using any AI technique. {5]
+a (B) Consider the Water Jug problem as stated here: “You are given two jugs, a 4gallon one {5|
+_ and a 3-gallon one. Neither has any measuring markers on it. There is a pump that can be
+used to fill the jugs with water. How can you get exactly 2 gallons of water into the 4-
+gallon jug and 2 gallons of water into 3-gallon jug?” Represent this as a problem in Statz
+Space Search and state its Production Rules, Show at least one solution to this problem.
+(C) Explain Best First Search method.
+OR
+(C) FE xplain depth first search Bes) and breadth first search (BFS) with suitable examples. (5]
+Why is ‘depth limited search’ necessary in DFS?
+Q.2 (A) Solve the following Crypt arithmetic Problem. [3]
+CROSS
+DANGER -
+(B) Discuss hill climbing search method. Also discuss limitations and w ays to overcome these — [$8]
+limitations
+P
+OR
+Q.2 (A) Solve the following Crypt arithmetic Problem. [5]
+TOUGH
++DOUGH
+RHYME
+(B) Consider the foll owing 2 player game tree in which static scores are given from the first 5]
+player's point of view:
+—— —— _ ——

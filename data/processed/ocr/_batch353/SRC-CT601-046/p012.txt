@@ -1,0 +1,50 @@
+KADI SARVA VISHWAVIDHYALAYA
+B.E. Semester-VI
+
+Seen
+
+Subject Code:- _ Subject name:-ARTIFICIAL INTELLIGENCE
+Date:- 20h. 5 Time:- 10.30 te \.30 Total Marks:-70
+Instruction:
+
+1. Answer each section in separate Answer sheet.
+
+2. Use of Scientific Calculator is permitted.
+
+3. All questions are Compulsory.
+
+4, Indicate Clearly, the. options you attempt along with its respective question number.
+5. Use the last page of main supplementary of rough work.
+
+Section-I
+Q-1 (All compulsory)
+; (A) Explain the State Space with the use of 8 Puzzle Problem. [5]
+f (B) What is production system? Explain it with an example. Discuss the [5] .
+Characteristics of a production system.
+(C) Solve Travelling Salesman Problem using any AI technique = 75]
+OR
+(C) Solve water-Jug Problem using Production Rule System [5]
+
+Q-2 Answer the following Questions.
+
+(A) Explain depth first search (DFS) and breadth first search (BFS) with suitable [5]
+examples. Why is ‘depth limited search’ necessary in DFS?
+(B) Explain AO* algorithm. [5]
+OR
+(A) Explain simulated annealing algorithm a
+(B) i. | What do you mean by admissibility of an algorithm? Is A* algorithm — [5]
+an admissible one? When?
+ii.. Differentiate between declarative and procedural representation of
+knowledge.
+
+Q-3 Answer the following Questions.
+(A) What is local maximum, Plateau and Ridge? Give solution to this problem [5]
+
+(B) Solve The following Crypt arithmetic problem: [5]
+CROSS
++ROADS
+DANGER
+OR
+(A) Define AI? Explain the characteristics of AI problem. [5]
+
+(B) Solve The following Crypt arithmetic problem: oe |

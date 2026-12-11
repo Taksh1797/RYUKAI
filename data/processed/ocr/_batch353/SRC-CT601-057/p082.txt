@@ -1,0 +1,54 @@
+Knowledge Representation Issues 91
+
+Yet, for many purposes, this detailed primitive representation may be unnecessary. Both in understanding
+language and in interpreting the world that we see, many things appear that later turn out to be irrelevant. For
+the sake of efficiency, it may be desirable to store these things at a very high level and then to analyze in detail
+only those inputs that appear to be important.
+
+A third problem with the use of low-level primitives is that m many domains, it is not at all clear what the
+pomitives should be, And even in domains in which there may be an obvious set of primitives, there may not be
+enough information present in each use of the high-level constructs to enable them to be converted into their
+primitive components. When this is true, there is no way to avoid representing facts at a variety of granularities.
+
+The classical example of this sort of situation is provided by kinship terminology (Lindsay, 1963]. There
+exists at least one obvious set of primitives: mother, father, son, daughter, and possibly brother and sister. But
+now suppose we are told that Mary ts Sue's cousin. An attempt to describe the cousin relationship in terms of
+the primitives could produce any of the following interpretations:
+
+* Mary = daughter(brother(mother(Sue)})
+® Mary = danghter(sister(mother( Suc }})
+
+e Mary = danghter{brother( father Sue }))
+e Mary = daughter(sister(fathertSue)))
+
+It we do not already know that Mary is female, then of course there are four more possibilities as well.
+Since in general we may have no way of choosing among these representations, we have no choice but to
+represent the fact using the nonprimitive relation cousin.
+
+The other way to solve this problem is to change our primitives. We could use the set: parent, cloilel,
+sibling, male, and female. Then the fact that Mary is Sues cousin could be represented as
+
+Mary = child sibling? parent Stee) })
+
+But now the primitives incorporate some generalizations that may or may not be appropriate. The main
+point to be learned from this example is that even in very simple domains, the correct set of primitives is not
+obvious.
+
+In less well-structured domains, even more problems arise. For example, given just the fact
+
+John broke the window.
+a program would not be able to decide if John’s actions consisted of the primitive sequence:
+
+1. Pick up a hard object.
+2. Hurl the object through the window.
+
+or the sequence:
+
+l. Pick up a hard object.
+2. Hold onte the object while causing it to crash into the window.
+
+or the single action:
+1. Cause hand (or foot) to move fast and crash into the window.
+or the single action:
+
+1. Shut the window so hard that the glass breaks.

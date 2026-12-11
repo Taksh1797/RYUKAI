@@ -1,0 +1,35 @@
+Q3
+
+Q.4
+
+Suppose the first player is the maximizing player. What move should be chosen? Why?
+Use Mini-Max search to solve. Also explain limitations of Mini-Max search. How to |
+overcome them?
+
+(A) Discuss A* algorithm. Give one example where it is suitable to apply. IS] ~
+(B) Explain CUT. FAIL predicates in PROLOG with example. is] |
+(A) Analyze following problems with respect to the 7 problem characteristics of Al. [s}
+i. 8-puzzle ii. Traveling salesman
+
+|
+
+(B) Discuss simulated annealing search method. Which types of problems are suitable to solve {5} |
+using this method? iM 1
+
+|
+
+(A) Given the following search tree, apply the alpha-beta pruning algorithm to it and show th? {10}
+search tree that would be built by this algorithm. Make sure that you show where the alpka |
+
+and beta cuts are applied and which parts of the search tree are pruned as a result. i
+
+|
+
+C 7
+
+i
+
+|
+|
+i
+|

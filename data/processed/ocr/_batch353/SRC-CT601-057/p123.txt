@@ -1,0 +1,30 @@
+ARTIFICIAL
+INTELLIGENCE
+
+Third Edition
+
+This hallmark text presents both theoretical foundations of Artificial Intelligence
+and ways in which current techniques can be used in application programs. The
+new edition has been enriched with specific chapters describing upcoming areas
+that have found variety of uses under the domain of Artificial Intelligence.
+
+Salient features
+
+«, Four new chapters on Fuzzy Logic Systems, Genetic Algorithms,
+Artificial Immune Systems, and PROLOG
+
+«\ Important Heuristic Techniques, including Hill Climbing, BFS, and
+Generate and Test covered explicitly
+
+*\ (Cases on Network Security, Robot Control, and Navigation
+
+*\ Excellent pedagogy includes
+* 161 Review questions
+
+“ 279 Illustrations
+
+http://www.mhhe.com/rich/ai3
+
+Wy, ae ls com
+
+Is Tata McGraw-Hill MM |

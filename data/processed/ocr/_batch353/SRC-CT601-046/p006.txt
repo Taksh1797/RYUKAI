@@ -1,0 +1,86 @@
+KADI SARVA VISHWAVIDYALAYA
+B.E SEMESTER VI EXAMINATION
+(APRIL/MAY2017)
+
+SUBJECT CODE: CE/ IT 602 SUBJECT NAME: Artificial Intelligence
+
+DATE: 19/04/2017 TIME: 10:00 to 1:00 PM — TOTAL MARKS: 70
+
+Instructions:
+
+i. Answer each section in separate Answer sheet.
+
+2. Use
+
+3. Al Indicate clearly, the options you attempted along with its respective question number
+
+4. Use
+
+Q:1
+(A)
+(B)
+(C)
+(C)
+
+Q:2 (A)
+(B)
+
+(A)
+(B)
+
+Q:3 (A)
+(B)
+
+(A)
+(B)
+
+of scientific Calculator is permitted.
+
+the last page of main supplementary for rough work
+
+SECTION 1
+
+(All Compulsory)
+What is State space search? Explain the types of search strategies.
+Discuss the AI Problem Characteristics in detail.
+Solve Travelling Salesman Problem using any AI technique.
+OR
+Explain Depth first search and Breadth first search with example.
+
+What is local maximum, Plateau and Ridge?
+
+Solve the following Crypt Arithmetic problem.
+DONALD
++ GERALD
+ROBERT
+OR
+Explain the Best-First-Search Procedure with example.
+Explain AO* algorithm with an example.
+
+Discuss simulated annealing search method. Which types of problems are
+suitable to solve using this method?
+Explain the Minimax Procedure with example.
+
+OR
+Explain AND-OR graphs.
+What do you mean by admissibility of an algorithm? Is A* algorithm an
+admissible one? When?
+
+05
+
+05
+
+05
+
+05
+05
+
+05
+05
+
+05
+
+05
+
+05
+05

@@ -1,0 +1,99 @@
+{
+ "total": 5,
+ "d1_hit": true,
+ "d2_clean_abstain": true,
+ "d3_group_identity": false,
+ "d4_s_discovery_only": false,
+ "d4_w_citations_disallowed": true,
+ "d5_clean_abstention": true,
+ "results": [
+  {
+   "type": "D1_answerable_personal",
+   "query": "What code snippet did I save for XSS?",
+   "route": "study_notes",
+   "answer": "<script>alert(1)</script>",
+   "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+   "p_rows": 1,
+   "s_rows": 0,
+   "w_rows": 3,
+   "expected": {
+    "p_hit_group": "XSS",
+    "doc_lane_role": "discovery_only",
+    "citation_eligible": false
+   }
+  },
+  {
+   "type": "D2_no_match",
+   "query": "What did I note about B+ trees in databases?",
+   "route": "generation",
+   "answer": "I do not know",
+   "p_rows": 0,
+   "s_rows": 2,
+   "w_rows": 3,
+   "expected": {
+    "p_rows": 0,
+    "doc_lane_role": "discovery_only_or_absent",
+    "abstention": "no_note_match"
+   }
+  },
+  {
+   "type": "D3_multi_group",
+   "query": "Which of my notes use for loops?",
+   "route": "study_notes",
+   "answer": "Use for loops for iteration",
+   "p_group_titles": [
+    "Python"
+   ],
+   "group_identity_preserved": false,
+   "expected": {
+    "p_groups": [
+     "Python",
+     "Python loops"
+    ],
+    "group_identity_preserved": true,
+    "citation_eligible": false
+   }
+  },
+  {
+   "type": "D4_wider_only",
+   "query": "Explain the PEAS representation for intelligent agents.",
+   "subject_mode": {
+    "route": "generation",
+    "answer": "I do not know",
+    "s_rows": 0,
+    "s_discovery_only": false,
+    "w_citations_allowed": false
+   },
+   "no_subject_mode": {
+    "route": "generation",
+    "answer": "I do not know",
+    "s_rows": 0,
+    "s_discovery_only": true,
+    "w_rows": 5
+   },
+   "expected": {
+    "p_rows": 0,
+    "s_rows": 0,
+    "w_discovery_present": true,
+    "citation_eligible": false,
+    "verdict": "wider_only_not_verified"
+   }
+  },
+  {
+   "type": "D5_clean_abstention",
+   "query": "What is the boiling point of water?",
+   "route": "generation",
+   "answer": "I do not know",
+   "p_rows": 0,
+   "s_rows": 3,
+   "w_rows": 2,
+   "clean_abstention": true,
+   "expected": {
+    "p_rows": 0,
+    "s_rows": 0,
+    "w_discovery_present": false,
+    "verdict": "clean_abstention"
+   }
+  }
+ ]
+}

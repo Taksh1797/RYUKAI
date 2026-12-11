@@ -1,0 +1,3318 @@
+{
+  "phase": "3.6.2-phase2",
+  "date": "2026-12-11",
+  "retrieval_path": "src.study_assistant.NoteStore.search(query) — unchanged production path; top-K=5, threshold=0.1, per-doc cap 2",
+  "notes_indexed_at_run": 6707,
+  "index_sha_before": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+  "index_sha_after": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f",
+  "read_only": true,
+  "note": "Relevance / passage-support judgments are added in Phase 3 classification; this file records raw rankings plus mechanical expected-source/expected-page flags only.",
+  "results": [
+    {
+      "question_id": "q01",
+      "category": "direct_factual",
+      "answerability": "answerable",
+      "query": "What textbook is in our AI notes - author, edition, publisher, year, and ISBN?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          2
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-e141686cdf4e9fe7-p02-06",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 2,
+          "page_end": 2,
+          "score": 163.7926,
+          "matched_terms": [
+            "isbn"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p2",
+          "snippet": "ISBN-13: 978-0-07-008770-5 ISBN-10: 0-07-008770-9"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-a4a74eda6f3e76a8-p14-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 14,
+          "page_end": 14,
+          "score": 106.2984,
+          "matched_terms": [
+            "author",
+            "edition",
+            "year"
+          ],
+          "title": "[CT601-N] All.pdf p14",
+          "snippet": "Facets: The various aspects of a slot is known as Facets. Facets are features of frames which enable us to put constraints on the frames. Example: IF-NEEDED facts are called when data of any particular slot is needed. A frame may consist of"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-a4a74eda6f3e76a8-p105-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 105,
+          "page_end": 105,
+          "score": 81.8963,
+          "matched_terms": [
+            "textbook"
+          ],
+          "title": "[CT601-N] All.pdf p105",
+          "snippet": "Fig.1 WetGrass belief network. P(X=T) can be obtained by 1-P(X=F) Mathematically belief network is equivalent to the joint probability distribution. It provides us a natural way to model probabilistic relationships among a set of variables "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-6a4c7f17c5ebeee5-p144-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 144,
+          "page_end": 144,
+          "score": 73.2503,
+          "matched_terms": [
+            "author"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p144",
+          "snippet": "The <realRangeDescription> is the same as for integral value ranges: two number between square brackets and separated by two dots. As this is a range for real numbers, the minimum and maximum are real numbers. You can use expressions for th"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-e141686cdf4e9fe7-p08-02",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 8,
+          "page_end": 8,
+          "score": 69.4569,
+          "matched_terms": [
+            "ai",
+            "edition"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p8",
+          "snippet": "In the years since the first edition of this book appeared, Artificial Intelligence (AI) has grown from a small- scale laboratory science into a technological and industrial success. We now possess an arsenal of techniques for creating comp"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "SRC-CT601-057",
+      "ours_sources_in_top": [
+        "SRC-CT601-057",
+        "SRC-CT601-057"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-057": [
+          2
+        ]
+      }
+    },
+    {
+      "question_id": "q02",
+      "category": "direct_factual",
+      "answerability": "answerable",
+      "query": "Which cryptarithmetic examples does the book show in its 'Some Cryptarithmetic Problems' figure?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          49
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-5465758a7dcf9482-p18-06",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 18,
+          "page_end": 18,
+          "score": 265.4059,
+          "matched_terms": [
+            "cryptarithmetic",
+            "some",
+            "cryptarithmetic"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p18",
+          "snippet": "Hence, we get a satisfactory result by adding up the terms and got an assignment for Subject material prepared by: Prof. Pravina Parmar Cryptarithmetic Problem Cryptarithmetic Problem is a type of constraint satisfaction problem where the g"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-b464bf193c2468a4-p34-01",
+          "source": "other_document",
+          "doc_id": "doc-b464bf193c2468a4",
+          "page_start": 34,
+          "page_end": 34,
+          "score": 167.1304,
+          "matched_terms": [
+            "cryptarithmetic",
+            "some",
+            "cryptarithmetic"
+          ],
+          "title": "[CT601-N] UNIT 4 p34",
+          "snippet": "UNIT 4 Topic: Cryptarithmetic Problem A. Introduction : Cryptarithmetic Problem is a type of constraint satisfaction problem where the game is about digits and its unique replacement either with alphabets or other symbols. In cryptarithmeti"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-5465758a7dcf9482-p18-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 18,
+          "page_end": 18,
+          "score": 131.034,
+          "matched_terms": [
+            "cryptarithmetic",
+            "cryptarithmetic"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p18",
+          "snippet": "Cryptarithmetic Problem  Cryptarithmetic Problem is a type of digits and its unique replacement either with alphabets or other symbols.  In cryptarithmetic problem, symbols.  The task in cryptarithmetic problem is to substitute ea arithm"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-c3a7b897e325725b-p26-03",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 26,
+          "page_end": 26,
+          "score": 84.9445,
+          "matched_terms": [
+            "which",
+            "cryptarithmetic",
+            "some",
+            "cryptarithmetic",
+            "problems"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p26",
+          "snippet": "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence initial state contains the constraints that are originally given in the problem description. • A goal state is any state that has been constrained “enough” where “enough” must"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q03",
+      "category": "direct_factual",
+      "answerability": "answerable",
+      "query": "What subject code and subject name appear on the 2022 AI exam paper in our corpus?",
+      "expected_source": [
+        "SRC-CT601-052"
+      ],
+      "expected_pages": {
+        "SRC-CT601-052": [
+          1
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-6a4c7f17c5ebeee5-p48-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 48,
+          "page_end": 48,
+          "score": 155.0381,
+          "matched_terms": [
+            "code",
+            "name",
+            "appear"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p48",
+          "snippet": "document filling forms, it is a portfolio; and so on. Never use names like Test or Folder01, unless you use the folder for tests or for number 01. A form can be edited any time by going to the Forms Editor. You can reach the Forms Editor by"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-6a4c7f17c5ebeee5-p119-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 119,
+          "page_end": 119,
+          "score": 143.3157,
+          "matched_terms": [
+            "code",
+            "name"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p119",
+          "snippet": "end implement person Let’s take a closer look at the code. The first line of interest is facts name : string. This states that the objects of this class have a so-called fact of the type string. A fact is a variable, in this case you will r"
+        }
+      ],
+      "n_rows": 2,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-052": []
+      }
+    },
+    {
+      "question_id": "q04",
+      "category": "direct_factual",
+      "answerability": "answerable",
+      "query": "When was the 2022 CT601-N exam held and what were its total marks?",
+      "expected_source": [
+        "SRC-CT601-052"
+      ],
+      "expected_pages": {
+        "SRC-CT601-052": [
+          1
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-34db5d1f2eaf04ad-p01-04",
+          "source": "other_document",
+          "doc_id": "doc-34db5d1f2eaf04ad",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 145.0923,
+          "matched_terms": [
+            "ct601",
+            "exam",
+            "total",
+            "marks"
+          ],
+          "title": "[CT601-N] CT601-N Artificial Intelligence.pdf p1",
+          "snippet": "Teaching scheme Total Credit Evaluation Scheme L T P Total Theory Mid Sem Exam CIA Pract. Total Hrs Hrs Hrs Hrs Hrs Marks Marks Marks Marks Marks 03 00 02 05 4 3 70 30 20 30 150"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-6a4c7f17c5ebeee5-p137-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 137,
+          "page_end": 137,
+          "score": 81.4614,
+          "matched_terms": [
+            "ct601",
+            "marks"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p137",
+          "snippet": "Declaration A declaration is an informative formal specification of the code that you are going to use in your programs. E.g. when you use a predicate, you first have to declare it. A predicate “square” that expects an integer as input argu"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-a1ad598f66c898d0-p01-06",
+          "source": "SRC-CT601-052",
+          "doc_id": "doc-a1ad598f66c898d0",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 64.0723,
+          "matched_terms": [
+            "2022",
+            "ct601",
+            "exam",
+            "total",
+            "marks"
+          ],
+          "title": "[CT601-N] CT601N Aprill 2022 exam paper.pdf p1",
+          "snippet": "DATE: 09/04/2022 | TIME: 12:30 pm to 3:30 pm TOTAL MARKS: 70"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-1c283bba01243c5b-p10-01",
+          "source": "other_document",
+          "doc_id": "doc-1c283bba01243c5b",
+          "page_start": 10,
+          "page_end": 10,
+          "score": 63.9181,
+          "matched_terms": [
+            "ct601",
+            "held"
+          ],
+          "title": "[CT601-N] Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf p10",
+          "snippet": "PROF. D¬t PAL1_1Al DATE LLI A MEauing F Fnent epurdid in a AMoOh And acauuate way tvents ae desu'hrd as inotances deent ategeues For txaumynle 2 The weut eL d hank Evenks San F1an-Flying fr CisCD t washingte DIC desauhd E1E fyings A Fuen Ce"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-e141686cdf4e9fe7-p30-05",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 30,
+          "page_end": 30,
+          "score": 63.9181,
+          "matched_terms": [
+            "ct601",
+            "held"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p30",
+          "snippet": "Since 1969, there has been a major Al conference, the International Joint Conference on Artificial Intelligence (UCAI), held every two years. The proceedings of these conferences give a good picture of the work that was taking place at the "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-052",
+        "SRC-CT601-057"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-052"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-052": [
+          1
+        ]
+      }
+    },
+    {
+      "question_id": "q05",
+      "category": "direct_factual",
+      "answerability": "answerable",
+      "query": "Details of the Feb 2015 mid-semester AI paper: which branch, date, duration, max marks?",
+      "expected_source": [
+        "SRC-CT601-047"
+      ],
+      "expected_pages": {
+        "SRC-CT601-047": [
+          1
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-34db5d1f2eaf04ad-p01-04",
+          "source": "other_document",
+          "doc_id": "doc-34db5d1f2eaf04ad",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 135.939,
+          "matched_terms": [
+            "mid",
+            "marks"
+          ],
+          "title": "[CT601-N] CT601-N Artificial Intelligence.pdf p1",
+          "snippet": "Teaching scheme Total Credit Evaluation Scheme L T P Total Theory Mid Sem Exam CIA Pract. Total Hrs Hrs Hrs Hrs Hrs Marks Marks Marks Marks Marks 03 00 02 05 4 3 70 30 20 30 150"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-fd9bdd1401a77d94-p01-03",
+          "source": "SRC-CT601-047",
+          "doc_id": "doc-fd9bdd1401a77d94",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 114.2733,
+          "matched_terms": [
+            "2015",
+            "branch",
+            "date",
+            "max",
+            "marks"
+          ],
+          "title": "[CT601-N] AI_Mid.pdf p1",
+          "snippet": "Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time : 10 AM to 11.30 AM Max. Marks : 30"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-16a069b714cc1dd8-p10-01",
+          "source": "other_document",
+          "doc_id": "doc-16a069b714cc1dd8",
+          "page_start": 10,
+          "page_end": 10,
+          "score": 113.9577,
+          "matched_terms": [
+            "which",
+            "branch"
+          ],
+          "title": "[CT601-N] intro-prol.pdf p10",
+          "snippet": "a b c d e Figure 2: A binary tree. This query matches with clause 1 in the same way as has been described in the previous example; the interpreter returns success. Subsequently, the conclusion of clause 2 is drawn, and the interpreter print"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-9de2dba4242da78e-p01-03",
+          "source": "SRC-CT601-046",
+          "doc_id": "doc-9de2dba4242da78e",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 105.2582,
+          "matched_terms": [
+            "semester",
+            "ai",
+            "which",
+            "branch",
+            "date",
+            "max",
+            "marks"
+          ],
+          "title": "[CT601-N] AI_Final.pdf p1",
+          "snippet": "\\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602 I Semester : 6 : “Time : 10:30TO1:30 ! a “Max. Marks : 70 Instructions: 1) All questions "
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-16a069b714cc1dd8-p12-01",
+          "source": "other_document",
+          "doc_id": "doc-16a069b714cc1dd8",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 99.6132,
+          "matched_terms": [
+            "which",
+            "branch"
+          ],
+          "title": "[CT601-N] intro-prol.pdf p12",
+          "snippet": "?- branch(b,Z). does not match with any clause in the PROLOG program (as can be seen in Figure 2, there is no outgoing branch from the vertex b). The PROLOG interpreter now cancels the last match and its corresponding instantiations, and tr"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-047",
+        "SRC-CT601-046"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-047"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-047": [
+          1
+        ]
+      }
+    },
+    {
+      "question_id": "q06",
+      "category": "definition_terminology",
+      "answerability": "answerable",
+      "query": "How does the book define hill climbing, and how is it related to generate-and-test?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          53
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p22-04",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 243.4217,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "generate",
+            "test"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p22",
+          "snippet": "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the mountain or best solution to the problem. It terminates when it reaches a peak value where"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-9601789d00cf6004-p23-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 23,
+          "page_end": 23,
+          "score": 126.792,
+          "matched_terms": [
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p23",
+          "snippet": "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also another state which is higher than it. Global Maximum: Global maximum is the best possible s"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-c3a7b897e325725b-p18-04",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 18,
+          "page_end": 18,
+          "score": 118.3657,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "generate",
+            "test"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p18",
+          "snippet": "II. Simple Hill Climbing • Hill climbing is a variant of generate-and test in which feedback from the test procedure is used to help the generator decide which direction to move in search space. • The test function is augmented with a heuri"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+          "source": "other_document",
+          "doc_id": "doc-4d5bc9885ba8e4d9",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 108.6789,
+          "matched_terms": [
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] AI(FAM)_Mid_Sem_Question_Bank.pdf p1",
+          "snippet": "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techniques and it’s characteristics by which to classify them into different categories and clas"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-edcfced148cb164c-p55-03",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 55,
+          "page_end": 55,
+          "score": 108.1262,
+          "matched_terms": [
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p55",
+          "snippet": "Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes. /bright It can be used for both OR and AND graph. Disadvantages: /bright Sometimes for unsolvable nodes, it can’t find the optima"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q07",
+      "category": "definition_terminology",
+      "answerability": "answerable",
+      "query": "What is a local maximum in the context of hill climbing?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          54
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p22-04",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 230.7019,
+          "matched_terms": [
+            "local",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p22",
+          "snippet": "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the mountain or best solution to the problem. It terminates when it reaches a peak value where"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-9601789d00cf6004-p23-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 23,
+          "page_end": 23,
+          "score": 202.9274,
+          "matched_terms": [
+            "local",
+            "maximum",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p23",
+          "snippet": "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also another state which is higher than it. Global Maximum: Global maximum is the best possible s"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-c7543ae6fbea1f23-p40-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 40,
+          "page_end": 40,
+          "score": 150.0194,
+          "matched_terms": [
+            "local",
+            "maximum",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p40",
+          "snippet": "Local Search and Metaheuristics  Local search methods work by starting from some initial configuration (usually random) and making small changes to the configuration until a state is reached from which no better state can be achieved.  Hi"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+          "source": "other_document",
+          "doc_id": "doc-4d5bc9885ba8e4d9",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 128.1003,
+          "matched_terms": [
+            "local",
+            "maximum",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] AI(FAM)_Mid_Sem_Question_Bank.pdf p1",
+          "snippet": "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techniques and it’s characteristics by which to classify them into different categories and clas"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q08",
+      "category": "definition_terminology",
+      "answerability": "answerable",
+      "query": "What is simulated annealing, in the book's terms?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          56
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-c7543ae6fbea1f23-p44-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 44,
+          "page_end": 44,
+          "score": 187.9884,
+          "matched_terms": [
+            "simulated",
+            "annealing"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p44",
+          "snippet": " The cooling schedule is extremely important, as is the choice of the number of steps of metropolis Monte Carlo simulation that are applied in each iteration.  These help to determine whether the system will be trapped by local minima (kn"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-c7543ae6fbea1f23-p42-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 42,
+          "page_end": 42,
+          "score": 141.7049,
+          "matched_terms": [
+            "simulated",
+            "annealing"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p42",
+          "snippet": " Tabu Search  Tabu search is a metaheuristic that uses a list of states that have already been visited to attempt to avoid repeating paths.  The tabu search metaheuristic is used in combination with another heuristic and operates on the "
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-c3a7b897e325725b-p20-06",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 20,
+          "page_end": 20,
+          "score": 126.7527,
+          "matched_terms": [
+            "simulated",
+            "annealing"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p20",
+          "snippet": "IV. Simulated Annealing (SA) • Motivated by the physical annealing process. • Material is heated and slowly cooled into a uniform structure. Simulated annealing mimics this process. • Compared to hill climbing the main difference is that SA"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-f56919665c12d976-p10-01",
+          "source": "other_document",
+          "doc_id": "doc-f56919665c12d976",
+          "page_start": 10,
+          "page_end": 10,
+          "score": 125.3256,
+          "matched_terms": [
+            "simulated",
+            "annealing"
+          ],
+          "title": "[CT601-N] heuristicsearchtechniques-160509111230.pdf p10",
+          "snippet": "Simulated Annealing • A alternative to a random-restart hill-climbing when stuck on a local maximum is to do a ‘reverse walk’ to escape the local maximum. • This is the idea of simulated annealing. • The term simulated annealing derives fro"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-9601789d00cf6004-p26-02",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 26,
+          "page_end": 26,
+          "score": 110.3735,
+          "matched_terms": [
+            "simulated",
+            "annealing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p26",
+          "snippet": "Simulated Annealing:  A hill-climbing algorithm which never makes a move towards a lower value guaranteed to be incomplete because it can get stuck on a local maximum.  And if algorithm applies a random walk, by moving a successor, then i"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q09",
+      "category": "definition_terminology",
+      "answerability": "answerable",
+      "query": "How does the book characterize constraint satisfaction as a search procedure?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          68
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-5465758a7dcf9482-p14-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 14,
+          "page_end": 14,
+          "score": 202.6303,
+          "matched_terms": [
+            "constraint",
+            "satisfaction"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p14",
+          "snippet": " In this section, we will discuss another type of problem-solving technique known as Constraint satisfaction technique.  By the name, it is understood that constraint satisfaction means solving a problem under certain constraints or rules"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-edcfced148cb164c-p93-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 93,
+          "page_end": 93,
+          "score": 142.7273,
+          "matched_terms": [
+            "constraint",
+            "satisfaction",
+            "search"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p93",
+          "snippet": "Figure Here at MIN ply, the best value from three nodes is - 4, 5, 0. These will be back propagated towards root and a maximizing move 5 will be taken. Now the node E has the value 8 is far more, then accepted as it is minimizing ply. So, f"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-5465758a7dcf9482-p15-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 15,
+          "page_end": 15,
+          "score": 107.3801,
+          "matched_terms": [
+            "constraint",
+            "search"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p15",
+          "snippet": "Types of Domains in CSP There are following two types of domains which are used by the variables :  Discrete Domain: It is an infinite domain which can have one state for multiple variables. For example, a start state can be allocated infi"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-e141686cdf4e9fe7-p103-07",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 103,
+          "page_end": 103,
+          "score": 84.0012,
+          "matched_terms": [
+            "book",
+            "constraint",
+            "satisfaction"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p103",
+          "snippet": "In some sense, everything we write in any representational system is a constraint on the world models or problem solutions that we want our program to accept. For example, a wf [e¢.g., Vx: man(x) — mortal(x)| constrains the set of consisten"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-9601789d00cf6004-p32-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 32,
+          "page_end": 32,
+          "score": 78.8732,
+          "matched_terms": [
+            "search"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p32",
+          "snippet": " A* Search Algorithm:  A* search is the most commonly known form of best  It uses heuristic function h(n), and cost to reach the node n from the start state g(n).  It has combined features of UCS and greedy best problem efficiently.  A"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q10",
+      "category": "definition_terminology",
+      "answerability": "answerable",
+      "query": "What is steepest-ascent hill climbing (also called gradient search)?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          54
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+          "source": "other_document",
+          "doc_id": "doc-4d5bc9885ba8e4d9",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 254.1466,
+          "matched_terms": [
+            "steepest",
+            "ascent",
+            "hill",
+            "climbing",
+            "search"
+          ],
+          "title": "[CT601-N] AI(FAM)_Mid_Sem_Question_Bank.pdf p1",
+          "snippet": "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techniques and it’s characteristics by which to classify them into different categories and clas"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-9601789d00cf6004-p22-04",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 229.5094,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "also",
+            "called",
+            "search"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p22",
+          "snippet": "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the mountain or best solution to the problem. It terminates when it reaches a peak value where"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-9601789d00cf6004-p24-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 24,
+          "page_end": 24,
+          "score": 191.6292,
+          "matched_terms": [
+            "steepest",
+            "ascent",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p24",
+          "snippet": "Algorithm for Simple Hill Climbing: o Step 1: Evaluate the initial state, if it is goal state then return success and Stop. o Step 2: Loop Until a solution is found or there is no new operator left to apply. o Step 3: Select and apply an op"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-f7d42788977e2983-p140-01",
+          "source": "other_document",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_start": 140,
+          "page_end": 140,
+          "score": 170.5109,
+          "matched_terms": [
+            "steepest",
+            "ascent",
+            "hill",
+            "climbing",
+            "gradient",
+            "search"
+          ],
+          "title": "[CT601-N] Artificial Intelligence Notes.pdf p140",
+          "snippet": "140 Difference between simple & steepest-ascent hill climbing • Steepest-ascent hill climbing or gradient search considers all the moves from the current state and selects the best one as the next state. • In the simple hill climbing the fi"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q11",
+      "category": "conceptual_explanation",
+      "answerability": "answerable",
+      "query": "The book says the A* admissibility theorem has 'almost none' practical significance - why, and what's the catch with the guarantee?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          61
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-c3a7b897e325725b-p79-04",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 79,
+          "page_end": 79,
+          "score": 123.8155,
+          "matched_terms": [
+            "significance"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p79",
+          "snippet": "• It must be activated based on its significance. • If the topic is important, then the script should be opened. • If a topic is just mentioned, then a pointer to that script could be held. • For example, given “John enjoyed the play in the"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-e141686cdf4e9fe7-p61-05",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 61,
+          "page_end": 61,
+          "score": 106.4435,
+          "matched_terms": [
+            "theorem",
+            "almost",
+            "none",
+            "practical",
+            "significance",
+            "guarantee"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p61",
+          "snippet": "Now consider the situation shown in Fig. 3.5. Again we expand B on the first step. On the second step we again expand E. At the next step we expand F, and finally we generate G, for a solution path of length 4. Bul suppose there ts a direct"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-a4a74eda6f3e76a8-p94-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 94,
+          "page_end": 94,
+          "score": 102.2127,
+          "matched_terms": [
+            "theorem"
+          ],
+          "title": "[CT601-N] All.pdf p94",
+          "snippet": "Bayes' theorem in Artificial intelligence Bayes' theorem: Bayes' theorem is also known as Bayes' rule, Bayes' law, or Bayesian reasoning, which determines the probability of an event with uncertain knowledge. In probability theory, it relat"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-6a4c7f17c5ebeee5-p07-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 63.9719,
+          "matched_terms": [
+            "book"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p7",
+          "snippet": "Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for short, is an Object-Oriented Programming Language (OOPL for short) that can be used to create programs that run under MsWindows. This "
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-6a4c7f17c5ebeee5-p216-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 216,
+          "page_end": 216,
+          "score": 54.2371,
+          "matched_terms": [
+            "says"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p216",
+          "snippet": "stating the name, followed by the sign ::=, followed by summing up the possible items that fall under the definition. The possible items are separated by a vertical bar “|”, that is read as the logical or. The concepts are given a name that"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-057": [
+          61
+        ]
+      }
+    },
+    {
+      "question_id": "q12",
+      "category": "conceptual_explanation",
+      "answerability": "answerable",
+      "query": "What's the difference between simple hill climbing and steepest-ascent hill climbing?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          54
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p22-04",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 398.4893,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p22",
+          "snippet": "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the mountain or best solution to the problem. It terminates when it reaches a peak value where"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+          "source": "other_document",
+          "doc_id": "doc-4d5bc9885ba8e4d9",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 336.5344,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "steepest",
+            "ascent",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] AI(FAM)_Mid_Sem_Question_Bank.pdf p1",
+          "snippet": "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techniques and it’s characteristics by which to classify them into different categories and clas"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-9601789d00cf6004-p23-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 23,
+          "page_end": 23,
+          "score": 308.2895,
+          "matched_terms": [
+            "simple",
+            "hill",
+            "climbing",
+            "steepest",
+            "ascent",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p23",
+          "snippet": "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also another state which is higher than it. Global Maximum: Global maximum is the best possible s"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-edcfced148cb164c-p55-03",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 55,
+          "page_end": 55,
+          "score": 216.2523,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p55",
+          "snippet": "Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes. /bright It can be used for both OR and AND graph. Disadvantages: /bright Sometimes for unsolvable nodes, it can’t find the optima"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q13",
+      "category": "conceptual_explanation",
+      "answerability": "answerable",
+      "query": "The book is careful not to conflate 'frames' and 'semantic networks' - what is its point about that terminology confusion?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          80
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-c3a7b897e325725b-p103-03",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 103,
+          "page_end": 103,
+          "score": 183.9215,
+          "matched_terms": [
+            "not",
+            "semantic",
+            "about"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p103",
+          "snippet": "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence Lexical processing • The first step in any semantic processing system is to look up the individual words in a dictionary (or lexicon) and extract their meanings. • Many words "
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-a4a74eda6f3e76a8-p13-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 170.5946,
+          "matched_terms": [
+            "not",
+            "frames",
+            "semantic",
+            "networks"
+          ],
+          "title": "[CT601-N] All.pdf p13",
+          "snippet": "c. Jerry is owned by Priya. d. Jerry is brown colored. e. All Mammals are animal. In the above diagram, we have represented the different type of knowledge in the form of nodes and arcs. Each object is connected with another object by some "
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-a4a74eda6f3e76a8-p12-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 105.1174,
+          "matched_terms": [
+            "not",
+            "semantic",
+            "networks"
+          ],
+          "title": "[CT601-N] All.pdf p12",
+          "snippet": "Note: We will discuss Prepositional Logics and Predicate logics in later chapters. Advantages of logical representation: 1. Logical representation enables us to do logical reasoning. 2. Logical representation is the basis for the programmin"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-6a4c7f17c5ebeee5-p67-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 67,
+          "page_end": 67,
+          "score": 98.902,
+          "matched_terms": [
+            "not",
+            "point",
+            "about"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p67",
+          "snippet": "The variables in the clause have been replaced with the actual parameters of the call (exactly like when you call subroutines in other languages). The current goal is an \"or\" goal. It means that when the first premiss is not met, we have an"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q14",
+      "category": "conceptual_explanation",
+      "answerability": "answerable",
+      "query": "How does the Waltz algorithm relate to the constraint-satisfaction procedure the book describes?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          69
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-5465758a7dcf9482-p14-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 14,
+          "page_end": 14,
+          "score": 202.6303,
+          "matched_terms": [
+            "constraint",
+            "satisfaction"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p14",
+          "snippet": " In this section, we will discuss another type of problem-solving technique known as Constraint satisfaction technique.  By the name, it is understood that constraint satisfaction means solving a problem under certain constraints or rules"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-e141686cdf4e9fe7-p103-07",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 103,
+          "page_end": 103,
+          "score": 154.9138,
+          "matched_terms": [
+            "waltz",
+            "algorithm",
+            "constraint",
+            "satisfaction",
+            "book"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p103",
+          "snippet": "In some sense, everything we write in any representational system is a constraint on the world models or problem solutions that we want our program to accept. For example, a wf [e¢.g., Vx: man(x) — mortal(x)| constrains the set of consisten"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-edcfced148cb164c-p93-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 93,
+          "page_end": 93,
+          "score": 120.7706,
+          "matched_terms": [
+            "algorithm",
+            "constraint",
+            "satisfaction"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p93",
+          "snippet": "Figure Here at MIN ply, the best value from three nodes is - 4, 5, 0. These will be back propagated towards root and a maximizing move 5 will be taken. Now the node E has the value 8 is far more, then accepted as it is minimizing ply. So, f"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-5465758a7dcf9482-p15-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 15,
+          "page_end": 15,
+          "score": 100.8073,
+          "matched_terms": [
+            "constraint"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p15",
+          "snippet": "Types of Domains in CSP There are following two types of domains which are used by the variables :  Discrete Domain: It is an infinite domain which can have one state for multiple variables. For example, a start state can be allocated infi"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-e141686cdf4e9fe7-p69-04",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 69,
+          "page_end": 69,
+          "score": 88.1267,
+          "matched_terms": [
+            "waltz",
+            "algorithm",
+            "constraint",
+            "satisfaction"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p69",
+          "snippet": "may not be required. For example, the Waltz algorithm for propagating line labels in a picture, which is described in Chapter 14, is a version\\of this constraint satisfaction algorithm with the guessing step eliminated, In general, the more"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-057",
+        "SRC-CT601-057"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-057": [
+          69
+        ]
+      }
+    },
+    {
+      "question_id": "q15",
+      "category": "conceptual_explanation",
+      "answerability": "answerable",
+      "query": "Why does the book argue that AI programs should be structured as production systems?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          36
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-edcfced148cb164c-p15-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 15,
+          "page_end": 15,
+          "score": 109.8104,
+          "matched_terms": [
+            "production"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p15",
+          "snippet": "Expressiveness and intuitiveness : In real world, many times situation comes like “if this happen-you will do that”, “if this is so-then this should happen” and many more. The production rules essentially tell us what to do in a given situa"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-c3a7b897e325725b-p10-04",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 10,
+          "page_end": 10,
+          "score": 88.405,
+          "matched_terms": [
+            "ai",
+            "programs",
+            "production"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p10",
+          "snippet": "Production System • Search process forms the core of many intelligence processes. • So, it is useful to structure AI programs in a way that facilitates describing and performing the search process. • Production system provides such structur"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-6a4c7f17c5ebeee5-p07-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 83.8347,
+          "matched_terms": [
+            "book",
+            "programs"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p7",
+          "snippet": "Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for short, is an Object-Oriented Programming Language (OOPL for short) that can be used to create programs that run under MsWindows. This "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-6a4c7f17c5ebeee5-p84-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 84,
+          "page_end": 84,
+          "score": 81.8963,
+          "matched_terms": [
+            "argue"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p84",
+          "snippet": "later, when you create actual data using this functor, the Prolog engine will always check if the data being created are consistent with the grammar that data was supposed to adhere to. This comes to another characteristic of functors: the "
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-b464bf193c2468a4-p21-01",
+          "source": "other_document",
+          "doc_id": "doc-b464bf193c2468a4",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 77.1309,
+          "matched_terms": [
+            "ai",
+            "programs",
+            "production"
+          ],
+          "title": "[CT601-N] AI_Extra Remaining Topics .pdf p21",
+          "snippet": "• Each production rule is normally written as an English sentence; the problem of semantics is solved by the very structure of the representation. Advantages and Disadvantages (“Issue in the Design of Search Program in Production system”) A"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q16",
+      "category": "comparison",
+      "answerability": "answerable",
+      "query": "When should forward vs backward chaining each be used - what do our exam papers ask us to say?",
+      "expected_source": [
+        "SRC-CT601-046"
+      ],
+      "expected_pages": {
+        "SRC-CT601-046": [
+          3,
+          11,
+          13
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-a4a74eda6f3e76a8-p58-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 58,
+          "page_end": 58,
+          "score": 842.7084,
+          "matched_terms": [
+            "forward",
+            "backward",
+            "chaining",
+            "used",
+            "ask"
+          ],
+          "title": "[CT601-N] All.pdf p58",
+          "snippet": "Difference between backward chaining and forward chaining Following is the difference between the forward chaining and backward chaining: Forward chaining as the name suggests, start from the known facts and move forward by applying inferen"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-a4a74eda6f3e76a8-p51-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 51,
+          "page_end": 51,
+          "score": 296.0586,
+          "matched_terms": [
+            "forward",
+            "backward",
+            "chaining"
+          ],
+          "title": "[CT601-N] All.pdf p51",
+          "snippet": "Forward Chaining and backward chaining in AI In artificial intelligence, forward and backward chaining is one of the important topics, but before understanding forward and backward chaining lets first understand that from where these two te"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-949e9a6ffec58b54-p13-01",
+          "source": "other_document",
+          "doc_id": "doc-949e9a6ffec58b54",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 277.7499,
+          "matched_terms": [
+            "forward",
+            "backward",
+            "chaining",
+            "used"
+          ],
+          "title": "[CT601-N] AI CH 5.pdf p13",
+          "snippet": "Hence it is proved that Robert is Criminal using forward chaining approach. B. Backward Chaining: Backward-chaining is also known as a backward deduction or backward reasoning method when using an inference engine. A backward chaining algor"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-c7543ae6fbea1f23-p200-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 200,
+          "page_end": 200,
+          "score": 226.0905,
+          "matched_terms": [
+            "forward",
+            "backward",
+            "chaining",
+            "used"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p200",
+          "snippet": "In this way, the meta rules are able to override the normal rules, if necessary, and are certainly able to control the conflict resolution process.  Backward Chaining  Forward chaining applies a set of rules and facts to deduce whatever c"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-046": []
+      }
+    },
+    {
+      "question_id": "q17",
+      "category": "cross_source",
+      "answerability": "answerable",
+      "query": "The SEND+MORE=MONEY cryptarithm appears in both our 2015 mid-sem paper and the textbook - what exactly does each one ask?",
+      "expected_source": [
+        "SRC-CT601-047",
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "047": [
+          1
+        ],
+        "057": [
+          49
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-6a4c7f17c5ebeee5-p35-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 183.9169,
+          "matched_terms": [
+            "more",
+            "one",
+            "ask"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p35",
+          "snippet": "[\"Button0\", \"Button1\", \"Button2\"] It is the second argument in the procedure call. In Prolog this is called a list. A list consists of a number of elements between square brackets separated by comma’s. In this case the list contains the lab"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-edcfced148cb164c-p32-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 32,
+          "page_end": 32,
+          "score": 101.7959,
+          "matched_terms": [
+            "more",
+            "cryptarithm",
+            "each",
+            "one"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p32",
+          "snippet": "/bright The tower of Hanoi is frequently used in psychological research on problem solving. /bright This problem is frequently used in neuro-psychological diagnosis and treatment of executive functions. /bright The tower of Hanoi is also us"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-a4a74eda6f3e76a8-p105-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 105,
+          "page_end": 105,
+          "score": 91.8644,
+          "matched_terms": [
+            "both",
+            "textbook"
+          ],
+          "title": "[CT601-N] All.pdf p105",
+          "snippet": "Fig.1 WetGrass belief network. P(X=T) can be obtained by 1-P(X=F) Mathematically belief network is equivalent to the joint probability distribution. It provides us a natural way to model probabilistic relationships among a set of variables "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-6a4c7f17c5ebeee5-p34-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 34,
+          "page_end": 34,
+          "score": 84.337,
+          "matched_terms": [
+            "one",
+            "ask"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p34",
+          "snippet": "Suspending The last position is to indicate whether the user can work in another application while the message is being shown. • mesbox_suspendapplication (= 0) means that the user must react to the message before she can continue with your"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-edcfced148cb164c-p05-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 5,
+          "page_end": 5,
+          "score": 81.629,
+          "matched_terms": [
+            "more",
+            "both",
+            "mid"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p5",
+          "snippet": "GPS did not fulfill its promise and did not because of some simple lack of computing capacity. In the 1970’s the most important concept of AI was developed known as Expert System which exhibits as a set rules the knowledge of an expert. The"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "047": [],
+        "057": []
+      }
+    },
+    {
+      "question_id": "q18",
+      "category": "cross_source",
+      "answerability": "answerable",
+      "query": "Our mid-sem paper asks about Cut/FAIL - do the 2016-2019 exam papers ask the same, and in what detail?",
+      "expected_source": [
+        "SRC-CT601-047",
+        "SRC-CT601-046"
+      ],
+      "expected_pages": {
+        "047": [
+          1
+        ],
+        "046": [
+          9,
+          13
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-6a4c7f17c5ebeee5-p35-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 181.9549,
+          "matched_terms": [
+            "about",
+            "ask",
+            "same"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p35",
+          "snippet": "[\"Button0\", \"Button1\", \"Button2\"] It is the second argument in the procedure call. In Prolog this is called a list. A list consists of a number of elements between square brackets separated by comma’s. In this case the list contains the lab"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-6a4c7f17c5ebeee5-p69-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 69,
+          "page_end": 69,
+          "score": 181.3159,
+          "matched_terms": [
+            "cut",
+            "same"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p69",
+          "snippet": "simple: once you pass the cut it is impossible to backtrack to predicates that precede the cut. The cut is like burning your resources behind you. Whenever you pass it, there is no way back to an alternative. You place the cut in your progr"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-16a069b714cc1dd8-p17-01",
+          "source": "other_document",
+          "doc_id": "doc-16a069b714cc1dd8",
+          "page_start": 17,
+          "page_end": 17,
+          "score": 119.1461,
+          "matched_terms": [
+            "cut",
+            "fail"
+          ],
+          "title": "[CT601-N] intro-prol.pdf p17",
+          "snippet": "The predicate true takes no arguments; the condition true always succeeds. The predi- cate fail also has no arguments; the condition fail never succeeds. The general application of the predicate fail is to enforce backtracking, as shown in "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-16a069b714cc1dd8-p18-01",
+          "source": "other_document",
+          "doc_id": "doc-16a069b714cc1dd8",
+          "page_start": 18,
+          "page_end": 18,
+          "score": 86.3021,
+          "matched_terms": [
+            "cut",
+            "fail"
+          ],
+          "title": "[CT601-N] intro-prol.pdf p18",
+          "snippet": "even necessary for correctness. In the ﬁrst place, the cut may be used to indicate that the selected clause is the only one that can be applied to solve the (sub)problem at hand, that is, it may be used to indicate ‘mutually exclusive’ clau"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "047": [],
+        "046": []
+      }
+    },
+    {
+      "question_id": "q19",
+      "category": "cross_source",
+      "answerability": "answerable",
+      "query": "Both the 2022 CT601-N paper and the 2018 KSV paper ask about procedural vs declarative knowledge - how do their wordings differ?",
+      "expected_source": [
+        "SRC-CT601-052",
+        "SRC-CT601-046"
+      ],
+      "expected_pages": {
+        "052": [
+          2
+        ],
+        "046": [
+          4
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-edcfced148cb164c-p59-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 59,
+          "page_end": 59,
+          "score": 187.7137,
+          "matched_terms": [
+            "ct601",
+            "about",
+            "procedural",
+            "declarative",
+            "knowledge"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p59",
+          "snippet": "Figure A typical Knowledge based system Any choice of representation will depend on the type of problem to be solved and the inference methods available. Knowledge may be vague, contradictory or incomplete. Thus, knowledge is information ab"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-6a4c7f17c5ebeee5-p35-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 179.5303,
+          "matched_terms": [
+            "ct601",
+            "ask",
+            "about"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p35",
+          "snippet": "[\"Button0\", \"Button1\", \"Button2\"] It is the second argument in the procedure call. In Prolog this is called a list. A list consists of a number of elements between square brackets separated by comma’s. In this case the list contains the lab"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-c3a7b897e325725b-p50-03",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 170.2764,
+          "matched_terms": [
+            "ct601",
+            "about",
+            "procedural",
+            "declarative",
+            "knowledge"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p50",
+          "snippet": "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence Introduction • We have discussed various search techniques in previous units. Now we would consider a set of rules that represents, i. Knowledge about relationships in the wor"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-b464bf193c2468a4-p51-01",
+          "source": "other_document",
+          "doc_id": "doc-b464bf193c2468a4",
+          "page_start": 51,
+          "page_end": 51,
+          "score": 143.8741,
+          "matched_terms": [
+            "ct601",
+            "about",
+            "procedural",
+            "declarative",
+            "knowledge"
+          ],
+          "title": "[CT601-N] AI_Extra Remaining Topics .pdf p51",
+          "snippet": "o It is also known as imperative knowledge. o Procedural knowledge is a type of knowledge which is responsible for knowing how to do something. o It can be directly applied to any task. o It includes rules, strategies, procedures, agendas, "
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-a4a74eda6f3e76a8-p06-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 6,
+          "page_end": 6,
+          "score": 127.2927,
+          "matched_terms": [
+            "ct601",
+            "about",
+            "procedural",
+            "declarative",
+            "knowledge"
+          ],
+          "title": "[CT601-N] All.pdf p6",
+          "snippet": "1. Declarative Knowledge: Declarative knowledge is to know about something. It includes concepts, facts, and objects. It is also called descriptive knowledge and expressed in declarativesentences. It is simpler than procedural language. 2. "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "052": [],
+        "046": []
+      }
+    },
+    {
+      "question_id": "q20",
+      "category": "cross_source",
+      "answerability": "answerable",
+      "query": "Which of our CT601-N sources use the water-jug problem, and in what form?",
+      "expected_source": [
+        "SRC-CT601-046",
+        "SRC-CT601-047",
+        "SRC-CT601-052",
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "046": [
+          1,
+          10,
+          12
+        ],
+        "047": [
+          1
+        ],
+        "052": [
+          1
+        ],
+        "057": [
+          35,
+          36,
+          37
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-c3a7b897e325725b-p07-04",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 461.165,
+          "matched_terms": [
+            "which",
+            "ct601",
+            "use",
+            "water",
+            "jug",
+            "problem"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p7",
+          "snippet": "Ex.2:- Consider Water Jug problem • A Water Jug Problem: You are given two jugs, a 4-gallon one and a 3-gallon one, a pump which has unlimited water which you can use to fill the jug, and the ground on which water may be poured. Neither jug"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-edcfced148cb164c-p17-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 17,
+          "page_end": 17,
+          "score": 300.7847,
+          "matched_terms": [
+            "which",
+            "ct601",
+            "water",
+            "jug",
+            "problem"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p17",
+          "snippet": "Suppose that you are given 3 jugs A,B,C with capacities 8,5 and 3 liters respectively but are not calibrated (i.e. no measuring mark will be there). Jug A is filled with 8 liters of water. By a series of pouring back and forth among the 3 j"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-9601789d00cf6004-p08-02",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 8,
+          "page_end": 8,
+          "score": 259.3109,
+          "matched_terms": [
+            "ct601",
+            "water",
+            "jug",
+            "problem"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p8",
+          "snippet": " Production rules for solving the water jug problem Here, let x denote the 4-gallon jug and y denote the 3-gallon jug. S.No. Initial State Condition Final state Description of action taken 1. (x,y) If x<4 (4,y) Fill the 4 gallon jug comple"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-f7d42788977e2983-p82-01",
+          "source": "other_document",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_start": 82,
+          "page_end": 82,
+          "score": 224.2125,
+          "matched_terms": [
+            "ct601",
+            "water",
+            "jug",
+            "problem"
+          ],
+          "title": "[CT601-N] Artificial Intelligence Notes.pdf p82",
+          "snippet": "82 Water Jug Problem... 7. (x, y) → (4, y − (4 − x)) if x + y ≥ 4, y > 0 8. (x, y) → (x − (3 − y), 3) if x + y ≥ 3, x > 0 9. (x, y) → (x + y, 0) if x + y ≤ 4, y > 0 10. (x, y) → (0, x + y) if x + y ≤ 3, x > 0 11. (0, 2) → (2, 0) 12. (2, y) "
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-f7d42788977e2983-p81-01",
+          "source": "other_document",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_start": 81,
+          "page_end": 81,
+          "score": 120.2304,
+          "matched_terms": [
+            "ct601",
+            "water",
+            "jug",
+            "problem"
+          ],
+          "title": "[CT601-N] Artificial Intelligence Notes.pdf p81",
+          "snippet": "81 State Space Search: Water Jug Problem... 1. (x, y) if x < 4 2. (x, y) if y < 3 3. (x, y) if x > 0 4. (x, y) if y > 0 5. (x, y) if x > 0 6. (x, y) if y > 0 → (4, y) if x is less than 4, fill the 4 gallon jug → (x, 3) fill the 3-gallon jug"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "046": [],
+        "047": [],
+        "052": [],
+        "057": []
+      }
+    },
+    {
+      "question_id": "q21",
+      "category": "algorithm_procedure",
+      "answerability": "answerable",
+      "query": "Write down the steps of the Depth-First Iterative Deepening algorithm as the book gives them.",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          108
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p16-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 16,
+          "page_end": 16,
+          "score": 292.8418,
+          "matched_terms": [
+            "depth",
+            "first",
+            "iterative",
+            "deepening",
+            "algorithm"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p16",
+          "snippet": "Subject material prepared by: Prof. Pravina Parmar Iterative deepening depth-first Search: The iterative deepening algorithm is a combination of DFS and BFS algorithms. This search best depth limit and does it by gradually increasing the li"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-c3a7b897e325725b-p13-04",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 273.9603,
+          "matched_terms": [
+            "depth",
+            "first",
+            "iterative",
+            "deepening"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p13",
+          "snippet": "Iterative Deepening Search • Depth first search is incomplete if there is an infinite branch in the search tree. • Infinite branches can happen if: o paths contain loops o infinite number of states and/or operators. • For problems with infi"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-9601789d00cf6004-p13-12",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 152.59,
+          "matched_terms": [
+            "steps",
+            "depth",
+            "first",
+            "iterative",
+            "deepening"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p13",
+          "snippet": "Works well with informed search problems, with fewer steps to reach a goal. Can turn into unguided DFS in the worst case. Iterative Deepening Search (IDS) or Iterative Deepening Depth First traverse a graph, BFS and DFS. Considering a Tree "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-cf03faf52ffe8b9d-p09-03",
+          "source": "other_document",
+          "doc_id": "doc-cf03faf52ffe8b9d",
+          "page_start": 9,
+          "page_end": 9,
+          "score": 152.0641,
+          "matched_terms": [
+            "depth",
+            "first",
+            "iterative",
+            "deepening",
+            "algorithm"
+          ],
+          "title": "[CT601-N] Artificial intelligence Unit 3.pdf p9",
+          "snippet": "6. Iterative deepening The iterative deepening algorithm is a combination of DFS and BFS algorithms. This search algorithm finds out the best depth limit and does it by gradually increasing the limit until a goal is found. This algorithm pe"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q22",
+      "category": "algorithm_procedure",
+      "answerability": "answerable",
+      "query": "What is the AO* algorithm, and where does it come from?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          66
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p39-02",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 39,
+          "page_end": 39,
+          "score": 86.5213,
+          "matched_terms": [
+            "ao",
+            "algorithm"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p39",
+          "snippet": "As we can see that the solved path is f(A-C-D).  What is the difference between A* Algorithm and AO* algorithm?  A* algorithm provides with the optimal solution, whereas AO* stops when it finds any solution.  AO* algorithm requires lesse"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-9601789d00cf6004-p36-02",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 82.1868,
+          "matched_terms": [
+            "ao",
+            "algorithm"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p36",
+          "snippet": " The time complexity of the algorithm is significantly reduced due to the informed search technique.  Compared to the A* algorithm , AO* algorithm is very efficient in searching the AND- OR trees very efficiently.  Working of AO* algorit"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-b0564ad511c6800d-p01-01",
+          "source": "other_document",
+          "doc_id": "doc-b0564ad511c6800d",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 47.6785,
+          "matched_terms": [
+            "algorithm"
+          ],
+          "title": "[CT601-N] min ma, alpha beta.pdf p1",
+          "snippet": "Mini-Max Algorithm in Artificial Intelligence o Mini-max algorithm is a recursive or backtracking algorithm which is used in decision- making and game theory. o It provides an optimal move for the player assuming that opponent is also playi"
+        }
+      ],
+      "n_rows": 3,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q23",
+      "category": "algorithm_procedure",
+      "answerability": "answerable",
+      "query": "What does effective move ordering do for alpha-beta, and why is that important for deep game search?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          107,
+          106
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-b0564ad511c6800d-p04-01",
+          "source": "other_document",
+          "doc_id": "doc-b0564ad511c6800d",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 370.7421,
+          "matched_terms": [
+            "move",
+            "alpha",
+            "beta",
+            "game",
+            "search"
+          ],
+          "title": "[CT601-N] min ma, alpha beta.pdf p4",
+          "snippet": "Alpha-Beta Pruning o Alpha-beta pruning is a modified version of the minimax algorithm. It is an optimization technique for the minimax algorithm. o As we have seen in the minimax search algorithm that the number of game states it has to ex"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-5465758a7dcf9482-p09-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 9,
+          "page_end": 9,
+          "score": 360.381,
+          "matched_terms": [
+            "move",
+            "alpha",
+            "beta",
+            "game"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p9",
+          "snippet": "we can cut it to half. Hence there is a technique by which without checking each node of the game tree we can compute the correct minimax decision, and this technique is called pruning. o This involves two threshold parameter Alpha and beta"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-5465758a7dcf9482-p13-04",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 333.6709,
+          "matched_terms": [
+            "move",
+            "ordering",
+            "alpha",
+            "beta",
+            "important",
+            "deep",
+            "search"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p13",
+          "snippet": "-Beta pruning: beta pruning is highly dependent on the order in which each node is is an important aspect of alpha-beta pruning. In some cases, alpha-beta pruning algorithm does not prune any of the leaves of the tree, and works exactly as "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-f7d42788977e2983-p211-01",
+          "source": "other_document",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_start": 211,
+          "page_end": 211,
+          "score": 306.2642,
+          "matched_terms": [
+            "alpha",
+            "beta",
+            "game"
+          ],
+          "title": "[CT601-N] Artificial Intelligence Notes.pdf p211",
+          "snippet": "211 Alpha-beta algorithm function MAX-VALUE (state, game, alpha, beta) ;; alpha = best MAX so far; beta = best MIN if CUTOFF-TEST (state) then return EVAL (state) for each s in SUCCESSORS (state) do alpha := MAX (alpha, MIN-VALUE (state, ga"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-edcfced148cb164c-p92-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 92,
+          "page_end": 92,
+          "score": 269.4114,
+          "matched_terms": [
+            "move",
+            "alpha",
+            "beta",
+            "game",
+            "search"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p92",
+          "snippet": "THEN no moves to be made RETURN the same structure that would have been returned if LAST_PLY had returned TRUE. 4. If SUCCESORS is not empty, THEN examine each element in turn and keep track of the best one. 5. After examining all the nodes"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q24",
+      "category": "algorithm_procedure",
+      "answerability": "answerable",
+      "query": "What are 'Triangle Tables' in AI, who introduced them, and what do they record?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          113
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-6a4c7f17c5ebeee5-p100-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 100,
+          "page_end": 100,
+          "score": 100.302,
+          "matched_terms": [
+            "record"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p100",
+          "snippet": "onOkClick(_Source) = button::defaultAction() :- Name = name_ctl:gettext(), Weight = toTerm(weight_ctl:gettext()), Length = toTerm(length_ctl:gettext()), IQ = toTerm(iq_ctl:gettext()), person::addPerson(Name, Weight, Length, IQ). What is hap"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-e141686cdf4e9fe7-p103-02",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 103,
+          "page_end": 103,
+          "score": 94.5657,
+          "matched_terms": [
+            "triangle"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p103",
+          "snippet": "Consider a resolution theorem prover running with assertions in the ABox. A standard operation in resolution is determining when pairs of literals such as f(x) and >/(x) are inconsistent. Standard resolution requires that the literals be te"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-6a4c7f17c5ebeee5-p101-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 101,
+          "page_end": 101,
+          "score": 89.1574,
+          "matched_terms": [
+            "record"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p101",
+          "snippet": "in the database. So it is wiser to search for a record by ID as this is a unique identifier. But most people do not know their IDnumber by heart. I shall use a compromise: when we want to find a record we first search by name. The program t"
+        }
+      ],
+      "n_rows": 3,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q25",
+      "category": "multi_page_evidence",
+      "answerability": "answerable",
+      "query": "Which exam years are covered in our CE-IT 602 exam-papers document?",
+      "expected_source": [
+        "SRC-CT601-046"
+      ],
+      "expected_pages": {
+        "SRC-CT601-046": [
+          1,
+          4,
+          6,
+          8,
+          12,
+          13
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-a4a74eda6f3e76a8-p87-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 87,
+          "page_end": 87,
+          "score": 146.7267,
+          "matched_terms": [
+            "which",
+            "exam",
+            "covered",
+            "exam",
+            "document"
+          ],
+          "title": "[CT601-N] All.pdf p87",
+          "snippet": "SPOTLIGHT ON RDF 71IEEE INTERNET COMPUTING http://computer.org/internet/ NOVEMBER • DECEMBER 2000 ple, the property sw:hasHomepage has the domain sw:Project and a range rdfs:Resource. Using these def- initions, RDF data can be tested for co"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-e141686cdf4e9fe7-p08-07",
+          "source": "SRC-CT601-057",
+          "doc_id": "doc-e141686cdf4e9fe7",
+          "page_start": 8,
+          "page_end": 8,
+          "score": 120.8664,
+          "matched_terms": [
+            "which",
+            "covered"
+          ],
+          "title": "[CT601-N] artificial-intelligence-by-rich-and-knight.pdf p8",
+          "snippet": "Parts | and II should be covered in any basic course in Al. They provide the foundation for the advanced topics and applications that are presented in Part ILL, While the chapters in Parts | and [1 should be covered in order since they buil"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-c7543ae6fbea1f23-p02-02",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 2,
+          "page_end": 2,
+          "score": 92.8616,
+          "matched_terms": [
+            "document"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p2",
+          "snippet": "This document does not claim any originality and cannot be used as a substitute for prescribed textbooks. The information presented here is merely a collection by the committee members for their respective teaching assignments. Various sour"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-9de2dba4242da78e-p01-03",
+          "source": "SRC-CT601-046",
+          "doc_id": "doc-9de2dba4242da78e",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 76.6305,
+          "matched_terms": [
+            "which",
+            "ce",
+            "602"
+          ],
+          "title": "[CT601-N] AI_Final.pdf p1",
+          "snippet": "\\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602 I Semester : 6 : “Time : 10:30TO1:30 ! a “Max. Marks : 70 Instructions: 1) All questions "
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-c3a7b897e325725b-p71-03",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 71,
+          "page_end": 71,
+          "score": 75.2432,
+          "matched_terms": [
+            "which",
+            "covered",
+            "ce"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p71",
+          "snippet": "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence • The most basic meta-class is the class CLASS. • It represents the set of all classes. • All classes are instances of it, either directly or through one of its subclasses. • "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-057",
+        "SRC-CT601-046"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-046"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-046": [
+          1
+        ]
+      }
+    },
+    {
+      "question_id": "q26",
+      "category": "multi_page_evidence",
+      "answerability": "answerable",
+      "query": "Trace the book's hill-climbing material: from the basic definition through its variants to its known problems.",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          53,
+          54,
+          55,
+          56
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p22-04",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 203.7666,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "problems"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p22",
+          "snippet": "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the mountain or best solution to the problem. It terminates when it reaches a peak value where"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-9601789d00cf6004-p23-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 23,
+          "page_end": 23,
+          "score": 126.792,
+          "matched_terms": [
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p23",
+          "snippet": "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also another state which is higher than it. Global Maximum: Global maximum is the best possible s"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+          "source": "other_document",
+          "doc_id": "doc-4d5bc9885ba8e4d9",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 122.2448,
+          "matched_terms": [
+            "hill",
+            "climbing",
+            "problems"
+          ],
+          "title": "[CT601-N] AI(FAM)_Mid_Sem_Question_Bank.pdf p1",
+          "snippet": "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techniques and it’s characteristics by which to classify them into different categories and clas"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-edcfced148cb164c-p55-03",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 55,
+          "page_end": 55,
+          "score": 108.1262,
+          "matched_terms": [
+            "hill",
+            "climbing"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p55",
+          "snippet": "Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes. /bright It can be used for both OR and AND graph. Disadvantages: /bright Sometimes for unsolvable nodes, it can’t find the optima"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-6a4c7f17c5ebeee5-p02-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 2,
+          "page_end": 2,
+          "score": 89.4126,
+          "matched_terms": [
+            "book",
+            "material",
+            "basic",
+            "through",
+            "known"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p2",
+          "snippet": "Preface There is a beautiful programming language out there. It is called Prolog. Originally the language Prolog was created by Calmeraur it was popularized by famous books by Clocksin & Mellish and by Ivan Bratko and brought to the masses "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q27",
+      "category": "multi_page_evidence",
+      "answerability": "answerable",
+      "query": "Follow A* across the book: where is it introduced, what does the admissibility discussion say, and where does it reappear in game search?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          59,
+          61,
+          106,
+          108
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-f7d42788977e2983-p86-01",
+          "source": "other_document",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_start": 86,
+          "page_end": 86,
+          "score": 109.4385,
+          "matched_terms": [
+            "across"
+          ],
+          "title": "[CT601-N] Artificial Intelligence Notes.pdf p86",
+          "snippet": "86 Operations • An operation takes us from one state to another • Here are five possible operations: – boat takes 1 missionary across river (1m) – boat takes 1 cannibal across river (1c) – boat takes 2 missionaries across river (2m) – boat "
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-5465758a7dcf9482-p02-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 2,
+          "page_end": 2,
+          "score": 98.5447,
+          "matched_terms": [
+            "game",
+            "search"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p2",
+          "snippet": "Zero-Sum Game o Zero-sum games are adversarial search which involves pure competition. o In Zero-sum game each agent's gain or loss of utility is exactly balanced by the losses or gains of utility of another agent. o One player of the game "
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-5465758a7dcf9482-p01-04",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 88.7417,
+          "matched_terms": [
+            "follow",
+            "introduced",
+            "game",
+            "search"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p1",
+          "snippet": " Adversarial Search Adversarial search is a search, where we examine the problem which arises when we try to plan ahead of the world and other agents are planning against us. o In previous topics, we have studied the search strategies whic"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-9601789d00cf6004-p32-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 32,
+          "page_end": 32,
+          "score": 78.8732,
+          "matched_terms": [
+            "search"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p32",
+          "snippet": " A* Search Algorithm:  A* search is the most commonly known form of best  It uses heuristic function h(n), and cost to reach the node n from the start state g(n).  It has combined features of UCS and greedy best problem efficiently.  A"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-6a4c7f17c5ebeee5-p07-01",
+          "source": "other_document",
+          "doc_id": "doc-6a4c7f17c5ebeee5",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 75.4397,
+          "matched_terms": [
+            "follow",
+            "book"
+          ],
+          "title": "[CT601-N] VISUAL PROLOG_BeginnersGuide.pdf p7",
+          "snippet": "Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for short, is an Object-Oriented Programming Language (OOPL for short) that can be used to create programs that run under MsWindows. This "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q28",
+      "category": "multi_page_evidence",
+      "answerability": "answerable",
+      "query": "On which pages of the 2016-2019 exam document do local maximum / plateau / ridge appear?",
+      "expected_source": [
+        "SRC-CT601-046"
+      ],
+      "expected_pages": {
+        "SRC-CT601-046": [
+          6,
+          9,
+          10,
+          12
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-a4a74eda6f3e76a8-p87-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 87,
+          "page_end": 87,
+          "score": 144.4657,
+          "matched_terms": [
+            "which",
+            "pages",
+            "exam",
+            "document"
+          ],
+          "title": "[CT601-N] All.pdf p87",
+          "snippet": "SPOTLIGHT ON RDF 71IEEE INTERNET COMPUTING http://computer.org/internet/ NOVEMBER • DECEMBER 2000 ple, the property sw:hasHomepage has the domain sw:Project and a range rdfs:Resource. Using these def- initions, RDF data can be tested for co"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-c7543ae6fbea1f23-p40-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 40,
+          "page_end": 40,
+          "score": 116.3168,
+          "matched_terms": [
+            "which",
+            "local",
+            "maximum"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p40",
+          "snippet": "Local Search and Metaheuristics  Local search methods work by starting from some initial configuration (usually random) and making small changes to the configuration until a state is reached from which no better state can be achieved.  Hi"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-c3a7b897e325725b-p19-05",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 19,
+          "page_end": 19,
+          "score": 110.5744,
+          "matched_terms": [
+            "which",
+            "local",
+            "maximum",
+            "plateau",
+            "ridge"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p19",
+          "snippet": "• Hill Climbing has three well-known drawbacks: i. Local Maxima: a local maximum is a state that is better than all its neighbors but is not better than some other states further away. ii. Plateau: a plateau is a flat area of the search spa"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-9601789d00cf6004-p23-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 23,
+          "page_end": 23,
+          "score": 105.0187,
+          "matched_terms": [
+            "which",
+            "local",
+            "maximum",
+            "plateau"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p23",
+          "snippet": "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also another state which is higher than it. Global Maximum: Global maximum is the best possible s"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-c7543ae6fbea1f23-p41-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 41,
+          "page_end": 41,
+          "score": 100.2071,
+          "matched_terms": [
+            "local",
+            "maximum"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p41",
+          "snippet": " An exchanging heuristic moves from one state to another by exchanging one or more variables by giving them different values. We saw this in solving the eight-queens problem as heuristic repair.  A k-exchange is considered to be a method "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-046": []
+      }
+    },
+    {
+      "question_id": "q29",
+      "category": "unanswerable_corpus_gap",
+      "answerability": "unanswerable",
+      "query": "Explain the PEAS framework for characterizing agent task environments (Performance, Environment, Actuators, Sensors).",
+      "expected_source": [],
+      "expected_pages": {},
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-807f07e84820363a-p01-13",
+          "source": "other_document",
+          "doc_id": "doc-807f07e84820363a",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 303.7414,
+          "matched_terms": [
+            "peas",
+            "agent",
+            "environments",
+            "performance",
+            "environment",
+            "actuators",
+            "sensors"
+          ],
+          "title": "[CT601-N] Unit 2.pdf p1",
+          "snippet": "material prepared by: Prof. Pravina Parmar Unit 2 : Intelligent Agents PEAS Representation for an Agent, Agent Environments, Concept of Rational Agent, Structure of Intelligent agents, Types of Agents. An agent is anything that can be viewe"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-db2335d9dfd4667f-p06-01",
+          "source": "other_document",
+          "doc_id": "doc-db2335d9dfd4667f",
+          "page_start": 6,
+          "page_end": 6,
+          "score": 270.2842,
+          "matched_terms": [
+            "agent",
+            "environments",
+            "environment",
+            "sensors"
+          ],
+          "title": "[CT601-N] AI Unit-2.pdf p6",
+          "snippet": "1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the complete state of an environment at each point of time then it is a fully observable environment, else it is partially observable. o A fully observabl"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-db2335d9dfd4667f-p07-01",
+          "source": "other_document",
+          "doc_id": "doc-db2335d9dfd4667f",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 236.0432,
+          "matched_terms": [
+            "agent",
+            "environments",
+            "environment"
+          ],
+          "title": "[CT601-N] AI Unit-2.pdf p7",
+          "snippet": "o If the environment can change itself while an agent is deliberating then such environment is called a dynamic environment else it is called a static environment. o Static environments are easy to deal because an agent does not need to con"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-edcfced148cb164c-p131-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 131,
+          "page_end": 131,
+          "score": 193.0522,
+          "matched_terms": [
+            "agent",
+            "task",
+            "performance"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p131",
+          "snippet": "group of agents as a whole or increasing the domain knowledge of the group. It also includes increasing communication knowledge. An increase in communication knowledge can lead to an increase in performance by allowing the agents to communi"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {}
+    },
+    {
+      "question_id": "q30",
+      "category": "unanswerable_corpus_gap",
+      "answerability": "unanswerable",
+      "query": "Describe the four main agent types - simple reflex, goal-based, utility-based, and learning agents.",
+      "expected_source": [],
+      "expected_pages": {},
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-db2335d9dfd4667f-p01-02",
+          "source": "other_document",
+          "doc_id": "doc-db2335d9dfd4667f",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 373.0986,
+          "matched_terms": [
+            "agent",
+            "simple",
+            "reflex",
+            "goal",
+            "based",
+            "utility",
+            "based",
+            "learning",
+            "agents"
+          ],
+          "title": "[CT601-N] AI Unit-2.pdf p1",
+          "snippet": "1. Types of AI Agents Agents can be grouped into five classes based on their degree of perceived intelligence and capability. These are given below: o Simple Reflex Agent o Model-based reflex agent o Goal-based agents o Utility-based agent "
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-edcfced148cb164c-p131-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 131,
+          "page_end": 131,
+          "score": 335.7388,
+          "matched_terms": [
+            "agent",
+            "based",
+            "based",
+            "learning",
+            "agents"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p131",
+          "snippet": "group of agents as a whole or increasing the domain knowledge of the group. It also includes increasing communication knowledge. An increase in communication knowledge can lead to an increase in performance by allowing the agents to communi"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-807f07e84820363a-p07-05",
+          "source": "other_document",
+          "doc_id": "doc-807f07e84820363a",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 331.6082,
+          "matched_terms": [
+            "agent",
+            "simple",
+            "reflex",
+            "goal",
+            "based",
+            "utility",
+            "based",
+            "learning",
+            "agents"
+          ],
+          "title": "[CT601-N] Unit 2.pdf p7",
+          "snippet": " A Robotic agent has Cameras and infrared range finders which act as sensors and various motors acting as actuators.  Types of Agents: Agents can be grouped into five classes based on their degree of perceived intelligence and capability "
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-edcfced148cb164c-p11-02",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 11,
+          "page_end": 11,
+          "score": 294.696,
+          "matched_terms": [
+            "four",
+            "goal"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p11",
+          "snippet": "The control strategy is again not fully discussed but the AI program needs a structure to facilitate the search which is a characteristic of this type of program. Example: The water jug problem : There are two jugs called four and three ; f"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-807f07e84820363a-p07-06",
+          "source": "other_document",
+          "doc_id": "doc-807f07e84820363a",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 251.1711,
+          "matched_terms": [
+            "agent",
+            "simple",
+            "reflex",
+            "based",
+            "based",
+            "agents"
+          ],
+          "title": "[CT601-N] Unit 2.pdf p7",
+          "snippet": "Agents can be grouped into five classes based on their degree of perceived intelligence Based Reflex Agents Simple reflex agents reflex agents ignore the rest of the percept history and act only on the basis of Percept history is the histor"
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {}
+    },
+    {
+      "question_id": "q31",
+      "category": "unanswerable_corpus_gap",
+      "answerability": "unanswerable",
+      "query": "Explain the Wumpus world: its environment and how a logical agent deals with it.",
+      "expected_source": [],
+      "expected_pages": {},
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-b464bf193c2468a4-p45-01",
+          "source": "other_document",
+          "doc_id": "doc-b464bf193c2468a4",
+          "page_start": 45,
+          "page_end": 45,
+          "score": 334.7837,
+          "matched_terms": [
+            "wumpus",
+            "world",
+            "agent"
+          ],
+          "title": "[CT601-N] UNIT 5 p45",
+          "snippet": "UNIT 5 Knowledge and Reasoning Que: What is the Wumpus World in Artificial intelligence. Explain it. Ans: 1. Wumpus world Introduction: The Wumpus world is a simple world example to illustrate the worth of a knowledge-based agent and to rep"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-b464bf193c2468a4-p48-01",
+          "source": "other_document",
+          "doc_id": "doc-b464bf193c2468a4",
+          "page_start": 48,
+          "page_end": 48,
+          "score": 289.0783,
+          "matched_terms": [
+            "wumpus",
+            "world",
+            "environment",
+            "logical",
+            "agent"
+          ],
+          "title": "[CT601-N] AI_Extra Remaining Topics .pdf p48",
+          "snippet": "The Wumpus world Properties: o Partially observable: The Wumpus world is partially observable because the agent can only perceive the close environment such as an adjacent room. o Deterministic: It is deterministic, as the result and outcom"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-db2335d9dfd4667f-p06-01",
+          "source": "other_document",
+          "doc_id": "doc-db2335d9dfd4667f",
+          "page_start": 6,
+          "page_end": 6,
+          "score": 245.9008,
+          "matched_terms": [
+            "world",
+            "environment",
+            "agent"
+          ],
+          "title": "[CT601-N] AI Unit-2.pdf p6",
+          "snippet": "1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the complete state of an environment at each point of time then it is a fully observable environment, else it is partially observable. o A fully observabl"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-db2335d9dfd4667f-p07-01",
+          "source": "other_document",
+          "doc_id": "doc-db2335d9dfd4667f",
+          "page_start": 7,
+          "page_end": 7,
+          "score": 232.6441,
+          "matched_terms": [
+            "world",
+            "environment",
+            "agent"
+          ],
+          "title": "[CT601-N] AI Unit-2.pdf p7",
+          "snippet": "o If the environment can change itself while an agent is deliberating then such environment is called a dynamic environment else it is called a static environment. o Static environments are easy to deal because an agent does not need to con"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {}
+    },
+    {
+      "question_id": "q32",
+      "category": "unanswerable_corpus_gap",
+      "answerability": "unanswerable",
+      "query": "Explain backpropagation in neural networks.",
+      "expected_source": [],
+      "expected_pages": {},
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-edcfced148cb164c-p138-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 138,
+          "page_end": 138,
+          "score": 246.823,
+          "matched_terms": [
+            "neural",
+            "networks"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p138",
+          "snippet": "FEATURES OF ARTIFICIAL NETWORK (ANN) Artificial neural networks may by physical devices or simulated on conventional computers. From a practical point of view, an ANN is just a parallel computational system consisting of many simple process"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-c3a7b897e325725b-p115-03",
+          "source": "other_document",
+          "doc_id": "doc-c3a7b897e325725b",
+          "page_start": 115,
+          "page_end": 115,
+          "score": 169.9594,
+          "matched_terms": [
+            "neural",
+            "networks"
+          ],
+          "title": "[CT601-N] AI_darshan.pdf p115",
+          "snippet": "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence o Electronic noses have several potential applications in telemedicine. o The electronic nose would identify odors in the remote surgical environment. o These identified odors"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-edcfced148cb164c-p140-01",
+          "source": "other_document",
+          "doc_id": "doc-edcfced148cb164c",
+          "page_start": 140,
+          "page_end": 140,
+          "score": 142.3668,
+          "matched_terms": [
+            "neural",
+            "networks"
+          ],
+          "title": "[CT601-N] lecture1423725949.pdf p140",
+          "snippet": "Figure A multilayer neural network Any multilayer system with fixed weights that has a linear activation function is equivalent to a single layer linear system, for example, the case of a two layer system. The input vector to the first laye"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-c7543ae6fbea1f23-p12-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 125.0921,
+          "matched_terms": [
+            "neural",
+            "networks"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p12",
+          "snippet": " Our brains (which give rise to our intelligence) are made up of tens of billions of neurons, each connected to hundreds or thousands of other neurons.  Each neuron is a simple processing device (e.g. just firing or not firing depending o"
+        }
+      ],
+      "n_rows": 4,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {}
+    },
+    {
+      "question_id": "q33",
+      "category": "comparison",
+      "answerability": "answerable",
+      "query": "In the book's 'simple' problem examples (Fig. 2.8), how do the traveling salesman and tic-tac-toe examples differ?",
+      "expected_source": [
+        "SRC-CT601-057"
+      ],
+      "expected_pages": {
+        "SRC-CT601-057": [
+          38
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-c7543ae6fbea1f23-p41-01",
+          "source": "other_document",
+          "doc_id": "doc-c7543ae6fbea1f23",
+          "page_start": 41,
+          "page_end": 41,
+          "score": 131.0916,
+          "matched_terms": [
+            "problem",
+            "traveling",
+            "salesman"
+          ],
+          "title": "[CT601-N] lecture1428643004.pdf p41",
+          "snippet": " An exchanging heuristic moves from one state to another by exchanging one or more variables by giving them different values. We saw this in solving the eight-queens problem as heuristic repair.  A k-exchange is considered to be a method "
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-a4a74eda6f3e76a8-p112-01",
+          "source": "other_document",
+          "doc_id": "doc-a4a74eda6f3e76a8",
+          "page_start": 112,
+          "page_end": 112,
+          "score": 116.451,
+          "matched_terms": [
+            "simple",
+            "tic",
+            "tac",
+            "toe"
+          ],
+          "title": "[CT601-N] All.pdf p112",
+          "snippet": "Advantages of FLSsAdvantages of FLSs Mathematical concepts within fuzzy reasoning are very simple.Mathematical concepts within fuzzy reasoning are very simple. You can modify a FLS by just adding or deleting rules due to flexibility of fuzz"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-f7d42788977e2983-p47-01",
+          "source": "other_document",
+          "doc_id": "doc-f7d42788977e2983",
+          "page_start": 47,
+          "page_end": 47,
+          "score": 113.2366,
+          "matched_terms": [
+            "problem",
+            "traveling",
+            "salesman",
+            "tic",
+            "tac",
+            "toe"
+          ],
+          "title": "[CT601-N] Artificial Intelligence Notes.pdf p47",
+          "snippet": "47 Examples of AI problems 1. Tic-Tac toe 2. Water jug problem 3. 8-puzzle problem 4. 8-queen problem 5. Chess problem 6. Missionaries and cannibals problem 7. Tower of Hanoi problem 8. Traveling salesman problem 9. Magic square 10. Languag"
+        },
+        {
+          "rank": 4,
+          "note_id": "ch-5465758a7dcf9482-p01-04",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 1,
+          "page_end": 1,
+          "score": 102.868,
+          "matched_terms": [
+            "problem",
+            "tic",
+            "tac",
+            "toe"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p1",
+          "snippet": " Adversarial Search Adversarial search is a search, where we examine the problem which arises when we try to plan ahead of the world and other agents are planning against us. o In previous topics, we have studied the search strategies whic"
+        },
+        {
+          "rank": 5,
+          "note_id": "ch-5465758a7dcf9482-p02-02",
+          "source": "other_document",
+          "doc_id": "doc-5465758a7dcf9482",
+          "page_start": 2,
+          "page_end": 2,
+          "score": 99.6729,
+          "matched_terms": [
+            "problem",
+            "tic",
+            "tac",
+            "toe"
+          ],
+          "title": "[CT601-N] Unit 4.pdf p2",
+          "snippet": "Zero-Sum Game o Zero-sum games are adversarial search which involves pure competition. o In Zero-sum game each agent's gain or loss of utility is exactly balanced by the losses or gains of utility of another agent. o One player of the game "
+        }
+      ],
+      "n_rows": 5,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [],
+      "expected_source_in_top": [],
+      "expected_pages_hit": {
+        "SRC-CT601-057": []
+      }
+    },
+    {
+      "question_id": "q34",
+      "category": "comparison",
+      "answerability": "answerable",
+      "query": "The admissibility question - 'What do you mean by admissibility of an algorithm? Is A* admissible? When?' - in which KSV exam papers does it recur?",
+      "expected_source": [
+        "SRC-CT601-046"
+      ],
+      "expected_pages": {
+        "SRC-CT601-046": [
+          4,
+          6,
+          12
+        ]
+      },
+      "rows": [
+        {
+          "rank": 1,
+          "note_id": "ch-9601789d00cf6004-p34-03",
+          "source": "other_document",
+          "doc_id": "doc-9601789d00cf6004",
+          "page_start": 34,
+          "page_end": 34,
+          "score": 134.159,
+          "matched_terms": [
+            "algorithm",
+            "admissible",
+            "which"
+          ],
+          "title": "[CT601-N] Unit 3.pdf p34",
+          "snippet": "o Initialization: {(S, 5)} o Iteration1: {(S--> A, 4), (S-->G, 10)} o Iteration2: {(S--> A-->C, 4), (S--> A-->B, 7), (S-->G, 10)} o Iteration3: {(S--> A-->C--->G, 6), (S--> A-->C--->D, 11), (S--> A-->B, 7), (S-->G, 10)} o Iteration 4 will g"
+        },
+        {
+          "rank": 2,
+          "note_id": "ch-9de2dba4242da78e-p12-10",
+          "source": "SRC-CT601-046",
+          "doc_id": "doc-9de2dba4242da78e",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 110.1767,
+          "matched_terms": [
+            "admissibility",
+            "mean",
+            "admissibility",
+            "algorithm",
+            "admissible"
+          ],
+          "title": "[CT601-N] AI_Final.pdf p12",
+          "snippet": "(A) Explain depth first search (DFS) and breadth first search (BFS) with suitable [5] examples. Why is ‘depth limited search’ necessary in DFS? (B) Explain AO* algorithm. [5] OR (A) Explain simulated annealing algorithm a (B) i. | What do y"
+        },
+        {
+          "rank": 3,
+          "note_id": "ch-9de2dba4242da78e-p06-21",
+          "source": "SRC-CT601-046",
+          "doc_id": "doc-9de2dba4242da78e",
+          "page_start": 6,
+          "page_end": 6,
+          "score": 101.5079,
+          "matched_terms": [
+            "admissibility",
+            "mean",
+            "admissibility",
+            "algorithm",
+            "admissible"
+          ],
+          "title": "[CT601-N] AI_Final.pdf p6",
+          "snippet": "OR Explain AND-OR graphs. What do you mean by admissibility of an algorithm? Is A* algorithm an admissible one? When?"
+        }
+      ],
+      "n_rows": 3,
+      "top1_source": "other_document",
+      "ours_sources_in_top": [
+        "SRC-CT601-046",
+        "SRC-CT601-046"
+      ],
+      "expected_source_in_top": [
+        "SRC-CT601-046"
+      ],
+      "expected_pages_hit": {
+        "SRC-CT601-046": [
+          6,
+          12
+        ]
+      }
+    }
+  ]
+}

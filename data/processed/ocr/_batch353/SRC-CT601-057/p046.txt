@@ -1,0 +1,53 @@
+Problems, Problem Spaces, and Search 45
+
+Depending on how the operators are chosen, the $-Puzzle and the blocks world problem can also be considered
+partially commutative.
+
+Both types of partially commutative production systems are significant from an implementation point of
+view because they tend to lead to many duplications of individual states during the search process, This is
+discussed further in Section 2.5.
+
+Production systems that are not partially commutative are useful for many problems in which irreversible
+changes occur. For example, consider the problem of determining a process to produce a desired chemical
+compound. The operators available include such things as “Add chemical x to the pot” or “Change the
+temperature to f degrees.” These operators may cause irreversible changes to the potion being brewed. The
+order tn which they are performed can be very important in determining the final output. It is possible that if
+x15 added to y, a stable compound will be formed, so later addition of z will have no effect; if z 1s added to y,
+however, a different stable compound may be formed, so later addition of x will have no effect. Nonpartially
+commutative production systems are less likely to produce the same node many times in the search process.
+When dealing with ones that describe irreversible processes, it is particularly important to make correct
+decisions the first time, although if the universe is predictable, planning can be used to make that less important,
+
+2.9 ISSUES IN THE DESIGN OF SEARCH PROGRAMS
+
+Every search process can be viewed as a traversal of a tree structure in which each node represents a problem
+state and each are represents a relationship between the states represented by the nodes it connects. For
+example, Fig. 2.18 shows part of a search tree for a water jug problem. The ares have not been labeled in the
+Fig.. but they correspond to particular water-pouring operations. The search process must find a path or paths
+through the tree that connect an initial state with one or more final states. The tree that must be searched could,
+in principle, be constructed in its entirety from the rules that define allowable moves in the problem space.
+But, in practice, most of it never is. It ts too large and most
+of it need never be explored. Instead of first building the
+tree explicitly and then searching it, most search programs
+represent the tree implicitly in the rules and generate
+explicitly only those parts that they decide to explore,
+Throughout our discussion of search methods, it is
+important to keep in mind this distinction between implicit
+actually constructed by the search program.
+
+In the next chapter, we present a family of general-purpose search techniques. But before doing so we need
+to mention some important issues that arise in all of them:
+
+@ The direction in which to conduct the search (fonwand versus backward reasoning). We can search forward
+through the state space from the start state to a goal state, or we can search backward from the goal.
+
+* How to select applicable rules (marching). Production systems typically spend most of their time looking
+for rules to apply, so it is critical to have efficient procedures for matching rules against states.
+
+* How to represent cach node of the search process (the knowledge representation problem and the
+frame problem). For problems like chess, a node can be fully represented by a simple array. In more
+complex problem solving, however, it is inefficient and/or impossible to represent all of the facts in the
+world and to determine all of the side effects an action may have.
+
+We discuss the knowledge representation and frame problems further in Chapter 4. We investigate matching
+and forward versus backward reasoning when we returm to production systems in Chapter 4,

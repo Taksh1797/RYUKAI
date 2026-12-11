@@ -1,0 +1,73 @@
+Symbolic Reasoning Under Uncertainty 165
+
+have a contradiction if we do not have at least one murder suspect. Thus a contradiction might have the
+
+justification shown in Fig. 7.10, where the node Orher Suspects means that there are suspects other than
+
+Abbott, Babbitt, and Cabot. This is one way of explicitly representing an instance of the closed world
+
+assumption. Later, if we discover a long-lost relative, this will provide a valid justification for Other Suspects.
+
+But for now, it has none and must be labeled OUT. Fortunately, even though Abbott and Babbitt are not
+
+suspects, Suspect Cabot 1s labeled [N, invalidating the justification for the contradiction. While the contradiction
+
+is labeled OUT, there is no contradiction to resolve.
+Now we learn that Cabot was seen on
+
+television attending the ski tournament. Adding
+
+this to the dependency network first illustrates
+
+the fact that nodes can have more than one + =
+
+justification as shown in Fig. 7.11. Not only does
+
+Cabot say he was at the ski slopes, but he was Beneficiary Cabot [IN] Alibi Cabot [IN] |
+
+seen there on television, and we have no reason
+
+to believe that this was an elaborate forgery. This | .
+
+new valid justification of Alibi Cabot causes it Tells Truth Cabot [IN]
+to he labeled IN (which also causes Tells Truth ;
+
+Cabot to come IN). This change in state
+propagates to Suspect Cabot, which goes OUT,
+Now we have a problem.
+
+The justification for the contradiction is now
+valid and the contradiction is IN. The job of the
+TMS at this point is to determine how the contradiction can be made OUT again. In a ‘TMS network, a node
+can be made OUT by causing all of its justifications to become invalid. Monotonic justifications cannot be
+made invalid without retracting explicit assertions that have been made to the network. Nonmonotonic
+justifications can, however, be invalidated by asserting some fact whose absence is required by the justification.
+We call assertions with nonmonotonic justifications assumptions. An assumption can be retracted by making
+IN some element of its justification’s OUT-list (or recursively in some element of the OUT-list of the justification
+of some element in its IN-list). Unfortunately, there may be many such assumptions in a large dependency
+network. Fortunately, the network gives us a way to identify those that are relevant to the contradiction at
+hand. Dependency-directed backtracking algorithms, of the sort we described in Section 7.5.1, can use the
+dependency links to determine an AND/OR tree of assumptions that might be retracted and ways to retract
+them by justifying other beliefs.
+
+In Fig. 7.10, we see that the contradiction itself is an assumption whenever its justification is valid, We
+might retract it by believing there were other suspects or by finding a way to believe again that either Abbott,
+Babbitt, or Cabot was a suspect. Each of the last three could be believed if we disbelieved their alibis, which
+in tum are assumptions. So if we believed that the hotel register was a forgery, that Babbitt's brother-in-law
+lied, or that the television pictures were faked, we would have a suspect again and the contradiction would go
+back OUT. So there are four things we might believe to resolve the contradiction. That is as far as DDB will
+take us. It reports there is an OR tree with four nodes, What should we do?
+
+A TMS has no answer for this question. Early TMSs picked an answer at random. More recent architectures
+take the more reasonable position that this choice was a problem for the same problem-solving agent that
+created the dependencies in the first place. But suppose we do pick one. Suppose. in particular, that we choose
+to believe that Babbitt’s brother-in-law lied. What should be the justification for that belief? If we believe it
+just because not believing it leads to a contradiction, then we should install a justification that should be valid
+only as long as it needs to be. If later we find another way that the contradiction can be labeled OUT, we will
+not want to continue in our abductive belief.
+
+Suspect Cabot [OUT]
+
+“t seen[IN] = TV Forgery (OUT)
+
+Fig. 7.11 A Second Justification

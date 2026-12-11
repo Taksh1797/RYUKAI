@@ -1,0 +1,48 @@
+Natural Language Processing 299
+(CONSTITUENT: [CAT: DET
+LEX: (1}]
+CONSTITUENTS: (CAT: N
+LEX: {2}
+NUMBER: [3}]
+BUILD: [NP:|[DET: [1 }
+HEAD: {2}
+NUMBER: {3)]]]
+
+This rule should be read as follows: Two constituents, described in the subgraphs labeled CONSTITUENT
+and CONSTITUENTS, are to be combined, The first must be of CAT DET, We do not care what its lexical
+entry 1s, but whatever itis will be bound to the label {1}. The second constituent must be of CAT N, Its lexical
+entry will be bound to the label {2}, and its number will be bound to the label {3}. The result of combining
+these two constituents is described in the subgraph labeled BUILD. This result will be a graph corresponding
+to an NP with three attributes: DET, HEAD, and NUMBER. The values for all these attnibutes are to be taken
+from the appropriate pieces of the graphs that are being combined by the nule.
+
+Now we need to define a unification operator that can be applied to the graphs we have just described. It
+will be very similar to logical unification. Two graphs unify if, recursively, all their subgraphs unify. The
+result of a successful unification is a graph that is composed of the union of the subgraphs of the two inputs,
+with all bindings made as indicated, This process bottoms out when a subgraph is not an attibute-value pair
+bul is just a value for an attribute. At thal point, we must define what it means for two values to unify. Identical
+values unify. Anything unifies with a variable (a label with no attached structure) and produces a binding for
+the label. The simplest thing to do Is then to say that any other situation results in failure, But it may be useful
+to be more flexible. So some systems allow a value to match with a more general one (e.g., PROPER-NOUN
+matches NOUN). Others allow values that are disjunctions [e.¢., (MASCULINE \y FEMININE)], in which
+case unification succeeds whenever the intersection of the two values is not empty.
+
+There is one other important difference between logical unification and graph unification. The inputs to
+logical unification are treated as logical formulas. Order matters, since, for example, f(e(a), /(b)) is a different
+formula than f(A(), e(a)). The inputs to graph unification, on the other hand, must be treated as sets, since the
+order in which attribute-value pairs are stated does not matter. For example, if a rule describes a constituent as
+
+(CAT: DET
+LEX: (1}]
+
+we want lo be able lo match a constituent such as
+
+| LEX: the
+CAT: DET]
+
+Algorithm: Graph-Unify
+I. Ifeither G, or G, is an attribute that is not itself an attribute-value pair then:
+fa) lithe attributes conflict (as defined above), then fail.
+(b) [f either is a variable, then bind it to the value of the other and return that value,
+(c) Otherwise, return the most general value that is consistent with both the original values. Specifically,
+if disjunction is allowed, then returm the inter section of the values.

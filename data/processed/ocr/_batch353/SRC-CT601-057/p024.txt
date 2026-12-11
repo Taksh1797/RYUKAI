@@ -1,0 +1,56 @@
+What is Artificial Intelligence? 15
+
+InputQuestion The input question in character form.
+StructQuestion A structured representation of the content of the user's question. The structure ts the
+same as the one used to represent the content of the input text.
+
+The Algorithm
+
+Convert the InputText into structured form using the knowledge contained in EnglishKnow. This may require
+considering several different potential structures, for a variety of reasons, including the fact that English
+words can be ambiguous, English grammatical structures can be ambiguous, and pronouns may have several
+possible antecedents. Then, to answer a question, do the following:
+
+1, Convert the question to structured form, again using the knowledge contained in EnglishKnow. Use
+some special marker in the structure to indicate the part of the structure that should be returned as the
+answer. This marker will often correspond to the occurrence of a question word (like “who" or “what")
+in the sentence. The exact way in which this marking gets done depends on the form chosen for
+representing Structured Text. If a slot-and-fller structure, such as ours, is used, a special marker can be
+placed in one or more slots. If a logical system is used, however, markers will appear as variables in the
+logical formulas that represent the question.
+
+2. Match this structured form against StructuredText.
+
+3, Retum as the answer those parts of the text thal match the requested segment of the question,
+
+Examples
+Ql: This question ts answered straightforwardly with, “a new coat’.
+Q2: This one also is answered successfully with, “a red coat”.
+Q3: This one, though, cannot be answered, since there is no direct response to it in the text.
+
+Comments
+
+This approach is substantially more meaning (knowledge)-based than that of the first program and so is more
+effective. It can answer most questions to which replies are contained in the text, and it is much less brittle
+than the first program with respect to the exact forms of the text and the questions. As we expect, based on our
+experience with the pattern recognition and tic-lac-toe programs, the price we pay for this increased flexibility
+is time spent searching the various knowledge bases (1.c., EnglishKnow, StructuredText).
+
+One word of warning is appropriate here. The problem of producing a knowledge base for English that is
+powerful enough to handle a wide range of English inputs is very difficult. It is discussed at greater length in
+Chapter 15. In addition, it is now recognized that knowledge of English alone is not adequate in general to
+enable a program to build the kind of structured representation shown here. Additional knowledge about the
+world with which the text deals is often required to support lexical and syntactic disambiguation and the
+correct assignment of antecedents to pronouns, among other things. For example, in the text
+
+Mary walked up to the salesperson. She asked where the tov department was.
+
+it is not possible to determine what the word “she” refers to without knowledge about the roles of customers
+and sales people in stores, To see this, contrast the correct antecedent of ‘she in that text with the correct
+antecedent for the first occurrence of “she” in the following example:
+
+Mary walked up to the sales person, She asked her if she weeded any help.
+
+In the simple case illustrated in our coat-buying example, it is possible to derive correct answers to our first
+two questions without any additional knowledge about stores or coats, and the fact that some such additional
+information may be necessary to support question answering has already been illustrated by the failure of this

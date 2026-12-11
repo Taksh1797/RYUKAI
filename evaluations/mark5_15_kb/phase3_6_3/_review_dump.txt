@@ -1,0 +1,326 @@
+=== q01 mode B (direct_factual, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p02-06 SRC-CT601-057    p2 sc=88.5664  "ISBN-13: 978-0-07-008770-5 ISBN-10: 0-07-008770-9"
+  [B2O] ch-e141686cdf4e9fe7-p08-02 SRC-CT601-057    p8 sc=54.1852  "In the years since the first edition of this book appeared, Artificial Intelligence (AI) has grown from a small- scale laboratory science into a techn"
+  [B3O] ch-9de2dba4242da78e-p06-17 SRC-CT601-046    p6 sc=19.804  "(All Compulsory) What is State space search? Explain the types of search strategies. Discuss the AI Problem Characteristics in detail. Solve Travellin"
+  [B4O] ch-9de2dba4242da78e-p12-12 SRC-CT601-046    p12 sc=19.804  "(B) Solve The following Crypt arithmetic problem: [5] CROSS +ROADS DANGER OR (A) Define AI? Explain the characteristics of AI problem. [5]"
+=== q02 mode B (direct_factual, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p67-07 SRC-CT601-057    p67 sc=51.156  "Many problems in Al can be viewed as problems of constrainr satisfaction in which the goal is to discover some problem state that satisfies a given se"
+  [B2O] ch-9de2dba4242da78e-p04-03 SRC-CT601-046    p4 sc=51.1338  "2 Use of scientific calculator is permitted. 3 All questions are Compulsory. 4 Indicate clearly, the options you attempt along with its respective que"
+  [B3O] ch-e141686cdf4e9fe7-p09-03 SRC-CT601-057    p9 sc=36.0926  "Since the ultimate goal of Al is the construction of programs that solve hard problems, no study of Al is complete without some experience writing pro"
+=== q03 mode B (direct_factual, answerable)
+  [B1O] ch-a1ad598f66c898d0-p01-05 SRC-CT601-052    p1 sc=98.2476  "SUBJECT CODE: CT 601-N SUBJECT NAME: Artificial Intelligence"
+  [B2O] ch-9de2dba4242da78e-p06-02 SRC-CT601-046    p6 sc=80.952  "SUBJECT CODE: CE/ IT 602 SUBJECT NAME: Artificial Intelligence"
+  [B3O] ch-9de2dba4242da78e-p08-02 SRC-CT601-046    p8 sc=80.952  "Subject Code:-CE — IT - 602 Subject Name:- Artificial Intelligence Date: - 21/10/2016 Time:- 02:00 pm — 05:00 pm Total Marks:- 70"
+  [B4O] ch-fd9bdd1401a77d94-p01-03 SRC-CT601-047    p1 sc=80.952  "Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time : 10 AM to 11.30 AM Max. Marks : 30"
+=== q04 mode B (direct_factual, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p30-05 SRC-CT601-057    p30 sc=90.5664  "Since 1969, there has been a major Al conference, the International Joint Conference on Artificial Intelligence (UCAI), held every two years. The proc"
+  [B2O] ch-a1ad598f66c898d0-p01-06 SRC-CT601-052    p1 sc=44.733  "DATE: 09/04/2022 | TIME: 12:30 pm to 3:30 pm TOTAL MARKS: 70"
+  [B3O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=30.0071  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B4O] ch-9de2dba4242da78e-p04-02 SRC-CT601-046    p4 sc=27.4374  "DATE: £3/4)16 TIME: 10.80 AM to 140 PM - TOTAL MARKS: 70 Instructions: © a 1 Answer each section in separate answer sheet."
+=== q05 mode B (direct_factual, answerable)
+  [B1O] ch-fd9bdd1401a77d94-p01-03 SRC-CT601-047    p1 sc=114.2712  "Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time : 10 AM to 11.30 AM Max. Marks : 30"
+  [B2O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=111.5191  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B3O] ch-e141686cdf4e9fe7-p57-09 SRC-CT601-057    p57 sc=62.6259  "Ateach step of the best-first search process, we select the most promising of the nodes we have generated so far. This is done by applying an appropri"
+  [B4O] ch-fd9bdd1401a77d94-p01-02 SRC-CT601-047    p1 sc=59.0442  "B.E. Semester-VI MID-SEM EXAMINATION"
+  [B5O] ch-e141686cdf4e9fe7-p12-06 SRC-CT601-057    p12 sc=53.0604  "What exactly is artificial intelligence? Although most attempts to define complex and widely used terms precisely are exercises in futility, it is use"
+=== q06 mode B (definition_terminology, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p53-03 SRC-CT601-057    p53 sc=87.1822  "Hill climbing ts a variant of generate-and-test in which feedback from the test procedure is used to help the generator decide which direction to move"
+  [B2O] ch-e141686cdf4e9fe7-p55-02 SRC-CT601-057    p55 sc=56.5346  "Even with these first-aid measures, hill climbing is not always very effective. It is particularly unsuited to problems where the value of the heurist"
+  [B3O] ch-a1ad598f66c898d0-p01-22 SRC-CT601-052    p1 sc=42.401  "(B) What is Hill Climbing? Explain Simple Hill Climbing and Steepest-Ascent Hill Climbing."
+=== q07 mode B (definition_terminology, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p55-07 SRC-CT601-057    p55 sc=100.7771  "Using this function, the goal state has a score of 8. The initial state has a score of 4 (since it gets one point added for blocks C, D, E, F, G, and"
+  [B2O] ch-e141686cdf4e9fe7-p55-02 SRC-CT601-057    p55 sc=88.7554  "Even with these first-aid measures, hill climbing is not always very effective. It is particularly unsuited to problems where the value of the heurist"
+  [B3O] ch-a1ad598f66c898d0-p01-22 SRC-CT601-052    p1 sc=42.401  "(B) What is Hill Climbing? Explain Simple Hill Climbing and Steepest-Ascent Hill Climbing."
+=== q08 mode B (definition_terminology, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p56-10 SRC-CT601-057    p56 sc=61.4097  "The rate at which the system is cooled 1s called the annealing schedule. Physical annealing processes are very sensitive to the annealing schedule. [f"
+  [B2O] ch-e141686cdf4e9fe7-p57-03 SRC-CT601-057    p57 sc=60.5162  "Experiments that have been done with simulated annealing on a variety of problems suggest that the best way to select an annealing schedule is by tryi"
+=== q09 mode B (definition_terminology, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p103-07 SRC-CT601-057    p103 sc=72.7463  "In some sense, everything we write in any representational system is a constraint on the world models or problem solutions that we want our program to"
+  [B2O] ch-e141686cdf4e9fe7-p68-04 SRC-CT601-057    p68 sc=57.6726  "The first step, propagation, arises from the fact that there are usually dependencies among the constraints. These dependencies occur because many con"
+=== q10 mode B (definition_terminology, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p54-04 SRC-CT601-057    p54 sc=112.111  "A useful variation on simple hill climbing considers all the moves from the current state and selects the best one as the next state. This method is c"
+  [B2O] ch-e141686cdf4e9fe7-p54-07 SRC-CT601-057    p54 sc=101.4452  "To apply steepest-ascent hill climbing to the colored blocks problem, we must consider all perturbations of the initial state and choose the best. For"
+  [B3O] ch-a1ad598f66c898d0-p01-22 SRC-CT601-052    p1 sc=71.9231  "(B) What is Hill Climbing? Explain Simple Hill Climbing and Steepest-Ascent Hill Climbing."
+=== q11 mode B (conceptual_explanation, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p61-05 SRC-CT601-057    p61 sc=99.6205  "Now consider the situation shown in Fig. 3.5. Again we expand B on the first step. On the second step we again expand E. At the next step we expand F,"
+  [B2O] ch-e141686cdf4e9fe7-p30-02 SRC-CT601-057    p30 sc=42.0133  "The history of research in artificial intelligence is a fascinating story, related by Pamela McCordiick [1979] in her book Machines Who Think. Because"
+=== q12 mode B (conceptual_explanation, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p54-07 SRC-CT601-057    p54 sc=143.8461  "To apply steepest-ascent hill climbing to the colored blocks problem, we must consider all perturbations of the initial state and choose the best. For"
+  [B2O] ch-a1ad598f66c898d0-p01-22 SRC-CT601-052    p1 sc=120.1387  "(B) What is Hill Climbing? Explain Simple Hill Climbing and Steepest-Ascent Hill Climbing."
+  [B3O] ch-e141686cdf4e9fe7-p57-11 SRC-CT601-057    p57 sc=114.324  "Notice that this procedure is very similar to the procedure for steepest-ascent hill climbing, with two exceptions. In hill climbing, one move is sele"
+=== q13 mode B (conceptual_explanation, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p80-07 SRC-CT601-057    p80 sc=82.0699  "Do not be put off by the confusion in terminology here. There is so much flexibility in the way that this (and the other structures described in this"
+  [B2O] ch-9de2dba4242da78e-p11-03 SRC-CT601-046    p11 sc=45.5813  "(B) What is fuzzy logic? How it is used for decision making under uncertainity? [5] (C) Explain the different approaches to knowledge representation."
+  [B3O] ch-e141686cdf4e9fe7-p108-09 SRC-CT601-057    p108 sc=44.2832  "In this chapter we have discussec search-based techniques for game playing. We discussed the basic minimax algorithm and then introduced a senes of re"
+=== q14 mode B (conceptual_explanation, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p103-07 SRC-CT601-057    p103 sc=116.7259  "In some sense, everything we write in any representational system is a constraint on the world models or problem solutions that we want our program to"
+  [B2O] ch-e141686cdf4e9fe7-p69-04 SRC-CT601-057    p69 sc=58.4601  "may not be required. For example, the Waltz algorithm for propagating line labels in a picture, which is described in Chapter 14, is a version\of this"
+=== q15 mode B (conceptual_explanation, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p44-12 SRC-CT601-057    p44 sc=57.4694  "The answer to the first question is yes. Consider the following definitions of classes of production systems. A monotonic production system is a produ"
+  [B2O] ch-e141686cdf4e9fe7-p09-03 SRC-CT601-057    p9 sc=53.9968  "Since the ultimate goal of Al is the construction of programs that solve hard problems, no study of Al is complete without some experience writing pro"
+=== q16 mode B (comparison, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p87-08 SRC-CT601-057    p87 sc=57.1237  "If we want to match a single condition against a single element in a state description, then the unification procedure of Section 5.4.4 will suffice."
+  [B2O] ch-9de2dba4242da78e-p05-15 SRC-CT601-046    p5 sc=47.7298  "(i) Translate the above sentences-into formulas in Predicate logic (ii) Prove using resolution that “Steve does not play Chess” Define Logical agents."
+  [B3O] ch-9de2dba4242da78e-p07-20 SRC-CT601-046    p7 sc=39.0451  "Explain the Forward and Backward Chaining."
+  [B4O] ch-e141686cdf4e9fe7-p30-04 SRC-CT601-057    p30 sc=36.1571  "The major journal of Al research ts called simply Artificial Intelligence. In addition, Cognitive Science is devoted to papers dealing with the overla"
+  [B5O] ch-a1ad598f66c898d0-p02-13 SRC-CT601-052    p2 sc=35.4164  "Compare Forward versus Backward Reasoning. Explain how Prolog uses backward reasoning to reach a solution"
+=== q17 mode B (cross_source, answerable)
+  [B1O] ch-fd9bdd1401a77d94-p01-02 SRC-CT601-047    p1 sc=69.8501  "B.E. Semester-VI MID-SEM EXAMINATION"
+  [B2O] ch-fd9bdd1401a77d94-p01-03 SRC-CT601-047    p1 sc=44.2832  "Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time : 10 AM to 11.30 AM Max. Marks : 30"
+  [B3O] ch-e141686cdf4e9fe7-p49-02 SRC-CT601-057    p49 sc=41.3945  "SEND DONALD CROSS +MORE +GERALD +ROADS MONEY ROBERT DANGER"
+  [B4O] ch-e141686cdf4e9fe7-p69-06 SRC-CT601-057    p69 sc=41.3945  "satisfied. Problem: SEND + MORE MONEY Initial State:"
+=== q18 mode B (cross_source, answerable)
+  [B1O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=88.5664  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B2O] ch-fd9bdd1401a77d94-p01-02 SRC-CT601-047    p1 sc=69.8501  "B.E. Semester-VI MID-SEM EXAMINATION"
+  [B3O] ch-e141686cdf4e9fe7-p85-02 SRC-CT601-057    p85 sc=44.2832  "2, If the initial predicate symbols in £1 and £2 are not identical, then retum (FAIL). li LI and £2 have a different number of arguments, then return"
+  [B4O] ch-e141686cdf4e9fe7-p30-04 SRC-CT601-057    p30 sc=36.1571  "The major journal of Al research ts called simply Artificial Intelligence. In addition, Cognitive Science is devoted to papers dealing with the overla"
+=== q19 mode B (cross_source, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p118-04 SRC-CT601-057    p118 sc=111.9407  "ATN grammars have substantial procedural components, The grammar desenbes the order in which constituents must be built. Variables are explicitly give"
+  [B2O] ch-a1ad598f66c898d0-p02-12 SRC-CT601-052    p2 sc=57.7891  "Explain Procedural versus declarative knowledge. Differentiate prepositional & predicate logic. OR"
+  [B3O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=46.2832  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B4O] ch-9de2dba4242da78e-p04-01 SRC-CT601-046    p4 sc=46.2832  "KADI SARVA VISHWAVIDHYALAYA B.E. Semester VI Examination — March 2018 CEAIT 602 Artificial Intelligence"
+  [B5O] ch-e141686cdf4e9fe7-p89-05 SRC-CT601-057    p89 sc=45.7346  "ELIZA operated by matching the left sides of the rules against the user's last sentence and using the appropriate right side to generate a response. F"
+=== q20 mode B (cross_source, answerable)
+  [B1O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=88.1291  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B2O] ch-e141686cdf4e9fe7-p35-05 SRC-CT601-057    p35 sc=85.7588  "We have now discussed two quite different problems, chess and the water jug problem. From these discussions, it should be clear that the first step to"
+  [B3O] ch-fd9bdd1401a77d94-p01-06 SRC-CT601-047    p1 sc=55.1536  "Q.1(B) What do you mean by state space representation of a problem? Illustrate how you can represent following water jug problem as a state space sear"
+  [B4O] ch-e141686cdf4e9fe7-p35-04 SRC-CT601-057    p35 sc=52.8734  "Rules 11 and 12 illustrate a third issuc. To see the problem-solving knowledge that these rules represent, look at the last two steps of the solution"
+=== q21 mode B (algorithm_procedure, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p107-07 SRC-CT601-057    p107 sc=122.8136  "Years alter CHESS 4.5's success with iterative deepening, it was noticed [Korf, 1985a] that the technique could also be applied effectively to single-"
+  [B2O] ch-e141686cdf4e9fe7-p108-05 SRC-CT601-057    p108 sc=58.9331  "But what about informed, heuristic search? Iterative deepening can also be used to improve the performance of the A* search algorithm (Kort, 1985a). S"
+=== q22 mode B (algorithm_procedure, answerable)
+  [B1O] ch-9de2dba4242da78e-p04-03 SRC-CT601-046    p4 sc=29.6724  "2 Use of scientific calculator is permitted. 3 All questions are Compulsory. 4 Indicate clearly, the options you attempt along with its respective que"
+  [B2O] ch-9de2dba4242da78e-p12-10 SRC-CT601-046    p12 sc=29.6724  "(A) Explain depth first search (DFS) and breadth first search (BFS) with suitable [5] examples. Why is ‘depth limited search’ necessary in DFS? (B) Ex"
+  [B3O] ch-e141686cdf4e9fe7-p94-03 SRC-CT601-057    p94 sc=26.7038  "For instance, suppose that we believe that the brother-in-law lied, but later we discover that a long-lost relative, jilted by the family, was in town"
+  [B4O] ch-e141686cdf4e9fe7-p66-03 SRC-CT601-057    p66 sc=25.4502  "The problem reduction algorithm we just described is a simplification of an algorithm described in Martelli and Montanari [1973], Martelli and Montana"
+=== q23 mode B (algorithm_procedure, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p107-06 SRC-CT601-057    p107 sc=150.4135  "On the face of it, this process seems wasteful. Why should we be interested in any iteration except the final one? There are several reasons. First, g"
+  [B2O] ch-9de2dba4242da78e-p08-13 SRC-CT601-046    p8 sc=82.8664  "(A) Explain AND-OR Graphs. [5] (B) Explain alpha-beta pruning/Explain alpha-beta cutoffs procedure in Game Playing. [5] OR (A) What do you mean by con"
+  [B3O] ch-a1ad598f66c898d0-p01-20 SRC-CT601-052    p1 sc=52.5684  "(B) Explain alpha-beta cut off search with an example. State a case when to do alpha pruning. OR |"
+  [B4O] ch-e141686cdf4e9fe7-p106-04 SRC-CT601-057    p106 sc=42.3187  "For complicated games taken as wholes, it is, of course, not feasible to select a move by simply looking up the current game configuration in a catalo"
+  [B5O] ch-9de2dba4242da78e-p07-21 SRC-CT601-046    p7 sc=41.4332  "Explain the Alpha-Beta Cutoffs Procedure in Game Playing. OR Short note: Ontology"
+=== q24 mode B (algorithm_procedure, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p103-02 SRC-CT601-057    p103 sc=62.6259  "Consider a resolution theorem prover running with assertions in the ABox. A standard operation in resolution is determining when pairs of literals suc"
+  [B2O] ch-e141686cdf4e9fe7-p113-04 SRC-CT601-057    p113 sc=62.6259  "Triangle Tables [Fikes et al., 1972; Nilsson, 1980)—-Provide a way of recording the goals that each operator is expected to satisfy as well as the goa"
+=== q25 mode B (multi_page_evidence, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p08-07 SRC-CT601-057    p8 sc=130.9806  "Parts | and II should be covered in any basic course in Al. They provide the foundation for the advanced topics and applications that are presented in"
+  [B2O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=58.8255  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B3O] ch-fd9bdd1401a77d94-p01-03 SRC-CT601-047    p1 sc=57.6866  "Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time : 10 AM to 11.30 AM Max. Marks : 30"
+  [B4O] ch-9de2dba4242da78e-p06-02 SRC-CT601-046    p6 sc=37.8826  "SUBJECT CODE: CE/ IT 602 SUBJECT NAME: Artificial Intelligence"
+=== q26 mode B (multi_page_evidence, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p67-02 SRC-CT601-057    p67 sc=66.6299  "change back up through a large number of paths that are already known not to be very good, For example, in Fig. 3.11, a is clear that the path through"
+  [B2O] ch-e141686cdf4e9fe7-p55-02 SRC-CT601-057    p55 sc=60.5771  "Even with these first-aid measures, hill climbing is not always very effective. It is particularly unsuited to problems where the value of the heurist"
+=== q27 mode B (multi_page_evidence, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p108-09 SRC-CT601-057    p108 sc=41.6901  "In this chapter we have discussec search-based techniques for game playing. We discussed the basic minimax algorithm and then introduced a senes of re"
+  [B2O] ch-e141686cdf4e9fe7-p106-07 SRC-CT601-057    p106 sc=39.5941  "As a mechanism for propagating estimates of position strengths up the game tree, minimax stands on shaky theoretical grounds. Nau. | 1980) and Pearl ["
+=== q28 mode B (multi_page_evidence, answerable)
+  [B1O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=91.4308  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [B2O] ch-fd9bdd1401a77d94-p01-08 SRC-CT601-047    p1 sc=70.3001  "Q.2(B) What is local maximum, Plateau and Ridge and how to deal with this problem? 05 Explain the block world problem by using local and global heuris"
+  [B3O] ch-e141686cdf4e9fe7-p54-08 SRC-CT601-057    p54 sc=62.4243  "Both basic and steepest-ascent hill climbing may fail to find a solution. Either algorithm may terminate not by finding a goal state but by getting to"
+  [B4O] ch-e141686cdf4e9fe7-p56-06 SRC-CT601-057    p56 sc=62.4243  "Simulated annealing is a variation of hill climbing in which, at the beginning of the process, some downhill moves may be made, The idea is to do enou"
+=== q29 mode B (unanswerable_corpus_gap, unanswerable)
+  [B1O] ch-e141686cdf4e9fe7-p62-03 SRC-CT601-057    p62 sc=53.961  "One important question that arises in agenda-driven systems is how to find the most promising task on each cycle, One way to do this is simple. Mainta"
+  [B2O] ch-e141686cdf4e9fe7-p51-06 SRC-CT601-057    p51 sc=43.8658  "In the last chapter, we saw that many of the problems that fall within the purview of artificial intelligence are too complex to be solved by direct t"
+=== q30 mode B (unanswerable_corpus_gap, unanswerable)
+  [B1O] ch-e141686cdf4e9fe7-p90-11 SRC-CT601-057    p90 sc=59.9396  "Other approaches to these issues have also been proposed and used in systems. For example, it is sometimes the case that there ts not a single knowled"
+  [B2O] ch-e141686cdf4e9fe7-p89-10 SRC-CT601-057    p89 sc=41.4952  "® Assign a preference based on the rule that matched. ® Assign a preference based on the objects that matched. * Assign a preference based on the acti"
+=== q31 mode B (unanswerable_corpus_gap, unanswerable)
+  [B1O] ch-9de2dba4242da78e-p11-03 SRC-CT601-046    p11 sc=58.1645  "(B) What is fuzzy logic? How it is used for decision making under uncertainity? [5] (C) Explain the different approaches to knowledge representation."
+  [B2O] ch-9de2dba4242da78e-p13-19 SRC-CT601-046    p13 sc=58.1645  "Answer the following Questions. (A) ~Write a prolog program to find sum of al! the number of a list (B) Define Logical Agent. Explain Wumpus world pro"
+  [B3O] ch-e141686cdf4e9fe7-p24-11 SRC-CT601-057    p24 sc=50.4841  "One word of warning is appropriate here. The problem of producing a knowledge base for English that is powerful enough to handle a wide range of Engli"
+  [B4O] ch-e141686cdf4e9fe7-p119-04 SRC-CT601-057    p119 sc=32.2207  "There is one other important difference between logical unification and graph unification. The inputs to logical unification are treated as logical fo"
+=== q32 mode B (unanswerable_corpus_gap, unanswerable)
+  [B1O] ch-e141686cdf4e9fe7-p27-10 SRC-CT601-057    p27 sc=29.5221  "This last motivation is probably the most pervasive of the four. It motivated several very early systems that attempted to produce intelligent behavio"
+  [B2O] ch-e141686cdf4e9fe7-p104-15 SRC-CT601-057    p104 sc=29.5221  "So far, all of the representations that we have discussed are symbolic, in the sense we defined in Section 1.2. There are alternative representations,"
+=== q33 mode B (comparison, answerable)
+  [B1O] ch-e141686cdf4e9fe7-p35-02 SRC-CT601-057    p35 sc=79.0302  "The extreme of this approach is shown in the first tic-tac-toe program of Chapter |. Each entry in the move vector corresponds to a rule that describe"
+  [B2O] ch-e141686cdf4e9fe7-p19-07 SRC-CT601-057    p19 sc=70.7753  "This program is not quite as efficient in terms of time as the first one since it has to check several conditions before making each move. But it is a"
+=== q34 mode B (comparison, answerable)
+  [B1O] ch-9de2dba4242da78e-p12-10 SRC-CT601-046    p12 sc=85.3158  "(A) Explain depth first search (DFS) and breadth first search (BFS) with suitable [5] examples. Why is ‘depth limited search’ necessary in DFS? (B) Ex"
+  [B2O] ch-9de2dba4242da78e-p06-21 SRC-CT601-046    p6 sc=76.8713  "OR Explain AND-OR graphs. What do you mean by admissibility of an algorithm? Is A* algorithm an admissible one? When?"
+  [B3O] ch-e141686cdf4e9fe7-p121-08 SRC-CT601-057    p121 sc=59.4301  "Unfortunately, if we view English understanding as mapping from English words into objects in a specific knowledge base, lexical ambiguity is often gr"
+  [B4O] ch-e141686cdf4e9fe7-p73-09 SRC-CT601-057    p73 sc=52.2748  "Formalize the Graceful Decay of Admissibility Corollary and prove that it is true of the A® algorithm. In step 2{a) of the AO* algorithm, a random sta"
+=== q01 mode C (direct_factual, answerable)
+  [C1O] ch-e141686cdf4e9fe7-p02-06 SRC-CT601-057    p2 sc=164.7926 (a=163.7926,prov=1.0)  "ISBN-13: 978-0-07-008770-5 ISBN-10: 0-07-008770-9"
+  [C2-] ch-a4a74eda6f3e76a8-p14-01 other_document   p14 sc=106.2984 (a=106.2984,prov=0.0)  "Facets: The various aspects of a slot is known as Facets. Facets are features of frames which enable us to put constraints on the frames. Example: IF-"
+  [C3-] ch-a4a74eda6f3e76a8-p105-01 other_document   p105 sc=81.8963 (a=81.8963,prov=0.0)  "Fig.1 WetGrass belief network. P(X=T) can be obtained by 1-P(X=F) Mathematically belief network is equivalent to the joint probability distribution. I"
+  [C4-] ch-6a4c7f17c5ebeee5-p144-01 other_document   p144 sc=73.2503 (a=73.2503,prov=0.0)  "The <realRangeDescription> is the same as for integral value ranges: two number between square brackets and separated by two dots. As this is a range"
+  [C5O] ch-e141686cdf4e9fe7-p08-02 SRC-CT601-057    p8 sc=70.9569 (a=69.4569,prov=1.5)  "In the years since the first edition of this book appeared, Artificial Intelligence (AI) has grown from a small- scale laboratory science into a techn"
+=== q02 mode C (direct_factual, answerable)
+  [C1-] ch-5465758a7dcf9482-p18-06 other_document   p18 sc=265.4059 (a=265.4059,prov=0.0)  "Hence, we get a satisfactory result by adding up the terms and got an assignment for Subject material prepared by: Prof. Pravina Parmar Cryptarithmeti"
+  [C2-] ch-b464bf193c2468a4-p34-01 other_document   p34 sc=167.1304 (a=167.1304,prov=0.0)  "UNIT 4 Topic: Cryptarithmetic Problem A. Introduction : Cryptarithmetic Problem is a type of constraint satisfaction problem where the game is about d"
+  [C3-] ch-5465758a7dcf9482-p18-02 other_document   p18 sc=131.034 (a=131.034,prov=0.0)  "Cryptarithmetic Problem  Cryptarithmetic Problem is a type of digits and its unique replacement either with alphabets or other symbols.  In cryptari"
+  [C4-] ch-c3a7b897e325725b-p26-03 other_document   p26 sc=84.9445 (a=84.9445,prov=0.0)  "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence initial state contains the constraints that are originally given in the problem descr"
+=== q03 mode C (direct_factual, answerable)
+  [C1-] ch-6a4c7f17c5ebeee5-p48-01 other_document   p48 sc=155.0381 (a=155.0381,prov=0.0)  "document filling forms, it is a portfolio; and so on. Never use names like Test or Folder01, unless you use the folder for tests or for number 01. A f"
+  [C2-] ch-6a4c7f17c5ebeee5-p119-01 other_document   p119 sc=143.3157 (a=143.3157,prov=0.0)  "end implement person Let’s take a closer look at the code. The first line of interest is facts name : string. This states that the objects of this cla"
+=== q04 mode C (direct_factual, answerable)
+  [C1-] ch-34db5d1f2eaf04ad-p01-04 other_document   p1 sc=145.0923 (a=145.0923,prov=0.0)  "Teaching scheme Total Credit Evaluation Scheme L T P Total Theory Mid Sem Exam CIA Pract. Total Hrs Hrs Hrs Hrs Hrs Marks Marks Marks Marks Marks 03 0"
+  [C2-] ch-6a4c7f17c5ebeee5-p137-01 other_document   p137 sc=81.4614 (a=81.4614,prov=0.0)  "Declaration A declaration is an informative formal specification of the code that you are going to use in your programs. E.g. when you use a predicate"
+  [C3O] ch-a1ad598f66c898d0-p01-06 SRC-CT601-052    p1 sc=65.0723 (a=64.0723,prov=1.0)  "DATE: 09/04/2022 | TIME: 12:30 pm to 3:30 pm TOTAL MARKS: 70"
+  [C4O] ch-e141686cdf4e9fe7-p30-05 SRC-CT601-057    p30 sc=64.9181 (a=63.9181,prov=1.0)  "Since 1969, there has been a major Al conference, the International Joint Conference on Artificial Intelligence (UCAI), held every two years. The proc"
+  [C5-] ch-1c283bba01243c5b-p10-01 other_document   p10 sc=63.9181 (a=63.9181,prov=0.0)  "PROF. D¬t PAL1_1Al DATE LLI A MEauing F Fnent epurdid in a AMoOh And acauuate way tvents ae desu'hrd as inotances deent ategeues For txaumynle 2 The w"
+=== q05 mode C (direct_factual, answerable)
+  [C1-] ch-34db5d1f2eaf04ad-p01-04 other_document   p1 sc=135.939 (a=135.939,prov=0.0)  "Teaching scheme Total Credit Evaluation Scheme L T P Total Theory Mid Sem Exam CIA Pract. Total Hrs Hrs Hrs Hrs Hrs Marks Marks Marks Marks Marks 03 0"
+  [C2O] ch-fd9bdd1401a77d94-p01-03 SRC-CT601-047    p1 sc=114.7733 (a=114.2733,prov=0.5)  "Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time : 10 AM to 11.30 AM Max. Marks : 30"
+  [C3-] ch-16a069b714cc1dd8-p10-01 other_document   p10 sc=113.9577 (a=113.9577,prov=0.0)  "a b c d e Figure 2: A binary tree. This query matches with clause 1 in the same way as has been described in the previous example; the interpreter ret"
+  [C4O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=106.2582 (a=105.2582,prov=1.0)  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [C5-] ch-16a069b714cc1dd8-p12-01 other_document   p12 sc=99.6132 (a=99.6132,prov=0.0)  "?- branch(b,Z). does not match with any clause in the PROLOG program (as can be seen in Figure 2, there is no outgoing branch from the vertex b). The"
+=== q06 mode C (definition_terminology, answerable)
+  [C1-] ch-9601789d00cf6004-p22-04 other_document   p22 sc=243.4217 (a=243.4217,prov=0.0)  "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the"
+  [C2-] ch-9601789d00cf6004-p23-03 other_document   p23 sc=126.792 (a=126.792,prov=0.0)  "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also an"
+  [C3-] ch-c3a7b897e325725b-p18-04 other_document   p18 sc=118.3657 (a=118.3657,prov=0.0)  "II. Simple Hill Climbing • Hill climbing is a variant of generate-and test in which feedback from the test procedure is used to help the generator dec"
+  [C4-] ch-4d5bc9885ba8e4d9-p01-06 other_document   p1 sc=108.6789 (a=108.6789,prov=0.0)  "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techni"
+  [C5-] ch-edcfced148cb164c-p55-03 other_document   p55 sc=108.1262 (a=108.1262,prov=0.0)  "Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes. /bright It can be used for both OR and"
+=== q07 mode C (definition_terminology, answerable)
+  [C1-] ch-9601789d00cf6004-p22-04 other_document   p22 sc=230.7019 (a=230.7019,prov=0.0)  "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the"
+  [C2-] ch-9601789d00cf6004-p23-03 other_document   p23 sc=202.9274 (a=202.9274,prov=0.0)  "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also an"
+  [C3-] ch-c7543ae6fbea1f23-p40-01 other_document   p40 sc=150.0194 (a=150.0194,prov=0.0)  "Local Search and Metaheuristics  Local search methods work by starting from some initial configuration (usually random) and making small changes to t"
+  [C4-] ch-4d5bc9885ba8e4d9-p01-06 other_document   p1 sc=128.1003 (a=128.1003,prov=0.0)  "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techni"
+=== q08 mode C (definition_terminology, answerable)
+  [C1-] ch-c7543ae6fbea1f23-p44-01 other_document   p44 sc=187.9884 (a=187.9884,prov=0.0)  " The cooling schedule is extremely important, as is the choice of the number of steps of metropolis Monte Carlo simulation that are applied in each i"
+  [C2-] ch-c7543ae6fbea1f23-p42-01 other_document   p42 sc=141.7049 (a=141.7049,prov=0.0)  " Tabu Search  Tabu search is a metaheuristic that uses a list of states that have already been visited to attempt to avoid repeating paths.  The ta"
+  [C3-] ch-c3a7b897e325725b-p20-06 other_document   p20 sc=126.7527 (a=126.7527,prov=0.0)  "IV. Simulated Annealing (SA) • Motivated by the physical annealing process. • Material is heated and slowly cooled into a uniform structure. Simulated"
+  [C4-] ch-f56919665c12d976-p10-01 other_document   p10 sc=125.3256 (a=125.3256,prov=0.0)  "Simulated Annealing • A alternative to a random-restart hill-climbing when stuck on a local maximum is to do a ‘reverse walk’ to escape the local maxi"
+  [C5-] ch-9601789d00cf6004-p26-02 other_document   p26 sc=110.3735 (a=110.3735,prov=0.0)  "Simulated Annealing:  A hill-climbing algorithm which never makes a move towards a lower value guaranteed to be incomplete because it can get stuck o"
+=== q09 mode C (definition_terminology, answerable)
+  [C1-] ch-5465758a7dcf9482-p14-02 other_document   p14 sc=202.6303 (a=202.6303,prov=0.0)  " In this section, we will discuss another type of problem-solving technique known as Constraint satisfaction technique.  By the name, it is understo"
+  [C2-] ch-edcfced148cb164c-p93-01 other_document   p93 sc=142.7273 (a=142.7273,prov=0.0)  "Figure Here at MIN ply, the best value from three nodes is - 4, 5, 0. These will be back propagated towards root and a maximizing move 5 will be taken"
+  [C3-] ch-5465758a7dcf9482-p15-02 other_document   p15 sc=107.3801 (a=107.3801,prov=0.0)  "Types of Domains in CSP There are following two types of domains which are used by the variables :  Discrete Domain: It is an infinite domain which c"
+  [C4O] ch-e141686cdf4e9fe7-p103-07 SRC-CT601-057    p103 sc=86.5012 (a=84.0012,prov=2.5)  "In some sense, everything we write in any representational system is a constraint on the world models or problem solutions that we want our program to"
+  [C5-] ch-9601789d00cf6004-p32-03 other_document   p32 sc=78.8732 (a=78.8732,prov=0.0)  " A* Search Algorithm:  A* search is the most commonly known form of best  It uses heuristic function h(n), and cost to reach the node n from the st"
+=== q10 mode C (definition_terminology, answerable)
+  [C1-] ch-4d5bc9885ba8e4d9-p01-06 other_document   p1 sc=254.1466 (a=254.1466,prov=0.0)  "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techni"
+  [C2-] ch-9601789d00cf6004-p22-04 other_document   p22 sc=229.5094 (a=229.5094,prov=0.0)  "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the"
+  [C3-] ch-9601789d00cf6004-p24-03 other_document   p24 sc=191.6292 (a=191.6292,prov=0.0)  "Algorithm for Simple Hill Climbing: o Step 1: Evaluate the initial state, if it is goal state then return success and Stop. o Step 2: Loop Until a sol"
+  [C4-] ch-f7d42788977e2983-p140-01 other_document   p140 sc=170.5109 (a=170.5109,prov=0.0)  "140 Difference between simple & steepest-ascent hill climbing • Steepest-ascent hill climbing or gradient search considers all the moves from the curr"
+=== q11 mode C (conceptual_explanation, answerable)
+  [C1-] ch-c3a7b897e325725b-p79-04 other_document   p79 sc=123.8155 (a=123.8155,prov=0.0)  "• It must be activated based on its significance. • If the topic is important, then the script should be opened. • If a topic is just mentioned, then"
+  [C2O] ch-e141686cdf4e9fe7-p61-05 SRC-CT601-057    p61 sc=107.4435 (a=106.4435,prov=1.0)  "Now consider the situation shown in Fig. 3.5. Again we expand B on the first step. On the second step we again expand E. At the next step we expand F,"
+  [C3-] ch-a4a74eda6f3e76a8-p94-01 other_document   p94 sc=102.2127 (a=102.2127,prov=0.0)  "Bayes' theorem in Artificial intelligence Bayes' theorem: Bayes' theorem is also known as Bayes' rule, Bayes' law, or Bayesian reasoning, which determ"
+  [C4-] ch-6a4c7f17c5ebeee5-p07-01 other_document   p7 sc=63.9719 (a=63.9719,prov=0.0)  "Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for short, is an Object-Oriented Programming Lan"
+  [C5-] ch-6a4c7f17c5ebeee5-p216-01 other_document   p216 sc=54.2371 (a=54.2371,prov=0.0)  "stating the name, followed by the sign ::=, followed by summing up the possible items that fall under the definition. The possible items are separated"
+=== q12 mode C (conceptual_explanation, answerable)
+  [C1-] ch-9601789d00cf6004-p22-04 other_document   p22 sc=398.4893 (a=398.4893,prov=0.0)  "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the"
+  [C2-] ch-4d5bc9885ba8e4d9-p01-06 other_document   p1 sc=336.5344 (a=336.5344,prov=0.0)  "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techni"
+  [C3-] ch-9601789d00cf6004-p23-03 other_document   p23 sc=308.2895 (a=308.2895,prov=0.0)  "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also an"
+  [C4-] ch-edcfced148cb164c-p55-03 other_document   p55 sc=216.2523 (a=216.2523,prov=0.0)  "Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes. /bright It can be used for both OR and"
+=== q13 mode C (conceptual_explanation, answerable)
+  [C1-] ch-c3a7b897e325725b-p103-03 other_document   p103 sc=183.9215 (a=183.9215,prov=0.0)  "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence Lexical processing • The first step in any semantic processing system is to look up t"
+  [C2-] ch-a4a74eda6f3e76a8-p13-01 other_document   p13 sc=170.5946 (a=170.5946,prov=0.0)  "c. Jerry is owned by Priya. d. Jerry is brown colored. e. All Mammals are animal. In the above diagram, we have represented the different type of know"
+  [C3-] ch-a4a74eda6f3e76a8-p12-01 other_document   p12 sc=105.1174 (a=105.1174,prov=0.0)  "Note: We will discuss Prepositional Logics and Predicate logics in later chapters. Advantages of logical representation: 1. Logical representation ena"
+  [C4-] ch-6a4c7f17c5ebeee5-p67-01 other_document   p67 sc=98.902 (a=98.902,prov=0.0)  "The variables in the clause have been replaced with the actual parameters of the call (exactly like when you call subroutines in other languages). The"
+=== q14 mode C (conceptual_explanation, answerable)
+  [C1-] ch-5465758a7dcf9482-p14-02 other_document   p14 sc=202.6303 (a=202.6303,prov=0.0)  " In this section, we will discuss another type of problem-solving technique known as Constraint satisfaction technique.  By the name, it is understo"
+  [C2O] ch-e141686cdf4e9fe7-p103-07 SRC-CT601-057    p103 sc=157.4138 (a=154.9138,prov=2.5)  "In some sense, everything we write in any representational system is a constraint on the world models or problem solutions that we want our program to"
+  [C3-] ch-edcfced148cb164c-p93-01 other_document   p93 sc=120.7706 (a=120.7706,prov=0.0)  "Figure Here at MIN ply, the best value from three nodes is - 4, 5, 0. These will be back propagated towards root and a maximizing move 5 will be taken"
+  [C4-] ch-5465758a7dcf9482-p15-02 other_document   p15 sc=100.8073 (a=100.8073,prov=0.0)  "Types of Domains in CSP There are following two types of domains which are used by the variables :  Discrete Domain: It is an infinite domain which c"
+  [C5O] ch-e141686cdf4e9fe7-p69-04 SRC-CT601-057    p69 sc=89.1267 (a=88.1267,prov=1.0)  "may not be required. For example, the Waltz algorithm for propagating line labels in a picture, which is described in Chapter 14, is a version\of this"
+=== q15 mode C (conceptual_explanation, answerable)
+  [C1-] ch-edcfced148cb164c-p15-01 other_document   p15 sc=109.8104 (a=109.8104,prov=0.0)  "Expressiveness and intuitiveness : In real world, many times situation comes like “if this happen-you will do that”, “if this is so-then this should h"
+  [C2-] ch-c3a7b897e325725b-p10-04 other_document   p10 sc=88.405 (a=88.405,prov=0.0)  "Production System • Search process forms the core of many intelligence processes. • So, it is useful to structure AI programs in a way that facilitate"
+  [C3-] ch-6a4c7f17c5ebeee5-p07-01 other_document   p7 sc=83.8347 (a=83.8347,prov=0.0)  "Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for short, is an Object-Oriented Programming Lan"
+  [C4-] ch-6a4c7f17c5ebeee5-p84-01 other_document   p84 sc=81.8963 (a=81.8963,prov=0.0)  "later, when you create actual data using this functor, the Prolog engine will always check if the data being created are consistent with the grammar t"
+  [C5-] ch-b464bf193c2468a4-p21-01 other_document   p21 sc=77.1309 (a=77.1309,prov=0.0)  "• Each production rule is normally written as an English sentence; the problem of semantics is solved by the very structure of the representation. Adv"
+=== q16 mode C (comparison, answerable)
+  [C1-] ch-a4a74eda6f3e76a8-p58-01 other_document   p58 sc=842.7084 (a=842.7084,prov=0.0)  "Difference between backward chaining and forward chaining Following is the difference between the forward chaining and backward chaining: Forward chai"
+  [C2-] ch-a4a74eda6f3e76a8-p51-01 other_document   p51 sc=296.0586 (a=296.0586,prov=0.0)  "Forward Chaining and backward chaining in AI In artificial intelligence, forward and backward chaining is one of the important topics, but before unde"
+  [C3-] ch-949e9a6ffec58b54-p13-01 other_document   p13 sc=277.7499 (a=277.7499,prov=0.0)  "Hence it is proved that Robert is Criminal using forward chaining approach. B. Backward Chaining: Backward-chaining is also known as a backward deduct"
+  [C4-] ch-c7543ae6fbea1f23-p200-01 other_document   p200 sc=226.0905 (a=226.0905,prov=0.0)  "In this way, the meta rules are able to override the normal rules, if necessary, and are certainly able to control the conflict resolution process. "
+=== q17 mode C (cross_source, answerable)
+  [C1-] ch-6a4c7f17c5ebeee5-p35-01 other_document   p35 sc=183.9169 (a=183.9169,prov=0.0)  "["Button0", "Button1", "Button2"] It is the second argument in the procedure call. In Prolog this is called a list. A list consists of a number of ele"
+  [C2-] ch-edcfced148cb164c-p32-01 other_document   p32 sc=101.7959 (a=101.7959,prov=0.0)  "/bright The tower of Hanoi is frequently used in psychological research on problem solving. /bright This problem is frequently used in neuro-psycholog"
+  [C3-] ch-a4a74eda6f3e76a8-p105-01 other_document   p105 sc=91.8644 (a=91.8644,prov=0.0)  "Fig.1 WetGrass belief network. P(X=T) can be obtained by 1-P(X=F) Mathematically belief network is equivalent to the joint probability distribution. I"
+  [C4-] ch-6a4c7f17c5ebeee5-p34-01 other_document   p34 sc=84.337 (a=84.337,prov=0.0)  "Suspending The last position is to indicate whether the user can work in another application while the message is being shown. • mesbox_suspendapplica"
+  [C5-] ch-edcfced148cb164c-p05-01 other_document   p5 sc=81.629 (a=81.629,prov=0.0)  "GPS did not fulfill its promise and did not because of some simple lack of computing capacity. In the 1970’s the most important concept of AI was deve"
+=== q18 mode C (cross_source, answerable)
+  [C1-] ch-6a4c7f17c5ebeee5-p35-01 other_document   p35 sc=181.9549 (a=181.9549,prov=0.0)  "["Button0", "Button1", "Button2"] It is the second argument in the procedure call. In Prolog this is called a list. A list consists of a number of ele"
+  [C2-] ch-6a4c7f17c5ebeee5-p69-01 other_document   p69 sc=181.3159 (a=181.3159,prov=0.0)  "simple: once you pass the cut it is impossible to backtrack to predicates that precede the cut. The cut is like burning your resources behind you. Whe"
+  [C3-] ch-16a069b714cc1dd8-p17-01 other_document   p17 sc=119.1461 (a=119.1461,prov=0.0)  "The predicate true takes no arguments; the condition true always succeeds. The predi- cate fail also has no arguments; the condition fail never succee"
+  [C4-] ch-16a069b714cc1dd8-p18-01 other_document   p18 sc=86.3021 (a=86.3021,prov=0.0)  "even necessary for correctness. In the ﬁrst place, the cut may be used to indicate that the selected clause is the only one that can be applied to sol"
+=== q19 mode C (cross_source, answerable)
+  [C1-] ch-edcfced148cb164c-p59-01 other_document   p59 sc=187.7137 (a=187.7137,prov=0.0)  "Figure A typical Knowledge based system Any choice of representation will depend on the type of problem to be solved and the inference methods availab"
+  [C2-] ch-6a4c7f17c5ebeee5-p35-01 other_document   p35 sc=179.5303 (a=179.5303,prov=0.0)  "["Button0", "Button1", "Button2"] It is the second argument in the procedure call. In Prolog this is called a list. A list consists of a number of ele"
+  [C3-] ch-c3a7b897e325725b-p50-03 other_document   p50 sc=170.2764 (a=170.2764,prov=0.0)  "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence Introduction • We have discussed various search techniques in previous units. Now we"
+  [C4-] ch-b464bf193c2468a4-p51-01 other_document   p51 sc=143.8741 (a=143.8741,prov=0.0)  "o It is also known as imperative knowledge. o Procedural knowledge is a type of knowledge which is responsible for knowing how to do something. o It c"
+  [C5-] ch-a4a74eda6f3e76a8-p06-01 other_document   p6 sc=127.2927 (a=127.2927,prov=0.0)  "1. Declarative Knowledge: Declarative knowledge is to know about something. It includes concepts, facts, and objects. It is also called descriptive kn"
+=== q20 mode C (cross_source, answerable)
+  [C1-] ch-c3a7b897e325725b-p07-04 other_document   p7 sc=461.165 (a=461.165,prov=0.0)  "Ex.2:- Consider Water Jug problem • A Water Jug Problem: You are given two jugs, a 4-gallon one and a 3-gallon one, a pump which has unlimited water w"
+  [C2-] ch-edcfced148cb164c-p17-01 other_document   p17 sc=300.7847 (a=300.7847,prov=0.0)  "Suppose that you are given 3 jugs A,B,C with capacities 8,5 and 3 liters respectively but are not calibrated (i.e. no measuring mark will be there). J"
+  [C3-] ch-9601789d00cf6004-p08-02 other_document   p8 sc=259.3109 (a=259.3109,prov=0.0)  " Production rules for solving the water jug problem Here, let x denote the 4-gallon jug and y denote the 3-gallon jug. S.No. Initial State Condition"
+  [C4-] ch-f7d42788977e2983-p82-01 other_document   p82 sc=224.2125 (a=224.2125,prov=0.0)  "82 Water Jug Problem... 7. (x, y) → (4, y − (4 − x)) if x + y ≥ 4, y > 0 8. (x, y) → (x − (3 − y), 3) if x + y ≥ 3, x > 0 9. (x, y) → (x + y, 0) if x"
+  [C5-] ch-f7d42788977e2983-p81-01 other_document   p81 sc=120.2304 (a=120.2304,prov=0.0)  "81 State Space Search: Water Jug Problem... 1. (x, y) if x < 4 2. (x, y) if y < 3 3. (x, y) if x > 0 4. (x, y) if y > 0 5. (x, y) if x > 0 6. (x, y) i"
+=== q21 mode C (algorithm_procedure, answerable)
+  [C1-] ch-9601789d00cf6004-p16-03 other_document   p16 sc=292.8418 (a=292.8418,prov=0.0)  "Subject material prepared by: Prof. Pravina Parmar Iterative deepening depth-first Search: The iterative deepening algorithm is a combination of DFS a"
+  [C2-] ch-c3a7b897e325725b-p13-04 other_document   p13 sc=273.9603 (a=273.9603,prov=0.0)  "Iterative Deepening Search • Depth first search is incomplete if there is an infinite branch in the search tree. • Infinite branches can happen if: o"
+  [C3-] ch-9601789d00cf6004-p13-12 other_document   p13 sc=152.59 (a=152.59,prov=0.0)  "Works well with informed search problems, with fewer steps to reach a goal. Can turn into unguided DFS in the worst case. Iterative Deepening Search ("
+  [C4-] ch-cf03faf52ffe8b9d-p09-03 other_document   p9 sc=152.0641 (a=152.0641,prov=0.0)  "6. Iterative deepening The iterative deepening algorithm is a combination of DFS and BFS algorithms. This search algorithm finds out the best depth li"
+=== q22 mode C (algorithm_procedure, answerable)
+  [C1-] ch-9601789d00cf6004-p39-02 other_document   p39 sc=86.5213 (a=86.5213,prov=0.0)  "As we can see that the solved path is f(A-C-D).  What is the difference between A* Algorithm and AO* algorithm?  A* algorithm provides with the opti"
+  [C2-] ch-9601789d00cf6004-p36-02 other_document   p36 sc=82.1868 (a=82.1868,prov=0.0)  " The time complexity of the algorithm is significantly reduced due to the informed search technique.  Compared to the A* algorithm , AO* algorithm i"
+  [C3-] ch-b0564ad511c6800d-p01-01 other_document   p1 sc=47.6785 (a=47.6785,prov=0.0)  "Mini-Max Algorithm in Artificial Intelligence o Mini-max algorithm is a recursive or backtracking algorithm which is used in decision- making and game"
+=== q23 mode C (algorithm_procedure, answerable)
+  [C1-] ch-b0564ad511c6800d-p04-01 other_document   p4 sc=370.7421 (a=370.7421,prov=0.0)  "Alpha-Beta Pruning o Alpha-beta pruning is a modified version of the minimax algorithm. It is an optimization technique for the minimax algorithm. o A"
+  [C2-] ch-5465758a7dcf9482-p09-02 other_document   p9 sc=360.381 (a=360.381,prov=0.0)  "we can cut it to half. Hence there is a technique by which without checking each node of the game tree we can compute the correct minimax decision, an"
+  [C3-] ch-5465758a7dcf9482-p13-04 other_document   p13 sc=333.6709 (a=333.6709,prov=0.0)  "-Beta pruning: beta pruning is highly dependent on the order in which each node is is an important aspect of alpha-beta pruning. In some cases, alpha-"
+  [C4-] ch-f7d42788977e2983-p211-01 other_document   p211 sc=306.2642 (a=306.2642,prov=0.0)  "211 Alpha-beta algorithm function MAX-VALUE (state, game, alpha, beta) ;; alpha = best MAX so far; beta = best MIN if CUTOFF-TEST (state) then return"
+  [C5-] ch-edcfced148cb164c-p92-01 other_document   p92 sc=269.4114 (a=269.4114,prov=0.0)  "THEN no moves to be made RETURN the same structure that would have been returned if LAST_PLY had returned TRUE. 4. If SUCCESORS is not empty, THEN exa"
+=== q24 mode C (algorithm_procedure, answerable)
+  [C1-] ch-6a4c7f17c5ebeee5-p100-01 other_document   p100 sc=100.302 (a=100.302,prov=0.0)  "onOkClick(_Source) = button::defaultAction() :- Name = name_ctl:gettext(), Weight = toTerm(weight_ctl:gettext()), Length = toTerm(length_ctl:gettext()"
+  [C2O] ch-e141686cdf4e9fe7-p103-02 SRC-CT601-057    p103 sc=95.5657 (a=94.5657,prov=1.0)  "Consider a resolution theorem prover running with assertions in the ABox. A standard operation in resolution is determining when pairs of literals suc"
+  [C3-] ch-6a4c7f17c5ebeee5-p101-01 other_document   p101 sc=89.1574 (a=89.1574,prov=0.0)  "in the database. So it is wiser to search for a record by ID as this is a unique identifier. But most people do not know their IDnumber by heart. I sh"
+=== q25 mode C (multi_page_evidence, answerable)
+  [C1-] ch-a4a74eda6f3e76a8-p87-01 other_document   p87 sc=146.7267 (a=146.7267,prov=0.0)  "SPOTLIGHT ON RDF 71IEEE INTERNET COMPUTING http://computer.org/internet/ NOVEMBER • DECEMBER 2000 ple, the property sw:hasHomepage has the domain sw:P"
+  [C2O] ch-e141686cdf4e9fe7-p08-07 SRC-CT601-057    p8 sc=122.8664 (a=120.8664,prov=2.0)  "Parts | and II should be covered in any basic course in Al. They provide the foundation for the advanced topics and applications that are presented in"
+  [C3-] ch-c7543ae6fbea1f23-p02-02 other_document   p2 sc=92.8616 (a=92.8616,prov=0.0)  "This document does not claim any originality and cannot be used as a substitute for prescribed textbooks. The information presented here is merely a c"
+  [C4O] ch-9de2dba4242da78e-p01-03 SRC-CT601-046    p1 sc=77.6305 (a=76.6305,prov=1.0)  "\ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFICIAL INTELLIGENCE CE 602/IT 602"
+  [C5-] ch-c3a7b897e325725b-p71-03 other_document   p71 sc=75.2432 (a=75.2432,prov=0.0)  "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence • The most basic meta-class is the class CLASS. • It represents the set of all classe"
+=== q26 mode C (multi_page_evidence, answerable)
+  [C1-] ch-9601789d00cf6004-p22-04 other_document   p22 sc=203.7666 (a=203.7666,prov=0.0)  "o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the"
+  [C2-] ch-9601789d00cf6004-p23-03 other_document   p23 sc=126.792 (a=126.792,prov=0.0)  "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also an"
+  [C3-] ch-4d5bc9885ba8e4d9-p01-06 other_document   p1 sc=122.2448 (a=122.2448,prov=0.0)  "1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain the types of problems solved by AI techni"
+  [C4-] ch-edcfced148cb164c-p55-03 other_document   p55 sc=108.1262 (a=108.1262,prov=0.0)  "Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes. /bright It can be used for both OR and"
+  [C5-] ch-6a4c7f17c5ebeee5-p02-01 other_document   p2 sc=89.4126 (a=89.4126,prov=0.0)  "Preface There is a beautiful programming language out there. It is called Prolog. Originally the language Prolog was created by Calmeraur it was popul"
+=== q27 mode C (multi_page_evidence, answerable)
+  [C1-] ch-f7d42788977e2983-p86-01 other_document   p86 sc=109.4385 (a=109.4385,prov=0.0)  "86 Operations • An operation takes us from one state to another • Here are five possible operations: – boat takes 1 missionary across river (1m) – boa"
+  [C2-] ch-5465758a7dcf9482-p02-02 other_document   p2 sc=98.5447 (a=98.5447,prov=0.0)  "Zero-Sum Game o Zero-sum games are adversarial search which involves pure competition. o In Zero-sum game each agent's gain or loss of utility is exac"
+  [C3-] ch-5465758a7dcf9482-p01-04 other_document   p1 sc=88.7417 (a=88.7417,prov=0.0)  " Adversarial Search Adversarial search is a search, where we examine the problem which arises when we try to plan ahead of the world and other agents"
+  [C4-] ch-9601789d00cf6004-p32-03 other_document   p32 sc=78.8732 (a=78.8732,prov=0.0)  " A* Search Algorithm:  A* search is the most commonly known form of best  It uses heuristic function h(n), and cost to reach the node n from the st"
+  [C5-] ch-6a4c7f17c5ebeee5-p07-01 other_document   p7 sc=75.4397 (a=75.4397,prov=0.0)  "Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for short, is an Object-Oriented Programming Lan"
+=== q28 mode C (multi_page_evidence, answerable)
+  [C1-] ch-a4a74eda6f3e76a8-p87-01 other_document   p87 sc=144.4657 (a=144.4657,prov=0.0)  "SPOTLIGHT ON RDF 71IEEE INTERNET COMPUTING http://computer.org/internet/ NOVEMBER • DECEMBER 2000 ple, the property sw:hasHomepage has the domain sw:P"
+  [C2-] ch-c7543ae6fbea1f23-p40-01 other_document   p40 sc=116.3168 (a=116.3168,prov=0.0)  "Local Search and Metaheuristics  Local search methods work by starting from some initial configuration (usually random) and making small changes to t"
+  [C3-] ch-c3a7b897e325725b-p19-05 other_document   p19 sc=110.5744 (a=110.5744,prov=0.0)  "• Hill Climbing has three well-known drawbacks: i. Local Maxima: a local maximum is a state that is better than all its neighbors but is not better th"
+  [C4-] ch-9601789d00cf6004-p23-03 other_document   p23 sc=105.0187 (a=105.0187,prov=0.0)  "Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than its neighbor states, but there is also an"
+  [C5-] ch-c7543ae6fbea1f23-p41-01 other_document   p41 sc=100.2071 (a=100.2071,prov=0.0)  " An exchanging heuristic moves from one state to another by exchanging one or more variables by giving them different values. We saw this in solving"
+=== q29 mode C (unanswerable_corpus_gap, unanswerable)
+  [C1-] ch-807f07e84820363a-p01-13 other_document   p1 sc=303.7414 (a=303.7414,prov=0.0)  "material prepared by: Prof. Pravina Parmar Unit 2 : Intelligent Agents PEAS Representation for an Agent, Agent Environments, Concept of Rational Agent"
+  [C2-] ch-db2335d9dfd4667f-p06-01 other_document   p6 sc=270.2842 (a=270.2842,prov=0.0)  "1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the complete state of an environment at each point of time then"
+  [C3-] ch-db2335d9dfd4667f-p07-01 other_document   p7 sc=236.0432 (a=236.0432,prov=0.0)  "o If the environment can change itself while an agent is deliberating then such environment is called a dynamic environment else it is called a static"
+  [C4-] ch-edcfced148cb164c-p131-01 other_document   p131 sc=193.0522 (a=193.0522,prov=0.0)  "group of agents as a whole or increasing the domain knowledge of the group. It also includes increasing communication knowledge. An increase in commun"
+=== q30 mode C (unanswerable_corpus_gap, unanswerable)
+  [C1-] ch-db2335d9dfd4667f-p01-02 other_document   p1 sc=373.0986 (a=373.0986,prov=0.0)  "1. Types of AI Agents Agents can be grouped into five classes based on their degree of perceived intelligence and capability. These are given below: o"
+  [C2-] ch-edcfced148cb164c-p131-01 other_document   p131 sc=335.7388 (a=335.7388,prov=0.0)  "group of agents as a whole or increasing the domain knowledge of the group. It also includes increasing communication knowledge. An increase in commun"
+  [C3-] ch-807f07e84820363a-p07-05 other_document   p7 sc=331.6082 (a=331.6082,prov=0.0)  " A Robotic agent has Cameras and infrared range finders which act as sensors and various motors acting as actuators.  Types of Agents: Agents can be"
+  [C4-] ch-edcfced148cb164c-p11-02 other_document   p11 sc=294.696 (a=294.696,prov=0.0)  "The control strategy is again not fully discussed but the AI program needs a structure to facilitate the search which is a characteristic of this type"
+  [C5-] ch-807f07e84820363a-p07-06 other_document   p7 sc=251.1711 (a=251.1711,prov=0.0)  "Agents can be grouped into five classes based on their degree of perceived intelligence Based Reflex Agents Simple reflex agents reflex agents ignore"
+=== q31 mode C (unanswerable_corpus_gap, unanswerable)
+  [C1-] ch-b464bf193c2468a4-p45-01 other_document   p45 sc=334.7837 (a=334.7837,prov=0.0)  "UNIT 5 Knowledge and Reasoning Que: What is the Wumpus World in Artificial intelligence. Explain it. Ans: 1. Wumpus world Introduction: The Wumpus wor"
+  [C2-] ch-b464bf193c2468a4-p48-01 other_document   p48 sc=289.0783 (a=289.0783,prov=0.0)  "The Wumpus world Properties: o Partially observable: The Wumpus world is partially observable because the agent can only perceive the close environmen"
+  [C3-] ch-db2335d9dfd4667f-p06-01 other_document   p6 sc=245.9008 (a=245.9008,prov=0.0)  "1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the complete state of an environment at each point of time then"
+  [C4-] ch-db2335d9dfd4667f-p07-01 other_document   p7 sc=232.6441 (a=232.6441,prov=0.0)  "o If the environment can change itself while an agent is deliberating then such environment is called a dynamic environment else it is called a static"
+=== q32 mode C (unanswerable_corpus_gap, unanswerable)
+  [C1-] ch-edcfced148cb164c-p138-01 other_document   p138 sc=246.823 (a=246.823,prov=0.0)  "FEATURES OF ARTIFICIAL NETWORK (ANN) Artificial neural networks may by physical devices or simulated on conventional computers. From a practical point"
+  [C2-] ch-c3a7b897e325725b-p115-03 other_document   p115 sc=169.9594 (a=169.9594,prov=0.0)  "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence o Electronic noses have several potential applications in telemedicine. o The electro"
+  [C3-] ch-edcfced148cb164c-p140-01 other_document   p140 sc=142.3668 (a=142.3668,prov=0.0)  "Figure A multilayer neural network Any multilayer system with fixed weights that has a linear activation function is equivalent to a single layer line"
+  [C4-] ch-c7543ae6fbea1f23-p12-01 other_document   p12 sc=125.0921 (a=125.0921,prov=0.0)  " Our brains (which give rise to our intelligence) are made up of tens of billions of neurons, each connected to hundreds or thousands of other neuron"
+=== q33 mode C (comparison, answerable)
+  [C1-] ch-c7543ae6fbea1f23-p41-01 other_document   p41 sc=131.0916 (a=131.0916,prov=0.0)  " An exchanging heuristic moves from one state to another by exchanging one or more variables by giving them different values. We saw this in solving"
+  [C2-] ch-a4a74eda6f3e76a8-p112-01 other_document   p112 sc=116.451 (a=116.451,prov=0.0)  "Advantages of FLSsAdvantages of FLSs Mathematical concepts within fuzzy reasoning are very simple.Mathematical concepts within fuzzy reasoning are ver"
+  [C3-] ch-f7d42788977e2983-p47-01 other_document   p47 sc=113.2366 (a=113.2366,prov=0.0)  "47 Examples of AI problems 1. Tic-Tac toe 2. Water jug problem 3. 8-puzzle problem 4. 8-queen problem 5. Chess problem 6. Missionaries and cannibals p"
+  [C4-] ch-5465758a7dcf9482-p01-04 other_document   p1 sc=102.868 (a=102.868,prov=0.0)  " Adversarial Search Adversarial search is a search, where we examine the problem which arises when we try to plan ahead of the world and other agents"
+  [C5-] ch-5465758a7dcf9482-p02-02 other_document   p2 sc=99.6729 (a=99.6729,prov=0.0)  "Zero-Sum Game o Zero-sum games are adversarial search which involves pure competition. o In Zero-sum game each agent's gain or loss of utility is exac"
+=== q34 mode C (comparison, answerable)
+  [C1-] ch-9601789d00cf6004-p34-03 other_document   p34 sc=134.159 (a=134.159,prov=0.0)  "o Initialization: {(S, 5)} o Iteration1: {(S--> A, 4), (S-->G, 10)} o Iteration2: {(S--> A-->C, 4), (S--> A-->B, 7), (S-->G, 10)} o Iteration3: {(S-->"
+  [C2O] ch-9de2dba4242da78e-p12-10 SRC-CT601-046    p12 sc=112.1767 (a=110.1767,prov=2.0)  "(A) Explain depth first search (DFS) and breadth first search (BFS) with suitable [5] examples. Why is ‘depth limited search’ necessary in DFS? (B) Ex"
+  [C3O] ch-9de2dba4242da78e-p06-21 SRC-CT601-046    p6 sc=102.5079 (a=101.5079,prov=1.0)  "OR Explain AND-OR graphs. What do you mean by admissibility of an algorithm? Is A* algorithm an admissible one? When?"

@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "SRC-CT601-054",
+    "page": 1,
+    "engine": "trocr-base-handwritten",
+    "revision": "unknown",
+    "config": "microsoft/trocr-base-handwritten, line-seg via tesseract boxes, 300dpi",
+    "lines": 12,
+    "chars": 400,
+    "seconds": 34.78
+  },
+  {
+    "source_id": "SRC-CT601-054",
+    "page": 2,
+    "engine": "trocr-base-handwritten",
+    "revision": "unknown",
+    "config": "microsoft/trocr-base-handwritten, line-seg via tesseract boxes, 300dpi",
+    "lines": 28,
+    "chars": 661,
+    "seconds": 64.39
+  },
+  {
+    "source_id": "SRC-CT601-054",
+    "page": 3,
+    "engine": "trocr-base-handwritten",
+    "revision": "unknown",
+    "config": "microsoft/trocr-base-handwritten, line-seg via tesseract boxes, 300dpi",
+    "lines": 6,
+    "chars": 80,
+    "seconds": 11.96
+  }
+]

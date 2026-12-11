@@ -1,0 +1,143 @@
+===== 046 doc-9de2dba4242da78e AI_Final.pdf pages=13 =====
+p001: ——L i i i i! KADI SARVA VISHWAVIDYALAYA \ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Code: ARTIFIC
+p002: Q3 Q.4 Suppose the first player is the maximizing player. What move should be chosen? Why? Use Mini-Max search to solve. Also explain limitations of Mini-Max se
+p003: (B) (B) Q.5 (A) (B) Q.5 (A) (B) Q.6 (A) (B) Q.6 {A) (B) Discuss following: i. Turing Test ii. State space of a problem OR Explain AO* algorithm with an example.
+p004: KADI SARVA VISHWAVIDHYALAYA B.E. Semester VI Examination — March 2018 CEAIT 602 Artificial Intelligence DATE: £3/4)16 TIME: 10.80 AM to 140 PM - TOTAL MARKS: 70
+p005: 4 (A) ‘(B) (C) (C) Q-5 (A) (B) (A) 6) Q-6 (A) (B) (A) (B) SECTION — If Explain the approaches of knowledge representation. Explain the algorithm of predicate lo
+p006: KADI SARVA VISHWAVIDYALAYA B.E SEMESTER VI EXAMINATION (APRIL/MAY2017) SUBJECT CODE: CE/ IT 602 SUBJECT NAME: Artificial Intelligence DATE: 19/04/2017 TIME: 10:
+p007: Q:4 Q:5 Q:6 (A) (B) (C) (C) (A) (B) (A) (B) (A) (B) (A) (B) SECTION 2 (All Compulsory) Consider the following sentences: Raj likes all kinds of food. e Apples a
+p008: KADI SARVA VISHWAVIDYALAYA B.E. SEMESTER - VI EXAMINATION — October — 2016 Subject Code:-CE — IT - 602 Subject Name:- Artificial Intelligence Date: - 21/10/2016
+p009: Q-6 r | Page . OR (A) | Explain Recursion in prolog with example (B) Explain CUT,FAIL & REPEAT predicates in PROLOG Section — II (All compulsory) (A) _ Explain 
+p010: Subject Code :- CE/IT 602 92 KADI SARVA VISHWAVIDHYALAYA B.E. Semester-VI Use the: last page of main supplementary of rough work. Section-I (All compulsory) - S
+p011: Section-II (All compulsory) (A) Differentiate between forward and backward reasoning and under what \5| conditions each would be best to use for given set of pr
+p012: KADI SARVA VISHWAVIDHYALAYA B.E. Semester-VI Seen Subject Code:- _ Subject name:-ARTIFICIAL INTELLIGENCE Date:- 20h. 5 Time:- 10.30 te \.30 Total Marks:-70 Inst
+p013: Q-4 Q-5 Q-6 UPAR +LOWER ‘ Section-II (All compulsory) (A) Differentiate between forward and backward reasoning and under what conditions each would be best to u
+===== 047 doc-fd9bdd1401a77d94 AI_Mid.pdf pages=1 =====
+p001: KADI SARVA VISHWAVIDYALAYA LDRP INSTITUTE OF TECHNOLOGY & RESEARCH, GANDHINAGAR B.E. Semester-VI MID-SEM EXAMINATION Date : Saturday, 28/02/2015 Branch : CE-IT 
+===== 052 doc-a1ad598f66c898d0 CT601N Aprill 2022 exam paper.pdf pages=2 =====
+p001: Q:1 Q:2 Q:3 KAD! SARVA VISHWAVIDYALAYA B.E SEMESTER VI EXAMINATION (Apri!-2022) SUBJECT CODE: CT 601-N SUBJECT NAME: Artificial Intelligence DATE: 09/04/2022 | 
+p002: ia Q:4 (A) (B) (C) (C) Q:5 (A) (B) (A) (B) Q:6 (A) (B) (A) (B) SECTION 2 Construct the partitioned-semantic net representations for the following: « Every batte
+===== 057 doc-e141686cdf4e9fe7 artificial-intelligence-by-rich-and-knight.pdf pages=123 =====
+p001: INTELLIGENCE ARTIFICIAL Third Edition Elaine Rich Kevin Knight Shivashankar B Nair
+p002: MW —¥) Tata McGraw-Hill Copyright © 2009 by Tata MeGraw-Hill Publishing Company Limited. First reprint DLLYYDDXRCYAR No part of this publication may be reproduc
+p003: Contents Preface to the Thind Edttion xiti Preface to the Second Edition xvii PART i: PROBLEMS AND SEARCH 1. What is Artificial Intelligence? 1 lt The Al Proble
+p004: vili Contents 4.3 Issues in Knowledge Representation 6 4.40 The Frame Problem Summary 97 5. Using Predicate Logic 93 5.1 Representing Simple Facts in Logic 99 5
+p005: Contents ix 1). Strong Slot-and-Filler Structures 207 10.1 Conceptual Dependency 20/7 ' 10.2 Seripts 2/2 16.3 CYC 2/6 Exercises 271) 11. Knowledge Representatio
+p006: x Contents 15.3 Semantic Analysis 300 15.4 Discourse and Pragmatic Processing 3/3 15.5 Statistical Natural Language Processing 32! 15.6 Spell Checking 325 Summa
+p007: Preface to the Third Edition XV Had my late mother been with me for a little longer, this book would have been published way back in 2006, A retired professor i
+p008: PREFACE TO THE SECOND EDITION In the years since the first edition of this book appeared, Artificial Intelligence (AI) has grown from a small- scale laboratory 
+p009: xviii Preface to the Second Editian This book contains, spread throughout it, many references to the Al research literature. These references are important for 
+p010: PART I PROBLEMS AND SEARCH
+p011: * " “a ed, ' . A “ee . ' : ' r . - ‘ : . te F a 74 LPT i, so 5 t pa 1 * - ay 7 ' Copyrighted material
+p012: CHAPTER 1 WHAT IS ARTIFICIAL INTELLIGENCE? ‘There are three Kinds of intelligence: one Kind understands things for itself, the other appreciates what others can
+p013: 4 Artificial Intelligence One must also appreciate the fact that comprehending the concept of Al also aids us in understanding how natural intelligence works. T
+p014: What is Artificial Intelligence? 2 A person who knows how to perform tasks from several of the categories shown in the figure learns the necessary Skills in a s
+p015: 6 Artificial Intelligence eee ed ie ee Before embarking on a study of specific Al problems and solution techniques, it is Important at least to discuss, if not 
+p016: What is Artificial intelligence? 7 all the selected tasks, most scientists believe that many of the problems that have been encountered will ultimately prove to
+p017: 8 Artificial Intelligence ® It can easily be modified to correct errors and to reflect changes in the world and in our world view. ¢ It can be used in a great m
+p018: What is Artificial Intelligence? 9 * It takes a lot of space to store the table that specifies the correct move to make from each board position. * Someone will
+p019: 10 Artificial Intelligence Turn=6 if Posswin(Q) is not 0 then Go (Posswin(Q)), else if Posswin(X) is not 0, then GolPosswin(X}), else GolfMake2). Turm=7 If Poss
+p020: What is Artificial Intelligence? 11 Program 3 Data Structures BoardPosition A structure containing a nine-element vector representing the board, a list of board
+p021: 12 Artificial Intelligence Dialogue 1 : Why did Russia do this? : Because Russia thought that it could take political control of Czechoslovakia by sending troop
+p022: What is Artificial Intelligence? 13 patterns are used to try to find appropriate answers in the text. For example, if the template “Who did. v" matches an input
+p023: 14 Data Structures EnglishKnow InputText StructuredText Artificial Intelligence A description of the words, grammar, and appropriate semantic interpretations of
+p024: What is Artificial Intelligence? 15 InputQuestion The input question in character form. StructQuestion A structured representation of the content of the user's 
+p025: 16 Artificial Intelligence program to find an answer to question 3, Thus we see that although extracting a structured representation of the meaning of the input
+p026: 18 Artificial Intelligence ee ee Why coulda’t Mary's brother reach her? with the reply Because she wasn't home. But to do so requires knowing that one cannot be
+p027: What is Artificial Intelligence? 19 programs that simply do the tasks in whatever way appears easiest? There have been Al projects motivated by each of these go
+p028: 20 Artificial Intelligence highly parallel devices, most current computing systems are essentially serial engines. A highly successful parallel technique may be
+p029: What is Artificial Intelligence? 21 Interrogator: Yet Christmas is a winter's day, and | do not think Mr. Pickwick would mind the comparison. A: 1 don’t think y
+p030: 22 Artificial Intelligence The history of research in artificial intelligence is a fascinating story, related by Pamela McCordiick [1979] in her book Machines W
+p031: What is Artificial Intelligence? 23 er bore ba cc Pg Fora vanety of reasons, LISP has historically been the most commonly used language for Al programming. We s
+p032: 24 Artificial Intelligence would compare character by character of a given word and find the corresponding word in the dictionary only to find many more (meanin
+p033: CHAPTER 2 PROBLEMS, PROBLEM SPACES, AND SEARCH fts not that / iso smart, tts just that I stay with problems longer. — Albert Einstein (1879 -1955), German-born 
+p034: 26 Artificial Intelligence describes the change to be made to the board position to reflect the move. There are several ways in which these rules can be written
+p035: Problems, Problem Spaces, and Search 29 The extreme of this approach is shown in the first tic-tac-toe program of Chapter |. Each entry in the move vector corre
+p036: 30 Artificial Intelligence ee eee ee ee 2. Specify one or more states within that space that describe possible situations from which the problem- solving proces
+p037: Problems, Problem Spaces, and Search 31 All of these systems provide the overall architecture of a production system and allow the programmer to write rules tha
+p038: 36 Artificial Intelligence Chess the material advantage of our side over the opponent Traveling Salesman the sum of the distances so far Tic-Tac-Toe 1 for each 
+p039: Problems, Problem Spaces, and Search a7 2.3.1 Is the Problem Decomposable? Suppose we want to solve the problem of computing the expression J? + 30+ sin®* - cos
+p040: 38 Artificial Intelligence No. Everything we need to know to prove the theorem is still true and in memory, if it ever was. Any rules that could have been appli
+p041: Problems, Problem Spaces, and Search 39 2.3.3 Is the Universe Predictable? Again suppose that we are playing with the 8-puzzle. Every ime we make a move, we kno
+p042: 40 Artificial Intelligence Suppose we ask the question “Is Marcus alive?” By representing cach of these facts in a formal language, such as predicate logic, and
+p043: Problems, Problem Spaces, and Search 41 Total: (BE50) Total: (7750) Fig.2.15 One Path among the Cities Fig. 2.16 Two Paths Among the Cities 2.3.5 Is the Solutio
+p044: Problems, Problem Spaces, and Search 43 SRT eg ey * Solitary, in which the computer is given a problem description and produces an answer with no intermediate c
+p045: 44 Artificial Intelligence The significance of these categories of production systems lies in the relationship between the categories and appropriate implementa
+p046: Problems, Problem Spaces, and Search 45 Depending on how the operators are chosen, the $-Puzzle and the blocks world problem can also be considered partially co
+p047: 46 Artificial Intelligence One other issue we should consider at this point is that of search trees versus search graphs. As mentioned above, we can think of pr
+p048: Problems, Problem Spaces, and Search 47 generated to see if tt has been generated before. Whether this effort is justified depends on the particular problem. If
+p049: 46 Artificial Intelligence SEND DONALD CROSS +MORE +GERALD +ROADS MONEY ROBERT DANGER Fig. 2.20 Some Cryptarithmetic Problems Cryptarithmetic Consider an arithm
+p050: Problems, Problem Spaces, and Search 49 . For each of the following types of problems, try to describe a good heuristic function: (a) Blocks world (b) Theorem p
+p051: CHAPTER 3 HEURISTIC SEARCH TECHNIQUES Failure is the opportuatty to Begin again more intelligently. —Moshe Arens (1925-), Israeli politician In the last chapter
+p052: Heuristic Search Techniques 51 2. Test to see if this is actually a solution by comparing the chosen point or the endpoint of the chosen path to the set of acce
+p053: 52 Artificial Intelligence 3.2 HILL CLIMBING Hill climbing ts a variant of generate-and-test in which feedback from the test procedure is used to help the gener
+p054: Heuristic Search Techniques 53 rotate it 90 degrees in any direction. Having provided these definitions, the next step is to generate a starting configuration. 
+p055: 54 Artificial Intelligence Even with these first-aid measures, hill climbing is not always very effective. It is particularly unsuited to problems where the val
+p056: Heuristic Search Techniques 55 PP A a and correct structures are good and should be built up. As a result, the same hill climbing procedure that failed with the
+p057: Heuristic Search Techniques 57 large (such as the number of permutations that can be made to a proposed traveling salesman route), For such problems, it may not
+p058: 58 Artificial Intelligence Step 1 Step 2 {Al A B}(3) [C}(S) (DIC) Step 4 Fig. 3.3 A Best-First Search promising.” Further, the best available state is selected 
+p059: Heuristic Search Techniques 59 function/that gives the true evaluation of the node), For many applications, it is convenient to define this function as the sum 
+p060: Artificial Intelligence and BESTNODE if we are interested in the path). Otherwise, generate the successors of BESTNODE but do not set BESTNODE to point to them 
+p061: Heuristic Search Techniques 61 cost of going from one node to another to reflect those costs. Thus the A* algorithm can be used whether we are interested in fin
+p062: Heuristic Search Techniques 63 bee eee Pe One important question that arises in agenda-driven systems is how to find the most promising task on each cycle, One 
+p063: 64 Artificial Intelligence AR PL ge fa a justifications to the agenda. As Al programs become more complex and their knowledge bases grow, this becomes a particu
+p064: Hewristic Search Techniques 65 the f” value of that node but also on whether that node is part of the current best path from the initial node. The tree shown in
+p065: 66 Artificial Intelligence Before stap 7 Before step 2 [A] (6) Before stop 3 (4) (4) (5) (7) (4) (4) Fig. 3.8 The Operation of Problem Reduction from one node t
+p066: Heuristic Search Techniques 67 3.4.2 The AO* Algorithm The problem reduction algorithm we just described is a simplification of an algorithm described in Martel
+p067: 68 Artificial Intelligence change back up through a large number of paths that are already known not to be very good, For example, in Fig. 3.11, a is clear that
+p068: Heuristic Search Techniques 69 Constraint satisfaction is a search procedure that operates in a space of constraint sets. The initial state contains the constra
+p069: 70 Artificial intelligence a. Se ee, SF. Se ee may not be required. For example, the Waltz algorithm for propagating line labels in a picture, which is describe
+p070: Heuristic Search Techniques Operator Preconditions Results PUSH(obj, loc) at(robot, obj)” at(obj, loc)* large(obj)* al(robot, loc) clear(obj)* armempty CARRY (o
+p071: 74 Artificial Intelligence a =» + The final difference between C and E can be reduced by using WALK to get the robot back to the objects, followed by PICKUP and
+p072: Heuristic Search Techniques 75 How, at each stage of the search process, a state is selected for expansion. How operators to be. applied to that node are select
+p073: 76 + . The backward cost propagation step 2(c) of 10. Il. 12. Artificial Intelligence recording node E as a successor of node F, if such was the case. But what 
+p074: PART II KNOWLEDGE REPRESENTATION
+p075: CHAPTER 4 KNOWLEDGE REPRESENTATION ISSUES dn general we are least aware of what our minds do best. —Marvin Minsky (1927-), American cognitive scientist In Chapt
+p076: BO Artificial Intelligence aT | Tee LE POP RD Pe. os ee a ® The symbel level, at which representations of objects at the knowledge level are defined in terms of
+p077: Knowledge Representation Issues 81 that every dog has at least one tail. On the other hand, the former could represent cither the fact that every dog has at lea
+p078: B82 Artificial Intelligence It is interesting to note that Fig. 4.3 looks very much like the sort of figure that might appear in a general facts programming boo
+p079: Knowledge Representation Issues 83 The reason that this representation is simple is that standing alone it provides very weak inferential capabilities But knowl
+p080: 84 Artificial Intelligence oe Pa i a 22 0b.R oo ios Baseball-Plaver iver: Adult-Male eats: (EQUAL handed) fetal: 6-] batfing-average: oe. Fig.4.6 Viewing a Node
+p081: 90 Artificial Intelligence p Johné—> PROPEL ~«—— fist Poss-by {t Poss-by John John —————"fist => Physcontact a | John <> MOVE Poss-byto John ===> Fist it) “John
+p082: Knowledge Representation Issues 91 Yet, for many purposes, this detailed primitive representation may be unnecessary. Both in understanding language and in inte
+p083: 92 Artificial intelligence As these examples have shown, the problem of choosing the correct granularity of epresentation for a particular body of knowledge ts 
+p084: Using Predicate Logic 115 Nn Pe ab alg ye Pg Soe a ee ee Se a (We could, of course, have decided instead to substitute x for y. since they are both just dummy v
+p085: 116 Artificial Intelligence 2, If the initial predicate symbols in £1 and £2 are not identical, then retum (FAIL). li LI and £2 have a different number of argum
+p086: Using Predicate Logic 117 . unifter must be used to perform substitutions to create the resolvent. [f two instances of the same variable occur, then they must b
+p087: Representing Knowledge Using Rules 139 White pawn at Square(file e, rank 2) AND move pawn from Square/file e, rank 3) ~ Square(fda e, rank 2) is empty to Square
+p088: 140 Artificial Intelligence PEL Se a Ge a Se sony, ¥) /s sony, 2) — grandparenrix, 2) can be matched, but not in a manner that satisfies the constraint imposed 
+p089: Representing Knowledge Using Rules 141 (x me ‘¥) — (X you ¥) (| ramember X} —» (Why do remember X just now’) {My {hamily-member} is ¥) —» (Who else in your fami
+p090: bi 1498 Artificial Intelligence Our beliefs (1) through (4) are inconsistent, so we must choose one for rejection. Which has the weakest evidence? The basis for
+p091: Symbolic Reasoning Under Uncertainty 149 not identical, are sufficiently similar that it is unacceptably inetficient to represent them as completely separate kn
+p092: 150 Artificial intelligence eee FA Tifa i =r Ba previously discovered proofs to be become invalid, how can those proofs, and all the conclusions that depend on 
+p093: Symbolic Reasoning Under Uncertainty 165 have a contradiction if we do not have at least one murder suspect. Thus a contradiction might have the justification s
+p094: 166 Artificial Intelligence a ee aS ge = ov ohn BE For instance, suppose that we believe that the brother-in-law lied, but later we discover that a long-lost re
+p095: Symbolic Reasoning Under Uncertainty 167 AS ee ea ea a ee a a pruned from consideration by the problem solver. As the set of consistent contexts gets smaller, s
+p096: 168 Artificial! Intelligence context labeled {A2, A3} is asserted to be Inconsistent. Then all contexts that include it (i.e., those that are above it} must als
+p097: 174 Artificiai intelligence SASS a rae Ee, a Unfortunately, in an arbitrarily complex world, the size of the set of joint probabilities that we require in order
+p098: Statistical Reasoning 175 MYCIN uses these rules to reason backward to the clinical data available from its goal of finding significant disease-causing organism
+p099: 176 Artificial Intelligence * {) if MD[A, x, \s5] = 1 MBLs, /\ sy] = : MB[A, s;| + MB[A, 55) - il — MBL, s)]) otherwise 0 if MB[A, x, oss] = 1 MDA, 5, /\ 5) = i
+p100: Weak Slot-and-Filler Structures 193 9.1.5 The Evolution into Frames The idea of a semantic net started out simply as a way to represent labeled connections amon
+p101: 194 Artificial Intelligence could be thought of as a set of players. In fact, notice that the value of the slot players is a set. Suppose, instead, that we want
+p102: Weak Slot-and-Filler Structures 195 from general knowledge about the set. But a class ts also an entity in itself. It may possess properties that belong not to 
+p103: Knowledge Representation Summary 225 Consider a resolution theorem prover running with assertions in the ABox. A standard operation in resolution is determining
+p104: 226 Artificial Intelligence 11.3.2 Models and Model-Based Reasoning For many kinds of problem-solving tasks, it is necessary to model the behavior of some objec
+p105: Knowledge Representation Summary 227 11.4 SUMMARY OF THE ROLE OF KNOWLEDGE In the last several chapters we have focused on the kinds of knowledge that may be us
+p106: 242 Artificial Intelligence depends critically on the correctness of that node's value, then the node is expanded one extra ply. This technique allows the searc
+p107: Game Playing 243 ply search, then a four-ply search, etc. The name “iterative deepening” derives from the fact that on each iteration, the tree is searched one 
+p108: 244 Artificial Intelligence Algorithm: Depth-First Iterative Deepening I. Set SEARCH-DEPTH = 1. 2. Conduct a depth-first search to a depth of SEARCH-DEPTH, Ifa 
+p109: Planning 255 lead nowhere. For example, if, in trying to satisfy goal A, the program eventually reduces its problem to the satisfaction of goal A as well as goa
+p110: 256 Artificial Intelligence But we want to separate this problem into four subproblems, one for each component of the original goal. Two of the subproblems, ONT
+p111: Planning 257 This kind of heuristic information could be contained in the precondition list itself by stating the predicates in the order in which they should b
+p112: 258 Artificial Intelligence Without looking ahead, we cannot tell which of these operators is appropriate, so we create two branches of the search tree, corresp
+p113: 270 Artificial Intelligence Dh Triangle Tables [Fikes et al., 1972; Nilsson, 1980)—-Provide a way of recording the goals that each operator is expected to satis
+p114: Planning 271 EA ee le ee a Pe FF ASSIGN(x ¥, fy, ov) PF; CONTAINS(U:, v) A CONTAINS(, ov) D: CONTAINS(x, ov) A: CONTAINS(x, v) Assume that there is at least one
+p115: CHAPTER 14. UNDERSTANDING All truths are easy to understand once they are discovered; the point ts to discover them. —Galileo Galileo (1564-1642), Italian physi
+p116: 296 Artificial Intelligence (PP) SSP —+{ 09) $8 Fig.15.8 An ATN Network for a Fragment of English (5! {PUSH NP/T (SETR SUB *) (SETR TYPE (QUOTE DCL}) (TO Q1)) (
+p117: 13. 14. 15. 16. I. Ik. Natural Language Processing 297 ae Ot [Pe . This test succeeds, so append “long” to the list contained in the ADJS register. (This list w
+p118: 298 Artificial Intelligence ee ee eee ae) 15.2.3 Unification Grammars ATN grammars have substantial procedural components, The grammar desenbes the order in whi
+p119: Natural Language Processing 299 (CONSTITUENT: [CAT: DET LEX: (1}] CONSTITUENTS: (CAT: N LEX: {2} NUMBER: [3}] BUILD: [NP:|[DET: [1 } HEAD: {2} NUMBER: {3)]]] Th
+p120: 300 Artificial Intelligence nS a 2. Otherwise, do: (a) Set variable NEW to empty. (b) For each attribute A that is present (al the top level) in either Gl or G2
+p121: Natural Language Processing 301 Although the main purpose of semantic processing is the creation of a target language representation of a sentence’s meaning, th
+p122: 364 Artificial Intelligence 17.5.3 Decision Trees A third approach to concept learning is the induction of decision trees, as exemplified by the [D3 program ori
+p123: ARTIFICIAL INTELLIGENCE Third Edition This hallmark text presents both theoretical foundations of Artificial Intelligence and ways in which current techniques c

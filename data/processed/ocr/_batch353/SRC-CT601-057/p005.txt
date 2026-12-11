@@ -1,0 +1,61 @@
+Contents ix
+
+1). Strong Slot-and-Filler Structures 207
+
+10.1 Conceptual Dependency 20/7
+' 10.2 Seripts 2/2
+
+16.3 CYC 2/6
+Exercises 271)
+11. Knowledge Representation Summary 222
+
+11.) Syntactic-semantic Spectrum of Representation 222
+11.2 Logic and Slot-and-filler Structures 224
+
+11.3 Other Representational Techniques 225
+
+11.4 Summary of the Role of Knowledge 227
+
+Exercises 227
+PART Ili; ADVANCED TOPICS
+12. Game Playing 231
+1b Overvi 23]
+
+12.2_The Mini Search Proced 233
+
+12.3 Adding Alpha-beta Cutoffs 236
+12.4 Additional Refi 240
+
+12.5 Iterative Deepening 242
+12.6 References on Specitic Games 244
+
+Exercises 246
+13. Planning 247
+Ph) Overview 247
+
+13.2 An Example Domain: The Blocks World 250
+13.3 Components of a Planning System 250
+
+13.4 Goal Stack Planning 255
+
+13.5 Nonlinear Planning Using Constraint Posting 262
+13.6 Hierarchical Planning 268
+
+13.7 Reactive Systems 269
+
+13.8 Other Planning Techniques 269
+
+Exercises 270)
+14. Understanding 272
+
+14.1 What is Understanding? 272
+14.2 What Makes Understanding Hard? 273
+14.3 Understanding as Constraint Satisfaction 278
+
+Summary 283
+Exercises 284
+
+15. Natural Language Processing 285
+
+16.1 Intrdnetion 246
+15.2 Syntactic Processing 297/

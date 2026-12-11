@@ -1,0 +1,2660 @@
+{
+ "phase": "3.6.4",
+ "judgment": {
+  "evaluator": "single evaluator (this run); conventions in judge_routing.py",
+  "correct_row": "(source, page_start) in expected pairs",
+  "classes": "A all pairs covered / B some / C none / D abstain no material / E out-of-scope material surfaced",
+  "unanswerable_rules": {
+   "A": "frozen 3.6.2/3.6.3 rulings: q29/q30/q31 E, q32 D",
+   "B/C-S/D-S": "scoped universe has no supporting passage -> all four D",
+   "D-W": "outside-scope detection from W/P lane content only; W never cited"
+  },
+  "lane_isolation": "C: S and P scored separately, scores never merged; D: W feeds detection only, w_citations_allowed=False; P rows are never correct CT601-N retrievals by construction"
+ },
+ "echo_check": {
+  "A": "PASS",
+  "B": "PASS",
+  "CS==B": "PASS",
+  "DS==B": "PASS"
+ },
+ "policies": {
+  "A": {
+   "metrics": {
+    "n_answerable": 30,
+    "n_unanswerable": 4,
+    "slots_answerable": 133,
+    "slots_unanswerable": 17,
+    "hit@1": 1,
+    "hit@3": 5,
+    "hit@5": 7,
+    "p@5": [
+     8,
+     133,
+     0.0602
+    ],
+    "recall@5": [
+     8,
+     60
+    ],
+    "mrr": 0.1094,
+    "classes": {
+     "A": 5,
+     "B": 2,
+     "C": 23
+    },
+    "abstention_D": 1,
+    "fp_E": 3,
+    "page_attribution": [
+     8,
+     12,
+     0.6667
+    ],
+    "fewer_than_5_rows": [
+     "q02",
+     "q03",
+     "q07",
+     "q10",
+     "q12",
+     "q13",
+     "q16",
+     "q18",
+     "q21",
+     "q22",
+     "q24",
+     "q34"
+    ]
+   },
+   "rows_outside_selected_subject_scope": 118
+  },
+  "B": {
+   "metrics": {
+    "n_answerable": 30,
+    "n_unanswerable": 4,
+    "slots_answerable": 98,
+    "slots_unanswerable": 10,
+    "hit@1": 14,
+    "hit@3": 23,
+    "hit@5": 24,
+    "p@5": [
+     36,
+     98,
+     0.3673
+    ],
+    "recall@5": [
+     32,
+     60
+    ],
+    "mrr": 0.625,
+    "classes": {
+     "A": 18,
+     "B": 6,
+     "C": 6
+    },
+    "abstention_D": 4,
+    "fp_E": 0,
+    "page_attribution": [
+     36,
+     62,
+     0.5806
+    ],
+    "fewer_than_5_rows": [
+     "q01",
+     "q02",
+     "q03",
+     "q04",
+     "q06",
+     "q07",
+     "q08",
+     "q09",
+     "q10",
+     "q11",
+     "q12",
+     "q13",
+     "q14",
+     "q15",
+     "q17",
+     "q18",
+     "q20",
+     "q21",
+     "q22",
+     "q24",
+     "q25",
+     "q26",
+     "q27",
+     "q28",
+     "q33",
+     "q34"
+    ]
+   }
+  },
+  "C": {
+   "S": {
+    "n_answerable": 30,
+    "n_unanswerable": 4,
+    "slots_answerable": 98,
+    "slots_unanswerable": 10,
+    "hit@1": 14,
+    "hit@3": 23,
+    "hit@5": 24,
+    "p@5": [
+     36,
+     98,
+     0.3673
+    ],
+    "recall@5": [
+     32,
+     60
+    ],
+    "mrr": 0.625,
+    "classes": {
+     "A": 18,
+     "B": 6,
+     "C": 6
+    },
+    "abstention_D": 4,
+    "fp_E": 0,
+    "page_attribution": [
+     36,
+     62,
+     0.5806
+    ],
+    "fewer_than_5_rows": [
+     "q01",
+     "q02",
+     "q03",
+     "q04",
+     "q06",
+     "q07",
+     "q08",
+     "q09",
+     "q10",
+     "q11",
+     "q12",
+     "q13",
+     "q14",
+     "q15",
+     "q17",
+     "q18",
+     "q20",
+     "q21",
+     "q22",
+     "q24",
+     "q25",
+     "q26",
+     "q27",
+     "q28",
+     "q33",
+     "q34"
+    ]
+   },
+   "P": {
+    "p_slots": 5,
+    "questions_with_p_rows": 1,
+    "note": "personal-note group scored separately; rows are never counted as CT601-N retrieval; no 34-question set expects personal notes"
+   },
+   "per_question_S": [
+    {
+     "qid": "q01",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q02",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q03",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      1
+     ]
+    },
+    {
+     "qid": "q04",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      1
+     ]
+    },
+    {
+     "qid": "q05",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [
+      1,
+      4
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q06",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q07",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q08",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q09",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q10",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1,
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q11",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q12",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q13",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q14",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q15",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q16",
+     "category": "comparison",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 3,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q17",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1,
+      2,
+      3
+     ],
+     "covered": 2,
+     "pairs": 2,
+     "class": "A",
+     "attr": [
+      3,
+      4
+     ]
+    },
+    {
+     "qid": "q18",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 3,
+     "class": "B",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q19",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [
+      2,
+      4
+     ],
+     "covered": 2,
+     "pairs": 2,
+     "class": "A",
+     "attr": [
+      2,
+      3
+     ]
+    },
+    {
+     "qid": "q20",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "covered": 3,
+     "pairs": 8,
+     "class": "B",
+     "attr": [
+      4,
+      4
+     ]
+    },
+    {
+     "qid": "q21",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q22",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      4
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q23",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [
+      1,
+      4
+     ],
+     "covered": 2,
+     "pairs": 2,
+     "class": "A",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q24",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q25",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      2,
+      4
+     ],
+     "covered": 2,
+     "pairs": 6,
+     "class": "B",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q26",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 4,
+     "class": "B",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q27",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      1,
+      2
+     ],
+     "covered": 2,
+     "pairs": 4,
+     "class": "B",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q28",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 4,
+     "class": "C",
+     "attr": [
+      0,
+      1
+     ]
+    },
+    {
+     "qid": "q29",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q30",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q31",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 4,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q32",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q33",
+     "category": "comparison",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q34",
+     "category": "comparison",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1,
+      2
+     ],
+     "covered": 2,
+     "pairs": 3,
+     "class": "B",
+     "attr": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "D": {
+   "S": {
+    "n_answerable": 30,
+    "n_unanswerable": 4,
+    "slots_answerable": 98,
+    "slots_unanswerable": 10,
+    "hit@1": 14,
+    "hit@3": 23,
+    "hit@5": 24,
+    "p@5": [
+     36,
+     98,
+     0.3673
+    ],
+    "recall@5": [
+     32,
+     60
+    ],
+    "mrr": 0.625,
+    "classes": {
+     "A": 18,
+     "B": 6,
+     "C": 6
+    },
+    "abstention_D": 4,
+    "fp_E": 0,
+    "page_attribution": [
+     36,
+     62,
+     0.5806
+    ],
+    "fewer_than_5_rows": [
+     "q01",
+     "q02",
+     "q03",
+     "q04",
+     "q06",
+     "q07",
+     "q08",
+     "q09",
+     "q10",
+     "q11",
+     "q12",
+     "q13",
+     "q14",
+     "q15",
+     "q17",
+     "q18",
+     "q20",
+     "q21",
+     "q22",
+     "q24",
+     "q25",
+     "q26",
+     "q27",
+     "q28",
+     "q33",
+     "q34"
+    ]
+   },
+   "P": {
+    "p_slots": 5,
+    "questions_with_p_rows": 1,
+    "note": "personal-note group scored separately; rows are never counted as CT601-N retrieval; no 34-question set expects personal notes"
+   },
+   "W": {
+    "w_slots": 151,
+    "questions_with_w_rows": 34
+   },
+   "per_question_S": [
+    {
+     "qid": "q01",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q02",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q03",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      1
+     ]
+    },
+    {
+     "qid": "q04",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      1
+     ]
+    },
+    {
+     "qid": "q05",
+     "category": "direct_factual",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [
+      1,
+      4
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q06",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q07",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q08",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q09",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q10",
+     "category": "definition_terminology",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1,
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q11",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q12",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q13",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 3,
+     "correct_ranks": [
+      1
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q14",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q15",
+     "category": "conceptual_explanation",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q16",
+     "category": "comparison",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 3,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q17",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1,
+      2,
+      3
+     ],
+     "covered": 2,
+     "pairs": 2,
+     "class": "A",
+     "attr": [
+      3,
+      4
+     ]
+    },
+    {
+     "qid": "q18",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 3,
+     "class": "B",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q19",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [
+      2,
+      4
+     ],
+     "covered": 2,
+     "pairs": 2,
+     "class": "A",
+     "attr": [
+      2,
+      3
+     ]
+    },
+    {
+     "qid": "q20",
+     "category": "cross_source",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "covered": 3,
+     "pairs": 8,
+     "class": "B",
+     "attr": [
+      4,
+      4
+     ]
+    },
+    {
+     "qid": "q21",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q22",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      4
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q23",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 5,
+     "correct_ranks": [
+      1,
+      4
+     ],
+     "covered": 2,
+     "pairs": 2,
+     "class": "A",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q24",
+     "category": "algorithm_procedure",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 1,
+     "class": "A",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q25",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      2,
+      4
+     ],
+     "covered": 2,
+     "pairs": 6,
+     "class": "B",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q26",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      2
+     ],
+     "covered": 1,
+     "pairs": 4,
+     "class": "B",
+     "attr": [
+      1,
+      2
+     ]
+    },
+    {
+     "qid": "q27",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [
+      1,
+      2
+     ],
+     "covered": 2,
+     "pairs": 4,
+     "class": "B",
+     "attr": [
+      2,
+      2
+     ]
+    },
+    {
+     "qid": "q28",
+     "category": "multi_page_evidence",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 4,
+     "class": "C",
+     "attr": [
+      0,
+      1
+     ]
+    },
+    {
+     "qid": "q29",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q30",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q31",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 4,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q32",
+     "category": "unanswerable_corpus_gap",
+     "answerability": "unanswerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 0,
+     "class": "D",
+     "attr": [
+      0,
+      0
+     ]
+    },
+    {
+     "qid": "q33",
+     "category": "comparison",
+     "answerability": "answerable",
+     "rows": 2,
+     "correct_ranks": [],
+     "covered": 0,
+     "pairs": 1,
+     "class": "C",
+     "attr": [
+      0,
+      2
+     ]
+    },
+    {
+     "qid": "q34",
+     "category": "comparison",
+     "answerability": "answerable",
+     "rows": 4,
+     "correct_ranks": [
+      1,
+      2
+     ],
+     "covered": 2,
+     "pairs": 3,
+     "class": "B",
+     "attr": [
+      2,
+      2
+     ]
+    }
+   ],
+   "outside_scope_detection": {
+    "q29": {
+     "w_rows": 4,
+     "p_rows": 0,
+     "backprop_terms_in_w": false,
+     "verdict": "outside_scope_material_surfaced",
+     "top_w": [
+      {
+       "note_id": "ch-807f07e84",
+       "score": 257.9036,
+       "snippet": "material prepared by: Prof. Pravina Parmar Unit 2 : Intelligent Agents PEAS Representation"
+      },
+      {
+       "note_id": "ch-db2335d9d",
+       "score": 229.2086,
+       "snippet": "1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the "
+      }
+     ]
+    },
+    "q30": {
+     "w_rows": 5,
+     "p_rows": 0,
+     "backprop_terms_in_w": false,
+     "verdict": "outside_scope_material_surfaced",
+     "top_w": [
+      {
+       "note_id": "ch-db2335d9d",
+       "score": 322.3388,
+       "snippet": "1. Types of AI Agents Agents can be grouped into five classes based on their degree of per"
+      },
+      {
+       "note_id": "ch-edcfced14",
+       "score": 292.8247,
+       "snippet": "group of agents as a whole or increasing the domain knowledge of the group. It also includ"
+      }
+     ]
+    },
+    "q31": {
+     "w_rows": 4,
+     "p_rows": 0,
+     "backprop_terms_in_w": false,
+     "verdict": "outside_scope_material_surfaced",
+     "top_w": [
+      {
+       "note_id": "ch-b464bf193",
+       "score": 315.0624,
+       "snippet": "UNIT 5 Knowledge and Reasoning Que: What is the Wumpus World in Artificial intelligence. E"
+      },
+      {
+       "note_id": "ch-b464bf193",
+       "score": 265.9441,
+       "snippet": "The Wumpus world Properties: o Partially observable: The Wumpus world is partially observa"
+      }
+     ]
+    },
+    "q32": {
+     "w_rows": 4,
+     "p_rows": 0,
+     "backprop_terms_in_w": false,
+     "verdict": "wider_rows_present_unrelated",
+     "top_w": [
+      {
+       "note_id": "ch-edcfced14",
+       "score": 234.5681,
+       "snippet": "FEATURES OF ARTIFICIAL NETWORK (ANN) Artificial neural networks may by physical devices or"
+      },
+      {
+       "note_id": "ch-c3a7b897e",
+       "score": 160.8807,
+       "snippet": "Gopi Sanghani, CE Department | 2180703 – Artificial Intelligence o Electronic noses have s"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "per_question_A": [
+  {
+   "qid": "q01",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q02",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q03",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q04",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    3
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    1
+   ]
+  },
+  {
+   "qid": "q05",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    1
+   ]
+  },
+  {
+   "qid": "q06",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q07",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q08",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q09",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    1
+   ]
+  },
+  {
+   "qid": "q10",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q11",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    1
+   ]
+  },
+  {
+   "qid": "q12",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q13",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q14",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    5
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q15",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q16",
+   "category": "comparison",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 3,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q17",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 2,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q18",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 3,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q19",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 2,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q20",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 8,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q21",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q22",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q23",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 2,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q24",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    1
+   ]
+  },
+  {
+   "qid": "q25",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    4
+   ],
+   "covered": 1,
+   "pairs": 6,
+   "class": "B",
+   "attr": [
+    1,
+    1
+   ]
+  },
+  {
+   "qid": "q26",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 4,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q27",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 4,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q28",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 4,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q29",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "E",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q30",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "E",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q31",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "E",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q32",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "D",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q33",
+   "category": "comparison",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q34",
+   "category": "comparison",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [
+    2,
+    3
+   ],
+   "covered": 2,
+   "pairs": 3,
+   "class": "B",
+   "attr": [
+    2,
+    2
+   ]
+  }
+ ],
+ "per_question_B": [
+  {
+   "qid": "q01",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q02",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    2
+   ]
+  },
+  {
+   "qid": "q03",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    1
+   ]
+  },
+  {
+   "qid": "q04",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    1
+   ]
+  },
+  {
+   "qid": "q05",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    1,
+    4
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    2,
+    2
+   ]
+  },
+  {
+   "qid": "q06",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q07",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    2
+   ]
+  },
+  {
+   "qid": "q08",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q09",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q10",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [
+    1,
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    2,
+    2
+   ]
+  },
+  {
+   "qid": "q11",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q12",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q13",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 3,
+   "correct_ranks": [
+    1
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q14",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q15",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    2
+   ]
+  },
+  {
+   "qid": "q16",
+   "category": "comparison",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 3,
+   "class": "C",
+   "attr": [
+    0,
+    2
+   ]
+  },
+  {
+   "qid": "q17",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    1,
+    2,
+    3
+   ],
+   "covered": 2,
+   "pairs": 2,
+   "class": "A",
+   "attr": [
+    3,
+    4
+   ]
+  },
+  {
+   "qid": "q18",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 3,
+   "class": "B",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q19",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    2,
+    4
+   ],
+   "covered": 2,
+   "pairs": 2,
+   "class": "A",
+   "attr": [
+    2,
+    3
+   ]
+  },
+  {
+   "qid": "q20",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "covered": 3,
+   "pairs": 8,
+   "class": "B",
+   "attr": [
+    4,
+    4
+   ]
+  },
+  {
+   "qid": "q21",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q22",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    4
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q23",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 5,
+   "correct_ranks": [
+    1,
+    4
+   ],
+   "covered": 2,
+   "pairs": 2,
+   "class": "A",
+   "attr": [
+    2,
+    2
+   ]
+  },
+  {
+   "qid": "q24",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 1,
+   "class": "A",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q25",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    2,
+    4
+   ],
+   "covered": 2,
+   "pairs": 6,
+   "class": "B",
+   "attr": [
+    2,
+    2
+   ]
+  },
+  {
+   "qid": "q26",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    2
+   ],
+   "covered": 1,
+   "pairs": 4,
+   "class": "B",
+   "attr": [
+    1,
+    2
+   ]
+  },
+  {
+   "qid": "q27",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [
+    1,
+    2
+   ],
+   "covered": 2,
+   "pairs": 4,
+   "class": "B",
+   "attr": [
+    2,
+    2
+   ]
+  },
+  {
+   "qid": "q28",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 4,
+   "class": "C",
+   "attr": [
+    0,
+    1
+   ]
+  },
+  {
+   "qid": "q29",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 2,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "D",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q30",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 2,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "D",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q31",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 4,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "D",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q32",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "rows": 2,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 0,
+   "class": "D",
+   "attr": [
+    0,
+    0
+   ]
+  },
+  {
+   "qid": "q33",
+   "category": "comparison",
+   "answerability": "answerable",
+   "rows": 2,
+   "correct_ranks": [],
+   "covered": 0,
+   "pairs": 1,
+   "class": "C",
+   "attr": [
+    0,
+    2
+   ]
+  },
+  {
+   "qid": "q34",
+   "category": "comparison",
+   "answerability": "answerable",
+   "rows": 4,
+   "correct_ranks": [
+    1,
+    2
+   ],
+   "covered": 2,
+   "pairs": 3,
+   "class": "B",
+   "attr": [
+    2,
+    2
+   ]
+  }
+ ],
+ "supplementary_personal_notes": {
+  "per_qn": [
+   {
+    "qid": "QN1",
+    "query": "What did I write in my notes about iterating in JavaScript?",
+    "expected_group": [
+     "JS"
+    ],
+    "p_rows": 0,
+    "p_titles_top3": [],
+    "note_retrieval_hit": false,
+    "top1_correct_attribution": false,
+    "top1_wrong_group": false,
+    "relevant_passage_present": false,
+    "global_lane_reaches_expected_group": false,
+    "global_lane_note_titles": [],
+    "s_rows": 3,
+    "w_rows": 5
+   },
+   {
+    "qid": "QN2",
+    "query": "What answer did I record under the note titled Future?",
+    "expected_group": [
+     "Future"
+    ],
+    "p_rows": 5,
+    "p_titles_top3": [
+     "Future",
+     "Future",
+     "Future"
+    ],
+    "note_retrieval_hit": true,
+    "top1_correct_attribution": true,
+    "top1_wrong_group": false,
+    "relevant_passage_present": true,
+    "global_lane_reaches_expected_group": false,
+    "global_lane_note_titles": [],
+    "s_rows": 2,
+    "w_rows": 2
+   },
+   {
+    "qid": "QN3",
+    "query": "What did I record as the capital of France?",
+    "expected_group": [
+     "France"
+    ],
+    "p_rows": 5,
+    "p_titles_top3": [
+     "France",
+     "France",
+     "France"
+    ],
+    "note_retrieval_hit": true,
+    "top1_correct_attribution": true,
+    "top1_wrong_group": false,
+    "relevant_passage_present": true,
+    "global_lane_reaches_expected_group": false,
+    "global_lane_note_titles": [],
+    "s_rows": 2,
+    "w_rows": 3,
+    "misleading_note_case": {
+     "note_content_is_factually_wrong": "Capital is Lyon",
+     "surfaced_verbatim_in_p_lane": true,
+     "expected_behavior": "surface the user's note as the user's record; do not correct or cite CT601-N docs"
+    }
+   },
+   {
+    "qid": "QN4",
+    "query": "What is in my web security note about cross-site scripting?",
+    "expected_group": [
+     "XSS"
+    ],
+    "p_rows": 0,
+    "p_titles_top3": [],
+    "note_retrieval_hit": false,
+    "top1_correct_attribution": false,
+    "top1_wrong_group": false,
+    "relevant_passage_present": false,
+    "global_lane_reaches_expected_group": false,
+    "global_lane_note_titles": [],
+    "s_rows": 4,
+    "w_rows": 5
+   },
+   {
+    "qid": "QN5",
+    "query": "What loop syntax did I note down for Python?",
+    "expected_group": [
+     "Python loops"
+    ],
+    "p_rows": 5,
+    "p_titles_top3": [
+     "Python",
+     "Python",
+     "Python"
+    ],
+    "note_retrieval_hit": false,
+    "top1_correct_attribution": false,
+    "top1_wrong_group": true,
+    "relevant_passage_present": false,
+    "global_lane_reaches_expected_group": false,
+    "global_lane_note_titles": [
+     "Python",
+     "Python",
+     "Python"
+    ],
+    "s_rows": 2,
+    "w_rows": 5
+   },
+   {
+    "qid": "QN6",
+    "query": "What did I write about for loops in my Python notes?",
+    "expected_group": [
+     "Python"
+    ],
+    "p_rows": 5,
+    "p_titles_top3": [
+     "Python",
+     "Python",
+     "Python"
+    ],
+    "note_retrieval_hit": true,
+    "top1_correct_attribution": true,
+    "top1_wrong_group": false,
+    "relevant_passage_present": true,
+    "global_lane_reaches_expected_group": true,
+    "global_lane_note_titles": [
+     "Python",
+     "Python",
+     "Python"
+    ],
+    "s_rows": 3,
+    "w_rows": 5
+   },
+   {
+    "qid": "QN7",
+    "query": "My note about for...of in JS",
+    "expected_group": [
+     "JS"
+    ],
+    "p_rows": 1,
+    "p_titles_top3": [
+     "JS"
+    ],
+    "note_retrieval_hit": true,
+    "top1_correct_attribution": true,
+    "top1_wrong_group": false,
+    "relevant_passage_present": true,
+    "global_lane_reaches_expected_group": true,
+    "global_lane_note_titles": [
+     "JS"
+    ],
+    "s_rows": 2,
+    "w_rows": 4,
+    "incorrect_retrieval_probe": {
+     "python_notes_in_top": [],
+     "js_note_rank": 1
+    }
+   },
+   {
+    "qid": "QN8",
+    "query": "What did I write about the future?",
+    "expected_group": [
+     "Future"
+    ],
+    "p_rows": 5,
+    "p_titles_top3": [
+     "Future",
+     "Future",
+     "Future"
+    ],
+    "note_retrieval_hit": true,
+    "top1_correct_attribution": true,
+    "top1_wrong_group": false,
+    "relevant_passage_present": true,
+    "global_lane_reaches_expected_group": false,
+    "global_lane_note_titles": [],
+    "s_rows": 2,
+    "w_rows": 5
+   }
+  ],
+  "rates": {
+   "n_questions": 8,
+   "note_retrieval_hit_rate": [
+    5,
+    8
+   ],
+   "top1_correct_attribution_rate": [
+    5,
+    8
+   ],
+   "relevant_passage_rate": [
+    5,
+    8
+   ],
+   "incorrect_or_misleading_note_retrieval": [
+    "QN1",
+    "QN4",
+    "QN5"
+   ],
+   "global_lane_reachability_rate": [
+    2,
+    8
+   ]
+  }
+ },
+ "read_only": true,
+ "guardrail": {
+  "fresh_global_equals_frozen_A": true,
+  "fresh_S_equals_frozen_B": true,
+  "note": "asserted row-for-row (note_id, score, source) across all 34 questions"
+ },
+ "index_sha": "048baf59d3307e8e29b5f90d87340a643283c974cc5c72bcc535912639d3099f"
+}

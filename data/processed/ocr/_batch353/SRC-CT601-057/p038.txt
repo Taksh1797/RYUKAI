@@ -1,0 +1,52 @@
+36 Artificial Intelligence
+
+Chess the material advantage of our side
+over the opponent
+
+Traveling Salesman the sum of the distances so far
+
+Tic-Tac-Toe 1 for each row in which we could win
+
+and in which we already have one
+piece plus 2 for each such row in
+which we have two pieces
+
+Fig. 2.8 Some Simple Heuristic Functions
+
+The purpose of a heuristic function is to guide the search process in the most profitable direction by
+suggesting which path to follow first when more than one is available. The more accurately the heuristic
+function estimates the true ments of each node in the search tree (or graph), the more direct the solution
+process, In the extreme, the heuristic function would be so good that essentially no search would be required.
+The system would move directly to a solution. But for many problems, the cost of computing the value of
+such a function would outweigh the effort saved in the’ search process, After all, it would be possible to
+compute a perfect heuristic function by doing a complete search from the node in question and determining
+whether it leads to a good solution. In general, there is a trade-off between the cost of evaluating a heuristic
+function and the savings in search time that the function provides.
+
+In the previous section, the solutions to Al problems were described as centering on a search process.
+From the discussion in this section, it should be clear that it can more precisely be described as a process of
+heuristic search. Some heuristics will be used to define the control structure that guides the application of
+rules in the search process. Others, as we shall «=e, will be encoded in the rules themselves. In both cases, they
+will represent either peneral or specific world knowledge that makes the solution of hard problems feasible.
+‘This leads to another way that one could define artificial intelligence: the study of techniques for solving
+exponentially hard problems in polynomial time by exploiting knowledge about the problem domain.
+
+2.5 PROBLEM CHARACTERISTICS
+
+Heuristic search is a very general method applicable to a large class of problems. It encompasses a variety of
+specific techniques, each of which is particularly effective for a small class of problems. In order to choose the
+most appropriate method (or combination of methods) for a particular problem, it is necessary to analyze the
+problem along several key dimensions:
+* Is the problem decomposable into a set of (nearly) independent smaller or easier subproblems?
+* Can solution steps be ignored or at least undone if they prove unwise?
+* Is the problem’s universe predictable?
+« Is a good solution to the problem obvious without comparison to all other possible solutions?
+* Is the desired solution a state of the world or a path to a state?
+* Is a large amount of knowledge absolutely required to solve the problem, or is knowledge important
+only to constrain the search?
+* Can a computer that ts simply given the problem return the solution, or will the solution of the problem
+require interaction between the computer and a person?
+
+In the rest of this section, we examine each of these questions in greater detail. Notice that some of these
+questions involve not just the statement of the problem itself but also characteristics of the solution that Is
+desired and the circumstances under which the solution must take place.

@@ -1,0 +1,53 @@
+Knowledge Representation Issues 83
+
+The reason that this representation is simple is that standing alone it provides very weak inferential
+capabilities But knowledge represented in this form may serve as the input to more powerful inference engines.
+For example, given just the facts of Fig. 4.4, it is not possible even to answer the simple question, “Who is the
+heaviest player?” But if a procedure for finding the heaviest player is provided, then these facts will enable
+the procedure to compute an answer. If, instead, we are provided with a set of rules for deciding which hitter
+lo pul up against a given pitcher (based on right- and Ieft-handedness, say), then this same relation can
+provide at least some of the information required by those rules. .
+
+Providing support for relational knowledge is what database systems are designed to do. ‘Thus we do not
+need to discuss this kind of knowledge representation structure further here. The practical issues that arise in
+linking a database system that provides this kind of support to a knowledge representation system that provides
+some of the other capabilities that we are about to discuss have already been solved in several commercial
+products.
+
+Inheritable Knowledge
+
+The relational knowledge of Fig. 4.4 corresponds to a set of attributes and associated values that together
+describe the objects of the knowledge base. Knowledge about objects, their attributes, and their values need
+not be as simple as that shown in our example. In particular, it 1s possible to augment the basic representation
+with inference mechanisms that operate on the structure of the representation. For this to be effective, the
+structure must be designed to correspond to the inference mechanisms that are desired, One of the most useful
+forms of inference is property inheritance, in which elements of specific classes inherit attnibutes and values
+from more general classes in which they are included.
+
+In order to support property inheritance, objects must be organized into classes and classes must be arranged
+in a generalization hierarchy. Figure 4.5 shows some additional baseball knowledge inserted into a structure
+that is-so arranged. Lines represent attributes, Boxed nodes represent objects and values of attributes of
+objects. These values can also be viewed as objects with attributes and values, and so on, The arrows on the
+lines point from an object to its value along the corresponding attribute line, The structure shown in the figure
+is a slot-and-filler structure. It may also be called a semantic menvork or a collection of frames. In the Jatter
+case, each individual frame represents the collection of attributes and values associated with a particular
+node. Figure 4.6 shows the node for baseball player displayed as a frame.
+
+isa
+Adult- [5-10 |
+Male height
+
+isa) height __- 1
+
+equal to bals batting-average
+
+ise isa
+batting-3@ . i
+"106 | a Pitcher | nating -averede [262 |
+ineiance
+
+instance:
+Chicago team phree-Finger- Ree team Brooke
+Cubs Dodgers
+
+Figure 4.5 /nheritable Knowledge

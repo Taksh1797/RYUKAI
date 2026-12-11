@@ -1,0 +1,838 @@
+{
+ "total": 30,
+ "route_ok": 28,
+ "answer_ok": 28,
+ "s_discovery_only_violations": 0,
+ "w_citations_allowed_violations": 0,
+ "cite_eligible_ok": 28,
+ "results": [
+  {
+   "qid": "q01",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p02-06",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 2,
+    "page_end": 2,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    2
+   ]
+  },
+  {
+   "qid": "q02",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p04-03",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 4,
+    "page_end": 4,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 3,
+   "p_rows": 0,
+   "w_rows": 0,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    49
+   ]
+  },
+  {
+   "qid": "q03",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-a1ad598f66c898d0-p01-05",
+   "doc": {
+    "doc_id": "doc-a1ad598f66c898d0",
+    "filename": "CT601N Aprill 2022 exam paper.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "a1ad598f66c898d0bea1e3de11b321ff2a7edb5fdfcfe3f7db3f92abd2034484"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 3,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-052"
+   ],
+   "expected_pages": [
+    1
+   ]
+  },
+  {
+   "qid": "q04",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-a1ad598f66c898d0-p01-06",
+   "doc": {
+    "doc_id": "doc-a1ad598f66c898d0",
+    "filename": "CT601N Aprill 2022 exam paper.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "a1ad598f66c898d0bea1e3de11b321ff2a7edb5fdfcfe3f7db3f92abd2034484"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 3,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-052"
+   ],
+   "expected_pages": [
+    1
+   ]
+  },
+  {
+   "qid": "q05",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-fd9bdd1401a77d94-p01-03",
+   "doc": {
+    "doc_id": "doc-fd9bdd1401a77d94",
+    "filename": "AI_Mid.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "fd9bdd1401a77d9400fe67dcb86f272ae403f201162d60c5f223a5519daa441a"
+   },
+   "s_rows": 4,
+   "p_rows": 0,
+   "w_rows": 1,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-047"
+   ],
+   "expected_pages": [
+    1
+   ]
+  },
+  {
+   "qid": "q06",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p51-07",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 51,
+    "page_end": 51,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 2,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    53
+   ]
+  },
+  {
+   "qid": "q07",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p55-07",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 55,
+    "page_end": 55,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 2,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    54
+   ]
+  },
+  {
+   "qid": "q08",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p02-06",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 2,
+    "page_end": 2,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 1,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    56
+   ]
+  },
+  {
+   "qid": "q09",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p103-06",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 103,
+    "page_end": 103,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 0,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    68
+   ]
+  },
+  {
+   "qid": "q10",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p54-04",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 54,
+    "page_end": 54,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 3,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    54
+   ]
+  },
+  {
+   "qid": "q11",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p61-05",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 61,
+    "page_end": 61,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    61
+   ]
+  },
+  {
+   "qid": "q12",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-a1ad598f66c898d0-p01-22",
+   "doc": {
+    "doc_id": "doc-a1ad598f66c898d0",
+    "filename": "CT601N Aprill 2022 exam paper.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "a1ad598f66c898d0bea1e3de11b321ff2a7edb5fdfcfe3f7db3f92abd2034484"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 3,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    54
+   ]
+  },
+  {
+   "qid": "q13",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p80-07",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 80,
+    "page_end": 80,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    80
+   ]
+  },
+  {
+   "qid": "q14",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p69-04",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 69,
+    "page_end": 69,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 3,
+   "p_rows": 0,
+   "w_rows": 1,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    69
+   ]
+  },
+  {
+   "qid": "q15",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p23-07",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 23,
+    "page_end": 23,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    36
+   ]
+  },
+  {
+   "qid": "q16",
+   "route_ok": false,
+   "answer_ok": false,
+   "note_id": null,
+   "doc": null,
+   "s_rows": 0,
+   "p_rows": 0,
+   "w_rows": 5,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": false,
+   "expected_source": [
+    "SRC-CT601-046"
+   ],
+   "expected_pages": [
+    3,
+    11,
+    13
+   ]
+  },
+  {
+   "qid": "q17",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-fd9bdd1401a77d94-p01-02",
+   "doc": {
+    "doc_id": "doc-fd9bdd1401a77d94",
+    "filename": "AI_Mid.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "fd9bdd1401a77d9400fe67dcb86f272ae403f201162d60c5f223a5519daa441a"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-047",
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    "047:1",
+    "057:49"
+   ]
+  },
+  {
+   "qid": "q18",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-fd9bdd1401a77d94-p01-02",
+   "doc": {
+    "doc_id": "doc-fd9bdd1401a77d94",
+    "filename": "AI_Mid.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "fd9bdd1401a77d9400fe67dcb86f272ae403f201162d60c5f223a5519daa441a"
+   },
+   "s_rows": 3,
+   "p_rows": 0,
+   "w_rows": 2,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-047",
+    "SRC-CT601-046"
+   ],
+   "expected_pages": [
+    "047:1",
+    "046:9",
+    "046:13"
+   ]
+  },
+  {
+   "qid": "q19",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p01-03",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 3,
+   "p_rows": 0,
+   "w_rows": 2,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-052",
+    "SRC-CT601-046"
+   ],
+   "expected_pages": [
+    "052:2",
+    "046:4"
+   ]
+  },
+  {
+   "qid": "q20",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p35-05",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 35,
+    "page_end": 35,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 4,
+   "p_rows": 0,
+   "w_rows": 0,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-046",
+    "SRC-CT601-047",
+    "SRC-CT601-052",
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    "046:1",
+    "046:10",
+    "046:12",
+    "047:1",
+    "052:1",
+    "057:35-37"
+   ]
+  },
+  {
+   "qid": "q21",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p107-07",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 107,
+    "page_end": 107,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 2,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    108
+   ]
+  },
+  {
+   "qid": "q22",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p03-12",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 3,
+    "page_end": 3,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 1,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    66
+   ]
+  },
+  {
+   "qid": "q23",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p107-06",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 107,
+    "page_end": 107,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    107,
+    106
+   ]
+  },
+  {
+   "qid": "q24",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p113-04",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 113,
+    "page_end": 113,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 3,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    113
+   ]
+  },
+  {
+   "qid": "q25",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p01-03",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 1,
+    "page_end": 1,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 1,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-046"
+   ],
+   "expected_pages": [
+    1,
+    4,
+    6,
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "qid": "q26",
+   "route_ok": false,
+   "answer_ok": false,
+   "note_id": null,
+   "doc": null,
+   "s_rows": 0,
+   "p_rows": 0,
+   "w_rows": 5,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": false,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    53,
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "qid": "q27",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p04-03",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 4,
+    "page_end": 4,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 1,
+   "p_rows": 0,
+   "w_rows": 4,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    59,
+    61,
+    106,
+    108
+   ]
+  },
+  {
+   "qid": "q28",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p06-18",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 6,
+    "page_end": 6,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 5,
+   "p_rows": 0,
+   "w_rows": 0,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-046"
+   ],
+   "expected_pages": [
+    6,
+    9,
+    10,
+    12
+   ]
+  },
+  {
+   "qid": "q33",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-e141686cdf4e9fe7-p20-13",
+   "doc": {
+    "doc_id": "doc-e141686cdf4e9fe7",
+    "filename": "artificial-intelligence-by-rich-and-knight.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 20,
+    "page_end": 20,
+    "section": null,
+    "sha256": "e141686cdf4e9fe7a73c686be821fd080b4a4628544bc46a25b6572c4f482824"
+   },
+   "s_rows": 2,
+   "p_rows": 0,
+   "w_rows": 3,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-057"
+   ],
+   "expected_pages": [
+    38
+   ]
+  },
+  {
+   "qid": "q34",
+   "route_ok": true,
+   "answer_ok": true,
+   "note_id": "ch-9de2dba4242da78e-p06-21",
+   "doc": {
+    "doc_id": "doc-9de2dba4242da78e",
+    "filename": "AI_Final.pdf",
+    "subject_code": "CT601-N",
+    "page_start": 6,
+    "page_end": 6,
+    "section": null,
+    "sha256": "9de2dba4242da78eee6265865a0c8716246ed148376b9cbd44e8643d2d393edf"
+   },
+   "s_rows": 3,
+   "p_rows": 0,
+   "w_rows": 0,
+   "s_discovery_only": false,
+   "w_citations_allowed": false,
+   "cite_eligible": true,
+   "expected_source": [
+    "SRC-CT601-046"
+   ],
+   "expected_pages": [
+    4,
+    6,
+    12
+   ]
+  }
+ ]
+}

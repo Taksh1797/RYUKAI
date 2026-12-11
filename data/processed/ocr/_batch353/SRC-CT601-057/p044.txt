@@ -1,0 +1,55 @@
+Problems, Problem Spaces, and Search 43
+SRT eg ey
+
+* Solitary, in which the computer is given a problem description and produces an answer with no
+intermediate communication and with no demand for an explanation of the reasoning process
+
+* Conversational, in which there is intermediate communication between a person and the computer, either
+to provide additional assistance to the computer or to provide additional information to the user, or both
+
+OF course, this distinction is not a strict one describing particular problem domains. As we just showed,
+mathematical theorem proving could be regarded as either. But for a particular application, one or the other of
+these types of systems will usually be desired and that decision will be important in the choice of a problem-
+solving method.
+
+24.8 Problem Classification
+
+When actual problems are examined from the point of view of all of these questions, it becomes apparent that
+there are several broad classes into which the problems fall, These classes can cach be associated with a
+generic control strategy that is appropnate for solving the problem. For example, consider the generic problem
+of classification. The task here is to examine an input and then decide which of a set of known classes the
+Input is an instance of. Most diagnostic tasks, including medical diagnosis as well as diagnosis of faults in
+mechanical devices, are examples of classification. Another example of a generic strategy is propose and
+refine. Many design and planning problems can be attacked with this strategy.
+
+Depending on the granularity at which we attempt to classify problems and control strategies, we may
+come up with different lists of generic tasks and procedures. See Chandrasekaran [1986] and McDermott
+(1988) for two approaches to constructing such lists. The important thing to remember here, though, since we
+are about to embark on a discussion of a variety of problem-solving methods, is that there is no one single way
+of solving all problems. But neither must cach new problem be considered totally ab initio. Instead, if we
+analyze our problems carefully and sort our problem-solving methods by the kinds of problems for which
+they are suitable, we will be able to bring to each new problem much of what we have learned from solving
+other, similar problems.
+
+2.4. PRODUCTION SYSTEM CHARACTERISTICS
+
+We have just examined a set of characteristics that distinguish various classes of problems. We have also
+argued that production systems are a good way to describe the operations that can be performed in a search for
+a solution to a problem. Two questions we might reasonably ask at this point are:
+
+I. Can production systems, like problems, be described by a set of characteristics that shed some light on
+how they can easily be implemented?
+
+2. [f so, what relationships are there between problem types and the types of pro- duction systems best
+suited to solving the problems?
+
+The answer to the first question is yes. Consider the following definitions of classes of production systems.
+A monotonic production system is a production system in which the application of a rule never prevents the
+later application of another rule that could also have been applied at the time the first rule was selected. A
+nonmonotonic production system is one in which this is not true, A partially commutative production system
+is a production system with the property that if the application of a particular sequence of rules transforms
+state x into state y, then any permutation of those rules that is allowable (i.e., each nule’s preconditions are
+satisfied when it is applied) also transfonns state x into state y. A comunutative production system is a production
+system that is both monotonic and partially commutative.*
+
+® This corresponds to the definition of a commutative production system given in Nilsson [1980].

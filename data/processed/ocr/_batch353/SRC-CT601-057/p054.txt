@@ -1,0 +1,61 @@
+Heuristic Search Techniques 53
+
+rotate it 90 degrees in any direction. Having provided these definitions, the next step is to generate a starting
+configuration. This can either be done at random or with the aid of the heuristic function described in the last
+section. Now hill climbing can begin. We generate a new state by selecting a block and rotating it. If the
+resulting state is better, then we keep it. [f not, we return to the previous state and try a different perturbation.
+
+3.2.2 Steepest-Ascent Hill Climbing
+
+A useful variation on simple hill climbing considers all the moves from the current state and selects the best
+one as the next state. This method is called steepest-ascent hill climbing or gradient search. Notice that this
+contrasts with the basic method in which the first state that is better than the current state is selected. The
+algorithm works as follows.
+
+Algorithm: Steepest-Ascent Hill Climbing
+
+I. Evaluate the initial state. If it is also a goal state, then return it and quit. Otherwise, continue with the
+initial state as the current state.
+2. Loop until a solution is found or until a complete iteration produces no change to current state:
+(a) Let SUCC be a state such that any possible successor of the current state will be better than SLCC.
+(b) For each operator that applies to the current state do:
+(i) Apply the operator and generate a new state.
+(11) Evaluate the new state. If it is a goal state, then return it and quit. [ff not, compare it to SUCC.
+lf it is better, then set SUCC to this state. If it 1s not better, leave SUCC alone.
+{c) lithe SUCC is better than current state, then set current state to SUCC.
+
+To apply steepest-ascent hill climbing to the colored blocks problem, we must consider all perturbations of
+the initial state and choose the best. For this problem, this is difficult since there are so many possible moves.
+There is a trade-off between the time required to select a move (usually longer for steepest-ascent hill climbing)
+and the number of moves required to get to a solution (usually longer for basic hill climbing) that must be
+considered when deciding which method will work better for a particular problem.
+
+Both basic and steepest-ascent hill climbing may fail to find a solution. Either algorithm may terminate not
+by finding a goal state but by getting to a state from which no better states can be generated. This will happen
+if the program has reached either a local maximum, a plateau, or a ridge.
+
+A local macimuen is a state that is better than all its neighbors but is not better than some other states farther away.
+Ata local maximum, all moves appear to make things worse. Local maxima are particularly frustrating because
+they often occur almost within sight of a solution. In this case, they are called foothills.
+
+A plateau 16 a flat area of the search space in which a whole set of neighboring states have the same valuc. On a
+plateau, it is not possible to determine the best direction in which to move by making local comparisons.
+
+A ridge is a special kind of local maxinwm. It is an area of the search space that is higher than surrounding areas and
+that itself has a slope (which one would like to climb). But the orientation of the high region, compared to the set of
+available moves and the directions in which they move, makes it impossible to traverse a ridge by single moves.
+
+There are some ways of dealing with these problems, although these methods are by no means guaranteed:
+
+* Backtrack to some earlier node and try going in a different direction. This is particularly reasonable if at
+that node there was another direction that looked as promising or almost as promising as the one that was
+chosen earlier. To implement this strategy, maintain a list of paths almost taken and go back to one of them
+if the path that was taken leads to a dead end. This is a fairly good way of dealing with local maxima.
+
+* Make a big jump in some direction to try to get to anew section of the search space. This is a particularly
+
+' good way of dealing with plateaus. If the only rules available describe single small steps, apply them
+several times in the same direction.
+
+* Apply two or more rules before doing the test. This corresponds to moving in several directions at
+once. This is a particularly good strategy for dealing with ridges. .

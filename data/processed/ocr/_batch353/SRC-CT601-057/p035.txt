@@ -1,0 +1,52 @@
+Problems, Problem Spaces, and Search 29
+
+The extreme of this approach is shown in the first tic-tac-toe program of Chapter |. Each entry in the move
+vector corresponds to a rule that describes an operation. The left side of each rule describes a board configuration
+and is represented implicitly by the index position. The nght side of each rule describes the operation to be
+performed and is represented by a nine-clement vector that corresponds to the resulting board configuration.
+Each of these rules is maximally specific; it applies only to a single board configuration, and, as a result, no
+search is required when such rules are used. However, the drawback to this extreme approach is that the
+problem solver can take no action at all in a novel situation. In fact, essentially no problem solving ever really
+occurs. For a tic-iac-toe playing program, this is nota serious problem, since it is possible to enumerate all the
+situations (1.¢., board configurations) that may occur. But for most problems, this is not the case. In order to
+solve new problems, more general rules must be available.
+
+A second issue is exemplified by rules 3 and 4 in Fig. 2.3. Should they or should they not be included in the
+list of available operators? Emptying an unmeasured amount of water onto the ground is certainly allowed by
+the problem statement. But a superficial preliminary analysis of the problem makes it clear that doing so will
+never get us any closer to a solution. Again, we see the tradeoff between writing a set of rules that describe
+just the problem itself, as opposed to a set of rules that describe both the problem and some knowledge about
+its solution.
+
+Rules 11 and 12 illustrate a third issuc. To see the problem-solving knowledge that these rules represent,
+look at the last two steps of the solution shown in Fig. 2.4. Once the state (4, 2) is reached, it 1s obvious what
+to do next. The desired 2 gallons have been produced, but they are in the wrong jug. So the thing to do 1s to
+move them (rule 11). But before that can be done, the water that is already in the 4-gallon jug must be emptied
+out (rule 12). The idea behind these special-purpose rules is to capture the special-case knowledge that can be
+used at this stage in solving the problem. These mules do not actually add power to the system since the
+operations they describe are already provided by rule 9 (in the case of rule 11) and by rule 5 (in. the case of rule
+12). In fact, depending on the control strategy that is used for selecting rules to use during problem solving,
+the use of these rules may degrade performance. But the use of these rules may also improve performance if
+preference ts given to special-case rules (as we discuss im Section 6.4.3).
+
+We have now discussed two quite different problems, chess and the water jug problem. From these
+discussions, it should be clear that the first step toward the design of a program to solve a problem must be the
+creation of a formal and manipulable description of the problem itself. Ultimately, we would like to be able to
+write programs that can themselves produce such formal descriptions from informal ones. This process is
+called operationalization. Tt is not at all well-understood how to construct such programs, but see Section
+17.3 for a description of one program that solves a piece of this problem. Unul it becomes possible to automate
+this process, it must be done by hand, however. For simple problems, such as chess or the water jug, this is not
+very difficult, The problems are artificial and highly structured. For other problems, particularly naturally-
+occurring ones, this step is much more difficult. Consider, for example, the task of specifying precisely what
+it means to understand an English sentence. Although such a specification must somehow be provided before
+we can design a program to solve the problem, producing such a specification 15 itself a very hard problem.
+Although our ultimate goal is to be able to solve difficult, unstructured problems, such as natural language
+understanding, it is useful to explore simpler problems, such as the water jug problem, in order to gain insight
+into the details of methods that can form the basis for solutions to the harder problems,
+
+Summarizing what we have just said, in order to provide a formal description of a problem, we must do the
+following:
+
+1. Define a state space that contains all the possible configurations of the relevant objects (and perhaps
+some impossible ones). It is, of course, possible to define this space without explicitly enumerating all
+of the states it contains.

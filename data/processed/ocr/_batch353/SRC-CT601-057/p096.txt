@@ -1,0 +1,65 @@
+168 Artificial! Intelligence
+
+context labeled {A2, A3} is asserted to be Inconsistent. Then all contexts that include it (i.e., those that are
+above it} must also be inconsistent.
+
+Now consider how a node can be labeled with all the contexts in which it has a valid justification. Suppose its
+justification depends on assumption Al. Then the context labeled {Al} and all the contexts that include it are
+acceptable. But this can be indicated just by saying {A] }. Itis not necessary to enumerate its supersets. In general,
+each node will be labeled with the greatest lower bounds of the contexts in which it should be believed.
+
+Clearly, it is important that this lattice not be built explicitly but only used as an implicit structure as the
+ATMS proceeds.
+
+As an example of how an ATMS-based problem-solver works, let's return to the ABC Murder story.
+Again, our goal is to find a primary suspect. We need (at least) the following assumptions:
+
+« Al. Hotel register was forged.
+* Ai. Hotel register was not forged.
+
+« A3. Babbitt’s brother-in-law lied.
+
+« Ad, Babbitt’s brother-in-law did not lie.
+
+e A5, Cabot lied.
+
+# A6, Cabot did not lie.
+
+« AT. Abbott, Babbitt, and Cabot are the only possible suspects.
+* A&8. Abbott, Babbitt, and Cabot are not the only suspects.
+
+The problem-solver could then generate the nodes and associated justifications shown in the first two
+columns of Fig. 7.14. In the figure, the justification for a node that corresponds to a decision to make assumption
+Nis shown as {NV}. Justifications for nodes that correspond to the result of applying reasoning rules are shown.
+as the rule involved. Then the ATMS can assign labels to the nodes as shown in the second two columns. The
+first shows the label that would be generated for each justification taken by itself. The second shows the label
+(possibly containing multiple contexts) that is actually assigned to the node given all its current justifications.
+These columns are identical in simple cases, but they may differ in more complex situations as we see for
+nodes 12, 13, and 14 of our example.
+
+Nodes Justifications Node Labels
+{1} Register was not forged {Ag} {Az} {Az}.
+(2] Abbott at hotel [1] + [2] {Az} {A2}
+[3] B-I-L didn't lie 4 {Ad}, {A4}
+[4] Babbitt at B-I-L [3] — [4] { Ad} {A4}
+[5] Cabot didn't lie {6} {AG} {A6)
+(6) Cabot at ski show (5) — [6] { A6} {A6}
+A, B,C only suspects {AT} {A7} Av}
+(B} Prima Suspect Abbott [7]? [13], 4 [14] — (8) (A?, Aa, AB} {A7, Ad, Ad}
+(Ss) Prime Suspect Babbitt (7) “\[12}\ [14] + [9] LAT. Aa, 46) (A’, A2, AB}
+[10] Prime Suspect Cabot (7) [12]. [13] + (10) LAT, Az, Ad} {A7, A2, Ad}
+[14] A, B,C not only suspects {AG} {Ag} {48}
+[12] Not prime suspect Abbott {2] — [12] {Az} {Az}, {A8}
+(11) —» [12] { AB)
+13) — [12] (AT, AZ, AG}
+[10] — [12] LAT, AD, Ad}
+[13] Not prime suspect Babbitt [4] -+ [13] {A4]) {A4}, [A8}
+[11] — [13] {AB}
+[8] — [13] LAT, Ad, AG}
+(10) — [13] {A7, Ad, AZ}
+[14] Not prime suspect Cabot (5) + [14] {AG} (46), (A8}
+(11) > [14] (A8}
+[8] = [14] (AT, Ad, AG}
+[3] — [14] (Ay, A2, AS}
+
+Fig. 7.14 Nodes and Their justifications and Labels

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "PHASE3_6_2_RETRIEVAL_VALIDATION_REPORT.md",
+    "sha256": "a1d475898ed96242dc021b2d0226e09d379d5196c29236d6bd6ab4feda67b8d7",
+    "bytes": 12119
+  },
+  {
+    "path": "phase3_6_2/QUESTION_SET.json",
+    "sha256": "962e2d9f63556afaf0de58d32e050536389a2fb15feb9eae1a18c88ee125baba",
+    "bytes": 26469
+  },
+  {
+    "path": "phase3_6_2/PHASE3_6_2_RETRIEVAL_RESULTS.json",
+    "sha256": "662d54e1a0f0daed8e34877e39786771aa1bed5410034bb51c1793671c3370b9",
+    "bytes": 128761
+  },
+  {
+    "path": "phase3_6_2/PHASE3_6_2_RESULTS.json",
+    "sha256": "4d50759999073948190a1f711f292b1062de0ec3c68f8e559b03512d4dbe7540",
+    "bytes": 60643
+  },
+  {
+    "path": "phase3_6_2/phase2_retrieval.py",
+    "sha256": "a32681bec00bcb63616ceea5d7c75ad82de8a6d0ea468775c3b1690a120cdf34",
+    "bytes": 5455
+  },
+  {
+    "path": "phase3_6_2/phase3_4_judgment.py",
+    "sha256": "efe6b379b2a3eae2cc1348e77ea2811dcae81dbeedf3554e7a32f5b84bba4969",
+    "bytes": 16003
+  }
+]

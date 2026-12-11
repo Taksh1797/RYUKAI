@@ -1,0 +1,47 @@
+PREFACE TO THE SECOND EDITION
+
+In the years since the first edition of this book appeared, Artificial Intelligence (AI) has grown from a small-
+scale laboratory science into a technological and industrial success. We now possess an arsenal of techniques
+for creating computer programs that control manufacturing processes, diagnose computer faults and human
+diseases, design computers, do insurance underwriting, play grandmaster-level chess, and so on. Basic research
+in Al has expanded enormously during this period. For the student, extracting theoretical and practical
+knowledge from such a large body of scientific knowledge is a daunting task. The goal of the first edition of
+this book was to provide a readable introduction to the problems and techniques of AL. [n this edition, we have
+tried to achieve the same goal for the expanded field that Al has become. In particular, we have tried to
+present both thetheoretical foundations of Al and an indication of the ways that current techniques can be
+used in application programs.
+
+As a result of this effort, the book has grown. It is probably no longer possible to cover everything in a
+single semester. Because of this, we have structured the book so that an instructor can choose from a variety
+of paths through the chapters. The book is divided into three parts:
+
+Partl. = Problems and Search.
+Part Il. Knowledge Representation.
+Part Uf. Advanced Topics.
+
+Part I introduces Al by examining the nature of the difficult problems that Al seeks to solve. It then
+develops the theory and practice of heuristic search, providing detailed algorithms for standard search methods,
+including best-first search, hill climbing, simulated annealing, means-ends analysis, and constraint satisfaction.
+
+The last thirty years of Al have demonstrated that intelligence requires more than the ability to reason. It
+also requires a great deal of knowledge about the world. So Part I explores a vanety of methods for encoding
+knowledge in computer systems. These methods include predicate logic, production rules, semantic networks,
+frames, and scripts. There are also chapters on both symbolic and numeric techniques for reasoning under
+uncertainty. In addition, we present some very specific frameworks in which particular commitments to a set
+of representational primitives are made.
+
+Parts | and II should be covered in any basic course in Al. They provide the foundation for the advanced
+topics and applications that are presented in Part ILL, While the chapters in Parts | and [1 should be covered in
+order since they build on each other, the chapters in Part [I are, for the most part, independent and can be
+covered in almost any combination, depending on the goals of a particular course. The topics that are covered
+include: game playing, planning, understanding, natural language processing (which depends on the
+understanding chapter), parallel and distributed Al (which depends on planning and natural language), learning,
+connectionist models, common sense, expert systems, and perception and action.
+
+To use this book effectively, students should have some background in both computer sctence and
+mathematics. As computer science background, they should have experience programming and they should
+fee! comfortable with the material in an undergraduate data structures course. They should be familiar with
+the use of recursion as a program control structure. And they should be able to do simple analyses of the ime
+complexity of algorithms. As mathematical background, students should have the equivalent of an
+undergraduate coarse in logic, including predicate logic with quantifiers and the basic notion of a decision
+procedure.

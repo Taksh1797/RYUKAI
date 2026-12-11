@@ -1,0 +1,62 @@
+{
+ "total": 6,
+ "p_lane_hits": 3,
+ "results": [
+  {
+   "qid": "QN1",
+   "query": "What did I write in my notes about iterating in JavaScript?",
+   "route": "study_notes",
+   "answer": "Use for...of",
+   "note_id": "2b7b29d2-008a-4ac4-bd8c-5b697c218e86",
+   "p_rows": 1,
+   "s_rows": 2,
+   "hit": true
+  },
+  {
+   "qid": "QN4",
+   "query": "What is in my web security note about cross-site scripting?",
+   "route": "study_notes",
+   "answer": "<script>alert(1)</script>",
+   "note_id": "f7910c9c-744e-4f06-b41f-2c1c6421e7b4",
+   "p_rows": 1,
+   "s_rows": 0,
+   "hit": true
+  },
+  {
+   "qid": "QN5",
+   "query": "What loop syntax did I note down for Python?",
+   "route": "study_notes",
+   "answer": "Use for loops for iteration",
+   "note_id": "e3944bba-0354-426f-ac18-a942319d7010",
+   "p_rows": 5,
+   "s_rows": 0,
+   "hit": true
+  },
+  {
+   "qid": "q20_subject",
+   "query": "Which of our CT601-N sources use the water-jug problem, and in what form?",
+   "route": "study_notes",
+   "answer": "We have now discussed two quite different problems, chess and the water jug problem. From these disc",
+   "note_id": "ch-e141686cdf4e9fe7-p35-05",
+   "s_rows": 4,
+   "p_rows": 0
+  },
+  {
+   "qid": "q20_no_subject",
+   "query": "Which of our CT601-N sources use the water-jug problem, and in what form?",
+   "route": "generation",
+   "answer": "I do not know",
+   "p_rows": 0,
+   "s_rows": 4
+  },
+  {
+   "qid": "QN2",
+   "query": "What answer did I record under the note titled Future?",
+   "route": "generation",
+   "answer": "I do not know",
+   "note_id": null,
+   "p_rows": 0,
+   "hit": false
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+Heuristic Search Techniques 51
+
+2. Test to see if this is actually a solution by comparing the chosen point or the endpoint of the chosen
+path to the set of acceptable goal states.
+3. Ifa solution has been found, quit. Otherwise, return to step 1.
+
+If the generation of possible solutions is done systematically, then this procedure will find a solution
+eventually, if one exists. Unfortunately, if the problem space is very large, “eventually” may be a very long time.
+
+The generate-and-test algorithm 1s a. depth-first search procedure since complete solutions must be generated
+before they can be tested. [n its most systematic form, it is simply an exhaustive search of the problem space.
+Generate-and-test can, of course, also operate by generating solutions randomly, but then there is no guarantee
+that a solution will ever be found. In this form, it is also known as the British Museum algorithm, a reference
+to a method for finding an object in the British Museum by wandering randomly.' Between these two extremes
+lies a practical middle ground in which the search process proceeds systematically, but some paths are not
+considered because they seem unlikely to lead to a solution. This evaluation is performed by a heuristic
+function, as described in Section 2.2.2.
+
+The most straightforward way to implement systematic generate-and-test is as a depth-first search tree
+with backtracking. If some intermediate states are likely to appear often in the tree, however, it may be better
+to modify that procedure, as described above, to traverse a graph rather than a tree.
+
+For simple problems, exhaustive generate-and-test is often a reasonable technique. For example, consider
+the puzzle that consists of four six-sided cubes, with each side of each cube painted one of four colors. A
+solution to the puzzle consists of an arrangement of the cubes in a row such that on all four sides of the row
+one block face of each color is showing. This problem can be solved by a person (who is a much slower
+processor for this sort of thing than even a very cheap computer) in several minutes by systematically and
+exhaustively trying all possibilities. It can be solved even more quickly using a heunstic generate-and-test
+procedure. A quick glance at the four blocks reveals that there are more, say, red faces than there are of other
+colors. Thus when placing a block with several red faces, it would be a good idea to use as few of them as
+possible as outside faces. As many of them as possible should be placed to abut the next block. Using this
+heuristic, many configurations need never be explored and a solution can be found quite quickly.
+
+Unfortunately, for problems much harder than this, even heuristic generate-and-test, all by itself, is not a
+very effective technique. But when combined with other techniques to restnct the space in which to search
+even further, the technique can be very effective.
+
+For example, one early example of a successful Al program is DENDRAL [Lindsay ef al., 1980], which
+infers the structure of organic compounds using mass spectrogram and nuclear magnetic resonance (NMR)
+data. It uses a strategy cailed plan-ceneratestest im which a planning process that uses constramt-satisfaction
+techniques (see Section 3.5) creates lists of recommended and contraindicated substructures. The generate-
+and-test procedure then uses those lists so that it can explore only a fairly limited set of structures, Constrained
+in this way, the generate-and-test procedure has proved highly effective.
+
+This combination of planning, using one problem-solving method (in this case, constraint satisfaction)
+with the use of the plan by another problem-solving method, generate-and-test, is an excellent example of the
+way techniques can be combined to overcome the limitations that each possesses individually. A major weakness
+of planning is that it often produces somewhat inaccurate solutions since there is no feedback from the world.
+But by using it only to produce pieces of solutions that will then be exploited in the generate-and-test process,
+the lack of detailed accuracy becomes unimportant. And, at the same time, the combinatorial problems that
+anse in simple generate-and-test are avoided by judicious reference to the plans.
+
+Or, as another story goes, if a sufficient number of monkeys were placed in front of a set of typewriters and left alone
+long enough, then they would eventually produce all of the works of Shakespeare.

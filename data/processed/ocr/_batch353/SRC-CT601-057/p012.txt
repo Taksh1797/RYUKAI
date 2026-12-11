@@ -1,0 +1,35 @@
+CHAPTER
+
+1
+
+WHAT IS ARTIFICIAL INTELLIGENCE?
+
+‘There are three Kinds of intelligence: one Kind understands things for itself, the other appreciates what
+others can understand, the third understands neither for itself ner through others, This first Kind is
+excellent, the second good, and the third Kind useless.
+
+—Niccolo Machiavelli
+(1469-1527), Italian diplomat, political philosopher,
+musician, poet and playwright
+
+What exactly is artificial intelligence? Although most attempts to define complex and widely used terms
+precisely are exercises in futility, it is useful to draw at least an approximate bounuary around the concept to
+provide a perspective on the discussion that follows. To do this, we propose the following by no means
+universally accepted definition, Artificial intelligence (AI) 1s the study of how to make computers do things
+which, at the moment, people do better. This definition is, of course, somewhat ephemeral because of its
+reference to the current state of computer science. And it fails to include some areas of potentially very large
+impact, namely problems that cannot now be solved well by either computers or people. But it provides a
+good outline of what constitutes artificial intelligence, and it avoids the philosophical issues that dominate
+attempts to define the meaning of either artificial or intelligence. Interestingly, though, it suggests a similarity
+with philosophy at the same time it is avoiding it. Philosophy has always been the study of those branches of
+knowledge that were so poorly understood that they had not yet become separate disciplines in their own
+right. As fields such as mathematics or physics became more advanced, they broke off from philosophy.
+Perhaps if Al succeeds it can reduce itself to the empty set. As on date this has not happened. There are signs
+which seem to suggest that the newer off-shoots of Al together with their real world applications are gradually
+overshadowing it. As Al migrates to the real world we do not seem to be satisfied with just a computer playing
+a chess game. Instead we wish a robot would sit opposite to us as an opponent, visualize the real board and
+make the right moves in this physical world, Such notions seem to push the definitions of AI to a greater
+extent, As we read on, there will be always that lurking feeling that the definitions propounded so far are not
+adequate. Only what we finally achieve in the future will help us propound an apt definition for AI! The
+feeling of intelligence is a mirage, if you achieve it, it ceases to make you feel so. As somebody has aptly put
+it— Al is Artificial Intelligence Ull it is achieved; after which the acronym reduces to Already Implemented.

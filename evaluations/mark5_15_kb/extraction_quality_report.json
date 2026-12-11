@@ -1,0 +1,352 @@
+{
+  "total_docs": 43,
+  "total_pages": 2227,
+  "total_chars": 2344662,
+  "avg_chars_per_page": 1052,
+  "per_document": [
+    {
+      "doc_id": "doc-06286ae0da0280a9",
+      "filename": "LPNchapter11.pdf",
+      "page_count": 51,
+      "total_chars": 13546,
+      "avg_chars_per_page": 265,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-39eabe3c4bad0342",
+      "filename": "LPNchapter9.pdf",
+      "page_count": 45,
+      "total_chars": 11871,
+      "avg_chars_per_page": 263,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-53e42e3a6b0e2115",
+      "filename": "lecture-21problemreductionsearchaostarsearch-170201145134.pdf",
+      "page_count": 16,
+      "total_chars": 3287,
+      "avg_chars_per_page": 205,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-638ae3d482e9fe89",
+      "filename": "LPNchapter5.pdf",
+      "page_count": 57,
+      "total_chars": 16442,
+      "avg_chars_per_page": 288,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-65e86804a218336a",
+      "filename": "LPNchapter4.pdf",
+      "page_count": 52,
+      "total_chars": 9742,
+      "avg_chars_per_page": 187,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-70d6ac9ff84b1315",
+      "filename": "LPNchapter10.pdf",
+      "page_count": 61,
+      "total_chars": 17852,
+      "avg_chars_per_page": 292,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-79fa84f36b09d406",
+      "filename": "chapter8.pdf",
+      "page_count": 28,
+      "total_chars": 4897,
+      "avg_chars_per_page": 174,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-7f536c98f5cdcfae",
+      "filename": "intelligent agent.pdf",
+      "page_count": 40,
+      "total_chars": 10918,
+      "avg_chars_per_page": 272,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-b88b96b318520f5c",
+      "filename": "LPNchapter12.pdf",
+      "page_count": 38,
+      "total_chars": 11034,
+      "avg_chars_per_page": 290,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-c3bf0c1b9141ffbb",
+      "filename": "AI_MID papers-2018.pdf",
+      "page_count": 3,
+      "total_chars": 66,
+      "avg_chars_per_page": 22,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-ca69f325be0598d6",
+      "filename": "LPNchapter1.pdf",
+      "page_count": 76,
+      "total_chars": 14467,
+      "avg_chars_per_page": 190,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-e145e053bc45f718",
+      "filename": "LPNchapter3.pdf",
+      "page_count": 45,
+      "total_chars": 8997,
+      "avg_chars_per_page": 199,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-f37e10683c41b215",
+      "filename": "LPNchapter2.pdf",
+      "page_count": 63,
+      "total_chars": 15319,
+      "avg_chars_per_page": 243,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-f7d42788977e2983",
+      "filename": "Artificial Intelligence Notes.pdf",
+      "page_count": 218,
+      "total_chars": 58413,
+      "avg_chars_per_page": 267,
+      "quality_tier": "LOW"
+    },
+    {
+      "doc_id": "doc-1c283bba01243c5b",
+      "filename": "Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf",
+      "page_count": 19,
+      "total_chars": 11794,
+      "avg_chars_per_page": 620,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-21997af2ec815781",
+      "filename": "LPNchapter6.pdf",
+      "page_count": 43,
+      "total_chars": 15692,
+      "avg_chars_per_page": 364,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-2fcfaa668f176e4a",
+      "filename": "LPNchapter8.pdf",
+      "page_count": 30,
+      "total_chars": 12104,
+      "avg_chars_per_page": 403,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-49e039ddad416b40",
+      "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+      "page_count": 63,
+      "total_chars": 20421,
+      "avg_chars_per_page": 324,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-618197ee30f1860b",
+      "filename": "chapter-1-what-is-ai.pdf",
+      "page_count": 17,
+      "total_chars": 7107,
+      "avg_chars_per_page": 418,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-634b7b87cfd479c2",
+      "filename": "pdf-110415085910-phpapp02.pdf",
+      "page_count": 4,
+      "total_chars": 1808,
+      "avg_chars_per_page": 452,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-8daf20b90a681520",
+      "filename": "164_ai.docx.pdf",
+      "page_count": 20,
+      "total_chars": 12516,
+      "avg_chars_per_page": 625,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-b0564ad511c6800d",
+      "filename": "min ma, alpha beta.pdf",
+      "page_count": 6,
+      "total_chars": 4223,
+      "avg_chars_per_page": 703,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-b464bf193c2468a4",
+      "filename": "AI_Extra Remaining Topics .pdf",
+      "page_count": 52,
+      "total_chars": 33494,
+      "avg_chars_per_page": 644,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-c6e49150ec69eade",
+      "filename": "LPNchapter7.pdf",
+      "page_count": 44,
+      "total_chars": 14358,
+      "avg_chars_per_page": 326,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-f56919665c12d976",
+      "filename": "heuristicsearchtechniques-160509111230.pdf",
+      "page_count": 22,
+      "total_chars": 9975,
+      "avg_chars_per_page": 453,
+      "quality_tier": "OK"
+    },
+    {
+      "doc_id": "doc-16a069b714cc1dd8",
+      "filename": "intro-prol.pdf",
+      "page_count": 22,
+      "total_chars": 51133,
+      "avg_chars_per_page": 2324,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-34db5d1f2eaf04ad",
+      "filename": "CT601-N Artificial Intelligence.pdf",
+      "page_count": 4,
+      "total_chars": 7104,
+      "avg_chars_per_page": 1776,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-4d5bc9885ba8e4d9",
+      "filename": "AI(FAM)_Mid_Sem_Question_Bank.pdf",
+      "page_count": 2,
+      "total_chars": 3131,
+      "avg_chars_per_page": 1565,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-5465758a7dcf9482",
+      "filename": "Unit 4.pdf",
+      "page_count": 21,
+      "total_chars": 41107,
+      "avg_chars_per_page": 1957,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-6a4c7f17c5ebeee5",
+      "filename": "VISUAL PROLOG_BeginnersGuide.pdf",
+      "page_count": 275,
+      "total_chars": 650989,
+      "avg_chars_per_page": 2367,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-807f07e84820363a",
+      "filename": "Unit 2.pdf",
+      "page_count": 10,
+      "total_chars": 22264,
+      "avg_chars_per_page": 2226,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-8e3e2d6e602481f7",
+      "filename": "swi.pdf",
+      "page_count": 7,
+      "total_chars": 12010,
+      "avg_chars_per_page": 1715,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-949e9a6ffec58b54",
+      "filename": "AI CH 5.pdf",
+      "page_count": 39,
+      "total_chars": 44446,
+      "avg_chars_per_page": 1139,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-9601789d00cf6004",
+      "filename": "Unit 3.pdf",
+      "page_count": 39,
+      "total_chars": 65299,
+      "avg_chars_per_page": 1674,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-9a5da349b64a24e5",
+      "filename": "AI project.pdf",
+      "page_count": 4,
+      "total_chars": 4318,
+      "avg_chars_per_page": 1079,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-a0c83cb1270409f1",
+      "filename": "Ontology and RDF.pdf",
+      "page_count": 5,
+      "total_chars": 10001,
+      "avg_chars_per_page": 2000,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-a4a74eda6f3e76a8",
+      "filename": "All.pdf",
+      "page_count": 112,
+      "total_chars": 148794,
+      "avg_chars_per_page": 1328,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-c3a7b897e325725b",
+      "filename": "AI_darshan.pdf",
+      "page_count": 117,
+      "total_chars": 221080,
+      "avg_chars_per_page": 1889,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-c7543ae6fbea1f23",
+      "filename": "lecture1428643004.pdf",
+      "page_count": 213,
+      "total_chars": 327747,
+      "avg_chars_per_page": 1538,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-cf03faf52ffe8b9d",
+      "filename": "Artificial intelligence Unit 3.pdf",
+      "page_count": 15,
+      "total_chars": 14437,
+      "avg_chars_per_page": 962,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-cfa70858bb14ccfc",
+      "filename": "prolongtutorial-130429192152-phpapp01.pdf",
+      "page_count": 62,
+      "total_chars": 103446,
+      "avg_chars_per_page": 1668,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-db2335d9dfd4667f",
+      "filename": "AI Unit-2.pdf",
+      "page_count": 8,
+      "total_chars": 9214,
+      "avg_chars_per_page": 1151,
+      "quality_tier": "HIGH"
+    },
+    {
+      "doc_id": "doc-edcfced148cb164c",
+      "filename": "lecture1423725949.pdf",
+      "page_count": 159,
+      "total_chars": 267799,
+      "avg_chars_per_page": 1684,
+      "quality_tier": "HIGH"
+    }
+  ]
+}

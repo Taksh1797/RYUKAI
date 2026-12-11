@@ -1,0 +1,54 @@
+Symbolic Reasoning Under Uncertainty 149
+
+not identical, are sufficiently similar that it is unacceptably inetficient to represent them as completely separate
+knowledge bases. In Section 15.4.2 we retum briefly to this issuc. Meanwhile, in the rest of this chapter, we
+describe techniques for nonmonotonic reasoning.
+Conventiotnal reasoning systems, such first-order predicate logic, are designed to work with information
+that has three important properties:
+® It is complete with respect to the domain of interest. In other words, all the facts that are necessary to
+solve a problem are present in the system or can be derived from those that are by the conventional
+rules of first-order logic.
+* [tis consistent.
+® The only way it can change Is that new facts can be added as they become available. If these new facts
+are consistent with all the other facts that have already been asserted, then nothing will ever be retracted
+from the set of facts that are known to be true. This property is called monotonicity.
+
+Unfortunately, if any of these properties is not satisfied, conventional logic-based reasoning systems become
+inadequate. Nonmonotonic reasoning systems, on the other hand, are designed to be able to solve problems in
+which all of these properties may be missing.
+
+In order to do this, we must address several key issues, including the following:
+
+|. How can the knowledge base be extended to allow inferences to be made on the basis ef lack of
+knowledge as well as on the presence of it? For example, we would like to be able to say things like, “If
+you have no reason to suspect that a particular person committed a crime, then assume he didn't,” or “If
+you have no reason to believe that someone is not getting along with her relatives, then assume that the
+relatives will try to protect her.” Specifically, we need to make clear the distinction between:
+* [tis known that ~/
+* [tis not known whether P
+First-order predicate logic allows reasoning to be based on the first of these. We need an extended
+system that allows reasoning to be based on the second as well. In our new system, we call any inference
+that depends on the lack of some piece of knowledge a nonmonatonic inference.!
+
+Allowing such reasoning has a significant impact on a knowledge base. Nonmonotonic reasoning
+systems derive their name from the fact that because of inferences that depend on lack of knowledge,
+knowledge bases may not grow monotonically as new assertions are made. Adding a new assertion
+may invalidate an inference that depended on the absence of that assertion. First-order predicate logic
+systems, on the other hand, are monotonic in this respect. As new axioms are asserted, new wif's may
+become provable, but no old proots ever become invalid.
+
+In other words, if some set of axtoms 7 entatls the truth of some statement w, then T combined with
+another set of axioms N also entails w. Because nonmonotonic reasoning does not share this property,
+itis also called defeasible; a nonmonotonic inference may be defeated (rendered invalid) by the addition
+of new information that violates assumptions that were made during the original reasoning process, It
+turns out, as we show below, that making this one change has a dramatic impact on the structure of the
+logical system itself. In particular, most of our ideas of what 1 means to find a proof will have ta be
+reevaluated,
+
+2. How can the knowledge base be updated properly when a new fact ts added to the system (or when an .
+old one is removed)? In particular, in nonmonotonic systems, since the addition of a fact can cause
+
+' Recall that in Section 2.4, we also made a manotonic/nonmonotonic distinction. There the issue was classes of production
+ayvetems. Although we are applying the distinction to different entities here, it is essentially the same distinction in both
+cases, since it distinguishes between systems that never shrink 2s a result of an action (monotonic ones) and oes that can
+(POnMONOOnIC OMes

@@ -1,0 +1,56 @@
+Planning 255
+
+lead nowhere. For example, if, in trying to satisfy goal A, the program eventually reduces its problem to the
+satisfaction of goal A as well as goals B and C, it has made little progress. It has produced a problem even
+harder than its original one, and the path leading to this problem should be abandoned.
+
+Repairing an Almost Correct Solution
+
+The kinds of techniques we are discussing are often useful in solving nearly decomposable problems. One
+good way of solving such problems is to assume that they are completely decomposable, proceed to solve the
+subproblems separately, and then check that when the subsolutions are combined, they do in fact yield a
+solution to the original problem. Of course, if they do, then nothing more need be done. If they do not,
+however, there are a variety of things that we can do. The simplest is just to throw out the solution, look for
+another one, and hope that it is better. Although this is simple, it may lead to a great deal of wasted effort.
+
+A slightly better approach is to look at the situation that results when the sequence of operations
+corresponding to the proposed solution is executed and to compare that situation to the desired goal. In most
+cases, the difference between the two will be smaller than the difference between the initial state and the goal
+(assuming that the solution we found did some useful things). Now the problem-solving system can be called
+again and asked to find a way of eliminating this new difference. The first solution can then be combined with
+this second one to form a solution to the original problem.
+
+An even better way to patch up an almost correct solution is to appeal to specific knowledge about what
+went wrong and then to apply a direct patch. For example, suppose that the reason that the proposed solution
+is inadequate is that one of its operators cannot be applied because at the point it should have been invoked,
+its preconditions were not satisfied. This might occur if the operator had two preconditions and the sequence
+of operations that makes the second one true undid the first one. But perhaps, if an attempt were made to
+satisfy the preconditions in the opposite order, this problem would not arise.
+
+A still better way to patch up incomplete solutions is not really to patch them up at all but rather to leave
+them incompletely specified until the last possible moment. Then when as much information as possible is
+available, complete the specification in such a way that no conflicts arise. This approach can be thought of as
+a least-commitment strategy. [U can be applied in a variety of ways. One is to defer deciding on the order in
+which operations will be performed. So, in our previous example, instead of arbitrarily choosing one order in
+which to satisfy a set of preconditions, we could leave the order unspecified until the very end. Then we
+would look at the effects of each of the subsolutions to determine the dependencies that exist among them. At
+that point, an ordering can be chosen.
+
+13.4 GOAL STACK PLANNING
+
+One of the earliest techniques to be developed for solving compound goals that may interact was the use of a
+goal stack. This was the approach used by STRIPS. In this
+
+method, the problem solver makes use of a single stack that 2
+contains both goals and operators that have been proposed Al [ei (0) A} | D)
+
+to satisfy those goals, The problem solver also relies on a start: ONTABLEA) F goal: ONG, OA
+database that describes the current situation and a set of ONTABLEIC) in ONTABLEIA)
+operators described as PRECONDITION, ADD, and ONTABLE(D) ONTABLE(D)
+DELETE lists. To see how this method works, let us carry ARMEMPTY
+
+it through for the simple example shown in Fig. 13.4. Fig. 13.4 A Very Simple Blocks World Problem
+
+When we begin solving this problem, the goal stack is simply
+
+ON(C, A) “A. ON(B, BD) A ONTABLEIA) )ONTABLE(D)

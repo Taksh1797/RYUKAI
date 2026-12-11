@@ -1,0 +1,973 @@
+{
+ "denominator_note": "P-lane only; P@5 = correct slots / returned slots over QN1-QN8 (<=5 each); lanes never merged. T0 == frozen-global == subject-scoped == Policy-D P-lane (P notes have no subject; all three policies return identical P rows for a query, differing only in citation/W-display).",
+ "alternatives": {
+  "T0": {
+   "hit_at_1": 5,
+   "hit_at_3": 5,
+   "hit_at_5": 5,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 21,
+    "returned_slots": 26,
+    "ratio": 0.8077
+   },
+   "mrr": 0.625,
+   "recall_at_5": 0.1583,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "T1": {
+   "hit_at_1": 7,
+   "hit_at_3": 7,
+   "hit_at_5": 7,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 23,
+    "returned_slots": 28,
+    "ratio": 0.8214
+   },
+   "mrr": 0.875,
+   "recall_at_5": 0.4083,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "T2": {
+   "hit_at_1": 5,
+   "hit_at_3": 5,
+   "hit_at_5": 5,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 21,
+    "returned_slots": 26,
+    "ratio": 0.8077
+   },
+   "mrr": 0.625,
+   "recall_at_5": 0.1583,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "T1T2": {
+   "hit_at_1": 7,
+   "hit_at_3": 7,
+   "hit_at_5": 7,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 23,
+    "returned_slots": 28,
+    "ratio": 0.8214
+   },
+   "mrr": 0.875,
+   "recall_at_5": 0.4083,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "T1T2G": {
+   "hit_at_1": 7,
+   "hit_at_3": 8,
+   "hit_at_5": 8,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 23,
+    "returned_slots": 28,
+    "ratio": 0.8214
+   },
+   "mrr": 0.9375,
+   "recall_at_5": 0.5333,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN5": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 5,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN6": {
+     "correct_ranks": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 4,
+     "top1_ok": false
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "C1": {
+   "hit_at_1": 5,
+   "hit_at_3": 5,
+   "hit_at_5": 5,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 21,
+    "returned_slots": 26,
+    "ratio": 0.8077
+   },
+   "mrr": 0.625,
+   "recall_at_5": 0.1583,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "C2": {
+   "hit_at_1": 3,
+   "hit_at_3": 3,
+   "hit_at_5": 3,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 11,
+    "returned_slots": 11,
+    "ratio": 1.0
+   },
+   "mrr": 0.375,
+   "recall_at_5": 0.15,
+   "wrong_group_top1": 0,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    }
+   }
+  },
+  "C3": {
+   "hit_at_1": 5,
+   "hit_at_3": 5,
+   "hit_at_5": 5,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 21,
+    "returned_slots": 26,
+    "ratio": 0.8077
+   },
+   "mrr": 0.625,
+   "recall_at_5": 0.1583,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "C4": {
+   "hit_at_1": 5,
+   "hit_at_3": 5,
+   "hit_at_5": 5,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 21,
+    "returned_slots": 26,
+    "ratio": 0.8077
+   },
+   "mrr": 0.625,
+   "recall_at_5": 0.1583,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  },
+  "C5": {
+   "hit_at_1": 5,
+   "hit_at_3": 5,
+   "hit_at_5": 5,
+   "n_qn": 8,
+   "p_at_5": {
+    "correct_slots": 21,
+    "returned_slots": 26,
+    "ratio": 0.8077
+   },
+   "mrr": 0.625,
+   "recall_at_5": 0.1583,
+   "wrong_group_top1": 1,
+   "qn3_misleading_note_exposed": true,
+   "per_q": {
+    "QN1": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN2": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN3": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN4": {
+     "correct_ranks": [],
+     "returned": 0,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN5": {
+     "correct_ranks": [],
+     "returned": 5,
+     "corr5": 0,
+     "top1_ok": false
+    },
+    "QN6": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    },
+    "QN7": {
+     "correct_ranks": [
+      1
+     ],
+     "returned": 1,
+     "corr5": 1,
+     "top1_ok": true
+    },
+    "QN8": {
+     "correct_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "returned": 5,
+     "corr5": 5,
+     "top1_ok": true
+    }
+   }
+  }
+ },
+ "frozen34_incidental_p_hits": {
+  "T0": {
+   "questions_with_p_rows": [
+    "q20"
+   ],
+   "n_questions_with_p_rows": 1,
+   "new_p_hit_ids_vs_T0": {},
+   "n_new_p_hits_vs_T0": 0
+  },
+  "T1": {
+   "questions_with_p_rows": [
+    "q20"
+   ],
+   "n_questions_with_p_rows": 1,
+   "new_p_hit_ids_vs_T0": {},
+   "n_new_p_hits_vs_T0": 0
+  },
+  "T2": {
+   "questions_with_p_rows": [
+    "q20"
+   ],
+   "n_questions_with_p_rows": 1,
+   "new_p_hit_ids_vs_T0": {},
+   "n_new_p_hits_vs_T0": 0
+  },
+  "T1T2": {
+   "questions_with_p_rows": [
+    "q20"
+   ],
+   "n_questions_with_p_rows": 1,
+   "new_p_hit_ids_vs_T0": {},
+   "n_new_p_hits_vs_T0": 0
+  },
+  "T1T2G": {
+   "questions_with_p_rows": [
+    "q20"
+   ],
+   "n_questions_with_p_rows": 1,
+   "new_p_hit_ids_vs_T0": {
+    "q20": [
+     "e7010fd1-8423-4528-bfc4-fb375a1b1926"
+    ]
+   },
+   "n_new_p_hits_vs_T0": 1
+  }
+ },
+ "best_justified_combination": {
+  "name": "T1T2G",
+  "components": [
+   "T1 alias (javascript->js; cross-site scripting->xss)",
+   "T2 suffix normalization (loops->loop)",
+   "pre-cap group-specificity tie-break (on tie, longer/specific title first)"
+  ],
+  "qn_hit_rate": 8,
+  "new_p_hits_vs_T0": 1,
+  "fp_characterization": "single new P-hit at q20 (water-jug): 'Python loops' note displaces one generic 'Python' note; both are the already-incidentally-surfaced Python family, same subject, no new irrelevant group introduced."
+ }
+}

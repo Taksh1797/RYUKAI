@@ -1,0 +1,13 @@
+Planning 271
+EA ee le ee a Pe FF
+ASSIGN(x ¥, fy, ov)
+
+PF; CONTAINS(U:, v) A CONTAINS(, ov)
+
+D: CONTAINS(x, ov)
+
+A: CONTAINS(x, v)
+Assume that there is at least one additional register, C, available.
+(a) What would STRIPS do with this problem?
+(b) What would TWEAK do with this problem?
+(c) How might you design a program to solve this problem?

@@ -1,0 +1,85 @@
+13.
+
+14.
+
+15.
+16.
+
+I.
+
+Ik.
+
+Natural Language Processing 297
+
+ae Ot [Pe
+
+. This test succeeds, so append “long” to the list contained in the ADJS register. (This list was previously
+
+empty.) Stay in state Of.
+
+. Do a category test to see if “file” is an adjective. This test fails.
+. Do a category test to see if “file” is a noun. This test succeeds, so set the NOUN register to “file” and
+
+£0 to stale Q7.
+
+- Push to PP.
+10.
+1.
+
+Do a category test to see if “has” is a preposition. This test fails, so pop and signal failure.
+
+There is nothing else that can be done from state Q7, so pop and return the structure
+
+(NP (FILE (LONG) DEFINITE))
+
+The return causes the machine to be in state Ql, with the SUBJ register set to the structure just returned
+and the TYPE register set to DCL,
+
+. Doacategory test to see if “has” is a verb, This test succeeds, so set the AUX register to NIL and set the
+
+¥ register to “has.” Go to state O44.
+
+Push to state NP. Since the next word, “printed,” is not a determiner or a proper noun, NP will pop and
+retum failure.
+
+The only other thing to do in state Q4 is to halt, But more inpul remains, so a complete parse has not
+been found. Backtracking is now required.
+
+The last choice point was at state QI, so return there. The registers AUX and V must be unset.
+
+Do a category test to see if “has” is an auxiliary. This test succeeds, so set the AUX register to “has”
+and go to state Q3.
+
+Do a category test to see if “printed” is a verb. This test succeeds, so set the V register to “printed.” Go
+to state O4.
+
+Now, since the input is exhausted, Q4 is an acceptable final state. Pop and return the structure
+
+(S DCL (NP (FILE (LONG) DEFINITE)) HAS (VP PRINTED))
+
+This structure is the output of the parse.
+
+This example grammar illustrates several interesting points about the use of ATNs. A single subnetwork
+need only occur once even though it is used in more than one place. A network can be called recursively. Any
+number of internal registers may be used to contain the result of the parse. The result of a network can be built,
+using the function BUTLDQ, out of values contained in the various system registers, A single state may be
+both a final state, in which a complete sentence has been found, and an intermediate state, in which only a part
+of a sentence has been recognized, And. finally, the contents of a register can be modified at any time.
+
+In addition, there are a variety of ways in which ATNs can be used which are not shown in this example:
+
+« The contents of registers can be swapped. For example, if the network were expanded to recognize
+
+passive sentences, then at the point that the passive was detected, the current contents of the SUBJ
+register would be transferred to an OBJ register and the object of the preposition “by” would be placed
+in the SUBJ register. Thus the final interpretation of the following two sentences would be the same.
+— Bill printed the file.
+
+— The file was printed by Bill.
+
+Arbitrary tests can be placed on the ares. In each of the arcs in this example, the test is specified simply
+as T (always truc). But this need not be the case. Suppose that when the first NP ts found, its number is
+determined and recorded in a register called NUMBER. Then the ares labeled V could have an additional
+test placed on them that checked that the number of the particular verb that was found is equal to the
+value stored in NUMBER. More sophisticated tests, involving semantic markers or other semantic
+features, can also be performed.

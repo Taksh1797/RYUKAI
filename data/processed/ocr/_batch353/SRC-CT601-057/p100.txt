@@ -1,0 +1,54 @@
+Weak Slot-and-Filler Structures 193
+
+9.1.5 The Evolution into Frames
+
+The idea of a semantic net started out simply as a way to represent labeled connections among entities. But, as
+we have just seen, as we expand the range of problem-solving tasks that the representation must support, the
+representation itself necessarily begins to become more complex. In particular, it becomes useful to assign
+more structure to nodes as well as to links. Although there is no clear distinction between a semantic net and
+a frame system, the more structure the system has, the more likely it is to be termed a frame system. In the next -
+section we continue our discussion of structured slot-and-filler representations by describing some of the
+most important capabilities that frame systems offer.
+
+9.2 FRAMES
+
+A frame is a collection of attributes (usually called slots) and associated values (and possibly constraints on
+values) that describe some entity in the world. Sometimes a frame describes an entity in some absolute sense;
+sometimes it represents the entity from a particular point of view (as it did in the vision system proposal
+(Minsky, 1975] in which the term frame was first introduced), A single frame taken alone is rarely useful.
+Instead, we build frame systems out of collections of frames that are connected to each other by virtue of the
+fact that the value of an attribute of one frame may be another frame. In the rest of this section, we expand on
+this simple definition and explore ways that frame systems can be used to encode knowledge and support
+reasoning
+
+9.2.1 Frames as Sets and Instances
+
+The Set theory provides a good basis for understanding frame systems. Although not all frame systems are
+defined this way, we do so here. In this view, each frame represents either a class (a set) or an instance (an
+clement of a class). To see how this works, consider the frame system shown in Fig. 9.5, which is a slightly
+modified form of the network we showed in Fig. 9.5. In this example, the frames Person, Adult-Male, ML-
+Baseball-Player (corresponding to major league baseball players), Pitcher, and ML-Baseball-Team (for major
+leacue baseball team) are all classes. The frames Pee-Wee-Reese and Brooklyn-Dodgers are instances.
+
+The fsa relation that we have been using without a precise definition is in fact the subset relation. The set
+of adult males is a subset of the set of people. The set of major league baseball players is a subset of the set of
+adult males, and so forth. Our instance relation corresponds to the relation element-of. Pee Wee Reese is an
+element of the set of fielders. Thus he is also an element of all of the supersets of fielders, including major
+league baseball players and people. The transitivity of isa that we have taken for granted in our description of
+property inheritance follows directly from the transitivity of the subset relation.
+
+Both the tse and instance relations have inverse attributes, which we call subclasses and all-instances, We
+do not bother to write them explicitly in our examples unless we need to refer to them. We assume that the
+frame system maintains them automatically, either explicitly or by computing them if necessary,
+
+Because a class represents a set, there are two kinds of attributes that can be associated with it, There are
+attributes about the set itself, and there are attributes that are to be inherited by cach element of the set. We
+indicate the difference between these two by prefixing the latter with an asterisk (*). For example, consider
+the class ML-Baseball-Player, We have shown only two properties of it as a set: It is a subset of the set of adult
+males. And it has cardinality 624 (i... there are 624 major league baseball players). We have listed five
+properties that all major league baseball players have (height, bats, batting-average, team, and unifonm-
+color), and we have specified default values for the first three of them. By providing both kinds of slots, we
+allow a class both to define a set of objects and to describe a prototypical object of the set.
+
+Sometimes, the distinction between a set and an individual instance may not seem clear. For example, the
+team Brooklyn-Dodgers, which we have described as an instance of the class of major league baseball teams,

@@ -1,0 +1,53 @@
+Using Predicate Logic 115
+Nn Pe ab alg ye Pg Soe a ee ee Se a
+(We could, of course, have decided instead to substitute x for y. since they are both just dummy variable
+names. The algorithm will simply pick one of these two substitutions.) Bur now, if we simply continue and
+match « and 2, we produce tne substitution c/x. But we cannot substitute bothy and z for x, so we have not
+produced a consistent substitution.
+What we need to do after finding the first substitutiony/¢ is to make that substitution throughout the literals,
+BIVInG
+
+Puy, ¥)
+Pix, 2
+
+Now we can attempt to unify arguments v and 2, which succeeds with the substitution z/y, The entire
+unification process has now succeeded with a substitution that 1s the composition of the two substitutions we
+found. We write the composition as
+
+(av iw)
+
+following standard notation for function composition. In general, the substitution (¢,/e, aytty, ... Hby/P,
+b/b,,...)... means to apply all the substitutions of the mght- most list, then take the result and apply all the ones
+of the next list, and so forth, until all substitutions have been applied.
+
+The object of the unification procedure is to discover at least one substitution that causes two literals to
+natch. Usually, if there is one such substitution there are many. ‘ For example, the literals
+
+hatetx, v)
+faate( Marcus, 7)
+
+could be unified with any of the following substitutions:
+
+(Marcus/i,2/v}
+
+(Marcus, vr)
+
+iMancus‘s, Cacsan’y, Caesar }
+iMarcus‘:, Polonine’y, Poloniusz)
+
+The first two of these are equivalent except for lexical variation. But the second two, although they produce
+a match, also produce a substitution that is more restrictive than absolutely necessary for the match. Because
+the final substitution produced by the unification process will be used by the resolution procedure, it is useful
+to generate the most general uniter possible. The algorithm shown below will do that.
+
+Having explained the operation of the unification algorithm, we can now state it concisely, We describe a
+procedure Unify(Lt, L2), which retums as its value a list representing the composition of the substitutions that
+were performed during the match. The empty list, NIL, indicates that a match was fpund without any
+substitutions. The list consisting of the single value FAIL indicates that the unification procedure failed.
+
+Algorithm: Unify(Ll, L2)
+1. If £1 or £2 are both vanables of constants, then:
+(a) Tf £1 and £2 are identical, then return NIL.
+ib) Else if £1 1s a variable, then of £) occurs in £2 then return {FAIL}, else return (£2/L1).
+(c} Else if £2 is a variable then if £2 occurs in £1 then return [PAIIL.}, else return (21/22).
+(d) Else return {FAIL}.

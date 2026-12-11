@@ -1,0 +1,42 @@
+KADI SARVA VISHWAVIDHYALAYA
+B.E. Semester VI Examination — March 2018
+CEAIT 602 Artificial Intelligence
+
+DATE: £3/4)16 TIME: 10.80 AM to 140 PM - TOTAL MARKS: 70
+Instructions: © a
+1 Answer each section in separate answer sheet.
+
+2 Use of scientific calculator is permitted.
+3 All questions are Compulsory.
+4 Indicate clearly, the options you attempt along with its respective question number.
+5 Use the last page of main supplementary for rough work.
+SECTION ~I
+Q-1 (A) Define the following terms 1. Knowledge 2. Facts 3. Predicate Logic 4. 5
+Search tree 5. Artificial Intelligence
+(B) Explain the steps in “Best First Search” and illustrate it using a suitable 5
+example
+(C) What is hill Climbing ? Explain Simple hill climbing. 5
+OR
+(C) Solve Water Jug problem using the production rule. 5
+Q-2 (A) Explain AO* algorithm in detail.” 5
+(B) Explain the Production system with the control strategies . 5
+OR
+(A) Explain A* algorithm in detail. 5
+(B) Explain & Compare DFS & BFS search algorithm. 5
+Q-3 (A) Solve the following Cryptarithmetic Problem.. 5
+BASE
++BALL
+GAMES
+(B) Explain the Minimax Procedure with example. >
+OR
+(A) What Solve the following Cryptarithmetic Problem. 5
+CROSS
++ROADS
+DANGER
+(B) i. What do you mean by admissibility ef alger#tem of an algorithm? Isa 5
+
+A* algorithm an admissible one? When?
+ii. Differentiate between declarative and procedural representation of
+knowledge
+
+Page 1 of 2

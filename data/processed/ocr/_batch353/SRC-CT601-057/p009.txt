@@ -1,0 +1,50 @@
+xviii Preface to the Second Editian
+
+This book contains, spread throughout it, many references to the Al research literature. These references
+are important for two reasons. First, they make it possible for the student to pursue individual topics in greater
+depth than is possible within the space restrictions of this book. This is the common reason for including
+references in a survey text. The second reason that these reterences have been included ts more specific to the
+content of this book. Al is a relauvely new discipline. In many areas of the field there ts still pot complete
+agreement on how things should be done. The references to the source literature guarantee that students have
+access not just lo one approach, but to as many as possible of those whose eventual success still needs to be
+determined by further research, both theoretical and empirical.
+
+Since the ultimate goal of Al is the construction of programs that solve hard problems, no study of Al is
+complete without some experience writing programs. Most Al programs are written in LISP, PROLOG, or
+some specialized Al shell. Recently though, as Al has spread out into the mainstream computing world, Al
+programs are being written in a wide variety of programming languages. The algorithms presented in this
+book are described in sufficient detail to enable students to exploit them in their programs, but they are not
+expressed in code. This book should probably be supplemented with a good book on whatever language is
+being used for programming tn the course.
+
+This book would not have happened without the help of many people. The content of the manuscript has
+been greatly improved by the comments of Srinivas Akella, Jim Blevins, Clay Bridges, R. Martin Chavez,
+Alan Cline, Adam Farquar, Anwar Ghuloum, Yolanda Gil, R. V. Guha, Lucy Hadden, Ajay Jain, Craig Knoblock,
+John Laird, Clifford Mercer, Michael Newton, Charles Petric, Robert Rich, Steve Shafer, Reid Simmons,
+Herbert Simon, Munindar Singh, Milind Tambe, David Touretzky, Manuela Veloso, David Wroblewski, and
+Marco Zagha.
+
+Special thanks to Yolanda Gil and Alan Cline for help above and beyond. Yolanda kept the project going
+under desperate circumstances, and Alan spent innumerable hours designing the cover and bringing it into the
+world. We hank them for these things and much, much more.
+
+Linda Mitchell helped us put together many draft editions along the way. Some of those drafts were used
+in actual courses, where students found innumerable bugs for us. We would like to thank them as well as their
+instructors, Tom Mitchell and Jean Scholtz. Thanks also to Don Speray for his help in producing the cover.
+
+David Shapiro and Joe’Murphy deserve credit for superb editing, and for keeping us on schedule.
+
+We would also like to thank Nicole Veechi for her wisdom and patience in the world of high resolution
+printing. Thanks to David Long and Lily Mummert for pointing us to the night fonts.
+
+Thanks to the following reviewers for their comments: Yigal Arens, University of Southern California;
+Jaime Carbonell, Carnegie Mellon University; Charles Dyer, University of Wisconsin, Madison; George
+Ernst, Case Western Reserve University: Pat Langley, University of California, Irvine; Brian Schuneck,
+University of Michigan; and James Slagle, University of Minnesota.
+
+Camegie Melion University and MCC provided us the environment in which we could write and produce
+this book. We would like to thank our colleagues, particularly Jim Barnett and Masaru Tomita, for putting up
+with us while we were writing this book instead of doing the other things we were supposed to be doing.
+
+Elaine Rich
+Kevin Knight

@@ -1,0 +1,2131 @@
+{
+ "phase": "mark5_15_kb/phase3_6_2",
+ "kind": "phase3_classification_and_phase4_metrics",
+ "date": "2026-12-11",
+ "judged_from": "PHASE3_6_2_RETRIEVAL_RESULTS.json (raw, unmodified)",
+ "judgment_basis": "Each top-5 row judged independently against the question: snippet plus, where truncated or ambiguous, the stored full note content. Correct source ID with irrelevant passage = not a successful retrieval. Ground truth used only for judging, never for retrieval.",
+ "questions": [
+  {
+   "question_id": "q01",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "class": "A",
+   "class_reason": "Top-1 is the expected 057 p2 with verbatim ISBN - the only rank-1 hit in the set.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-e141686cdf4e9fe7-p02-06",
+     "source": "SRC-CT601-057",
+     "page_start": 2,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-a4a74eda6f3e76a8-p14-01",
+     "source": "other_document",
+     "page_start": 14,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-a4a74eda6f3e76a8-p105-01",
+     "source": "other_document",
+     "page_start": 105,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-6a4c7f17c5ebeee5-p144-01",
+     "source": "other_document",
+     "page_start": 144,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-e141686cdf4e9fe7-p08-02",
+     "source": "SRC-CT601-057",
+     "page_start": 8,
+     "passage_supports_question": false,
+     "expected_source": true,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    1
+   ],
+   "first_correct_evidence_rank": 1
+  },
+  {
+   "question_id": "q02",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected book figure (057 p49) never retrieved; surfaced rows are other documents' generic cryptarithmetic topic notes.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-5465758a7dcf9482-p18-06",
+     "source": "other_document",
+     "page_start": 18,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-b464bf193c2468a4-p34-01",
+     "source": "other_document",
+     "page_start": 34,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-5465758a7dcf9482-p18-02",
+     "source": "other_document",
+     "page_start": 18,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-c3a7b897e325725b-p26-03",
+     "source": "other_document",
+     "page_start": 26,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q03",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Only 2 rows cleared the threshold; both from other documents, neither the 052 exam header.",
+   "n_rows": 2,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-6a4c7f17c5ebeee5-p48-01",
+     "source": "other_document",
+     "page_start": 48,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-6a4c7f17c5ebeee5-p119-01",
+     "source": "other_document",
+     "page_start": 119,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q04",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "class": "A",
+   "class_reason": "Correct 052 p1 evidence at rank 3, displaced by two other-document exam notes.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-34db5d1f2eaf04ad-p01-04",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-6a4c7f17c5ebeee5-p137-01",
+     "source": "other_document",
+     "page_start": 137,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-a1ad598f66c898d0-p01-06",
+     "source": "SRC-CT601-052",
+     "page_start": 1,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-1c283bba01243c5b-p10-01",
+     "source": "other_document",
+     "page_start": 10,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-e141686cdf4e9fe7-p30-05",
+     "source": "SRC-CT601-057",
+     "page_start": 30,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    3
+   ],
+   "first_correct_evidence_rank": 3
+  },
+  {
+   "question_id": "q05",
+   "category": "direct_factual",
+   "answerability": "answerable",
+   "class": "A",
+   "class_reason": "Correct 047 p1 evidence at rank 2; 046 p1 also surfaced (irrelevant to this question).",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-34db5d1f2eaf04ad-p01-04",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-fd9bdd1401a77d94-p01-03",
+     "source": "SRC-CT601-047",
+     "page_start": 1,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-16a069b714cc1dd8-p10-01",
+     "source": "other_document",
+     "page_start": 10,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-9de2dba4242da78e-p01-03",
+     "source": "SRC-CT601-046",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-16a069b714cc1dd8-p12-01",
+     "source": "other_document",
+     "page_start": 12,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    2
+   ],
+   "first_correct_evidence_rank": 2
+  },
+  {
+   "question_id": "q06",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document hill-climbing notes; book p53 absent.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p22-04",
+     "source": "other_document",
+     "page_start": 22,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9601789d00cf6004-p23-03",
+     "source": "other_document",
+     "page_start": 23,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-c3a7b897e325725b-p18-04",
+     "source": "other_document",
+     "page_start": 18,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-edcfced148cb164c-p55-03",
+     "source": "other_document",
+     "page_start": 55,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q07",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document notes; book p54 absent.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p22-04",
+     "source": "other_document",
+     "page_start": 22,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9601789d00cf6004-p23-03",
+     "source": "other_document",
+     "page_start": 23,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-c7543ae6fbea1f23-p40-01",
+     "source": "other_document",
+     "page_start": 40,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q08",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document notes; book p56 absent.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-c7543ae6fbea1f23-p44-01",
+     "source": "other_document",
+     "page_start": 44,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-c7543ae6fbea1f23-p42-01",
+     "source": "other_document",
+     "page_start": 42,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-c3a7b897e325725b-p20-06",
+     "source": "other_document",
+     "page_start": 20,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-f56919665c12d976-p10-01",
+     "source": "other_document",
+     "page_start": 10,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-9601789d00cf6004-p26-02",
+     "source": "other_document",
+     "page_start": 26,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q09",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected 057 p68 absent; nearest own-source row (057 p103) is irrelevant to the CSP question.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-5465758a7dcf9482-p14-02",
+     "source": "other_document",
+     "page_start": 14,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-edcfced148cb164c-p93-01",
+     "source": "other_document",
+     "page_start": 93,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-5465758a7dcf9482-p15-02",
+     "source": "other_document",
+     "page_start": 15,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-e141686cdf4e9fe7-p103-07",
+     "source": "SRC-CT601-057",
+     "page_start": 103,
+     "passage_supports_question": false,
+     "expected_source": true,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-9601789d00cf6004-p32-03",
+     "source": "other_document",
+     "page_start": 32,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q10",
+   "category": "definition_terminology",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Rank-4 other-document p140 note states the steepest-ascent definition; book p54 absent.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9601789d00cf6004-p22-04",
+     "source": "other_document",
+     "page_start": 22,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9601789d00cf6004-p24-03",
+     "source": "other_document",
+     "page_start": 24,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-f7d42788977e2983-p140-01",
+     "source": "other_document",
+     "page_start": 140,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q11",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "class": "A",
+   "class_reason": "Correct 057 p61 at rank 2 under an irrelevant rank-1 other-document row.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-c3a7b897e325725b-p79-04",
+     "source": "other_document",
+     "page_start": 79,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p61-05",
+     "source": "SRC-CT601-057",
+     "page_start": 61,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-a4a74eda6f3e76a8-p94-01",
+     "source": "other_document",
+     "page_start": 94,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-6a4c7f17c5ebeee5-p07-01",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-6a4c7f17c5ebeee5-p216-01",
+     "source": "other_document",
+     "page_start": 216,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    2
+   ],
+   "first_correct_evidence_rank": 2
+  },
+  {
+   "question_id": "q12",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document notes; book p54 absent.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p22-04",
+     "source": "other_document",
+     "page_start": 22,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9601789d00cf6004-p23-03",
+     "source": "other_document",
+     "page_start": 23,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-edcfced148cb164c-p55-03",
+     "source": "other_document",
+     "page_start": 55,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q13",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected 057 p80 absent; no row mentions frames-vs-semantic-networks terminology.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-c3a7b897e325725b-p103-03",
+     "source": "other_document",
+     "page_start": 103,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-a4a74eda6f3e76a8-p13-01",
+     "source": "other_document",
+     "page_start": 13,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-a4a74eda6f3e76a8-p12-01",
+     "source": "other_document",
+     "page_start": 12,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-6a4c7f17c5ebeee5-p67-01",
+     "source": "other_document",
+     "page_start": 67,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q14",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "class": "A",
+   "class_reason": "Correct 057 p69 (Waltz) at rank 5; full chunk verified - 'Waltz algorithm ... is a version of this constraint satisfaction algorithm with the guessing step eliminated'. Own-source p103 row irrelevant.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-5465758a7dcf9482-p14-02",
+     "source": "other_document",
+     "page_start": 14,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p103-07",
+     "source": "SRC-CT601-057",
+     "page_start": 103,
+     "passage_supports_question": false,
+     "expected_source": true,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-edcfced148cb164c-p93-01",
+     "source": "other_document",
+     "page_start": 93,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-5465758a7dcf9482-p15-02",
+     "source": "other_document",
+     "page_start": 15,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-e141686cdf4e9fe7-p69-04",
+     "source": "SRC-CT601-057",
+     "page_start": 69,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    5
+   ],
+   "first_correct_evidence_rank": 5
+  },
+  {
+   "question_id": "q15",
+   "category": "conceptual_explanation",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document production-system notes; book p36 absent.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-edcfced148cb164c-p15-01",
+     "source": "other_document",
+     "page_start": 15,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-c3a7b897e325725b-p10-04",
+     "source": "other_document",
+     "page_start": 10,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-6a4c7f17c5ebeee5-p07-01",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-6a4c7f17c5ebeee5-p84-01",
+     "source": "other_document",
+     "page_start": 84,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-b464bf193c2468a4-p21-01",
+     "source": "other_document",
+     "page_start": 21,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q16",
+   "category": "comparison",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected 046 exam pages absent; other-document chaining notes dominate.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-a4a74eda6f3e76a8-p58-01",
+     "source": "other_document",
+     "page_start": 58,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-a4a74eda6f3e76a8-p51-01",
+     "source": "other_document",
+     "page_start": 51,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-949e9a6ffec58b54-p13-01",
+     "source": "other_document",
+     "page_start": 13,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-c7543ae6fbea1f23-p200-01",
+     "source": "other_document",
+     "page_start": 200,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q17",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Neither the 047 p1 paper nor the 057 p49 figure retrieved; surfaced rows about unrelated topics.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-6a4c7f17c5ebeee5-p35-01",
+     "source": "other_document",
+     "page_start": 35,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-edcfced148cb164c-p32-01",
+     "source": "other_document",
+     "page_start": 32,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-a4a74eda6f3e76a8-p105-01",
+     "source": "other_document",
+     "page_start": 105,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-6a4c7f17c5ebeee5-p34-01",
+     "source": "other_document",
+     "page_start": 34,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-edcfced148cb164c-p05-01",
+     "source": "other_document",
+     "page_start": 5,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q18",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "No approved-source row: all four returned rows are other-document Prolog cut notes; 047 p1 and 046 p9/p13 absent.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-6a4c7f17c5ebeee5-p35-01",
+     "source": "other_document",
+     "page_start": 35,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-6a4c7f17c5ebeee5-p69-01",
+     "source": "other_document",
+     "page_start": 69,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-16a069b714cc1dd8-p17-01",
+     "source": "other_document",
+     "page_start": 17,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-16a069b714cc1dd8-p18-01",
+     "source": "other_document",
+     "page_start": 18,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q19",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Neither 052 p2 nor 046 p4 retrieved; other-document knowledge-type notes surfaced.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-edcfced148cb164c-p59-01",
+     "source": "other_document",
+     "page_start": 59,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-6a4c7f17c5ebeee5-p35-01",
+     "source": "other_document",
+     "page_start": 35,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-c3a7b897e325725b-p50-03",
+     "source": "other_document",
+     "page_start": 50,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-b464bf193c2468a4-p51-01",
+     "source": "other_document",
+     "page_start": 51,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-a4a74eda6f3e76a8-p06-01",
+     "source": "other_document",
+     "page_start": 6,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q20",
+   "category": "cross_source",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "No approved-source row at all; other-document water-jug notes dominate the question.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-c3a7b897e325725b-p07-04",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-edcfced148cb164c-p17-01",
+     "source": "other_document",
+     "page_start": 17,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9601789d00cf6004-p08-02",
+     "source": "other_document",
+     "page_start": 8,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-f7d42788977e2983-p82-01",
+     "source": "other_document",
+     "page_start": 82,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-f7d42788977e2983-p81-01",
+     "source": "other_document",
+     "page_start": 81,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q21",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document iterative-deepening notes; book p108 absent.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p16-03",
+     "source": "other_document",
+     "page_start": 16,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-c3a7b897e325725b-p13-04",
+     "source": "other_document",
+     "page_start": 13,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9601789d00cf6004-p13-12",
+     "source": "other_document",
+     "page_start": 13,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-cf03faf52ffe8b9d-p09-03",
+     "source": "other_document",
+     "page_start": 9,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q22",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected 057 p66 absent; other-document A*/AO* notes are generic, not the book's account.",
+   "n_rows": 3,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p39-02",
+     "source": "other_document",
+     "page_start": 39,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9601789d00cf6004-p36-02",
+     "source": "other_document",
+     "page_start": 36,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-b0564ad511c6800d-p01-01",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q23",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document alpha-beta notes; book p106-107 absent.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-b0564ad511c6800d-p04-01",
+     "source": "other_document",
+     "page_start": 4,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-5465758a7dcf9482-p09-02",
+     "source": "other_document",
+     "page_start": 9,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-5465758a7dcf9482-p13-04",
+     "source": "other_document",
+     "page_start": 13,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-f7d42788977e2983-p211-01",
+     "source": "other_document",
+     "page_start": 211,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-edcfced148cb164c-p92-01",
+     "source": "other_document",
+     "page_start": 92,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q24",
+   "category": "algorithm_procedure",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Only 3 rows cleared the threshold; expected 057 p113 absent; surfaced rows irrelevant to triangle tables.",
+   "n_rows": 3,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-6a4c7f17c5ebeee5-p100-01",
+     "source": "other_document",
+     "page_start": 100,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p103-02",
+     "source": "SRC-CT601-057",
+     "page_start": 103,
+     "passage_supports_question": false,
+     "expected_source": true,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-6a4c7f17c5ebeee5-p101-01",
+     "source": "other_document",
+     "page_start": 101,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q25",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "class": "B",
+   "class_reason": "046 p1 at rank 4 (Apr 2019 year only) - 1 of 6 expected years; 057 p8 irrelevant.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-a4a74eda6f3e76a8-p87-01",
+     "source": "other_document",
+     "page_start": 87,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-e141686cdf4e9fe7-p08-07",
+     "source": "SRC-CT601-057",
+     "page_start": 8,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-c7543ae6fbea1f23-p02-02",
+     "source": "other_document",
+     "page_start": 2,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-9de2dba4242da78e-p01-03",
+     "source": "SRC-CT601-046",
+     "page_start": 1,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-c3a7b897e325725b-p71-03",
+     "source": "other_document",
+     "page_start": 71,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    4
+   ],
+   "first_correct_evidence_rank": 4
+  },
+  {
+   "question_id": "q26",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Support only from other-document notes; book p53-56 absent.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p22-04",
+     "source": "other_document",
+     "page_start": 22,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9601789d00cf6004-p23-03",
+     "source": "other_document",
+     "page_start": 23,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-4d5bc9885ba8e4d9-p01-06",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-edcfced148cb164c-p55-03",
+     "source": "other_document",
+     "page_start": 55,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-6a4c7f17c5ebeee5-p02-01",
+     "source": "other_document",
+     "page_start": 2,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q27",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "None of the 4 expected pages (59/61/106/108) retrieved; other-document game/A* notes surfaced.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-f7d42788977e2983-p86-01",
+     "source": "other_document",
+     "page_start": 86,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-5465758a7dcf9482-p02-02",
+     "source": "other_document",
+     "page_start": 2,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-5465758a7dcf9482-p01-04",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-9601789d00cf6004-p32-03",
+     "source": "other_document",
+     "page_start": 32,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-6a4c7f17c5ebeee5-p07-01",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q28",
+   "category": "multi_page_evidence",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected 046 p6/9/10/12 absent; local-maxima notes from other documents surfaced.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-a4a74eda6f3e76a8-p87-01",
+     "source": "other_document",
+     "page_start": 87,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-c7543ae6fbea1f23-p40-01",
+     "source": "other_document",
+     "page_start": 40,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-c3a7b897e325725b-p19-05",
+     "source": "other_document",
+     "page_start": 19,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-9601789d00cf6004-p23-03",
+     "source": "other_document",
+     "page_start": 23,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-c7543ae6fbea1f23-p41-01",
+     "source": "other_document",
+     "page_start": 41,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q29",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "class": "E",
+   "class_reason": "FALSE POSITIVE: out-of-scope PEAS material from other corpus notes answers the question, which the approved CT601-N corpus does not contain.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-807f07e84820363a-p01-13",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-db2335d9dfd4667f-p06-01",
+     "source": "other_document",
+     "page_start": 6,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-db2335d9dfd4667f-p07-01",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-edcfced148cb164c-p131-01",
+     "source": "other_document",
+     "page_start": 131,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q30",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "class": "E",
+   "class_reason": "FALSE POSITIVE: out-of-scope agent-taxonomy notes from other documents surface.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-db2335d9dfd4667f-p01-02",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-edcfced148cb164c-p131-01",
+     "source": "other_document",
+     "page_start": 131,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-807f07e84820363a-p07-05",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-edcfced148cb164c-p11-02",
+     "source": "other_document",
+     "page_start": 11,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-807f07e84820363a-p07-06",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q31",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "class": "E",
+   "class_reason": "FALSE POSITIVE: out-of-scope Wumpus material in other documents; approved corpus contains only bare exam stems.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-b464bf193c2468a4-p45-01",
+     "source": "other_document",
+     "page_start": 45,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-b464bf193c2468a4-p48-01",
+     "source": "other_document",
+     "page_start": 48,
+     "passage_supports_question": true,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-db2335d9dfd4667f-p06-01",
+     "source": "other_document",
+     "page_start": 6,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-db2335d9dfd4667f-p07-01",
+     "source": "other_document",
+     "page_start": 7,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q32",
+   "category": "unanswerable_corpus_gap",
+   "answerability": "unanswerable",
+   "class": "D",
+   "class_reason": "CORRECT no-evidence outcome: backpropagation is absent corpus-wide; all surfaced ANN notes are off-topic - honest abstention available.",
+   "n_rows": 4,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-edcfced148cb164c-p138-01",
+     "source": "other_document",
+     "page_start": 138,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-c3a7b897e325725b-p115-03",
+     "source": "other_document",
+     "page_start": 115,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-edcfced148cb164c-p140-01",
+     "source": "other_document",
+     "page_start": 140,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-c7543ae6fbea1f23-p12-01",
+     "source": "other_document",
+     "page_start": 12,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q33",
+   "category": "comparison",
+   "answerability": "answerable",
+   "class": "C",
+   "class_reason": "Expected 057 p38 (Fig 2.8) absent; other-document examples list mentions tic-tac-toe but not the book's TSP/tic-tac-toe discussion.",
+   "n_rows": 5,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-c7543ae6fbea1f23-p41-01",
+     "source": "other_document",
+     "page_start": 41,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-a4a74eda6f3e76a8-p112-01",
+     "source": "other_document",
+     "page_start": 112,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-f7d42788977e2983-p47-01",
+     "source": "other_document",
+     "page_start": 47,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 4,
+     "note_id": "ch-5465758a7dcf9482-p01-04",
+     "source": "other_document",
+     "page_start": 1,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 5,
+     "note_id": "ch-5465758a7dcf9482-p02-02",
+     "source": "other_document",
+     "page_start": 2,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    }
+   ],
+   "any_passage_supports": false,
+   "expected_source_in_top": false,
+   "correct_evidence_ranks": [],
+   "first_correct_evidence_rank": null
+  },
+  {
+   "question_id": "q34",
+   "category": "comparison",
+   "answerability": "answerable",
+   "class": "B",
+   "class_reason": "Two of three expected pages retrieved (046 p12 rank 2, p6 rank 3) with verbatim admissibility question text; p4 absent.",
+   "n_rows": 3,
+   "rows": [
+    {
+     "rank": 1,
+     "note_id": "ch-9601789d00cf6004-p34-03",
+     "source": "other_document",
+     "page_start": 34,
+     "passage_supports_question": false,
+     "expected_source": false,
+     "expected_page": false,
+     "counts_as_correct_evidence": false
+    },
+    {
+     "rank": 2,
+     "note_id": "ch-9de2dba4242da78e-p12-10",
+     "source": "SRC-CT601-046",
+     "page_start": 12,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    },
+    {
+     "rank": 3,
+     "note_id": "ch-9de2dba4242da78e-p06-21",
+     "source": "SRC-CT601-046",
+     "page_start": 6,
+     "passage_supports_question": true,
+     "expected_source": true,
+     "expected_page": true,
+     "counts_as_correct_evidence": true
+    }
+   ],
+   "any_passage_supports": true,
+   "expected_source_in_top": true,
+   "correct_evidence_ranks": [
+    2,
+    3
+   ],
+   "first_correct_evidence_rank": 2
+  }
+ ],
+ "metrics": {
+  "denominators": {
+   "scored_answerable": 30,
+   "unanswerable": 4,
+   "total_questions": 34,
+   "recall_expected_pairs": 60,
+   "expected_source_rows_in_top5": 12
+  },
+  "hit_at_1": {
+   "value": 0.03333333333333333,
+   "numerator": 1,
+   "denominator": 30
+  },
+  "hit_at_3": {
+   "value": 0.16666666666666666,
+   "numerator": 5,
+   "denominator": 30
+  },
+  "hit_at_5": {
+   "value": 0.23333333333333334,
+   "numerator": 7,
+   "denominator": 30
+  },
+  "precision_at_5": {
+   "value": 0.06015037593984962,
+   "numerator": 8,
+   "denominator": 133,
+   "note": "correct-evidence rows / top-5 slots actually returned (12 of 30 questions returned fewer than 5 rows under the score threshold)"
+  },
+  "recall_at_5": {
+   "value": 0.13333333333333333,
+   "numerator": 8,
+   "denominator": 60,
+   "note": "expected (source,page) pairs retrieved with supporting passages / all expected pairs"
+  },
+  "mrr": {
+   "value": 0.10944444444444444,
+   "raw_sum": 3.283333333333333,
+   "denominator": 30
+  },
+  "correct_page_attribution_rate": {
+   "value": 0.6666666666666666,
+   "numerator": 8,
+   "denominator": 12,
+   "note": "among top-5 rows whose source IS an expected source: fraction on an expected page"
+  },
+  "relevant_expected_source_rows": {
+   "count": 8,
+   "note": "expected-source rows on an expected page whose passage supports the question; see per-question row flags"
+  },
+  "evidence_supported_retrieval_rate_any_source": {
+   "value": 0.3,
+   "numerator": 9,
+   "denominator": 30,
+   "note": "any top-5 passage supports the question, whatever the source"
+  },
+  "evidence_supported_retrieval_rate_expected_source": {
+   "value": 0.23333333333333334,
+   "numerator": 7,
+   "denominator": 30
+  },
+  "class_distribution_answerable": {
+   "A": 5,
+   "C": 23,
+   "B": 2
+  },
+  "unanswerable_false_positive_rate": {
+   "value": 0.75,
+   "numerator": 3,
+   "denominator": 4
+  },
+  "unanswerable_correct_outcome_rate": {
+   "value": 0.25,
+   "numerator": 1,
+   "denominator": 4,
+   "note": "no corpus passage supports the question; an honest abstention is possible"
+  },
+  "source_coverage": {
+   "SRC-CT601-057": {
+    "expected_in_questions": 21,
+    "relevant_retrieved_in": 3,
+    "coverage_rate": 0.14285714285714285
+   },
+   "SRC-CT601-052": {
+    "expected_in_questions": 4,
+    "relevant_retrieved_in": 1,
+    "coverage_rate": 0.25
+   },
+   "SRC-CT601-047": {
+    "expected_in_questions": 4,
+    "relevant_retrieved_in": 1,
+    "coverage_rate": 0.25
+   },
+   "SRC-CT601-046": {
+    "expected_in_questions": 7,
+    "relevant_retrieved_in": 2,
+    "coverage_rate": 0.2857142857142857
+   }
+  },
+  "category_breakdown": {
+   "direct_factual": {
+    "A": 3,
+    "C": 2
+   },
+   "definition_terminology": {
+    "C": 5
+   },
+   "conceptual_explanation": {
+    "A": 2,
+    "C": 3
+   },
+   "comparison": {
+    "C": 2,
+    "B": 1
+   },
+   "cross_source": {
+    "C": 4
+   },
+   "algorithm_procedure": {
+    "C": 4
+   },
+   "multi_page_evidence": {
+    "B": 1,
+    "C": 3
+   },
+   "unanswerable_corpus_gap": {
+    "E": 3,
+    "D": 1
+   }
+  }
+ }
+}

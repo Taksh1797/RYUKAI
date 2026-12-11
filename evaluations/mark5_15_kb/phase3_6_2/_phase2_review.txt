@@ -1,0 +1,286 @@
+
+===== q01 [direct_factual] ans=answerable
+Q: What textbook is in our AI notes - author, edition, publisher, year, and ISBN?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [2]}
+  #1 SRC-CT601-057      p2-2           sc=163.7926 :: ISBN-13: 978-0-07-008770-5 ISBN-10: 0-07-008770-9
+  #2 other_document     p14-14         sc=106.2984 :: Facets: The various aspects of a slot is known as Facets. Facets are features of frames which enable us to put
+  #3 other_document     p105-105       sc=81.8963 :: Fig.1 WetGrass belief network. P(X=T) can be obtained by 1-P(X=F) Mathematically belief network is equivalent 
+  #4 other_document     p144-144       sc=73.2503 :: The <realRangeDescription> is the same as for integral value ranges: two number between square brackets and se
+  #5 SRC-CT601-057      p8-8           sc=69.4569 :: In the years since the first edition of this book appeared, Artificial Intelligence (AI) has grown from a smal
+
+===== q02 [direct_factual] ans=answerable
+Q: Which cryptarithmetic examples does the book show in its 'Some Cryptarithmetic Problems' figure?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [49]}
+  #1 other_document     p18-18         sc=265.4059 :: Hence, we get a satisfactory result by adding up the terms and got an assignment for Subject material prepared
+  #2 other_document     p34-34         sc=167.1304 :: UNIT 4 Topic: Cryptarithmetic Problem A. Introduction : Cryptarithmetic Problem is a type of constraint satisf
+  #3 other_document     p18-18         sc=131.034 :: Cryptarithmetic Problem ? Cryptarithmetic Problem is a type of digits and its unique replacement either with a
+  #4 other_document     p26-26         sc=84.9445 :: Gopi Sanghani, CE Department | 2180703 ? Artificial Intelligence initial state contains the constraints that a
+
+===== q03 [direct_factual] ans=answerable
+Q: What subject code and subject name appear on the 2022 AI exam paper in our corpus?
+EXP src=['SRC-CT601-052'] pages={"SRC-CT601-052": [1]}
+  #1 other_document     p48-48         sc=155.0381 :: document filling forms, it is a portfolio; and so on. Never use names like Test or Folder01, unless you use th
+  #2 other_document     p119-119       sc=143.3157 :: end implement person Let?s take a closer look at the code. The first line of interest is facts name : string. 
+
+===== q04 [direct_factual] ans=answerable
+Q: When was the 2022 CT601-N exam held and what were its total marks?
+EXP src=['SRC-CT601-052'] pages={"SRC-CT601-052": [1]}
+  #1 other_document     p1-1           sc=145.0923 :: Teaching scheme Total Credit Evaluation Scheme L T P Total Theory Mid Sem Exam CIA Pract. Total Hrs Hrs Hrs Hr
+  #2 other_document     p137-137       sc=81.4614 :: Declaration A declaration is an informative formal specification of the code that you are going to use in your
+  #3 SRC-CT601-052      p1-1           sc=64.0723 :: DATE: 09/04/2022 | TIME: 12:30 pm to 3:30 pm TOTAL MARKS: 70
+  #4 other_document     p10-10         sc=63.9181 :: PROF. D?t PAL1_1Al DATE LLI A MEauing F Fnent epurdid in a AMoOh And acauuate way tvents ae desu'hrd as inotan
+  #5 SRC-CT601-057      p30-30         sc=63.9181 :: Since 1969, there has been a major Al conference, the International Joint Conference on Artificial Intelligenc
+
+===== q05 [direct_factual] ans=answerable
+Q: Details of the Feb 2015 mid-semester AI paper: which branch, date, duration, max marks?
+EXP src=['SRC-CT601-047'] pages={"SRC-CT601-047": [1]}
+  #1 other_document     p1-1           sc=135.939 :: Teaching scheme Total Credit Evaluation Scheme L T P Total Theory Mid Sem Exam CIA Pract. Total Hrs Hrs Hrs Hr
+  #2 SRC-CT601-047      p1-1           sc=114.2733 :: Date : Saturday, 28/02/2015 Branch : CE-IT Subject Code: CE-IT 602 Subject Name : Artificial Intelligence Time
+  #3 other_document     p10-10         sc=113.9577 :: a b c d e Figure 2: A binary tree. This query matches with clause 1 in the same way as has been described in t
+  #4 SRC-CT601-046      p1-1           sc=105.2582 :: \ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Cod
+  #5 other_document     p12-12         sc=99.6132 :: ?- branch(b,Z). does not match with any clause in the PROLOG program (as can be seen in Figure 2, there is no 
+
+===== q06 [definition_terminology] ans=answerable
+Q: How does the book define hill climbing, and how is it related to generate-and-test?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [53]}
+  #1 other_document     p22-22         sc=243.4217 :: o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing 
+  #2 other_document     p23-23         sc=126.792 :: Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than i
+  #3 other_document     p18-18         sc=118.3657 :: II. Simple Hill Climbing ? Hill climbing is a variant of generate-and test in which feedback from the test pro
+  #4 other_document     p1-1           sc=108.6789 :: 1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain t
+  #5 other_document     p55-55         sc=108.1262 :: Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes.
+
+===== q07 [definition_terminology] ans=answerable
+Q: What is a local maximum in the context of hill climbing?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [54]}
+  #1 other_document     p22-22         sc=230.7019 :: o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing 
+  #2 other_document     p23-23         sc=202.9274 :: Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than i
+  #3 other_document     p40-40         sc=150.0194 :: Local Search and Metaheuristics ? Local search methods work by starting from some initial configuration (usual
+  #4 other_document     p1-1           sc=128.1003 :: 1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain t
+
+===== q08 [definition_terminology] ans=answerable
+Q: What is simulated annealing, in the book's terms?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [56]}
+  #1 other_document     p44-44         sc=187.9884 :: ? The cooling schedule is extremely important, as is the choice of the number of steps of metropolis Monte Car
+  #2 other_document     p42-42         sc=141.7049 :: ? Tabu Search ? Tabu search is a metaheuristic that uses a list of states that have already been visited to at
+  #3 other_document     p20-20         sc=126.7527 :: IV. Simulated Annealing (SA) ? Motivated by the physical annealing process. ? Material is heated and slowly co
+  #4 other_document     p10-10         sc=125.3256 :: Simulated Annealing ? A alternative to a random-restart hill-climbing when stuck on a local maximum is to do a
+  #5 other_document     p26-26         sc=110.3735 :: Simulated Annealing: ? A hill-climbing algorithm which never makes a move towards a lower value guaranteed to 
+
+===== q09 [definition_terminology] ans=answerable
+Q: How does the book characterize constraint satisfaction as a search procedure?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [68]}
+  #1 other_document     p14-14         sc=202.6303 :: ? In this section, we will discuss another type of problem-solving technique known as Constraint satisfaction 
+  #2 other_document     p93-93         sc=142.7273 :: Figure Here at MIN ply, the best value from three nodes is - 4, 5, 0. These will be back propagated towards ro
+  #3 other_document     p15-15         sc=107.3801 :: Types of Domains in CSP There are following two types of domains which are used by the variables : ? Discrete 
+  #4 SRC-CT601-057      p103-103       sc=84.0012 :: In some sense, everything we write in any representational system is a constraint on the world models or probl
+  #5 other_document     p32-32         sc=78.8732 :: ? A* Search Algorithm: ? A* search is the most commonly known form of best ? It uses heuristic function h(n), 
+
+===== q10 [definition_terminology] ans=answerable
+Q: What is steepest-ascent hill climbing (also called gradient search)?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [54]}
+  #1 other_document     p1-1           sc=254.1466 :: 1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain t
+  #2 other_document     p22-22         sc=229.5094 :: o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing 
+  #3 other_document     p24-24         sc=191.6292 :: Algorithm for Simple Hill Climbing: o Step 1: Evaluate the initial state, if it is goal state then return succ
+  #4 other_document     p140-140       sc=170.5109 :: 140 Difference between simple & steepest-ascent hill climbing ? Steepest-ascent hill climbing or gradient sear
+
+===== q11 [conceptual_explanation] ans=answerable
+Q: The book says the A* admissibility theorem has 'almost none' practical significance - why, and what's the catc
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [61]}
+  #1 other_document     p79-79         sc=123.8155 :: ? It must be activated based on its significance. ? If the topic is important, then the script should be opene
+  #2 SRC-CT601-057      p61-61         sc=106.4435 :: Now consider the situation shown in Fig. 3.5. Again we expand B on the first step. On the second step we again
+  #3 other_document     p94-94         sc=102.2127 :: Bayes' theorem in Artificial intelligence Bayes' theorem: Bayes' theorem is also known as Bayes' rule, Bayes' 
+  #4 other_document     p7-7           sc=63.9719 :: Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for shor
+  #5 other_document     p216-216       sc=54.2371 :: stating the name, followed by the sign ::=, followed by summing up the possible items that fall under the defi
+
+===== q12 [conceptual_explanation] ans=answerable
+Q: What's the difference between simple hill climbing and steepest-ascent hill climbing?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [54]}
+  #1 other_document     p22-22         sc=398.4893 :: o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing 
+  #2 other_document     p1-1           sc=336.5344 :: 1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain t
+  #3 other_document     p23-23         sc=308.2895 :: Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than i
+  #4 other_document     p55-55         sc=216.2523 :: Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes.
+
+===== q13 [conceptual_explanation] ans=answerable
+Q: The book is careful not to conflate 'frames' and 'semantic networks' - what is its point about that terminolog
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [80]}
+  #1 other_document     p103-103       sc=183.9215 :: Gopi Sanghani, CE Department | 2180703 ? Artificial Intelligence Lexical processing ? The first step in any se
+  #2 other_document     p13-13         sc=170.5946 :: c. Jerry is owned by Priya. d. Jerry is brown colored. e. All Mammals are animal. In the above diagram, we hav
+  #3 other_document     p12-12         sc=105.1174 :: Note: We will discuss Prepositional Logics and Predicate logics in later chapters. Advantages of logical repre
+  #4 other_document     p67-67         sc=98.902 :: The variables in the clause have been replaced with the actual parameters of the call (exactly like when you c
+
+===== q14 [conceptual_explanation] ans=answerable
+Q: How does the Waltz algorithm relate to the constraint-satisfaction procedure the book describes?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [69]}
+  #1 other_document     p14-14         sc=202.6303 :: ? In this section, we will discuss another type of problem-solving technique known as Constraint satisfaction 
+  #2 SRC-CT601-057      p103-103       sc=154.9138 :: In some sense, everything we write in any representational system is a constraint on the world models or probl
+  #3 other_document     p93-93         sc=120.7706 :: Figure Here at MIN ply, the best value from three nodes is - 4, 5, 0. These will be back propagated towards ro
+  #4 other_document     p15-15         sc=100.8073 :: Types of Domains in CSP There are following two types of domains which are used by the variables : ? Discrete 
+  #5 SRC-CT601-057      p69-69         sc=88.1267 :: may not be required. For example, the Waltz algorithm for propagating line labels in a picture, which is descr
+
+===== q15 [conceptual_explanation] ans=answerable
+Q: Why does the book argue that AI programs should be structured as production systems?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [36]}
+  #1 other_document     p15-15         sc=109.8104 :: Expressiveness and intuitiveness : In real world, many times situation comes like ?if this happen-you will do 
+  #2 other_document     p10-10         sc=88.405 :: Production System ? Search process forms the core of many intelligence processes. ? So, it is useful to struct
+  #3 other_document     p7-7           sc=83.8347 :: Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for shor
+  #4 other_document     p84-84         sc=81.8963 :: later, when you create actual data using this functor, the Prolog engine will always check if the data being c
+  #5 other_document     p21-21         sc=77.1309 :: ? Each production rule is normally written as an English sentence; the problem of semantics is solved by the v
+
+===== q16 [comparison] ans=answerable
+Q: When should forward vs backward chaining each be used - what do our exam papers ask us to say?
+EXP src=['SRC-CT601-046'] pages={"SRC-CT601-046": [3, 11, 13]}
+  #1 other_document     p58-58         sc=842.7084 :: Difference between backward chaining and forward chaining Following is the difference between the forward chai
+  #2 other_document     p51-51         sc=296.0586 :: Forward Chaining and backward chaining in AI In artificial intelligence, forward and backward chaining is one 
+  #3 other_document     p13-13         sc=277.7499 :: Hence it is proved that Robert is Criminal using forward chaining approach. B. Backward Chaining: Backward-cha
+  #4 other_document     p200-200       sc=226.0905 :: In this way, the meta rules are able to override the normal rules, if necessary, and are certainly able to con
+
+===== q17 [cross_source] ans=answerable
+Q: The SEND+MORE=MONEY cryptarithm appears in both our 2015 mid-sem paper and the textbook - what exactly does ea
+EXP src=['SRC-CT601-047', 'SRC-CT601-057'] pages={"047": [1], "057": [49]}
+  #1 other_document     p35-35         sc=183.9169 :: ["Button0", "Button1", "Button2"] It is the second argument in the procedure call. In Prolog this is called a 
+  #2 other_document     p32-32         sc=101.7959 :: /bright The tower of Hanoi is frequently used in psychological research on problem solving. /bright This probl
+  #3 other_document     p105-105       sc=91.8644 :: Fig.1 WetGrass belief network. P(X=T) can be obtained by 1-P(X=F) Mathematically belief network is equivalent 
+  #4 other_document     p34-34         sc=84.337 :: Suspending The last position is to indicate whether the user can work in another application while the message
+  #5 other_document     p5-5           sc=81.629 :: GPS did not fulfill its promise and did not because of some simple lack of computing capacity. In the 1970?s t
+
+===== q18 [cross_source] ans=answerable
+Q: Our mid-sem paper asks about Cut/FAIL - do the 2016-2019 exam papers ask the same, and in what detail?
+EXP src=['SRC-CT601-047', 'SRC-CT601-046'] pages={"047": [1], "046": [9, 13]}
+  #1 other_document     p35-35         sc=181.9549 :: ["Button0", "Button1", "Button2"] It is the second argument in the procedure call. In Prolog this is called a 
+  #2 other_document     p69-69         sc=181.3159 :: simple: once you pass the cut it is impossible to backtrack to predicates that precede the cut. The cut is lik
+  #3 other_document     p17-17         sc=119.1461 :: The predicate true takes no arguments; the condition true always succeeds. The predi- cate fail also has no ar
+  #4 other_document     p18-18         sc=86.3021 :: even necessary for correctness. In the ?rst place, the cut may be used to indicate that the selected clause is
+
+===== q19 [cross_source] ans=answerable
+Q: Both the 2022 CT601-N paper and the 2018 KSV paper ask about procedural vs declarative knowledge - how do thei
+EXP src=['SRC-CT601-052', 'SRC-CT601-046'] pages={"052": [2], "046": [4]}
+  #1 other_document     p59-59         sc=187.7137 :: Figure A typical Knowledge based system Any choice of representation will depend on the type of problem to be 
+  #2 other_document     p35-35         sc=179.5303 :: ["Button0", "Button1", "Button2"] It is the second argument in the procedure call. In Prolog this is called a 
+  #3 other_document     p50-50         sc=170.2764 :: Gopi Sanghani, CE Department | 2180703 ? Artificial Intelligence Introduction ? We have discussed various sear
+  #4 other_document     p51-51         sc=143.8741 :: o It is also known as imperative knowledge. o Procedural knowledge is a type of knowledge which is responsible
+  #5 other_document     p6-6           sc=127.2927 :: 1. Declarative Knowledge: Declarative knowledge is to know about something. It includes concepts, facts, and o
+
+===== q20 [cross_source] ans=answerable
+Q: Which of our CT601-N sources use the water-jug problem, and in what form?
+EXP src=['SRC-CT601-046', 'SRC-CT601-047', 'SRC-CT601-052', 'SRC-CT601-057'] pages={"046": [1, 10, 12], "047": [1], "052": [1], "057": [35, 36, 37]}
+  #1 other_document     p7-7           sc=461.165 :: Ex.2:- Consider Water Jug problem ? A Water Jug Problem: You are given two jugs, a 4-gallon one and a 3-gallon
+  #2 other_document     p17-17         sc=300.7847 :: Suppose that you are given 3 jugs A,B,C with capacities 8,5 and 3 liters respectively but are not calibrated (
+  #3 other_document     p8-8           sc=259.3109 :: ? Production rules for solving the water jug problem Here, let x denote the 4-gallon jug and y denote the 3-ga
+  #4 other_document     p82-82         sc=224.2125 :: 82 Water Jug Problem... 7. (x, y) ? (4, y ? (4 ? x)) if x + y ? 4, y > 0 8. (x, y) ? (x ? (3 ? y), 3) if x + y
+  #5 other_document     p81-81         sc=120.2304 :: 81 State Space Search: Water Jug Problem... 1. (x, y) if x < 4 2. (x, y) if y < 3 3. (x, y) if x > 0 4. (x, y)
+
+===== q21 [algorithm_procedure] ans=answerable
+Q: Write down the steps of the Depth-First Iterative Deepening algorithm as the book gives them.
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [108]}
+  #1 other_document     p16-16         sc=292.8418 :: Subject material prepared by: Prof. Pravina Parmar Iterative deepening depth-first Search: The iterative deepe
+  #2 other_document     p13-13         sc=273.9603 :: Iterative Deepening Search ? Depth first search is incomplete if there is an infinite branch in the search tre
+  #3 other_document     p13-13         sc=152.59 :: Works well with informed search problems, with fewer steps to reach a goal. Can turn into unguided DFS in the 
+  #4 other_document     p9-9           sc=152.0641 :: 6. Iterative deepening The iterative deepening algorithm is a combination of DFS and BFS algorithms. This sear
+
+===== q22 [algorithm_procedure] ans=answerable
+Q: What is the AO* algorithm, and where does it come from?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [66]}
+  #1 other_document     p39-39         sc=86.5213 :: As we can see that the solved path is f(A-C-D). ? What is the difference between A* Algorithm and AO* algorith
+  #2 other_document     p36-36         sc=82.1868 :: ? The time complexity of the algorithm is significantly reduced due to the informed search technique. ? Compar
+  #3 other_document     p1-1           sc=47.6785 :: Mini-Max Algorithm in Artificial Intelligence o Mini-max algorithm is a recursive or backtracking algorithm wh
+
+===== q23 [algorithm_procedure] ans=answerable
+Q: What does effective move ordering do for alpha-beta, and why is that important for deep game search?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [107, 106]}
+  #1 other_document     p4-4           sc=370.7421 :: Alpha-Beta Pruning o Alpha-beta pruning is a modified version of the minimax algorithm. It is an optimization 
+  #2 other_document     p9-9           sc=360.381 :: we can cut it to half. Hence there is a technique by which without checking each node of the game tree we can 
+  #3 other_document     p13-13         sc=333.6709 :: -Beta pruning: beta pruning is highly dependent on the order in which each node is is an important aspect of a
+  #4 other_document     p211-211       sc=306.2642 :: 211 Alpha-beta algorithm function MAX-VALUE (state, game, alpha, beta) ;; alpha = best MAX so far; beta = best
+  #5 other_document     p92-92         sc=269.4114 :: THEN no moves to be made RETURN the same structure that would have been returned if LAST_PLY had returned TRUE
+
+===== q24 [algorithm_procedure] ans=answerable
+Q: What are 'Triangle Tables' in AI, who introduced them, and what do they record?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [113]}
+  #1 other_document     p100-100       sc=100.302 :: onOkClick(_Source) = button::defaultAction() :- Name = name_ctl:gettext(), Weight = toTerm(weight_ctl:gettext(
+  #2 SRC-CT601-057      p103-103       sc=94.5657 :: Consider a resolution theorem prover running with assertions in the ABox. A standard operation in resolution i
+  #3 other_document     p101-101       sc=89.1574 :: in the database. So it is wiser to search for a record by ID as this is a unique identifier. But most people d
+
+===== q25 [multi_page_evidence] ans=answerable
+Q: Which exam years are covered in our CE-IT 602 exam-papers document?
+EXP src=['SRC-CT601-046'] pages={"SRC-CT601-046": [1, 4, 6, 8, 12, 13]}
+  #1 other_document     p87-87         sc=146.7267 :: SPOTLIGHT ON RDF 71IEEE INTERNET COMPUTING http://computer.org/internet/ NOVEMBER ? DECEMBER 2000 ple, the pro
+  #2 SRC-CT601-057      p8-8           sc=120.8664 :: Parts | and II should be covered in any basic course in Al. They provide the foundation for the advanced topic
+  #3 other_document     p2-2           sc=92.8616 :: This document does not claim any originality and cannot be used as a substitute for prescribed textbooks. The 
+  #4 SRC-CT601-046      p1-1           sc=76.6305 :: \ , GANDHINAGAR B.E. CET KSV EXAMINATION APRIL 2019 (Date : 15/04/2019 [Branch : CEAT | | | Subject Name & Cod
+  #5 other_document     p71-71         sc=75.2432 :: Gopi Sanghani, CE Department | 2180703 ? Artificial Intelligence ? The most basic meta-class is the class CLAS
+
+===== q26 [multi_page_evidence] ans=answerable
+Q: Trace the book's hill-climbing material: from the basic definition through its variants to its known problems.
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [53, 54, 55, 56]}
+  #1 other_document     p22-22         sc=203.7666 :: o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing 
+  #2 other_document     p23-23         sc=126.792 :: Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than i
+  #3 other_document     p1-1           sc=122.2448 :: 1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain t
+  #4 other_document     p55-55         sc=108.1262 :: Figure Advantages: /bright It is an optimal algorithm. /bright If traverse according to the ordering of nodes.
+  #5 other_document     p2-2           sc=89.4126 :: Preface There is a beautiful programming language out there. It is called Prolog. Originally the language Prol
+
+===== q27 [multi_page_evidence] ans=answerable
+Q: Follow A* across the book: where is it introduced, what does the admissibility discussion say, and where does 
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [59, 61, 106, 108]}
+  #1 other_document     p86-86         sc=109.4385 :: 86 Operations ? An operation takes us from one state to another ? Here are five possible operations: ? boat ta
+  #2 other_document     p2-2           sc=98.5447 :: Zero-Sum Game o Zero-sum games are adversarial search which involves pure competition. o In Zero-sum game each
+  #3 other_document     p1-1           sc=88.7417 :: ? Adversarial Search Adversarial search is a search, where we examine the problem which arises when we try to 
+  #4 other_document     p32-32         sc=78.8732 :: ? A* Search Algorithm: ? A* search is the most commonly known form of best ? It uses heuristic function h(n), 
+  #5 other_document     p7-7           sc=75.4397 :: Introduction This is a book on how to write computer programs in Visual Prolog. Visual Prolog, or VIP for shor
+
+===== q28 [multi_page_evidence] ans=answerable
+Q: On which pages of the 2016-2019 exam document do local maximum / plateau / ridge appear?
+EXP src=['SRC-CT601-046'] pages={"SRC-CT601-046": [6, 9, 10, 12]}
+  #1 other_document     p87-87         sc=144.4657 :: SPOTLIGHT ON RDF 71IEEE INTERNET COMPUTING http://computer.org/internet/ NOVEMBER ? DECEMBER 2000 ple, the pro
+  #2 other_document     p40-40         sc=116.3168 :: Local Search and Metaheuristics ? Local search methods work by starting from some initial configuration (usual
+  #3 other_document     p19-19         sc=110.5744 :: ? Hill Climbing has three well-known drawbacks: i. Local Maxima: a local maximum is a state that is better tha
+  #4 other_document     p23-23         sc=105.0187 :: Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than i
+  #5 other_document     p41-41         sc=100.2071 :: ? An exchanging heuristic moves from one state to another by exchanging one or more variables by giving them d
+
+===== q29 [unanswerable_corpus_gap] ans=unanswerable
+Q: Explain the PEAS framework for characterizing agent task environments (Performance, Environment, Actuators, Se
+EXP src=[] pages={}
+  #1 other_document     p1-1           sc=303.7414 :: material prepared by: Prof. Pravina Parmar Unit 2 : Intelligent Agents PEAS Representation for an Agent, Agent
+  #2 other_document     p6-6           sc=270.2842 :: 1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the complete state of an
+  #3 other_document     p7-7           sc=236.0432 :: o If the environment can change itself while an agent is deliberating then such environment is called a dynami
+  #4 other_document     p131-131       sc=193.0522 :: group of agents as a whole or increasing the domain knowledge of the group. It also includes increasing commun
+
+===== q30 [unanswerable_corpus_gap] ans=unanswerable
+Q: Describe the four main agent types - simple reflex, goal-based, utility-based, and learning agents.
+EXP src=[] pages={}
+  #1 other_document     p1-1           sc=373.0986 :: 1. Types of AI Agents Agents can be grouped into five classes based on their degree of perceived intelligence 
+  #2 other_document     p131-131       sc=335.7388 :: group of agents as a whole or increasing the domain knowledge of the group. It also includes increasing commun
+  #3 other_document     p7-7           sc=331.6082 :: ? A Robotic agent has Cameras and infrared range finders which act as sensors and various motors acting as act
+  #4 other_document     p11-11         sc=294.696 :: The control strategy is again not fully discussed but the AI program needs a structure to facilitate the searc
+  #5 other_document     p7-7           sc=251.1711 :: Agents can be grouped into five classes based on their degree of perceived intelligence Based Reflex Agents Si
+
+===== q31 [unanswerable_corpus_gap] ans=unanswerable
+Q: Explain the Wumpus world: its environment and how a logical agent deals with it.
+EXP src=[] pages={}
+  #1 other_document     p45-45         sc=334.7837 :: UNIT 5 Knowledge and Reasoning Que: What is the Wumpus World in Artificial intelligence. Explain it. Ans: 1. W
+  #2 other_document     p48-48         sc=289.0783 :: The Wumpus world Properties: o Partially observable: The Wumpus world is partially observable because the agen
+  #3 other_document     p6-6           sc=245.9008 :: 1. Fully observable vs Partially Observable: o If an agent sensor can sense or access the complete state of an
+  #4 other_document     p7-7           sc=232.6441 :: o If the environment can change itself while an agent is deliberating then such environment is called a dynami
+
+===== q32 [unanswerable_corpus_gap] ans=unanswerable
+Q: Explain backpropagation in neural networks.
+EXP src=[] pages={}
+  #1 other_document     p138-138       sc=246.823 :: FEATURES OF ARTIFICIAL NETWORK (ANN) Artificial neural networks may by physical devices or simulated on conven
+  #2 other_document     p115-115       sc=169.9594 :: Gopi Sanghani, CE Department | 2180703 ? Artificial Intelligence o Electronic noses have several potential app
+  #3 other_document     p140-140       sc=142.3668 :: Figure A multilayer neural network Any multilayer system with fixed weights that has a linear activation funct
+  #4 other_document     p12-12         sc=125.0921 :: ? Our brains (which give rise to our intelligence) are made up of tens of billions of neurons, each connected 
+
+===== q33 [comparison] ans=answerable
+Q: In the book's 'simple' problem examples (Fig. 2.8), how do the traveling salesman and tic-tac-toe examples dif
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [38]}
+  #1 other_document     p41-41         sc=131.0916 :: ? An exchanging heuristic moves from one state to another by exchanging one or more variables by giving them d
+  #2 other_document     p112-112       sc=116.451 :: Advantages of FLSsAdvantages of FLSs Mathematical concepts within fuzzy reasoning are very simple.Mathematical
+  #3 other_document     p47-47         sc=113.2366 :: 47 Examples of AI problems 1. Tic-Tac toe 2. Water jug problem 3. 8-puzzle problem 4. 8-queen problem 5. Chess
+  #4 other_document     p1-1           sc=102.868 :: ? Adversarial Search Adversarial search is a search, where we examine the problem which arises when we try to 
+  #5 other_document     p2-2           sc=99.6729 :: Zero-Sum Game o Zero-sum games are adversarial search which involves pure competition. o In Zero-sum game each
+
+===== q34 [comparison] ans=answerable
+Q: The admissibility question - 'What do you mean by admissibility of an algorithm? Is A* admissible? When?' - in
+EXP src=['SRC-CT601-046'] pages={"SRC-CT601-046": [4, 6, 12]}
+  #1 other_document     p34-34         sc=134.159 :: o Initialization: {(S, 5)} o Iteration1: {(S--> A, 4), (S-->G, 10)} o Iteration2: {(S--> A-->C, 4), (S--> A-->
+  #2 SRC-CT601-046      p12-12         sc=110.1767 :: (A) Explain depth first search (DFS) and breadth first search (BFS) with suitable [5] examples. Why is ?depth 
+  #3 SRC-CT601-046      p6-6           sc=101.5079 :: OR Explain AND-OR graphs. What do you mean by admissibility of an algorithm? Is A* algorithm an admissible one

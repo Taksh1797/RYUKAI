@@ -1,0 +1,92 @@
+Q:4
+
+Q:5
+
+Q:6
+
+(A)
+
+(B)
+(C)
+
+(C)
+(A)
+(B)
+(A)
+(B)
+(A)
+
+(B)
+
+(A)
+(B)
+
+SECTION 2
+
+(All Compulsory)
+
+Consider the following sentences:
+
+Raj likes all kinds of food.
+
+e Apples are food.
+
+e Anything anyone eats and isn’t killed by is food.
+
+e Sachin eats peanuts and is still alive.
+
+e Vinod eats everything Sachin eats.
+
+Now, attempt following:
+
+i). Translate these sentences into formulas in predicate logic.
+
+ii). Use resolution to answer the question, ““What food does Vinod eat?”
+
+Explain the Forward and Backward Chaining.
+
+Explain the Alpha-Beta Cutoffs Procedure in Game Playing.
+OR
+Short note: Ontology
+
+Write a Prolog program to find factorial of a given number.
+
+Write a prolog program to find maximum number from a list.
+OR
+
+Explain Cut, Fail and Repeat predicates in Prolog
+
+Explain recursion in Prolog
+
+Construct the partitioned semantic net representations for the following:
+¢ Every batter hit a ball.
+¢ All the batters like the pitcher.
+Discuss following:
+i). Bayesian network
+ii). Fuzzy logic
+OR
+Explain Frame with example.
+What is Propositional and Predicate logic? Explain limitations of Propositional
+logic
+
+05
+
+05
+05
+
+05
+
+05
+
+05
+
+05
+
+05
+
+05
+
+05
+
+05
+05

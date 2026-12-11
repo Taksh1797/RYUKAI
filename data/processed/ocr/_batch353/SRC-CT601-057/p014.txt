@@ -1,0 +1,60 @@
+What is Artificial Intelligence? 2
+
+A person who knows how to perform tasks from several of the categories shown in the figure learns the
+necessary Skills in a standard order. First, perceptual, linguistic, and commonsense skills are learned. Later
+(and of course for some people, never) expert skills such as engineering, medicine, or finance are acquired. It
+might seem to make sense then that the earlier skills are easier and thus more amenable to computerized
+duplication than are the later, more specialized ones. For this reason, much of the initial Al work was
+concentrated in those early areas. But it turns out that this naive assumption is not right. Although expert skills
+require knowledge that many of us do not have, they often require much less knowledge than do the more
+mundane skills and that knowledge is usually easier to represent and deal with inside programs.
+
+Mundane Tasks
+
+* Perception
+
+- Viston
+
+- Speech
+« Natural language
+
+- Understanding
+
+- Generation
+
+- Translation
+« Commonsense reasoning
+« Robot control
+
+Formal Tasks
+* Games
+- Chess
+- Backgammon
+- Checkers -Go
+® Mathematics
+- Geometry
+- Logic
+- Integral calculus
+- Proving properties of programs
+
+Expert Tasks
+
+* Engineering
+
+- Design
+
+- Fault finding
+
+- Manufacturing planning
+® Scientific analysis
+® Medical diagnosis
+® Financial analysis
+
+Fig. 1.1 Some of the Task Damains of Artificial Intelligence
+
+As a result, the problem areas where Al is now flourishing most as a practical discipline (as opposed to a
+purely research one) are primarily the domains that require only specialized expertise without the assistance
+of commonsense knowledge. There are now thousands of programs called expert svarems in day-to-day
+operation throughout all areas of industry and government. Each of these systems attempts to solve part, or
+perhaps all, of a practical, significant problem that previously required scarce human expertise. In Chapter 20
+we examine several of these systems and explore techniques for constructing them.

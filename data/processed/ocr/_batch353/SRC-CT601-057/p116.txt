@@ -1,0 +1,39 @@
+296 Artificial Intelligence
+
+(PP) SSP —+{ 09) $8
+
+Fig.15.8 An ATN Network for a Fragment of English
+
+(5! {PUSH NP/T
+(SETR SUB *)
+(SETR TYPE (QUOTE DCL})
+(TO Q1))
+(CAT AUX T
+(SETR AUX *)
+(SETA TYPE (QUOTE Q))
+(TO Oey)
+(Ql {CAT VT
+(EETR AUX NIL)
+(SETR V *)
+(TO O4))
+(GAT ALEX T
+(SETR AUM *)
+(TO Q3)))
+(Q2 (PUSH NP! T
+(SETR SUBJ")
+(TO Q3}})
+(Q3 (CAT VT
+(SETR V “}
+(TO Q4)})
+(O4 {POP (BUILDO (S + + + (VP +))
+TYPE SUBJ AUX V} T)
+(PUSH NP! T
+(SETR VP (BUILDO (VP (V +) “) V))
+(TO O5)))
+(O5 (POP (BUILDO (S +4 + 4)
+TYPE SUBJ AUX VP) T}
+{PUSH PP) T
+(SETR VP (APPEND (GETR VP} {LIST *}))
+(TO O5)))
+
+Fig.15.9 An ATN Grammar in List Form

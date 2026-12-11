@@ -1,0 +1,76 @@
+What is Artificial Intelligence? 9
+
+* It takes a lot of space to store the table that specifies the correct move to make from each board
+
+position.
+
+* Someone will have to do a lot of work specifying all the entries in the movetable.
+« Itis very unlikely that all the required movetable entries can be determined and entered without any
+
+CIMurs.
+
+* [f we want to extend the game, say to three dimensions, we would have to start from scratch, and in fact
+this technique would no longer work at all, since 3°’ board positions would have to be stored, thus
+overwhelming present computer memories.
+
+The technique embodied in this program does not appear to meet any of our requirements for a good Al
+technique. Let's see if we can do better.
+
+Data Structures
+Board
+
+Turn
+
+The Algorithm
+
+Program 2
+
+A nine-element vector representing the board, as described for Program |. But instead of
+using the numbers 0,1, or 2 in each element, we store 2 (indicating blank), 3 (indicating %),
+or 5 (indicating O),
+
+An integer indicating which move of the game is about to be played; | indicates the first
+move, 9 the last.
+
+The main algorithm uses three subprocedures:
+
+Make 2
+
+Posswintp)
+
+Got)
+
+Returns 5 if the center square of the board ts blank, that is, tf Board[5] = 2. Otherwise,
+this function returns any blank noncormer square (2, 4, 6, or 8).
+
+Returns 0 if player p cannot win on his next move; otherwise, it returns the number of the
+square thal constitutes a winning move. This function will enable the program both to
+win and to block the opponent's win. Posswin operates by checking, one at a time, each
+of the rows, columns, and diagonals. Because of the way values are numbered, it can test
+an entire row (column or diagonal) to see if it 1s a possible win by multiplying the values
+of its squares together. If the product is 18 (3 * 3 x 2), then X can win. If the product 1s 50)
+(5% 45 x 2), then O can win. If we find a winning row, we determine which element 1s
+blank, and return the number of that square.
+
+Makes a move in square n. This procedure sets Board[n) to 3 if Turn is odd, or 5 if Turn
+is even. It also increments Turn by one.
+
+The algorithm has a built-in strategy for each move it may have to make. It makes the odd-numbered
+moves if itis playing X, the even-numbered moves if it is playing O. The strategy for each turn is as follows:
+
+Turn=1
+Turn=2
+Turm=3
+Turn=4
+Tum=5
+
+Go(1) (upper left corner).
+
+If Board[S] is blank, Go(S), else Gol 1).
+
+lf Board)?] is blank, Go(9), else Go(3).
+
+If Posswin(X) is not 0, then Go(Posswin(X)) [1.e., block opponent's win], else Go(Make2).
+If Posswin(X) is not 0 then Go(Posswin(X)) [i-c.. win] else if Posswin(O) is not 0, then
+Go(PosswinfQ)) [i.e., block win], else if Board|7] 1s blank, then Go(7}, clse Go(3),
+[Here the program is trying to make a fork.]

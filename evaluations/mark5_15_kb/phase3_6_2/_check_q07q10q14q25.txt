@@ -1,0 +1,15 @@
+===== q07 [definition_terminology] ans=answerable
+Q: What is a local maximum in the context of hill climbing?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [54]}
+  #1 other_document     p22-22         sc=230.7019 :: o Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing 
+  #2 other_document     p23-23         sc=202.9274 :: Different regions in the state space landscape: Local Maximum: Local maximum is a state which is better than i
+  #3 other_document     p40-40         sc=150.0194 :: Local Search and Metaheuristics ? Local search methods work by starting from some initial configuration (usual
+  #4 other_document     p1-1           sc=128.1003 :: 1. What is AI? What is intelligence? Discuss Practical Impact of AI in your field of engineering. 2. Explain t
+
+===== q08 [definition_terminology] ans=answerable
+Q: What is simulated annealing, in the book's terms?
+EXP src=['SRC-CT601-057'] pages={"SRC-CT601-057": [56]}
+  #1 other_document     p44-44         sc=187.9884 :: ? The cooling schedule is extremely important, as is the choice of the number of steps of metropolis Monte Car
+  #2 other_document     p42-42         sc=141.7049 :: ? Tabu Search ? Tabu search is a metaheuristic that uses a list of states that have already been visited to at
+  #3 other_document     p20-20         sc=126.7527 :: IV. Simulated Annealing (SA) ? Motivated by the physical annealing process. ? Material is heated and slowly co
+  #4 other_document     p10-10         sc=125.3256 :: Simulated Annealing ? A alternative to a random-restart hill-clim

@@ -1,0 +1,893 @@
+{
+  "subject": "CT601-N Artificial Intelligence",
+  "total_units": 8,
+  "total_topics": 51,
+  "unit_coverage": [
+    {
+      "unit": 1,
+      "title": "Introduction",
+      "hours": 3,
+      "weightage_pct": 6,
+      "total_topics": 5,
+      "covered_topics": 4,
+      "coverage_pct": 80.0,
+      "topics": [
+        {
+          "topic": "AI problems",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-c3a7b897e325725b",
+              "filename": "AI_darshan.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-f7d42788977e2983",
+              "filename": "Artificial Intelligence Notes.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Why study AI",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "AI technique",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-4d5bc9885ba8e4d9",
+              "filename": "AI(FAM)_Mid_Sem_Question_Bank.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-618197ee30f1860b",
+              "filename": "chapter-1-what-is-ai.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Applications of AI",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-618197ee30f1860b",
+              "filename": "chapter-1-what-is-ai.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-c3a7b897e325725b",
+              "filename": "AI_darshan.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-c7543ae6fbea1f23",
+              "filename": "lecture1428643004.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Underlying Assumption",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-b464bf193c2468a4",
+              "filename": "AI_Extra Remaining Topics .pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Intelligent Agents",
+      "hours": 3,
+      "weightage_pct": 6,
+      "total_topics": 5,
+      "covered_topics": 5,
+      "coverage_pct": 100.0,
+      "topics": [
+        {
+          "topic": "PEAS Representation",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-4d5bc9885ba8e4d9",
+              "filename": "AI(FAM)_Mid_Sem_Question_Bank.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-807f07e84820363a",
+              "filename": "Unit 2.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Agent Environments",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-807f07e84820363a",
+              "filename": "Unit 2.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Rational Agent",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-7f536c98f5cdcfae",
+              "filename": "intelligent agent.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-807f07e84820363a",
+              "filename": "Unit 2.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-db2335d9dfd4667f",
+              "filename": "AI Unit-2.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Structure of Intelligent agents",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-807f07e84820363a",
+              "filename": "Unit 2.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-edcfced148cb164c",
+              "filename": "lecture1423725949.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Types of Agents",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-807f07e84820363a",
+              "filename": "Unit 2.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Problem Spaces and Search",
+      "hours": 8,
+      "weightage_pct": 17,
+      "total_topics": 4,
+      "covered_topics": 2,
+      "coverage_pct": 50.0,
+      "topics": [
+        {
+          "topic": "State space search",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-4d5bc9885ba8e4d9",
+              "filename": "AI(FAM)_Mid_Sem_Question_Bank.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-9601789d00cf6004",
+              "filename": "Unit 3.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Uninformed: DFS, BFS, Iterative Deepening",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "Informed: heuristic Functions, Generate and Test, Hill Climbing, Problem Reduction, Constraint Satisfaction, Mean-Ends Analysis, Simulated Annealing, A*",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "Variations of A*",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-9601789d00cf6004",
+              "filename": "Unit 3.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Adversarial Search and Game Playing",
+      "hours": 5,
+      "weightage_pct": 10,
+      "total_topics": 4,
+      "covered_topics": 3,
+      "coverage_pct": 75.0,
+      "topics": [
+        {
+          "topic": "Games",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-5465758a7dcf9482",
+              "filename": "Unit 4.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-618197ee30f1860b",
+              "filename": "chapter-1-what-is-ai.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Minimax algorithm",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-5465758a7dcf9482",
+              "filename": "Unit 4.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-b0564ad511c6800d",
+              "filename": "min ma, alpha beta.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Alpha-beta pruning",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-5465758a7dcf9482",
+              "filename": "Unit 4.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-b0564ad511c6800d",
+              "filename": "min ma, alpha beta.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Constraint-satisfaction problems",
+          "covered": false,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "title": "Knowledge and Reasoning",
+      "hours": 12,
+      "weightage_pct": 25,
+      "total_topics": 9,
+      "covered_topics": 7,
+      "coverage_pct": 77.8,
+      "topics": [
+        {
+          "topic": "Knowledge Based Agent",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Introduction To Logic",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Propositional Logic",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-949e9a6ffec58b54",
+              "filename": "AI CH 5.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Reasoning in Propositional logic",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "First Order Logic: Syntax and Semantics",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Inference in First Order Logic",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "Unification",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-39eabe3c4bad0342",
+              "filename": "LPNchapter9.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-49e039ddad416b40",
+              "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Forward and backward chaining",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-949e9a6ffec58b54",
+              "filename": "AI CH 5.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Resolution",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-16a069b714cc1dd8",
+              "filename": "intro-prol.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-949e9a6ffec58b54",
+              "filename": "AI CH 5.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "title": "Knowledge Engineering",
+      "hours": 3,
+      "weightage_pct": 6,
+      "total_topics": 5,
+      "covered_topics": 5,
+      "coverage_pct": 100.0,
+      "topics": [
+        {
+          "topic": "Frames",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-1c283bba01243c5b",
+              "filename": "Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Ontology",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-1c283bba01243c5b",
+              "filename": "Prof.Deepali Jain [AI]UNIT-6 Knowledge Engineering.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a0c83cb1270409f1",
+              "filename": "Ontology and RDF.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Categories and Objects",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Mental Events and Objects",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Semantic web and RDF",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "title": "Introduction to PROLOG",
+      "hours": 7,
+      "weightage_pct": 15,
+      "total_topics": 13,
+      "covered_topics": 12,
+      "coverage_pct": 92.3,
+      "topics": [
+        {
+          "topic": "Syntax of Prolog",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-49e039ddad416b40",
+              "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-ca69f325be0598d6",
+              "filename": "LPNchapter1.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Facts and predicates",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-6a4c7f17c5ebeee5",
+              "filename": "VISUAL PROLOG_BeginnersGuide.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "data types",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-49e039ddad416b40",
+              "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-6a4c7f17c5ebeee5",
+              "filename": "VISUAL PROLOG_BeginnersGuide.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "goal finding",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "backtracking",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-06286ae0da0280a9",
+              "filename": "LPNchapter11.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-16a069b714cc1dd8",
+              "filename": "intro-prol.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "simple object",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "compound objects",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-6a4c7f17c5ebeee5",
+              "filename": "VISUAL PROLOG_BeginnersGuide.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "cut and fail predicates",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-49e039ddad416b40",
+              "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "recursion",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-16a069b714cc1dd8",
+              "filename": "intro-prol.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-49e039ddad416b40",
+              "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "lists",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-16a069b714cc1dd8",
+              "filename": "intro-prol.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-21997af2ec815781",
+              "filename": "LPNchapter6.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "simple input/output",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "implementing AI problem in Prolog",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "dynamic database",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-49e039ddad416b40",
+              "filename": "AI fundamentals of Prolog by Prof. Deepali Jain.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "title": "Uncertain knowledge and reasoning",
+      "hours": 7,
+      "weightage_pct": 15,
+      "total_topics": 6,
+      "covered_topics": 5,
+      "coverage_pct": 83.3,
+      "topics": [
+        {
+          "topic": "Uncertainty",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-807f07e84820363a",
+              "filename": "Unit 2.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Representing knowledge in an Uncertain Domain",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Overview of Probability Concepts",
+          "covered": false,
+          "sources": []
+        },
+        {
+          "topic": "Belief Networks",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-c7543ae6fbea1f23",
+              "filename": "lecture1428643004.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Simple Inference in Belief Networks",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        },
+        {
+          "topic": "Fuzzy logic",
+          "covered": true,
+          "sources": [
+            {
+              "doc_id": "doc-34db5d1f2eaf04ad",
+              "filename": "CT601-N Artificial Intelligence.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-a4a74eda6f3e76a8",
+              "filename": "All.pdf",
+              "subject_code": "CT601-N"
+            },
+            {
+              "doc_id": "doc-c3a7b897e325725b",
+              "filename": "AI_darshan.pdf",
+              "subject_code": "CT601-N"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

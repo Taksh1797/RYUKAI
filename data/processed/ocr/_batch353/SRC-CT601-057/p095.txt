@@ -1,0 +1,57 @@
+Symbolic Reasoning Under Uncertainty 167
+
+AS ee ea ea a ee a a
+
+pruned from consideration by the problem solver. As the set of consistent contexts gets smaller, so loo does
+the set of assertions that can consistently be believed by the problem solver. Essentially, an ATMS system
+works breadth-first, considering all possible contexts at once, while both JTMS and LTMS systems operate
+depth-first.
+The ATMS, like the JTMS, is designed to be used in conjunction with a separate problem solver. The
+problem solver's job is to:
+e Create nodes that correspond to assertions (both those that are given as axioms and those that are
+derived by the problem solver).
+e Associate with each such node one or more justifications, each of which describes a reasoning chain
+that led to the node.
+* Inform the ATMS of inconsistent contexts.
+
+Notice that this ts identical to the role of the problem solver that uses a JTMS, except that no explicit
+choices among paths to follow need be made as reasoning proceeds. Some decision may be necessary at the
+end, though, if more than one possible solution still has a consistent contest.
+
+The role of the ATMS system is then to:
+
+« Propagate inconsistencies, thus ruling out contexts that include subcontexts (sets of assertions) that are
+known to be inconsistent,
+
+« Label cach problem solver node with the contexts in which it has a valid justification, This is done by
+combining contexts that correspond to the components of a justification. In particular, given a justification
+of the form
+
+A) A ATA. A Anes
+
+assign as a context for the node corresponding to C the intersection of the contexts conresponding to
+the nodes Al through An.
+
+Contexts get eliminated as a result of the problem-solver asserting inconsistencies and the ATMS propagating
+them. Nodes get created by the problem-solver to represent possible components of a problem solution. They
+may then get pruned from consideration if ail their context labels get pruned. Thus a choice among possible
+solution components gradually evolves in a process very much like the constraint satisfaction procedure that
+we examined in Section 3.5.
+
+One problem with this approach is that given a set of 2 assumptions, the number of possible contexts that
+may have to be considered is 2". Fortunately, in many problem-solving scenarios, most of them can be pruned
+without ever looking at them. Further. the ATMS exploits an efficient labeling system that makes it posstble
+to encode a set of contexts as a single context [Ai, A2. Aa, Ad]
+that delimits the set. To see how both of these
+things work, itis necessary to think of the set of
+
+contexts that are defined by a set of assump- (Al, Az, Al] At, A2, AA] [AT AS, AA] [A2, AS, AA]
+tions as forming a lattice, as shown for a simple aS ESS”
+example with four assumptions in Fig. 7.13. nn —
+Lines going upward indicate a subset relation- [At Aa} [41, AS} [At At 42, AS] (AZ, AS} (AS, AS]
+The first thing this lattice does for us is to [A1) [A2| [A3] [Ad]
+illustrate a simple mechanism by which . Loo
+contradictions (inconsistent comexts) can be Oo “-
+propagated so that large parts of the space of 2” i}
+
+contexts can be eliminated. Suppose that the Fig. 7.13 A Context Lattice

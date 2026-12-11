@@ -1,0 +1,76 @@
+Preface to the Third Edition XV
+
+Had my late mother been with me for a little longer, this book would have been published way back in
+2006, A retired professor in English, she had promised to edit and review this edition. Hers, as also my
+father’s spirits, have yet finally coaxed me into finishing this book. I thank my sisters for having encouraged
+and supported me during bouts of uncertainty.
+
+My wife, Priya, and son, Jayprakash, have and continue to be my driving forces and thus figure in some
+logical form in this book. While the former has always found time to crack what [ have written from the point
+of view of a third party, the latter has been the source of my Al-based ideas! Thanking them would thus never
+be enough. | also thank my in-laws for all the assistance they provided in the making of this book.
+
+SHIVASHANKAR B NAIR
+
+A note of acknowledgement is due to the following reviewers who have contributed to the shaping of the
+book by providing their valuable suggestions.
+
+RC Joshi
+
+Kamlesh Dutta
+
+RP Arora
+
+J P Singh
+
+D R Desai
+
+Kishore Bhovar
+
+LMR J Lobo
+
+S Fatima
+
+S V Gangashetty
+
+Kamalini Martin
+
+Department of Electronics and Computer Engineering,
+Indian Institute of Technology Roorkee,
+Roorkee
+
+Department of Computer Science,
+National Institute of Technology,
+Hamirpur
+
+Department of Computer Science and Engineering,
+Dehradoon Institute of Technology,
+Dehradoon
+
+Department of Information Technology.
+Academy of Technology,
+Hooghly
+
+Department of Computer Science and Engineering,
+Modern Engineering College,
+Pune
+
+Department of Computer Technology/IT,
+Yeshwantrao Chavan College of Engineering,
+Nagpur
+
+Department of Computer Science and Engineering,
+Walchand Institute of Technology,
+Sangli
+
+Department of Computer Science and Engineering,
+College of Engineering, Osmania University,
+Hyderabad
+
+Language Technology Research Center,
+Indian Institute of Information Technology,
+Hyderabad
+
+Department of Electrical Sciences
+Karunya Institute of Technology and Sciences,
+Coimbatore

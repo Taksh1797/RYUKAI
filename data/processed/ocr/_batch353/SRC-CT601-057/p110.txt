@@ -1,0 +1,57 @@
+256 Artificial Intelligence
+
+But we want to separate this problem into four subproblems, one for each component of the original goal.
+Two of the subproblems, ONTABLE(A) and ONTABLE(D), are already true in the initial stale. So we will
+work on only the remaining two. Depending on the order in which we want to tackle the subproblems, there
+are two goal stacks that could be created as our first step, where each line represents one goal on the stack and
+OTAD is an abbreviation for ONTABLE(A) “. ONTABLE(D):
+
+ONIC. A) ON(B, D)
+
+ON(B, D) ONIC, A)
+
+ONIC, A) A ON(B,D) A OTAD ONIC, A) 4 ON(B.D) A OTAD
+[1] [2]
+
+At each succeeding step of the problem-solving process, the top goal on the stack will be pursued. When
+a sequence of operators that satisfies it is found, that sequence is applied to the state description, yielding a
+new description. Next, the goal that is then at the top of the stack is explored and an attempt is made to satisfy
+il, starting from the situation that was produced as a result of satisfying the first poal. This process continues
+until the goal stack is empty. Then, as one last check, the original goal is compared to the final state derived
+from the application of the chosen operators. If any components of the goal are not satisfied In that state
+(which they might not be if they were achieved at one point and then undone later), then those unsolved parts
+of the goal are reinserted onto the stack and the process resumed.
+
+To continue with the example we started above, let us assume that we choose first to explore alternative 1.
+Alternative 2 will also lead to a solution. In fact, it finds one so tnvially that it is not very interesting. Exploring
+alternative 1, we first check to see whether ON(C, A) is true in the current state. Since it is not, we check for
+operators that could cause it to be true, Of the four operators we are considering, there is only one, STACK, and
+it would have to be called with C and A. So we place STACK(C, A) on the stack in place of ON(C, A), yielding
+
+STACKIC, A)
+ON(B, Di
+ON(C, Ai ON(B, D)  OTAD
+
+STACK(C, A) replaced ON(C, A) because after performing the STACK we are guaranteed that ON(C, A)
+will hold. But in order to apply STACK(C, A), its preconditions must hold, so we must establish them as
+subpoals. Again we must separate a compound goal
+
+CLEAR(A) “. HOLDINGIC)
+
+into its components and choose an order in which to work on them. At this point, it is useful to exploit some
+heuristic knowledge. HOLDING(4) is very easy to achieve. At most, it is necessary to put down something
+else and then to pick up the desired object. But HOLDING is also very easy to undo. In order to do almost
+anything else, the robot will need to use the arm. So if we achieve HOLDING first and then try to do something
+else, we will most likely end up with HOLDING no longer true. So we. exploit the heuristic that if HOLDING
+is one of several goals to be achieved at once, it should be tackled last. This produces the new goal stack
+
+CLEAR(A)
+
+HOLDING(C)
+
+CLEAR(A) “. HOLDING(C)
+STACKIC, A)
+
+ON(B, D)
+
+ONIC, Ay “\ ON(B, BD)“. OTAD

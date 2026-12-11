@@ -1,0 +1,55 @@
+What is Artificial Intelligence? 21
+
+Interrogator: Yet Christmas is a winter's day, and | do not think Mr. Pickwick would mind the
+comparison.
+A: 1 don’t think you're serious. By a winter's day one means a typical winter's day, rather
+
+than a special one like Christmas.
+
+it will be a long time before a computer passes the Turing test. Some people believe none ever will. But
+suppose we are willing to settle for less than a complete imitation of a person. Can we measure the achievement
+of Al in more restricted domains?
+
+Ojten the answer to this question is yes. Sometimes it is possible to get a fairly precise measure of the
+achievement of a program. For example, a program can acquire a chess rating in the same way as a human
+player. The rating is based on the ratings of players whom the program can beat. Already programs have
+acquired chess ratings higher than the vast majority of human players. For other problem domains, a less
+precise measure of a program's achievement 1s possible. For example, DENDRAL is a program that analyzes
+organic compounds to determine their structure. It is hard to gel a precise measure of DENDRAL’s level of
+achievement compared to human chemists, but it has produced analyses that have been published as original
+research results. Thus tt is certainly performing competently.
+
+In other technical domains, it 1s possible to compare the time it takes for a program to complete a task to the
+lime required by a person to do the same thing. For example, there are several programs in use by computer
+companies to configure particular systems to customers’ needs (of which the pioneer was a program called
+R1). These programs typically require minutes to perform tasks that previously required hours of a skilled
+engineer's time. Such programs are usually evaluated by looking at the bottom line— whether they save (or
+make) money.
+
+For many everyday tasks, though, it may be even harder to measure a program's performance. Suppose,
+for example, we ask a program to paraphrase a newspaper story. For problems such as this, the best test is
+usually just whether the program responded in a way that a person could have.
+
+If our goal in writing a program 1s to simulate human performance at a task, then the measure of success is
+the extent to which the program's behavior corresponds to that performance, as measured by various kinds of
+experiments and protocol analyses. In this we do not simply want a program that does as well as possible. We
+want one that fails when people do. Various techniques developed by psychologists for comparing individuals
+and for testing models can be used to do this analysis.
+
+We are forced to conclude that the question of whether a machine has intelligence or can think Is too
+nebulous to answer precisely. But it is often possible to construct a computer program that meets some
+performance standard for a particular task. That does not mean that the program does the task in the best
+possible way. It means only that we understand at least one way of doing at least part of a task. When we set
+out to design an Al program, we should attempt to specify as well as possible the criteria for success for that
+particular program functioning in its restricted domain. For the moment, that is the best we can do.
+
+1.6 SOME GENERAL REFERENCES
+
+There are a great many sources of information about artificial intelligence. First, some survey books: The
+broadest are the multi-volume Handbook of Artificial Intelligence [Barr et al.. 1981] and Encyclopedia of
+Antficial Intelligence [Shapiro and Eckroth, 1987), both of which contain articles on each of the major topics
+in the field. Four other books that provide good overviews of the field are Artificial Intelligence [Winston,
+1984), Jntroduction to Anificial Intelligence [(Charmiak and McDermott, 1985), Locical Foundations of Artificial
+Intelligence [Genesereth and Nilsson, 1987), and The Elements of Artificial Intelligence [Tanimoto, 1987]. Of
+more restricted scope is Principles of Artificial Intelligence [Nilsson, 1980), which contains a formal treatment
+of some general-purpose Al techniques.

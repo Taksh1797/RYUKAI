@@ -1,0 +1,55 @@
+22 Artificial Intelligence
+
+The history of research in artificial intelligence is a fascinating story, related by Pamela McCordiick [1979]
+in her book Machines Who Think. Because almost all of what we call Al has been developed over the last 30
+years, McCorduck was able to conduct her research for the book by actually interviewing almost all of the
+people whose work was influential in forming the field.
+
+Most of the work conducted in Al has been originally reported in journal articles, conference proceedings,
+or technical reports. But some of the most interesting of these papers have later appeared in special collections
+published as books. Computers and Thought [Feigenbaum and Feldman, 1963] is a very early collection of
+this sort. Later ones include Simon and Siklossy [1972], Schank and Colby [1973], Bobrow and Collins
+[1975], Waterman and Hayes-Roth [1978], Findler [1979], Webber and Nilsson [1981], Halpern [1986],
+Shrobe | 1988], and several others that are mentioned in later chapters in connection with specific topics.For
+newer AT paradigms the book Fundamentals of the New Artificial Intelligence [Toshinori Munakata, 1998] is
+a good one.
+
+The major journal of Al research ts called simply Artificial Intelligence. In addition, Cognitive Science is
+devoted to papers dealing with the overlapping areas of psychology, linguistics, and artificial intelligence, AJ
+Magazine is a more ephemeral, less technical magazine that is published by the American Association for
+Artificial Intelligence (AAAI). IEEE Expert, /EEE Transactions on Systems, Man and Cybernetics, [EEE
+Transactions on Neural Networks and several other journals publish papers on a broad spectrum of Al
+application domains.
+
+Since 1969, there has been a major Al conference, the International Joint Conference on Artificial Intelligence
+(UCAI), held every two years. The proceedings of these conferences give a good picture of the work that was
+taking place at the time. The other important Al conference, held three out of every four years starting in
+1980, is sponsored by the AAAT, and its proceedings, too, are published.
+
+In addition to these general references, there exists a whole array of papers and books describing individual
+Al projects. Rather than trying to list them all here, they are referred to as appropriate throughout the rest of
+this book.
+
+1.7 ONE FINAL WORD AND BEYOND
+
+What conclusions can we draw from this humied introduction to the major questions of Al? The problems are
+varied, interesting, and hard. If we solve them, we will have useful programs and perhaps a better understanding
+of human thought. We should do the best we can to set criteria so that we can tell if we have solved the
+problems, and then we must try to do so,
+
+How actually to go about solving these problems is the topic for the rest of this book. We need methods to
+help us solve Al's serious dilemma:
+
+1. An Al system must contain a lot of knowledge if it is to handle anything but trivial toy problems.
+
+2. But as the amount of knowledge grows, it becomes harder to access the appropriate things when
+needed, so more Knowledge must be added to help. But now there is even more knowledge to manage,
+so more must be added, and so forth,
+
+Our goal in Al is to construct working programs that solve the problems we are interested in. Throughout
+most of this book we focus on the désign of representation mechanisms and algorithms that can be used by
+programs to solve the problems. We do not spend much time discussing the programming process required to
+tum these designs into working programs. In theory, it does not matter how this process is carried out, in what
+language it is done, or on what machine the product is run. In practice, of course, it is often much easier to
+produce a program using one system rather than another. Specifically, Al programs are easiest to build using
+languages that have been designed to suppor symbolic rather than primarily numeric computation.

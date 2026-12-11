@@ -1,0 +1,58 @@
+38 Artificial Intelligence
+
+No. Everything we need to know to prove the theorem is still true and in memory, if it ever was. Any rules
+that could have been applied at the outset can still be applied. We can just proceed as we should have in the
+first place. All we have lost is the effort that was spent exploring the blind alley.
+
+Now consider a different problem.
+
+The $-Puzzle: The 8-puzzle is a square tray in which are placed, eight square tiles. The remaining ninth square is
+uncovered. Each tile has a number on it. A tile that is adjacent to the blank space can be slid into that space, A game
+consists of a starting position and a specified goal position. The goal is to transform the starting position into the
+goal position by sliding the tiles around.
+
+A sample game using the §-puzzle is shown in Fig. 2.12. In attempting to solve Start Goal
+the 8-puzzle, we might make a stupid move. For example, in the game shown 2([8{3| 14} 2} 3)
+above, we mught start by sliding tile 5 into the empty space. Having done that, we allel 4 fa} [4
+cannot change our mind and immediately slide tile 6 into the empty space since 7{ [5 7lels.
+the empty space will essentially have moved. But we can backtrack and undo the
+first move, sliding tile 5 back to where it was, Then we can move tile 6, Mistakes
+can still be recovered from but not quite as easily as in the theorem-proving
+problem. An additional step must be performed to undo each incorrect step, whereas no action was required
+to “undo” a useless lemma. In addition, the control mechanism for an 8-puzzle solver must keep track of the
+order in which operations are performed so that the operations can be undone one at a time if necessary. The
+control structure for a theorem prover does not need to record all that information.
+
+Now consider again the problem of playing chess. Suppose a chess-playing program makes a stupid move
+and realizes it a couple of moves later. It cannot simply play as though it had never made the stupid move. Nor
+can it simply back up and start the game over from that point. All it can do is to try to make the best of the
+current situation and go on from there,
+
+These three problems—theorem proving, the 8-puzzle, and chess—illustrate the differences between three
+important classes of problems:
+
+Fig.2.12 An Example of
+the 8-Puzzle
+
+* Ignorable (e.g., thearem proving), in which solution steps can be ignored
+* Recoverable (e.g., 8-puzzle), in which solution steps can be undone
+* Irrecoverable (e.g., chess), in which solution steps cannot be undone
+
+These three definitions make reference to the steps of the solution to a problem and thus may appear to
+characterize particular production systems for solving a problem rather than the problem itself. Perhaps a
+different formulation of the same problem would lead to the problem being characterized differently. Strictly
+speaking, this is true. But for a great many problems, there is only one (or a small number of essentially
+equivalent) formulations that naturally describe the problem. This was true for each of the problems used as
+examples above. When this is the case, it makes sense to view the recoverability of a problem as equivalent to
+the recoverability of a natural formulation of it.
+
+The recoverability of a problem plays an important role in determining the complexity of the control
+structure necessary for the problem’s solution. Ignorable problems can be solved using a simple control
+structure that never backtracks. Such a control structure is easy to implement. Recoverable problems can be
+solved by a slightly more complicated control strategy that does sometimes make mistakes. Backtracking will
+be necessary to recover from such mistakes, so the control structure must be implemented using a push-down
+stack, in which decisions are recorded in case they need to be undone later. Inecoverable problems, on the
+other hand, will need to be solved by a system that expends a great deal of effort making each decision since
+the decision must be final. Some imecoverable problems can be solved by recoverable style methods used in
+a planning process, In which an entire sequence of steps is analyzed in advance to discover where it will lead
+before the first step is actually taken. We discuss next the kinds of problems in which this is possible.

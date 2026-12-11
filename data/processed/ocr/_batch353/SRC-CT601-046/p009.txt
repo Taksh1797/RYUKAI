@@ -1,0 +1,84 @@
+Q-6
+
+r | Page .
+
+OR
+
+(A) | Explain Recursion in prolog with example
+(B) Explain CUT,FAIL & REPEAT predicates in PROLOG
+Section — II
+(All compulsory)
+(A) _ Explain the different issues in Knowledge representation.
+(B) Justify using an example that Prolog uses Backward chaining to prove or
+answer any given goal.
+
+(C) Explain Bayesian networks with example.
+
+OR
+(C) Construct the partitioned semantic net representations for the following:
+
+¢ Every batter hit a ball.
+e All the batters like the pitcher.
+
+Answer the following questions.
+
+(A)
+
+(B)
+
+(A)
+(B)
+
+Consider the following facts.
+
+i) The member of the St. Bridge club are Joe,Sally,Bill and Ellen.
+
+ii) Joe is married to Sally.
+
+iii) Bill is Ellen’s brother.
+
+iv) The spouse of every married person in the club is also in the club.
+v) The last meeting of the club was at Joe’s house.
+
+1) Translate the above sentences into formulas in predicate logic.
+
+2) Prove that Ellen is not married.
+Explain the frame problem in Al
+OR
+Write a prolog program to solve Tower of Hanoi Problem.
+Explain Resolution in Propositional Logic
+
+Answer the following questions.
+
+(A)
+(B)
+
+(A)
+(B)
+
+Explain procedural versus declarative knowledge.
+Explain Heuristic Search technique
+OR
+Comparison between Informed and Uninformed Search technique.
+Explain Approaches to knowledge Representation.
+
+[5]
+[5]
+
+[5]
+[5]
+[5]
+[5]
+
+[5]
+
+[5]
+
+[5]
+[5]
+
+[5]
+[5]
+
+[5]
+[5]
